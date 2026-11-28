@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-11-28T17:38:08Z",
+ "generato": "2026-11-28T23:45:11Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -87,21 +87,262 @@
    "data": "2026-11-28",
    "voci": [
     {
-     "testo": "Explosives belonging to mining companies explode at a depot in Asadabad, Afghanistan, killing ten students and wounding 110 more people at a nearby school.",
+     "testo": "Médecins Sans Frontières (MSF) reports that an Israeli drone strike killed two of its security guards at a clinic in Gaza City. Israel identified the men as Hamas members, while MSF described them as unarmed employees.",
+     "contesto": [
+      "Gaza war",
+      "Attacks on health facilities during the Gaza war, Attacks on humanitarian workers"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+      },
+      {
+       "nome": "The Independent",
+       "url": "https://www.independent.co.uk/news/world/middle-east/doctors-without-borders-gaza-israel-b3093320.html"
+      }
+     ],
+     "link": [
+      "Médecins Sans Frontières",
+      "Israel",
+      "Drone warfare",
+      "Gaza City",
+      "Hamas"
+     ],
+     "testo_it": "Medici Senza Frontiere (MSF) riferisce che un attacco di droni israeliano ha ucciso due delle sue guardie di sicurezza in una clinica a Gaza City. Israele ha identificato gli uomini come membri di Hamas, mentre MSF li ha descritti come dipendenti disarmati.",
+     "contesto_it": [
+      "Guerra di Gaza",
+      "Attacchi alle strutture sanitarie durante la guerra di Gaza, attacchi agli operatori umanitari"
+     ]
+    },
+    {
+     "testo": "Myanmar's military carries out four airstrikes over three days, killing more than 60 people in Mobye in Shan State, Rakhine State, and Magway Region, according to witnesses and the opposition National Unity Government.",
+     "contesto": [
+      "Myanmar civil war",
+      "Airstrikes in the Myanmar civil war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/four-myanmar-airstrikes-3-days-leave-scores-dead"
+      }
+     ],
+     "link": [
+      "Myanmar",
+      "Tatmadaw",
+      "Airstrike",
+      "Mobye",
+      "Shan State",
+      "Rakhine State",
+      "Magway Region",
+      "Opposition (politics)",
+      "National Unity Government of Myanmar"
+     ],
+     "testo_it": "L'esercito del Myanmar effettua quattro attacchi aerei in tre giorni, uccidendo più di 60 persone a Mobye nello stato di Shan, nello stato di Rakhine e nella regione di Magway, secondo i testimoni e il governo di unità nazionale dell'opposizione.",
+     "contesto_it": [
+      "Guerra civile del Myanmar",
+      "Attacchi aerei nella guerra civile in Myanmar"
+     ]
+    },
+    {
+     "testo": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. Five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
+     "contesto": [
+      "Israeli settler violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AA",
+       "url": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726"
+      }
+     ],
+     "link": [
+      "Israeli settlement",
+      "Palestinians",
+      "Al-Mughayyir, Ramallah",
+      "Deir Jarir",
+      "Ramallah",
+      "West Bank",
+      "Al-Malha",
+      "Hebron"
+     ],
+     "testo_it": "Decine di coloni israeliani mascherati attaccano e feriscono sei palestinesi, aggrediscono molti altri, sequestrano tre case e distruggono un edificio ad Al-Mughayyir e Deir Jarir vicino a Ramallah in Cisgiordania. Cinque palestinesi sono ricoverati in ospedale dopo essere stati picchiati dai coloni israeliani ad Al-Malha e vicino a Hebron.",
+     "contesto_it": [
+      "Violenza dei coloni israeliani"
+     ]
+    },
+    {
+     "testo": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around USD$5.9M in assets, it is the largest bank failure in the United States since Republic First Bancorp in 2024.",
+     "contesto": [],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "CNN",
+       "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"
+      }
+     ],
+     "link": [
+      "United Fidelity Bank",
+      "Indiana",
+      "Office of the Comptroller of the Currency",
+      "Default (finance)",
+      "United States",
+      "Republic First Bancorp"
+     ],
+     "testo_it": "United Fidelity Bank of Indiana, Stati Uniti, viene chiusa dall'Ufficio del Controllore della Valuta, dopo che i regolatori hanno trovato la banca probabile che fallisca sui suoi debiti. Con circa $ 5,9 milioni di dollari in attività, è il più grande fallimento bancario negli Stati Uniti dal Republic First Bancorp nel 2024."
+    },
+    {
+     "testo": "Explosives belonging to mining companies explode at a depot in Asadabad, Kunar Province, Afghanistan, killing ten students and wounding 110 more people at a nearby school.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
        "nome": "BBC News",
        "url": "https://www.bbc.com/news/articles/ckp80jyz6dl8o"
+      },
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0"
       }
      ],
      "link": [
       "Mining",
       "Asadabad, Afghanistan",
+      "Kunar Province",
       "Afghanistan"
      ],
-     "testo_it": "Esplosivi appartenenti a compagnie minerarie esplodono in un deposito ad Asadabad, in Afghanistan, uccidendo dieci studenti e ferendone altre 110 in una scuola vicina."
+     "testo_it": "Esplosivi appartenenti a compagnie minerarie esplodono in un deposito ad Asadabad, nella provincia di Kunar, in Afghanistan, uccidendo dieci studenti e ferendone altre 110 in una scuola vicina."
+    },
+    {
+     "testo": "At least nine people are killed after a bus crashes with another vehicle and falls into an abyss near Siguatepeque, Comayagua Department, Honduras.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "La Prensa in Spanish",
+       "url": "https://www.laprensa.hn/sucesos/honduras-ocho-muertos-varios-heridos-deja-brutal-accidente-bus-cuesta-la-virgen-ca-5-EB32777740"
+      }
+     ],
+     "link": [
+      "Siguatepeque",
+      "Comayagua Department",
+      "Honduras"
+     ],
+     "testo_it": "Almeno nove persone vengono uccise dopo che un autobus si schianta con un altro veicolo e cade in un abisso vicino a Siguatepeque, Dipartimento di Comayagua, Honduras."
+    },
+    {
+     "testo": "The International Tribunal for the Law of the Sea rejects Argentina's request to suspend a British-Israeli oil project at the Sea Lion Field near the disputed Falkland Islands, citing jurisdictional limits concerning sovereignty.",
+     "contesto": [
+      "Argentina and the United Nations, Falkland Islands sovereignty dispute"
+     ],
+     "categoria": "International relations",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/un-backed-court-rejects-argentine-bid-halt-falklands-oil-project"
+      }
+     ],
+     "link": [
+      "International Tribunal for the Law of the Sea",
+      "Argentina",
+      "United Kingdom",
+      "Israel",
+      "Sea Lion Field",
+      "Falkland Islands",
+      "Sovereignty"
+     ],
+     "testo_it": "Il Tribunale internazionale per il diritto del mare respinge la richiesta dell'Argentina di sospendere un progetto petrolifero britannico-israeliano presso il Sea Lion Field vicino alle contestate isole Falkland, citando limiti giurisdizionali riguardanti la sovranità.",
+     "contesto_it": [
+      "Argentina e Nazioni Unite, disputa sulla sovranità delle Isole Falkland"
+     ]
+    },
+    {
+     "testo": "Thousands of protesters demanding Albanian prime minister Edi Rama's resignation clash with police in Tirana, where officers use tear gas and water cannons. At least 30 people are injured, and three protesters are arrested.",
+     "contesto": [
+      "2026 European unrest",
+      "Flamingo Revolution"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/albanian-police-clash-anti-govt-protesters-tirana"
+      },
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/albania-antigovernment-protest-rama-6f9308aae6e5919cdd8b921c1e1287e3"
+      }
+     ],
+     "link": [
+      "Albania",
+      "Prime Minister of Albania",
+      "Edi Rama",
+      "State Police (Albania)",
+      "Tirana",
+      "Tear gas",
+      "Water cannon"
+     ],
+     "testo_it": "Migliaia di manifestanti che chiedono le dimissioni del primo ministro albanese Edi Rama si scontrano con la polizia a Tirana, dove gli agenti usano gas lacrimogeni e cannoni ad acqua. Almeno 30 persone sono ferite e tre manifestanti sono arrestati.",
+     "contesto_it": [
+      "Insurrezioni europee (2026)",
+      "Rivoluzione Flamingo"
+     ]
+    },
+    {
+     "testo": "Taiwan holds local elections for city mayors, county magistrates, local councilors, township and town chiefs and representatives, Indigenous Area chiefs and councilors, and village and borough chiefs, filling approximately 11,000 positions across 22 cities and counties.",
+     "contesto": [
+      "2026 Taiwanese local elections"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/polls-close-china-critic-close-election-race-taipei-mayor"
+      },
+      {
+       "nome": "DW",
+       "url": "https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086"
+      }
+     ],
+     "link": [
+      "Taiwan",
+      "Local elections in Taiwan",
+      "List of magistrates and mayors in Taiwan",
+      "Councillor",
+      "Township (Taiwan)",
+      "Indigenous Area (Taiwan)",
+      "Village (Taiwan)",
+      "List of cities in Taiwan",
+      "Counties of Taiwan"
+     ],
+     "testo_it": "Taiwan tiene elezioni locali per sindaci, magistrati della contea, consiglieri locali, capi di città e di città e rappresentanti, capi e consiglieri delle aree indigene, e capi di villaggi e distretti, riempiendo circa 11.000 posizioni in 22 città e contee.",
+     "contesto_it": [
+      "Elezioni locali taiwanesi (2026)"
+     ]
+    },
+    {
+     "testo": "The ruling Democratic Progressive Party wins control of 10 of the country's 22 local governments, increasing its share from the previous election, while the opposition Kuomintang wins 12, a decline.",
+     "contesto": [
+      "2026 Taiwanese local elections"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+      }
+     ],
+     "link": [
+      "Democratic Progressive Party (Taiwan)",
+      "2022 Taiwanese local elections",
+      "Kuomintang"
+     ],
+     "testo_it": "Il Partito Democratico Progressista al potere ottiene il controllo di 10 dei 22 governi locali del paese, aumentando la sua quota dalle elezioni precedenti, mentre l'opposizione Kuomintang vince 12, un declino.",
+     "contesto_it": [
+      "Elezioni locali taiwanesi (2026)"
+     ]
     },
     {
      "testo": "Residents of the Australian state of Victoria vote to elect 88 seats of the Legislative Assembly and 40 seats of the Legislative Council. Incumbent premier Ben Carroll seeks to win a fourth consecutive Labor government over the Liberal–National Coalition, led by opposition leader Jess Wilson.",
@@ -161,12 +402,68 @@
      "contesto_it": [
       "Elezioni statali vittoriane (2026)"
      ]
+    },
+    {
+     "testo": "In association football, Brazilian team Palmeiras defeats the Argentine team Estudiantes de La Plata 1–0 to win their fourth Copa Libertadores title, becoming, with Flamengo, the most successful Brazilian clubs in the continental competition.",
+     "contesto": [
+      "2026 Copa Libertadores",
+      "2026 Copa Libertadores final",
+      "SE Palmeiras in international football"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "FIFA",
+       "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/libertadores-final-review"
+      }
+     ],
+     "link": [
+      "Association football",
+      "Palmeiras",
+      "Estudiantes de La Plata",
+      "Copa Libertadores",
+      "Flamengo",
+      "Football in South America"
+     ],
+     "testo_it": "In associazione di calcio, la squadra brasiliana Palmeiras sconfigge la squadra argentina Estudiantes de La Plata 1-0 per vincere il loro quarto titolo Copa Libertadores, diventando, con Flamengo, la squadra brasiliana di maggior successo nella competizione continentale.",
+     "contesto_it": [
+      "Copa Libertadores (2026)",
+      "Finale della Copa Libertadores (2026)",
+      "SE Palmeiras nel calcio internazionale"
+     ]
     }
    ]
   },
   {
    "data": "2026-11-27",
    "voci": [
+    {
+     "testo": "Sudan's armed forces announces that they have recaptured the Khor Maganza area in Ad-Damazin, Blue Nile, two days after Rapid Support Forces and Sudan People's Liberation Movement–North claimed control of the area.",
+     "contesto": [
+      "Sudanese civil war",
+      "Blue Nile campaign"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/321717"
+      }
+     ],
+     "link": [
+      "Sudan",
+      "Sudanese Armed Forces",
+      "Ad-Damazin",
+      "Blue Nile State",
+      "Rapid Support Forces",
+      "Sudan People's Liberation Movement–North"
+     ],
+     "testo_it": "Le forze armate sudanesi annunciano di aver riconquistato l'area di Khor Maganza ad Ad-Damazin, nel Nilo Blu, due giorni dopo che le forze di supporto rapido e il Movimento di liberazione del popolo sudanese-Nord hanno rivendicato il controllo dell'area.",
+     "contesto_it": [
+      "Guerra civile sudanese",
+      "Campagna Blue Nile"
+     ]
+    },
     {
      "testo": "At least 20 people are injured, several with spear wounds, in an armed clash between the Bangladesh Nationalist Party and the Awami League over local dominance and control of brick kilns in Fatullah, Narayanganj District, Bangladesh, with police firing rubber bullets and tear gas to disperse them.",
      "contesto": [
@@ -284,6 +581,23 @@
      "testo_it": "L'agenzia nazionale di ricerca e soccorso indonesiana interrompe la ricerca di 14 minatori scomparsi dopo l'inondazione in una miniera d'oro non autorizzata a Bogor Regency, West Java, uccidendo 13 persone, citando rischi di frane e crolli del pozzo minerario."
     },
     {
+     "testo": "The death toll from the collapse of an under construction building in Karachi, Sindh, Pakistan, increases to eight with at least ten others still missing.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/pakistan-building-collapse-karachi-933e70b96f643eff9964b1001d6643e4"
+      }
+     ],
+     "link": [
+      "Karachi",
+      "Sindh",
+      "Pakistan"
+     ],
+     "testo_it": "Il bilancio delle vittime del crollo di un edificio in costruzione a Karachi, Sindh, Pakistan, aumenta a otto, con almeno altri dieci ancora dispersi."
+    },
+    {
      "testo": "The Mexican government files a formal complaint with the United States regarding the anonymous tip lines set up by the Drug Enforcement Administration to receive information about members of organized crime and officials allegedly linked to them.",
      "contesto": [
       "Mexico–United States relations, Mexican drug war"
@@ -305,6 +619,52 @@
      "contesto_it": [
       "Relazioni Messico-Stati Uniti d'America, guerra alla droga messicana"
      ]
+    },
+    {
+     "testo": "Former Paraguayan economic minister Carlos Fernández Valdovinos surrenders to police following an arrest warrant alleging bribery, money laundering, and other offences linked to the collapse of Ueno Bank.",
+     "contesto": [
+      "2026 Paraguayan banking crisis"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via Arab News",
+       "url": "https://www.arabnews.com/world/paraguay-ex-minister-arrested-in-latest-bank-failure-fallout-3014318"
+      }
+     ],
+     "link": [
+      "Paraguay",
+      "Carlos Fernández Valdovinos",
+      "National Police of Paraguay",
+      "Arrest warrant",
+      "Bribery",
+      "Money laundering",
+      "Ueno Bank"
+     ],
+     "testo_it": "L'ex ministro dell'economia paraguaiano Carlos Fernández Valdovinos si arrende alla polizia a seguito di un mandato di arresto per corruzione, riciclaggio di denaro e altri reati legati al crollo della Ueno Bank.",
+     "contesto_it": [
+      "Crisi bancaria paraguaiana (2026)"
+     ]
+    },
+    {
+     "testo": "Eleven Bulgarians are injured when violent clashes break out between fans of Olympique de Marseille and PFC Levski Sofia before and during their UEFA Europa League match in Marseille, France.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AP via ESPN",
+       "url": "https://www.espn.com/soccer/story/_/id/50610452/marseille-levski-sofia-violence-uefa-europa-league"
+      }
+     ],
+     "link": [
+      "Bulgarians",
+      "Olympique de Marseille",
+      "PFC Levski Sofia",
+      "UEFA Europa League",
+      "Marseille",
+      "France"
+     ],
+     "testo_it": "Undici bulgari sono feriti quando scoppiano scontri violenti tra i tifosi dell'Olympique de Marseille e del PFC Levski Sofia prima e durante la loro partita di UEFA Europa League a Marsiglia, in Francia."
     },
     {
      "testo": "The counting of special votes results in the National Party losing two electorate seats, including one overhang seat. The National–ACT–NZ First coalition government falls below a majority to 65 seats, placing the Opportunity Party into a kingmaker position.",
