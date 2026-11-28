@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-11-28T07:58:18Z",
+ "generato": "2026-11-28T17:38:08Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -87,6 +87,23 @@
    "data": "2026-11-28",
    "voci": [
     {
+     "testo": "Explosives belonging to mining companies explode at a depot in Asadabad, Afghanistan, killing ten students and wounding 110 more people at a nearby school.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/ckp80jyz6dl8o"
+      }
+     ],
+     "link": [
+      "Mining",
+      "Asadabad, Afghanistan",
+      "Afghanistan"
+     ],
+     "testo_it": "Esplosivi appartenenti a compagnie minerarie esplodono in un deposito ad Asadabad, in Afghanistan, uccidendo dieci studenti e ferendone altre 110 in una scuola vicina."
+    },
+    {
      "testo": "Residents of the Australian state of Victoria vote to elect 88 seats of the Legislative Assembly and 40 seats of the Legislative Council. Incumbent premier Ben Carroll seeks to win a fourth consecutive Labor government over the Liberal–National Coalition, led by opposition leader Jess Wilson.",
      "contesto": [
       "2026 Victorian state election"
@@ -117,6 +134,30 @@
       "Jess Wilson"
      ],
      "testo_it": "I residenti dello stato australiano di Victoria votano per eleggere 88 seggi dell'Assemblea legislativa e 40 seggi del Consiglio legislativo. Il premier in carica Ben Carroll cerca di vincere un quarto governo laburista consecutivo sulla coalizione liberale-nazionale, guidato dal leader dell'opposizione Jess Wilson.",
+     "contesto_it": [
+      "Elezioni statali vittoriane (2026)"
+     ]
+    },
+    {
+     "testo": "Premier and Labor leader Ben Carroll concedes defeat to Liberal leader Jess Wilson, with preliminary results suggesting a significant decline in the Labor vote. Wilson is set to become the first millennial to lead Victoria, and the first woman to do so by winning a general election.",
+     "contesto": [
+      "2026 Victorian state election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320"
+      }
+     ],
+     "link": [
+      "Premier of Victoria",
+      "Victorian Labor Party",
+      "Ben Carroll",
+      "Victorian Liberal Party",
+      "Jess Wilson"
+     ],
+     "testo_it": "Il premier e leader laburista Ben Carroll concede la sconfitta al leader liberale Jess Wilson, con risultati preliminari che suggeriscono un calo significativo del voto laburista. Wilson è destinato a diventare il primo millenario a guidare Victoria, e la prima donna a farlo vincendo le elezioni generali.",
      "contesto_it": [
       "Elezioni statali vittoriane (2026)"
      ]
@@ -205,7 +246,7 @@
      ]
     },
     {
-     "testo": "France’s economy is contracted for two consecutive quarters and enters into a recession.",
+     "testo": "France's economy is contracted for two consecutive quarters and enters into a recession.",
      "contesto": [],
      "categoria": "Business and economy",
      "fonti": [
@@ -256,6 +297,7 @@
      ],
      "link": [
       "Federal government of Mexico",
+      "United States",
       "Drug Enforcement Administration",
       "Crime in Mexico"
      ],
@@ -858,6 +900,7 @@
     {
      "testo": "An Islamic State suicide bomber blows himself up on a motorcycle at a checkpoint in Hasakah, Syria, killing two security forces and wounding five more.",
      "contesto": [
+      "2026 Hasakah attack",
       "Aftermath of the Syrian civil war"
      ],
      "categoria": "Armed conflicts and attacks",
@@ -876,6 +919,7 @@
      ],
      "testo_it": "Un attentatore suicida dello Stato islamico si fa saltare in aria su una motocicletta in un posto di blocco a Hasakah, in Siria, uccidendo due forze di sicurezza e ferendone altre cinque.",
      "contesto_it": [
+      "Attacco Hasakah (2026)",
       "Dopo la guerra civile siriana"
      ]
     },
