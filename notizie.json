@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-11-28T23:45:11Z",
+ "generato": "2026-11-29T07:38:30Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -84,11 +84,104 @@
  ],
  "giorni": [
   {
+   "data": "2026-11-29",
+   "voci": [
+    {
+     "testo": "A Jubo League member is shot dead and several others are injured in clashes between the Awami League and the Bangladesh Nationalist Party, with Shariatpur-1 MP Sayeed Ahmed Aslam present at the scene, near the Padma Bridge in Zajira Upazila, during which hundreds of crude bombs are detonated and a restaurant and 12 to 25 motorcycles are set on fire, with police firing tear gas and stun grenades.",
+     "contesto": [
+      "Aftermath of the July Uprising"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Prothom Alo",
+       "url": "https://en.prothomalo.com/bangladesh/ejwwvbv7lm"
+      },
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/crime-justice/news/1-killed-2-shot-bnp-al-supporters-clash-near-padma-bridge-police-say-4335691"
+      }
+     ],
+     "link": [
+      "Jubo League",
+      "Awami League",
+      "Bangladesh Nationalist Party",
+      "Shariatpur-1",
+      "Member of Parliament (Bangladesh)",
+      "Sayeed Ahmed Aslam",
+      "Padma Bridge",
+      "Zajira Upazila",
+      "Improvised explosive device",
+      "Motorcycle",
+      "Bangladesh Police",
+      "Tear gas",
+      "Stun grenade"
+     ],
+     "testo_it": "Un membro della Jubo League viene ucciso e molti altri sono feriti negli scontri tra la Lega Awami e il Partito nazionalista del Bangladesh, con Sayeed Ahmed Aslam, deputato di Shariatpur-1, presente sulla scena, vicino al ponte Padma a Zajira Upazila, durante il quale centinaia di bombe crude vengono fatte esplodere e un ristorante e 12-25 motociclette sono incendiate, con la polizia che spara gas lacrimogeni e granate stordenti.",
+     "contesto_it": [
+      "Dopo la rivolta di luglio"
+     ]
+    },
+    {
+     "testo": "Border Guard Bangladesh deploys 120 platoons across Dhaka and six other districts, including 56 in Gopalganj, under instructions from the Ministry of Home Affairs to strengthen security and surveillance at key installations and industrial zones.",
+     "contesto": [
+      "Aftermath of the July Uprising, 2026 Bangladesh garment workers protests"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/news/120-bgb-platoons-deployed-dhaka-6-other-districts-4335701"
+      }
+     ],
+     "link": [
+      "Border Guard Bangladesh",
+      "Platoon",
+      "Dhaka",
+      "Gopalganj District, Bangladesh",
+      "Ministry of Home Affairs (Bangladesh)"
+     ],
+     "testo_it": "La Guardia di frontiera del Bangladesh distribuisce 120 plotoni in tutto Dhaka e in altri sei distretti, tra cui 56 a Gopalganj, su istruzioni del Ministero degli Affari Interni per rafforzare la sicurezza e la sorveglianza nelle installazioni chiave e nelle zone industriali.",
+     "contesto_it": [
+      "Dopo la rivolta di luglio, proteste dei lavoratori del Bangladesh (2026)"
+     ]
+    },
+    {
+     "testo": "Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons.",
+     "contesto": [
+      "2026 Swiss referendums"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AFP via MSN",
+       "url": "https://www.msn.com/en-us/news/other/neutral-swiss-vote-on-easing-arms-export-rules/ar-AA2irqF8"
+      }
+     ],
+     "link": [
+      "Switzerland",
+      "Ballot measures",
+      "Value-added tax",
+      "Pensions",
+      "Fireworks",
+      "Noise pollution",
+      "Married couples",
+      "Export restrictions"
+     ],
+     "testo_it": "I cittadini svizzeri votano su quattro misure di voto, decidendo in merito all'aumento dell'imposta sul valore aggiunto per il finanziamento delle pensioni, proposte per limitare i fuochi d'artificio a ridurre l'inquinamento acustico, modifiche alle tasse per le coppie sposate e il potenziale alleggerimento delle restrizioni all'esportazione di armi.",
+     "contesto_it": [
+      "Referendum svizzeri (2026)"
+     ]
+    }
+   ]
+  },
+  {
    "data": "2026-11-28",
    "voci": [
     {
-     "testo": "Médecins Sans Frontières (MSF) reports that an Israeli drone strike killed two of its security guards at a clinic in Gaza City. Israel identified the men as Hamas members, while MSF described them as unarmed employees.",
+     "testo": "Médecins Sans Frontières (MSF) reports that an Israeli drone strike killed two of its security guards at a clinic in Gaza City. Israel identified the men as Hamas members, while MSF described them as its employees.",
      "contesto": [
+      "Israeli–Palestinian conflict",
       "Gaza war",
       "Attacks on health facilities during the Gaza war, Attacks on humanitarian workers"
      ],
@@ -110,10 +203,40 @@
       "Gaza City",
       "Hamas"
      ],
-     "testo_it": "Medici Senza Frontiere (MSF) riferisce che un attacco di droni israeliano ha ucciso due delle sue guardie di sicurezza in una clinica a Gaza City. Israele ha identificato gli uomini come membri di Hamas, mentre MSF li ha descritti come dipendenti disarmati.",
+     "testo_it": "Medici Senza Frontiere (MSF) riferisce che un attacco di droni israeliano ha ucciso due delle sue guardie di sicurezza in una clinica a Gaza City. Israele ha identificato gli uomini come membri di Hamas, mentre MSF li ha descritti come suoi dipendenti.",
      "contesto_it": [
+      "Il conflitto israelo-palestinese",
       "Guerra di Gaza",
       "Attacchi alle strutture sanitarie durante la guerra di Gaza, attacchi agli operatori umanitari"
+     ]
+    },
+    {
+     "testo": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. Five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
+     "contesto": [
+      "Israeli–Palestinian conflict",
+      "Israeli settler violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AA",
+       "url": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726"
+      }
+     ],
+     "link": [
+      "Israeli settlement",
+      "Palestinians",
+      "Al-Mughayyir, Ramallah",
+      "Deir Jarir",
+      "Ramallah",
+      "West Bank",
+      "Al-Malha",
+      "Hebron"
+     ],
+     "testo_it": "Decine di coloni israeliani mascherati attaccano e feriscono sei palestinesi, aggrediscono molti altri, sequestrano tre case e distruggono un edificio ad Al-Mughayyir e Deir Jarir vicino a Ramallah in Cisgiordania. Cinque palestinesi sono ricoverati in ospedale dopo essere stati picchiati dai coloni israeliani ad Al-Malha e vicino a Hebron.",
+     "contesto_it": [
+      "Il conflitto israelo-palestinese",
+      "Violenza dei coloni israeliani"
      ]
     },
     {
@@ -147,51 +270,171 @@
      ]
     },
     {
-     "testo": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. Five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
+     "testo": "Six gunmen from Somalia that were hiding among refugees in Yemen hijack Panama-flagged merchant vessel Marsa Virgo off Balhaf, Yemen.",
      "contesto": [
-      "Israeli settler violence"
+      "Piracy off the coast of Somalia"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "AA",
-       "url": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726"
+       "nome": "AFP via Arab News",
+       "url": "https://www.arabnews.com/middle-east/somali-pirates-hijack-uae-ship-off-yemen-coast-security-officials-3014353"
       }
      ],
      "link": [
-      "Israeli settlement",
-      "Palestinians",
-      "Al-Mughayyir, Ramallah",
-      "Deir Jarir",
-      "Ramallah",
-      "West Bank",
-      "Al-Malha",
-      "Hebron"
+      "Somalia",
+      "Yemen",
+      "Panama",
+      "Flag state",
+      "Merchant vessel",
+      "Balhaf",
+      "Yemen"
      ],
-     "testo_it": "Decine di coloni israeliani mascherati attaccano e feriscono sei palestinesi, aggrediscono molti altri, sequestrano tre case e distruggono un edificio ad Al-Mughayyir e Deir Jarir vicino a Ramallah in Cisgiordania. Cinque palestinesi sono ricoverati in ospedale dopo essere stati picchiati dai coloni israeliani ad Al-Malha e vicino a Hebron.",
+     "testo_it": "Sei uomini armati provenienti dalla Somalia che si nascondevano tra i rifugiati nello Yemen dirottano la nave mercantile Marsa Virgo al largo di Balhaf, Yemen.",
      "contesto_it": [
-      "Violenza dei coloni israeliani"
+      "Pirateria al largo della Somalia"
      ]
     },
     {
-     "testo": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around USD$5.9M in assets, it is the largest bank failure in the United States since Republic First Bancorp in 2024.",
+     "testo": "The Awami League clashes with police, the Bangladesh Nationalist Party, and Bangladesh Jamaat-e-Islami along the Dhaka–Chattogram Highway in Chauddagram Upazila, Comilla District, Bangladesh, during which several vehicles are vandalised and tires are set on fire, with police firing tear gas to disperse them.",
+     "contesto": [
+      "Aftermath of the July Uprising"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Dhaka Tribune",
+       "url": "https://www.dhakatribune.com/bangladesh/nation/426033/vehicles-vandalised-in-blockade-attempt-on"
+      }
+     ],
+     "link": [
+      "Awami League",
+      "Bangladesh Police",
+      "Bangladesh Nationalist Party",
+      "Bangladesh Jamaat-e-Islami",
+      "N1 (Bangladesh)",
+      "Chauddagram Upazila",
+      "Comilla District",
+      "Bangladesh",
+      "Vandalism",
+      "Tire fire",
+      "Tear gas"
+     ],
+     "testo_it": "La Lega Awami si scontra con la polizia, il Partito nazionalista del Bangladesh e il Bangladesh Jamaat-e-Islami lungo l'autostrada Dhaka-Chattogram a Chauddagram Upazila, distretto di Comilla, Bangladesh, durante la quale diversi veicoli vengono vandalizzati e le gomme vengono incendiate, con la polizia che spara gas lacrimogeni per disperderli.",
+     "contesto_it": [
+      "Dopo la rivolta di luglio"
+     ]
+    },
+    {
+     "testo": "Several people are injured in clashes between the Awami League and the Bangladesh Nationalist Party in Mollahat Upazila, Bagerhat District, with police firing sound grenades to disperse them.",
+     "contesto": [
+      "Aftermath of the July Uprising"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Financial Express",
+       "url": "https://thefinancialexpress.com.bd/politics/al-men-clash-with-bnp-activists-in-bagerhat"
+      }
+     ],
+     "link": [
+      "Awami League",
+      "Bangladesh Nationalist Party",
+      "Mollahat Upazila",
+      "Bagerhat District",
+      "Bangladesh Police",
+      "Stun grenade"
+     ],
+     "testo_it": "Diverse persone sono rimaste ferite negli scontri tra la Lega Awami e il Partito nazionalista del Bangladesh a Mollahat Upazila, nel distretto di Bagerhat, con la polizia che sparava granate sonore per disperderle.",
+     "contesto_it": [
+      "Dopo la rivolta di luglio"
+     ]
+    },
+    {
+     "testo": "In Dakshin Surma, Sylhet District unidentified attackers hurl a petrol bomb onto the roof of BNP MP MA Malek's (Sylhet-3) residence.",
+     "contesto": [
+      "Aftermath of the July Uprising"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "New Age",
+       "url": "https://www.newagebd.net/post/law-order/324473/petrol-bomb-hurled-at-residence-of-ma-malek-mp-in-sylhet"
+      }
+     ],
+     "link": [
+      "Dakshin Surma Upazila",
+      "Sylhet District",
+      "Molotov cocktail",
+      "Bangladesh Nationalist Party",
+      "Member of Parliament (Bangladesh)",
+      "Mohammad Abdul Malek",
+      "Sylhet-3"
+     ],
+     "testo_it": "A Dakshin Surma, gli aggressori non identificati del distretto di Sylhet lanciano una bomba a benzina sul tetto della residenza del deputato del BNP MA Malek (Sylhet-3).",
+     "contesto_it": [
+      "Dopo la rivolta di luglio"
+     ]
+    },
+    {
+     "testo": "Crowds vandalise and burn the homes of former Awami League MPs Habibur Rahman Habib and Ahmad Hossain in Dakshin Surma, Sylhet District, and Purbadhala, Netrokona District, Bangladesh.",
+     "contesto": [
+      "Aftermath of the July Uprising"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Prothom Alo",
+       "url": "https://en.prothomalo.com/bangladesh/politics/ym7bq4u26w"
+      },
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/crime-justice/news/former-al-mp-ahmad-hossains-house-torched-after-attack-jubo-dal-leader-netrokona-4335446"
+      }
+     ],
+     "link": [
+      "Vandalism",
+      "Arson",
+      "Awami League",
+      "Member of Parliament (Bangladesh)",
+      "Habibur Rahman Habib",
+      "Ahmad Hossain",
+      "Dakshin Surma Upazila",
+      "Sylhet District",
+      "Purbadhala Upazila",
+      "Netrokona District",
+      "Bangladesh"
+     ],
+     "testo_it": "Le folle vandalizzano e bruciano le case degli ex deputati della Awami League Habibur Rahman Habib e Ahmad Hossain a Dakshin Surma, distretto di Sylhet, e Purbadhala, distretto di Netrokona, Bangladesh.",
+     "contesto_it": [
+      "Dopo la rivolta di luglio"
+     ]
+    },
+    {
+     "testo": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since Republic First Bancorp's in 2024.",
      "contesto": [],
      "categoria": "Business and economy",
      "fonti": [
       {
        "nome": "CNN",
        "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/sustainability/boards-policy-regulation/united-fidelity-bank-shut-biggest-us-bank-failure-2-years-first-citizens-buys-2026-11-28/"
       }
      ],
      "link": [
       "United Fidelity Bank",
       "Indiana",
+      "United States",
       "Office of the Comptroller of the Currency",
       "Default (finance)",
-      "United States",
+      "US$",
+      "List of largest bank failures in the United States",
       "Republic First Bancorp"
      ],
-     "testo_it": "United Fidelity Bank of Indiana, Stati Uniti, viene chiusa dall'Ufficio del Controllore della Valuta, dopo che i regolatori hanno trovato la banca probabile che fallisca sui suoi debiti. Con circa $ 5,9 milioni di dollari in attività, è il più grande fallimento bancario negli Stati Uniti dal Republic First Bancorp nel 2024."
+     "testo_it": "United Fidelity Bank of Indiana, Stati Uniti, viene chiusa dall'Ufficio del Controllore della Valuta, dopo che i regolatori hanno trovato la banca probabile che fallisca sui suoi debiti. Con circa $ 5,9 miliardi di asset, è il più grande fallimento bancario negli Stati Uniti dal Republic First Bancorp's nel 2024."
     },
     {
      "testo": "Explosives belonging to mining companies explode at a depot in Asadabad, Kunar Province, Afghanistan, killing ten students and wounding 110 more people at a nearby school.",
@@ -199,16 +442,16 @@
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/ckp80jyz6dl8o"
-      },
-      {
        "nome": "AP",
        "url": "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0"
+      },
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/ckp80jyz6dl8o"
       }
      ],
      "link": [
-      "Mining",
+      "Mining in Afghanistan",
       "Asadabad, Afghanistan",
       "Kunar Province",
       "Afghanistan"
@@ -221,8 +464,8 @@
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "La Prensa in Spanish",
-       "url": "https://www.laprensa.hn/sucesos/honduras-ocho-muertos-varios-heridos-deja-brutal-accidente-bus-cuesta-la-virgen-ca-5-EB32777740"
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/americas/honduras-bus-crash-kills-least-9-injures-28-more-2026-11-29/"
       }
      ],
      "link": [
@@ -419,7 +662,9 @@
      ],
      "link": [
       "Association football",
+      "Football in Brazil",
       "Palmeiras",
+      "Football in Argentina",
       "Estudiantes de La Plata",
       "Copa Libertadores",
       "Flamengo",
@@ -519,6 +764,51 @@
      ]
     },
     {
+     "testo": "A woman hostage is found dead in a rural area of Ábrego, Norte de Santander Department, Colombia. The hostage was kidnapped in August of this year, when she was traveling and was intercepted along with three members of the National Police, remaining in captivity for more 100 days.",
+     "contesto": [
+      "Colombian conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "El Tiempo in Spanish",
+       "url": "https://www.eltiempo.com/colombia/otras-ciudades/hablo-hermana-de-anyi-jacome-hallada-muerta-tras-ser-secuestrada-por-el-eln-y-revelo-detalles-de-relacion-con-policias-trabajando-como-informante-3604975"
+      }
+     ],
+     "link": [
+      "Ábrego",
+      "Norte de Santander Department",
+      "Colombia",
+      "National Police of Colombia"
+     ],
+     "testo_it": "Una donna ostaggio viene trovata morta in una zona rurale di Ábrego, Dipartimento di Norte de Santander, Colombia. L'ostaggio è stato rapito nell'agosto di quest'anno, quando era in viaggio ed è stato intercettato insieme a tre membri della polizia nazionale, rimanendo in cattività per più di 100 giorni.",
+     "contesto_it": [
+      "Conflitto colombiano"
+     ]
+    },
+    {
+     "testo": "Four gunmen are killed after a gunfight against authorities in Mazatlán, Sinaloa, Mexico.",
+     "contesto": [
+      "Mexican drug war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "La Jornada in Spanish",
+       "url": "https://www.jornada.com.mx/noticia/2026/11/27/estados/enfrentamiento-en-mazatlan-sinaloa-dejo-a-cuatro-presuntos-sicarios-muertos"
+      }
+     ],
+     "link": [
+      "Mazatlán",
+      "Sinaloa",
+      "Mexico"
+     ],
+     "testo_it": "Quattro uomini armati vengono uccisi dopo uno scontro a fuoco contro le autorità di Mazatlán, Sinaloa, Messico.",
+     "contesto_it": [
+      "Guerra alla droga in Messico"
+     ]
+    },
+    {
      "testo": "Norwegian low-cost carrier Norse Atlantic Airways announces that its Norwegian operating subsidiary filed for bankruptcy after failing to secure short-term funding amid rising fuel costs, cancelling all flights and suspending ticket sales.",
      "contesto": [
       "2026 Iran war fuel crisis"
@@ -596,6 +886,22 @@
       "Pakistan"
      ],
      "testo_it": "Il bilancio delle vittime del crollo di un edificio in costruzione a Karachi, Sindh, Pakistan, aumenta a otto, con almeno altri dieci ancora dispersi."
+    },
+    {
+     "testo": "Eight peruvian soldiers died and one was injuried after the crash of a military helicopter in a rural area of Departamento de Ayacucho,Peru.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Deutche Welle",
+       "url": "https://www.dw.com/es/ocho-militares-mueren-y-solo-uno-sobrevive-al-desplomarse-de-un-helic%C3%B3ptero-de-la-fuerza-a%C3%A9rea-en-per%C3%BA/a-80083254"
+      }
+     ],
+     "link": [
+      "Peruvian Army",
+      "Peru"
+     ],
+     "testo_it": "Otto soldati peruviani sono morti e uno è stato ferito dopo lo schianto di un elicottero militare in una zona rurale di Departamento de Ayacucho, Perù."
     },
     {
      "testo": "The Mexican government files a formal complaint with the United States regarding the anonymous tip lines set up by the Drug Enforcement Administration to receive information about members of organized crime and officials allegedly linked to them.",
@@ -2716,494 +3022,6 @@
      "testo_it": "Nel calcio associativo, la FIFA conferma Costa Rica, Giamaica, Messico e Stati Uniti come ospiti congiunti della Coppa del Mondo femminile 2031, mentre Inghilterra, Irlanda del Nord, Scozia e Galles ospiteranno congiuntamente il torneo 2035.",
      "contesto_it": [
       "2031 e 2035 Coppa del Mondo femminile FIFA"
-     ]
-    }
-   ]
-  },
-  {
-   "data": "2026-11-22",
-   "voci": [
-    {
-     "testo": "Ten people are injured after the Russian corvette Merkury is struck by a Ukrainian naval drone attack while docked at the Port of Benghazi, Libya. The Merkury later capsizes and sinks.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Naval warfare in the Russo-Ukrainian war, Ukrainian attacks on the Russian shadow fleet"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/libyas-eastern-government-suspects-drone-attack-caused-explosion-russian-ship-2026-11-22/"
-      }
-     ],
-     "link": [
-      "Russian corvette Merkury",
-      "Ukraine",
-      "Unmanned surface vehicle",
-      "One-way attack drone",
-      "Port of Benghazi",
-      "Libya"
-     ],
-     "testo_it": "Dieci persone sono rimaste ferite dopo che la corvetta russa Merkury è stata colpita da un attacco di droni navali ucraini mentre era attraccata al porto di Bengasi, in Libia.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Guerra navale nella guerra russo-ucraina, attacchi ucraini alla flotta ombra russa"
-     ]
-    },
-    {
-     "testo": "The M/V Angara, a Russian-flagged cargo ship, is also struck by naval drones off the coast of Benghazi in the Mediterranean Sea.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Naval warfare in the Russo-Ukrainian war, Ukrainian attacks on the Russian shadow fleet"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "NPR",
-       "url": "https://www.npr.org/2026/11/23/g-s1-155017/ukraine-attack-russian-warship-libya"
-      }
-     ],
-     "link": [
-      "Russia",
-      "Mediterranean Sea"
-     ],
-     "testo_it": "La M/V Angara, una nave da carico con bandiera russa, è anche colpita da droni navali al largo della costa di Bengasi nel Mar Mediterraneo.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Guerra navale nella guerra russo-ucraina, attacchi ucraini alla flotta ombra russa"
-     ]
-    },
-    {
-     "testo": "The Catholic World Report notes that at least 140 people were killed by Allied Democratic Forces and Islamic State Central Africa Province attacks targeting Christians in the Democratic Republic of the Congo provinces of North Kivu and Ituri over the course of two weeks earlier in November.",
-     "contesto": [
-      "Allied Democratic Forces insurgency"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Catholic World Report",
-       "url": "https://www.catholicworldreport.com/2026/11/22/at-least-140-christians-killed-in-two-weeks-in-the-democratic-republic-of-congo/"
-      }
-     ],
-     "link": [
-      "Catholic World Report",
-      "Allied Democratic Forces",
-      "Islamic State Central Africa Province",
-      "Christianity in the Democratic Republic of the Congo",
-      "Democratic Republic of the Congo",
-      "Provinces of the Democratic Republic of the Congo",
-      "North Kivu",
-      "Ituri Province"
-     ],
-     "testo_it": "Il Catholic World Report rileva che almeno 140 persone sono state uccise dalle Forze Democratiche Alleate e dagli attacchi della Provincia dello Stato Islamico dell'Africa Centrale che hanno preso di mira i cristiani nelle province della Repubblica Democratica del Congo del Nord Kivu e Ituri nel corso di due settimane prima a novembre.",
-     "contesto_it": [
-      "insurrezione delle forze democratiche alleate"
-     ]
-    },
-    {
-     "testo": "Twenty-four people, including seven children, are killed in an attack by the armed wing of the Sudan People's Liberation Movement-in-Opposition in Tonj East County, Warrap State, South Sudan. Four attackers are also killed.",
-     "contesto": [
-      "South Sudanese Civil War"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "CTV News",
-       "url": "https://www.ctvnews.ca/world/article/24-civilians-killed-in-fresh-south-sudan-violence/"
-      }
-     ],
-     "link": [
-      "Sudan People's Liberation Movement-in-Opposition",
-      "Tonj East County",
-      "Warrap (state)",
-      "South Sudan"
-     ],
-     "testo_it": "Ventiquattro persone, tra cui sette bambini, vengono uccise in un attacco da parte dell'ala armata del Movimento di Liberazione Popolare Sudanese nella contea di Tonj East, nello stato di Warrap, nel Sud Sudan.",
-     "contesto_it": [
-      "Guerra civile del Sud Sudan"
-     ]
-    },
-    {
-     "testo": "Four people are killed, nine others are wounded, and a United Nations building is damaged in drone attacks in Omdurman, Sudan.",
-     "contesto": [
-      "Sudanese civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via Genocide Watch",
-       "url": "https://www.genocidewatch.com/single-post/drone-attacks-kill-four-near-sudan-s-capital"
-      }
-     ],
-     "link": [
-      "United Nations",
-      "Drone attacks",
-      "Omdurman",
-      "Sudan"
-     ],
-     "testo_it": "Quattro persone vengono uccise, altre nove ferite e un edificio delle Nazioni Unite è danneggiato in attacchi con droni a Omdurman, in Sudan.",
-     "contesto_it": [
-      "Guerra civile sudanese"
-     ]
-    },
-    {
-     "testo": "Two people are killed and thirteen others are abducted in two separate bandit attacks in Magaji and Maru, Zamfara State, Nigeria.",
-     "contesto": [
-      "Nigerian bandit conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "TVC News",
-       "url": "https://www.tvcnews.tv/bandits-kill-two-teachers-abduct-13-in-zamfara-as-police-arrest-gunrunner-with-eight-ak-47-rifles/"
-      }
-     ],
-     "link": [
-      "Birnin Magaji/Kiyaw",
-      "Maru, Nigeria",
-      "Zamfara State",
-      "Nigeria"
-     ],
-     "testo_it": "Due persone sono state uccise e altre tredici sono state rapite in due diversi attacchi di banditi a Magaji e Maru, nello stato di Zamfara, in Nigeria.",
-     "contesto_it": [
-      "Conflitto bandito nigeriano"
-     ]
-    },
-    {
-     "testo": "Five children are killed and another is injured in a landmine explosion in Khan Shaykhun, Idlib Governorate, Syria.",
-     "contesto": [
-      "Aftermath of the Syrian civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Asharq Al-Awsat",
-       "url": "https://english.aawsat.com/arab-world/5344502-landmine-blast-kills-5-children-northwest-syria"
-      }
-     ],
-     "link": [
-      "Landmine",
-      "Khan Shaykhun",
-      "Idlib Governorate",
-      "Syria"
-     ],
-     "testo_it": "Cinque bambini vengono uccisi e un altro è ferito in un'esplosione di mine a Khan Shaykhun, Governatorato di Idlib, in Siria.",
-     "contesto_it": [
-      "Dopo la guerra civile siriana"
-     ]
-    },
-    {
-     "testo": "The 63rd Golden Horse Awards take place in Taipei, Taiwan, with the Hong Kong film We Are Born Good winning Best Narrative Feature.",
-     "contesto": [
-      "63rd Golden Horse Awards"
-     ],
-     "categoria": "Arts and culture",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/hong-kong-cinema-takes-spotlight-taiwan-top-film-award"
-      }
-     ],
-     "link": [
-      "Golden Horse Awards",
-      "Taipei",
-      "Taiwan",
-      "Cinema of Hong Kong",
-      "Golden Horse Award for Best Narrative Feature"
-     ],
-     "testo_it": "I 63° Golden Horse Awards si svolgono a Taipei, Taiwan, con il film di Hong Kong We Are Born Good, vincitore del miglior lungometraggio narrativo.",
-     "contesto_it": [
-      "63° Golden Horse Awards"
-     ]
-    },
-    {
-     "testo": "Several garment factories in Gazipur, Bangladesh declare holidays amid ongoing minimum wage protests, as clashes erupt between workers and police along the Dhaka–Mymensingh Highway, with workers throwing bricks and police firing tear gas and stun grenades while Special Response Battalion, Ansar, BGB, and Industrial Police personnel deploy to the area.",
-     "contesto": [
-      "2026 Bangladesh garment workers protests"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/garment-workers-stage-fresh-protest-gazipur-attempt-block-dhaka-mymensingh-highway"
-      }
-     ],
-     "link": [
-      "Textile industry in Bangladesh",
-      "Gazipur",
-      "Bangladesh",
-      "Minimum wage",
-      "Working class",
-      "Bangladesh Police",
-      "N3 (Bangladesh)",
-      "Tear gas",
-      "Stun grenade",
-      "Special Response Battalion",
-      "Bangladesh Ansar",
-      "Border Guard Bangladesh",
-      "Industrial Police (Bangladesh)"
-     ],
-     "testo_it": "Diverse fabbriche di abbigliamento a Gazipur, in Bangladesh, dichiarano le vacanze in mezzo alle proteste del salario minimo in corso, mentre scoppiano scontri tra lavoratori e polizia lungo l'autostrada Dhaka-Mymensingh, con i lavoratori che lanciano mattoni e la polizia che sparano gas lacrimogeni e granate stordenti mentre il Battaglione di risposta speciale, Ansar, BGB e il personale della polizia industriale schierano nell'area.",
-     "contesto_it": [
-      "Proteste dei lavoratori del Bangladesh (2026)"
-     ]
-    },
-    {
-     "testo": "Border Guard Bangladesh deploys 95 platoons across seven districts, including two battalions in Gopalganj, stepping up surveillance at key installations and industrial zones using drones and police body cameras.",
-     "contesto": [
-      "2026 Bangladesh garment workers protests"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/crime-justice/news/bgb-deploys-95-platoons-across-seven-districts-maintain-law-and-order-4330136"
-      }
-     ],
-     "link": [
-      "Border Guard Bangladesh",
-      "Platoon",
-      "Battalion",
-      "Gopalganj District, Bangladesh",
-      "Surveillance",
-      "Unmanned aerial vehicle",
-      "Police body camera"
-     ],
-     "testo_it": "La Guardia di frontiera del Bangladesh schiera 95 plotoni in sette distretti, tra cui due battaglioni a Gopalganj, intensificando la sorveglianza in installazioni chiave e zone industriali utilizzando droni e telecamere di polizia.",
-     "contesto_it": [
-      "Proteste dei lavoratori del Bangladesh (2026)"
-     ]
-    },
-    {
-     "testo": "At least twelve people are killed and 23 others are injured in two separate road accidents in Kota district, Rajasthan, India.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261122/a785c3b7251f4a10b97fb302966d242e/c.html"
-      }
-     ],
-     "link": [
-      "Kota district",
-      "Rajasthan",
-      "India"
-     ],
-     "testo_it": "Almeno dodici persone sono morte e altre 23 sono rimaste ferite in due incidenti stradali separati nel distretto di Kota, Rajasthan, India."
-    },
-    {
-     "testo": "A severe thunderstorm kills five people and injures more than 250 others in Tupanciretã, Rio Grande do Sul, Brazil.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/brazil-storm-death-toll-rises-5"
-      }
-     ],
-     "link": [
-      "Tupanciretã",
-      "Rio Grande do Sul",
-      "Brazil"
-     ],
-     "testo_it": "Un forte temporale uccide cinque persone e ne ferisce altre 250 a Tupanciretã, Rio Grande do Sul, Brasile."
-    },
-    {
-     "testo": "Three people are killed in a house fire in Trzcianka, Poland.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261122/bcadd59be9824a18b96cdca9f67305e5/c.html"
-      }
-     ],
-     "link": [
-      "Trzcianka",
-      "Poland"
-     ],
-     "testo_it": "Tre persone sono morte in un incendio a Trzcianka, in Polonia."
-    },
-    {
-     "testo": "Carbon monoxide poisoning from a suspected heater malfunction during Sunday mass at a church in Bad Grönenbach, Bavaria, Germany, leaves 56 people injured.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Der Spiegel",
-       "url": "https://www.spiegel.de/panorama/bad-groenenbach-im-allgaeu-56-verletzte-bei-gottesdienst-wegen-kohlenmonoxid-austritt-a-ebf9cf29-ce27-49f4-8e74-e2d2756f9277"
-      }
-     ],
-     "link": [
-      "Carbon monoxide poisoning",
-      "Heater",
-      "Sunday mass",
-      "Bad Grönenbach",
-      "Bavaria",
-      "Germany"
-     ],
-     "testo_it": "Avvelenamento da monossido di carbonio da un sospetto malfunzionamento del riscaldatore durante la messa domenicale in una chiesa di Bad Grönenbach, Baviera, Germania, lascia 56 persone ferite."
-    },
-    {
-     "testo": "The 2026 United Nations Climate Change Conference (COP31) in Antalya, Turkey, concludes without a final agreement after countries failed to reach consensus on fossil fuel policies. It is the longest climate summit on record.",
-     "contesto": [
-      "2026 United Nations Climate Change Conference"
-     ],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/climate-talks-collapse-chaotic-end-cop31"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/sustainability/cop/cop31-climate-talks-close-final-deal-says-summit-president-2026-11-21/"
-      }
-     ],
-     "link": [
-      "United Nations Climate Change Conference",
-      "Antalya",
-      "Turkey",
-      "Fossil fuel"
-     ],
-     "testo_it": "La Conferenza delle Nazioni Unite sui cambiamenti climatici (COP31) del 2026 ad Antalya, in Turchia, si conclude senza un accordo finale dopo che i paesi non sono riusciti a raggiungere il consenso sulle politiche sui combustibili fossili.",
-     "contesto_it": [
-      "Conferenza delle Nazioni Unite sui cambiamenti climatici (2026)"
-     ]
-    },
-    {
-     "testo": "Democratic Republic of the Congo president Félix Tshisekedi and Kenyan president William Ruto agree to restore full diplomatic relations after a summit in Oyo, Republic of the Congo, hosted by the country's president Denis Sassou Nguesso and mediated by Togolese former president Faure Gnassingbé.",
-     "contesto": [
-      "Democratic Republic of the Congo–Kenya relations"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/cmvg2qnn95vro"
-      }
-     ],
-     "link": [
-      "Democratic Republic of the Congo",
-      "President of the Democratic Republic of the Congo",
-      "Félix Tshisekedi",
-      "Kenya",
-      "President of Kenya",
-      "William Ruto",
-      "Diplomatic relations",
-      "Summit (meeting)",
-      "Oyo, Republic of the Congo",
-      "Republic of the Congo",
-      "President of the Republic of the Congo",
-      "Denis Sassou Nguesso",
-      "Togo",
-      "President of Togo",
-      "Faure Gnassingbé"
-     ],
-     "testo_it": "Il presidente della Repubblica Democratica del Congo Félix Tshisekedi e il presidente keniano William Ruto concordano di ripristinare le relazioni diplomatiche complete dopo un vertice a Oyo, nella Repubblica del Congo, ospitato dal presidente del paese Denis Sassou Nguesso e mediato dall'ex presidente togolese Faure Gnassingbé.",
-     "contesto_it": [
-      "Relazioni Repubblica Democratica del Congo-Kenya"
-     ]
-    },
-    {
-     "testo": "Around 12,000 concertgoers are evacuated from the Co-op Live arena in Manchester, England, after an unknown substance, initially believed to be tear gas, is dispersed during a Don Toliver concert, causing respiratory distress to multiple attendees.",
-     "contesto": [
-      "2026 Co-op Live incident"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/c9e851dn8516o"
-      },
-      {
-       "nome": "CNN",
-       "url": "https://edition.cnn.com/2026/11/23/europe/manchester-coop-live-tear-gas-don-toliver-hnk-intl"
-      }
-     ],
-     "link": [
-      "Co-op Live",
-      "Manchester",
-      "England",
-      "Tear gas",
-      "Don Toliver"
-     ],
-     "testo_it": "Circa 12.000 spettatori vengono evacuati dall'arena Co-op Live di Manchester, in Inghilterra, dopo che una sostanza sconosciuta, inizialmente ritenuta gas lacrimogeni, viene dispersa durante un concerto di Don Toliver, causando disagio respiratorio a più partecipanti.",
-     "contesto_it": [
-      "Incidente co-op dal vivo (2026)"
-     ]
-    },
-    {
-     "testo": "South Korean education minister Choi Kyo-jin resigns following criticism of the government's response to artificial intelligence-assisted cheating concerns surrounding the College Scholastic Ability Test. President Lee Jae Myung accepts Choi's resignation.",
-     "contesto": [],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/south-korea-education-chief-resigns-amid-ai-cheating-scandal"
-      }
-     ],
-     "link": [
-      "South Korea",
-      "Minister of Education (South Korea)",
-      "Choi Kyo-jin",
-      "Government of South Korea",
-      "Artificial intelligence",
-      "College Scholastic Ability Test",
-      "President of South Korea",
-      "Lee Jae Myung"
-     ],
-     "testo_it": "Il ministro dell'istruzione sudcoreano Choi Kyo-jin si dimette dopo aver criticato la risposta del governo alle preoccupazioni relative all'imbroglio assistito dall'intelligenza artificiale che circondano il College Scholastic Ability Test."
-    },
-    {
-     "testo": "In tennis, Carlos Alcaraz defeats Alexander Zverev 6–2, 7–6(9–7) in the final to win his first singles title at the 2026 ATP Finals.",
-     "contesto": [
-      "2026 ATP Finals"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/sports/tennis/alcaraz-charges-past-world-number-one-zverev-clinch-atp-finals-title-2026-11-22/"
-      }
-     ],
-     "link": [
-      "Tennis",
-      "Carlos Alcaraz",
-      "Alexander Zverev",
-      "Singles (tennis)",
-      "ATP Finals"
-     ],
-     "testo_it": "Nel tennis, Carlos Alcaraz sconfigge Alexander Zverev 6-2, 7-6 (9-7) in finale per vincere il suo primo titolo di single alle 2026 ATP Finals.",
-     "contesto_it": [
-      "Finale ATP (2026)"
-     ]
-    },
-    {
-     "testo": "In motorcycle racing, Spanish rider Marc Márquez of Ducati Corse secures his eighth MotoGP World Championship after finishing eighth at the Portuguese Grand Prix, equalling Giacomo Agostini's record for the most premier-class motorcycle racing world titles.",
-     "contesto": [
-      "2026 MotoGP World Championship"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/marc-marquez-motogp-99638bd5dcc6a86106edba209851ad8f"
-      }
-     ],
-     "link": [
-      "Motorcycle racing",
-      "Spain",
-      "Marc Márquez",
-      "Ducati Corse",
-      "MotoGP World Championship",
-      "2026 Portuguese motorcycle Grand Prix",
-      "Giacomo Agostini",
-      "List of Grand Prix motorcycle racing rider records"
-     ],
-     "testo_it": "Nelle corse motociclistiche, il pilota spagnolo Marc Márquez di Ducati Corse si assicura il suo ottavo Campionato del Mondo MotoGP dopo aver concluso ottavo al Gran Premio del Portogallo, eguagliando il record di Giacomo Agostini per i titoli mondiali di corse motociclistiche più importanti.",
-     "contesto_it": [
-      "Campionato del Mondo MotoGP (2026)"
      ]
     }
    ]
