@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-11-29T07:38:30Z",
+ "generato": "2026-11-29T17:57:16Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -87,12 +87,16 @@
    "data": "2026-11-29",
    "voci": [
     {
-     "testo": "A Jubo League member is shot dead and several others are injured in clashes between the Awami League and the Bangladesh Nationalist Party, with Shariatpur-1 MP Sayeed Ahmed Aslam present at the scene, near the Padma Bridge in Zajira Upazila, during which hundreds of crude bombs are detonated and a restaurant and 12 to 25 motorcycles are set on fire, with police firing tear gas and stun grenades.",
+     "testo": "At least two people are killed and several others are injured in clashes between the Awami League and the Bangladesh Nationalist Party, with Shariatpur-1 MP Sayeed Ahmed Aslam present at the scene, near the Padma Bridge in Zajira Upazila, during which hundreds of crude bombs are detonated and a restaurant and 12 to 25 motorcycles are set on fire, with police firing tear gas and stun grenades.",
      "contesto": [
       "Aftermath of the July Uprising"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
+      {
+       "nome": "AA",
+       "url": "https://www.aa.com.tr/en/asia-pacific/2-killed-several-injured-as-supporters-of-ousted-leader-hasina-clash-with-ruling-party-activists-in-bangladesh/4141933"
+      },
       {
        "nome": "Prothom Alo",
        "url": "https://en.prothomalo.com/bangladesh/ejwwvbv7lm"
@@ -103,7 +107,6 @@
       }
      ],
      "link": [
-      "Jubo League",
       "Awami League",
       "Bangladesh Nationalist Party",
       "Shariatpur-1",
@@ -117,7 +120,36 @@
       "Tear gas",
       "Stun grenade"
      ],
-     "testo_it": "Un membro della Jubo League viene ucciso e molti altri sono feriti negli scontri tra la Lega Awami e il Partito nazionalista del Bangladesh, con Sayeed Ahmed Aslam, deputato di Shariatpur-1, presente sulla scena, vicino al ponte Padma a Zajira Upazila, durante il quale centinaia di bombe crude vengono fatte esplodere e un ristorante e 12-25 motociclette sono incendiate, con la polizia che spara gas lacrimogeni e granate stordenti.",
+     "testo_it": "Almeno due persone vengono uccise e molte altre ferite negli scontri tra la Lega Awami e il Partito nazionalista del Bangladesh, con il deputato Shariatpur-1 Sayeed Ahmed Aslam presente sulla scena, vicino al ponte Padma a Zajira Upazila, durante il quale centinaia di bombe crude vengono fatte esplodere e un ristorante e da 12 a 25 motociclette sono incendiate, con la polizia che spara gas lacrimogeni e granate stordenti.",
+     "contesto_it": [
+      "Dopo la rivolta di luglio"
+     ]
+    },
+    {
+     "testo": "Awami League supporters attack a police station in Bera, Pabna District, Bangladesh, with spears and crude bombs and set a police motorcycle on fire, with police firing tear gas and rubber bullets to disperse them.",
+     "contesto": [
+      "Aftermath of the July Uprising"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Prothom Alo",
+       "url": "https://en.prothomalo.com/bangladesh/id8vrv8i7x"
+      }
+     ],
+     "link": [
+      "Awami League",
+      "Bangladesh Police",
+      "Bera Upazila",
+      "Pabna District",
+      "Bangladesh",
+      "Spear",
+      "Improvised explosive device",
+      "Police motorcycle",
+      "Tear gas",
+      "Rubber bullet"
+     ],
+     "testo_it": "I sostenitori dell'Awami League attaccano una stazione di polizia a Bera, nel distretto di Pabna, in Bangladesh, con lance e bombe grezze e incendiano una moto della polizia, con la polizia che spara gas lacrimogeni e proiettili di gomma per disperderli.",
      "contesto_it": [
       "Dopo la rivolta di luglio"
      ]
@@ -147,7 +179,29 @@
      ]
     },
     {
-     "testo": "Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons.",
+     "testo": "Spaniards vote to elect the new members of the Congress of Deputies and the Senate in a snap election.",
+     "contesto": [
+      "2026 Spanish general election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "BBC",
+       "url": "https://www.bbc.com/news/articles/cxvg29m9393do"
+      }
+     ],
+     "link": [
+      "Spain",
+      "Congress of Deputies",
+      "Senate of Spain"
+     ],
+     "testo_it": "Gli spagnoli votano per eleggere i nuovi membri del Congresso dei Deputati e del Senato in elezioni anticipate.",
+     "contesto_it": [
+      "Elezioni generali in Spagna (2026)"
+     ]
+    },
+    {
+     "testo": "Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons. The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.",
      "contesto": [
       "2026 Swiss referendums"
      ],
@@ -156,6 +210,10 @@
       {
        "nome": "AFP via MSN",
        "url": "https://www.msn.com/en-us/news/other/neutral-swiss-vote-on-easing-arms-export-rules/ar-AA2irqF8"
+      },
+      {
+       "nome": "Swissinfo",
+       "url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"
       }
      ],
      "link": [
@@ -168,7 +226,7 @@
       "Married couples",
       "Export restrictions"
      ],
-     "testo_it": "I cittadini svizzeri votano su quattro misure di voto, decidendo in merito all'aumento dell'imposta sul valore aggiunto per il finanziamento delle pensioni, proposte per limitare i fuochi d'artificio a ridurre l'inquinamento acustico, modifiche alle tasse per le coppie sposate e il potenziale alleggerimento delle restrizioni all'esportazione di armi.",
+     "testo_it": "I cittadini svizzeri votano su quattro misure di voto, decidendo in merito all'aumento dell'imposta sul valore aggiunto per il finanziamento delle pensioni, alle proposte di limitare i fuochi d'artificio a ridurre l'inquinamento acustico, alle modifiche alle tasse per le coppie sposate e al potenziale alleggerimento delle restrizioni all'esportazione di armi.",
      "contesto_it": [
       "Referendum svizzeri (2026)"
      ]
@@ -181,8 +239,8 @@
     {
      "testo": "Médecins Sans Frontières (MSF) reports that an Israeli drone strike killed two of its security guards at a clinic in Gaza City. Israel identified the men as Hamas members, while MSF described them as its employees.",
      "contesto": [
-      "Israeli–Palestinian conflict",
-      "Gaza war",
+      "Middle Eastern crisis",
+      "Israeli–Palestinian conflict, Gaza war",
       "Attacks on health facilities during the Gaza war, Attacks on humanitarian workers"
      ],
      "categoria": "Armed conflicts and attacks",
@@ -205,15 +263,15 @@
      ],
      "testo_it": "Medici Senza Frontiere (MSF) riferisce che un attacco di droni israeliano ha ucciso due delle sue guardie di sicurezza in una clinica a Gaza City. Israele ha identificato gli uomini come membri di Hamas, mentre MSF li ha descritti come suoi dipendenti.",
      "contesto_it": [
-      "Il conflitto israelo-palestinese",
-      "Guerra di Gaza",
+      "Crisi del Medio Oriente",
+      "Conflitto israelo-palestinese, guerra di Gaza",
       "Attacchi alle strutture sanitarie durante la guerra di Gaza, attacchi agli operatori umanitari"
      ]
     },
     {
      "testo": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. Five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
      "contesto": [
-      "Israeli–Palestinian conflict",
+      "Middle Eastern crisis",
       "Israeli settler violence"
      ],
      "categoria": "Armed conflicts and attacks",
@@ -235,7 +293,7 @@
      ],
      "testo_it": "Decine di coloni israeliani mascherati attaccano e feriscono sei palestinesi, aggrediscono molti altri, sequestrano tre case e distruggono un edificio ad Al-Mughayyir e Deir Jarir vicino a Ramallah in Cisgiordania. Cinque palestinesi sono ricoverati in ospedale dopo essere stati picchiati dai coloni israeliani ad Al-Malha e vicino a Hebron.",
      "contesto_it": [
-      "Il conflitto israelo-palestinese",
+      "Crisi del Medio Oriente",
       "Violenza dei coloni israeliani"
      ]
     },
@@ -459,7 +517,7 @@
      "testo_it": "Esplosivi appartenenti a compagnie minerarie esplodono in un deposito ad Asadabad, nella provincia di Kunar, in Afghanistan, uccidendo dieci studenti e ferendone altre 110 in una scuola vicina."
     },
     {
-     "testo": "At least nine people are killed after a bus crashes with another vehicle and falls into an abyss near Siguatepeque, Comayagua Department, Honduras.",
+     "testo": "Nine people are killed and 28 more injured after a bus crashes with another vehicle and falls into an abyss near Siguatepeque, Comayagua Department, Honduras.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -473,7 +531,7 @@
       "Comayagua Department",
       "Honduras"
      ],
-     "testo_it": "Almeno nove persone vengono uccise dopo che un autobus si schianta con un altro veicolo e cade in un abisso vicino a Siguatepeque, Dipartimento di Comayagua, Honduras."
+     "testo_it": "Nove persone vengono uccise e altre 28 ferite dopo che un autobus si schianta con un altro veicolo e cade in un abisso vicino a Siguatepeque, Dipartimento di Comayagua, Honduras."
     },
     {
      "testo": "The International Tribunal for the Law of the Sea rejects Argentina's request to suspend a British-Israeli oil project at the Sea Lion Field near the disputed Falkland Islands, citing jurisdictional limits concerning sovereignty.",
@@ -683,7 +741,7 @@
    "data": "2026-11-27",
    "voci": [
     {
-     "testo": "Sudan's armed forces announces that they have recaptured the Khor Maganza area in Ad-Damazin, Blue Nile, two days after Rapid Support Forces and Sudan People's Liberation Movement–North claimed control of the area.",
+     "testo": "Sudan's military announces that they have recaptured the Khor Maganza area in Ad-Damazin, Blue Nile, two days after Rapid Support Forces and Sudan People's Liberation Movement–North claimed control of the area.",
      "contesto": [
       "Sudanese civil war",
       "Blue Nile campaign"
@@ -703,7 +761,7 @@
       "Rapid Support Forces",
       "Sudan People's Liberation Movement–North"
      ],
-     "testo_it": "Le forze armate sudanesi annunciano di aver riconquistato l'area di Khor Maganza ad Ad-Damazin, nel Nilo Blu, due giorni dopo che le forze di supporto rapido e il Movimento di liberazione del popolo sudanese-Nord hanno rivendicato il controllo dell'area.",
+     "testo_it": "L'esercito sudanese annuncia di aver riconquistato l'area di Khor Maganza ad Ad-Damazin, nel Nilo Blu, due giorni dopo che le forze di supporto rapido e il Movimento di liberazione del popolo sudanese hanno rivendicato il controllo dell'area.",
      "contesto_it": [
       "Guerra civile sudanese",
       "Campagna Blue Nile"
@@ -787,6 +845,33 @@
      ]
     },
     {
+     "testo": "Uganda's military announces plans to withdraw troops from Lubero, North Kivu, Democratic Republic of the Congo, following a diplomatic dispute over army chief Muhoozi Kainerugaba's threat to seize Walikale.",
+     "contesto": [
+      "Kivu conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "France 24",
+       "url": "https://www.france24.com/en/africa/20261127-uganda-withdraw-troops-dr-congo-town-after-army-chief-threat-row"
+      }
+     ],
+     "link": [
+      "Uganda",
+      "Uganda People's Defence Force",
+      "Lubero",
+      "North Kivu",
+      "Democratic Republic of the Congo",
+      "Chief of Defence Forces (Uganda)",
+      "Muhoozi Kainerugaba",
+      "Walikale"
+     ],
+     "testo_it": "L'esercito ugandese annuncia l'intenzione di ritirare le truppe da Lubero, Nord Kivu, Repubblica Democratica del Congo, a seguito di una disputa diplomatica sulla minaccia del capo dell'esercito Muhoozi Kainerugaba di impadronirsi di Walikale.",
+     "contesto_it": [
+      "Conflitto Kivu"
+     ]
+    },
+    {
      "testo": "Four gunmen are killed after a gunfight against authorities in Mazatlán, Sinaloa, Mexico.",
      "contesto": [
       "Mexican drug war"
@@ -833,7 +918,7 @@
      ]
     },
     {
-     "testo": "France's economy is contracted for two consecutive quarters and enters into a recession.",
+     "testo": "The French economy contracts for two consecutive quarters and enters into a recession.",
      "contesto": [],
      "categoria": "Business and economy",
      "fonti": [
@@ -845,10 +930,10 @@
      "link": [
       "France",
       "Economy of France",
-      "Economic collapse",
+      "Economic growth",
       "Recession"
      ],
-     "testo_it": "L'economia francese è contratta per due trimestri consecutivi ed entra in recessione."
+     "testo_it": "L'economia francese si contrae per due trimestri consecutivi ed entra in recessione."
     },
     {
      "testo": "Indonesia's National Search and Rescue Agency terminates the search for 14 missing miners after flooding at an unauthorized gold mine in Bogor Regency, West Java, killed 13 people, citing risks of landslides and mine shaft collapses.",
