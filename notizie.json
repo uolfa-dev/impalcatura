@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-11-30T00:25:43Z",
+ "generato": "2026-11-30T13:54:37Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -85,7 +85,52 @@
  "giorni": [
   {
    "data": "2026-11-30",
-   "voci": []
+   "voci": [
+    {
+     "testo": "Twenty-six people are killed and 12 others are injured after a head-on collision between a bus and a dumpster truck in Madhya Pradesh, India.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261130/4d19a88ef79b423cac86c23111931ebb/c.html"
+      }
+     ],
+     "link": [
+      "Madhya Pradesh",
+      "India"
+     ],
+     "testo_it": "Ventisei persone sono morte e altre 12 sono rimaste ferite dopo una collisione frontale tra un autobus e un camion di cassonetti nel Madhya Pradesh, in India."
+    },
+    {
+     "testo": "The International Criminal Court begins the trial of Rodrigo Duterte, the first former Asian leader to stand trial, who is facing three counts of crimes against humanity in connection with his war on drugs during his tenure as mayor of Davao City and later as president of the Philippines. Duterte pleads not guilty to all charges.",
+     "contesto": [
+      "International Criminal Court investigation in the Philippines"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via ABS-CBN News",
+       "url": "https://www.abs-cbn.com/news/nation/2026/11/30/duterte-pleads-not-guilty-at-start-of-icc-trial-1719"
+      }
+     ],
+     "link": [
+      "International Criminal Court",
+      "Rodrigo Duterte",
+      "Asia",
+      "Crimes against humanity",
+      "Philippine drug war",
+      "Mayor of Davao City",
+      "Davao City",
+      "President of the Philippines",
+      "Philippines"
+     ],
+     "testo_it": "La Corte Penale Internazionale inizia il processo a Rodrigo Duterte, il primo ex leader asiatico ad essere processato, che sta affrontando tre accuse di crimini contro l'umanità in relazione alla sua guerra alla droga durante il suo mandato come sindaco di Davao City e in seguito come presidente delle Filippine. Duterte si dichiara non colpevole di tutte le accuse.",
+     "contesto_it": [
+      "Indagine della Corte Penale Internazionale nelle Filippine"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-11-29",
@@ -159,6 +204,68 @@
      ]
     },
     {
+     "testo": "Pakistan announces that it is deploying 100 troops from the Pakistan Army's Lahore Corps to Saudi Arabia under existing agreements amid attacks on the country by the Houthis.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+      }
+     ],
+     "link": [
+      "Pakistan",
+      "Pakistan Armed Forces",
+      "Pakistan Army",
+      "Lahore Corps",
+      "Saudi Arabia",
+      "Mecca Defence Alliance",
+      "Houthis"
+     ],
+     "testo_it": "Il Pakistan annuncia che sta schierando 100 truppe dal Corpo di Lahore dell'esercito pakistano in Arabia Saudita in base agli accordi esistenti tra gli attacchi al paese da parte degli Houthi.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "Twenty-two people are killed and 14 others are injured after a vehicle plunges into a ravine in Mandalay Region, Myanmar.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261130/9ff22c13bd1644c2bc0e49259a894f7c/c.html"
+      }
+     ],
+     "link": [
+      "Mandalay Region",
+      "Myanmar"
+     ],
+     "testo_it": "Ventidue persone sono morte e altre 14 sono rimaste ferite dopo che un veicolo si è precipitato in un burrone nella regione di Mandalay, in Myanmar."
+    },
+    {
+     "testo": "Thirteen people are killed and one other person is injured after a road accident in Jharkhand, India.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261129/a3b12c3b98464219ad8c49a6529cb08c/c.html"
+      }
+     ],
+     "link": [
+      "Jharkhand",
+      "India"
+     ],
+     "testo_it": "Tredici persone vengono uccise e un'altra persona rimane ferita dopo un incidente stradale a Jharkhand, in India."
+    },
+    {
      "testo": "The death toll from the collapse of a six-storey building under construction in Baloch Colony, Karachi, Pakistan, rises to 16.",
      "contesto": [],
      "categoria": "Disasters and accidents",
@@ -178,7 +285,7 @@
     {
      "testo": "Border Guard Bangladesh deploys 120 platoons across Dhaka and six other districts, including 56 in Gopalganj, under instructions from the Ministry of Home Affairs to strengthen security and surveillance at key installations and industrial zones.",
      "contesto": [
-      "Aftermath of the July Uprising, 2026 Bangladesh garment workers protests"
+      "2026 Bangladesh garment workers protests"
      ],
      "categoria": "Law and crime",
      "fonti": [
@@ -196,11 +303,41 @@
      ],
      "testo_it": "La Guardia di frontiera del Bangladesh distribuisce 120 plotoni in tutto Dhaka e in altri sei distretti, tra cui 56 a Gopalganj, su istruzioni del Ministero degli Affari Interni per rafforzare la sicurezza e la sorveglianza nelle installazioni chiave e nelle zone industriali.",
      "contesto_it": [
-      "Dopo la rivolta di luglio, proteste dei lavoratori del Bangladesh (2026)"
+      "Proteste dei lavoratori del Bangladesh (2026)"
      ]
     },
     {
-     "testo": "Spaniards vote to elect the new members of the Congress of Deputies and the Senate in a snap election. Amid an historic turnout, preliminary counting indicates that the conservative People's Party, led by opposition leader Alberto Núñez Feijóo, needs the support of Santiago Abascal's populist right Vox in order to govern.",
+     "testo": "In Moldova, independent candidate Alexandr Stoianoglo is elected in the second round as the governor of Gagauzia, defeating PSRM candidate Fiodor Gagauz.",
+     "contesto": [
+      "2026 Gagauz general election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "The Kyiv Independent",
+       "url": "https://kyivindependent.com/autonomous-pro-russian-moldovan-region-elects-leader-open-to-eu-accession/"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/moldovas-pro-russian-gagauzia-region-elects-new-leader-2026-11-29/"
+      }
+     ],
+     "link": [
+      "Moldova",
+      "Independent politician",
+      "Alexandr Stoianoglo",
+      "Governor of Gagauzia",
+      "Gagauzia",
+      "Party of Socialists of the Republic of Moldova",
+      "Fiodor Gagauz"
+     ],
+     "testo_it": "In Moldavia, il candidato indipendente Alexandr Stoianoglo viene eletto al secondo turno come governatore della Gagauzia, sconfiggendo il candidato del PSRM Fiodor Gagauz.",
+     "contesto_it": [
+      "Elezioni generali di Gagauz (2026)"
+     ]
+    },
+    {
+     "testo": "Amid an historic turnout, the conservative People's Party, led by opposition leader Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales likely ending the premiership of Pedro Sánchez. Feijóo is expected to need the support of Santiago Abascal's populist right Vox to govern.",
      "contesto": [
       "2026 Spanish general election"
      ],
@@ -213,21 +350,24 @@
       {
        "nome": "BBC",
        "url": "https://www.bbc.com/news/articles/cxvg29m9393do"
+      },
+      {
+       "nome": "Razón y Saber",
+       "url": "https://www.razonysaber.com/en/2026/world/spain-election-2026-november-29-results/"
       }
      ],
      "link": [
-      "Spain",
-      "Congress of Deputies",
-      "Senate of Spain",
-      "Conservative",
       "People's Party (Spain)",
       "Leader of the Opposition (Spain)",
       "Alberto Núñez Feijóo",
+      "Cortes Generales",
+      "Prime Minister of Spain",
+      "Pedro Sánchez",
       "Santiago Abascal",
       "Populist right",
       "Vox (political party)"
      ],
-     "testo_it": "Gli spagnoli votano per eleggere i nuovi membri del Congresso dei deputati e del Senato in elezioni anticipate. In mezzo a un'affluenza storica, il conteggio preliminare indica che il Partito Popolare conservatore, guidato dal leader dell'opposizione Alberto Núñez Feijóo, ha bisogno del sostegno del Vox populista di destra di Santiago Abascal per governare.",
+     "testo_it": "In mezzo a un'affluenza storica, il Partito Popolare conservatore, guidato dal leader dell'opposizione Alberto Núñez Feijóo, vince una pluralità di seggi nelle Cortes Generales che probabilmente mette fine alla premiership di Pedro Sánchez.",
      "contesto_it": [
       "Elezioni generali in Spagna (2026)"
      ]
@@ -262,6 +402,30 @@
      "contesto_it": [
       "Referendum svizzeri (2026)"
      ]
+    },
+    {
+     "testo": "In athletics, Brazilian 400-metre hurdler Alison dos Santos and American 100-metre hurdler Masai Russell are named Athletes of the Year by World Athletics, following their unbeaten seasons and world-record performances.",
+     "contesto": [],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/dos-santos-and-russell-named-world-athletes-year"
+      }
+     ],
+     "link": [
+      "Sport of athletics",
+      "Athletics in Brazil",
+      "400 metres hurdles",
+      "Alison dos Santos",
+      "Athletics in the United States",
+      "100 metres hurdles",
+      "Masai Russell",
+      "World Athletics Awards",
+      "World Athletics",
+      "2026 in the sport of athletics"
+     ],
+     "testo_it": "Nell'atletica leggera, l'ostacolo brasiliano di 400 metri Alison dos Santos e l'ostacolo americano di 100 metri Masai Russell sono nominati Atleti dell'anno dalla World Athletics, in seguito alle loro stagioni imbattute e alle prestazioni da record del mondo."
     }
    ]
   },
@@ -502,7 +666,7 @@
      ]
     },
     {
-     "testo": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since Republic First Bancorp's in 2024.",
+     "testo": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since First Republic Bank's in 2023.",
      "contesto": [],
      "categoria": "Business and economy",
      "fonti": [
@@ -523,9 +687,9 @@
       "Default (finance)",
       "US$",
       "List of largest bank failures in the United States",
-      "Republic First Bancorp"
+      "First Republic Bank"
      ],
-     "testo_it": "United Fidelity Bank of Indiana, Stati Uniti, viene chiusa dall'Ufficio del Controllore della Valuta, dopo che i regolatori hanno trovato la banca probabile che fallisca sui suoi debiti. Con circa $ 5,9 miliardi di asset, è il più grande fallimento bancario negli Stati Uniti dal Republic First Bancorp's nel 2024."
+     "testo_it": "United Fidelity Bank of Indiana, Stati Uniti, viene chiusa dall'Ufficio del Controllore della Valuta, dopo che i regolatori hanno scoperto che la banca avrebbe rischiato di fallire sui suoi debiti. Con circa $ 5,9 miliardi di asset, è il più grande fallimento bancario negli Stati Uniti da First Republic Bank nel 2023."
     },
     {
      "testo": "Explosives belonging to mining companies explode at a depot in Asadabad, Kunar Province, Afghanistan, killing ten students and wounding 110 more people at a nearby school.",
@@ -1367,7 +1531,7 @@
     {
      "testo": "Around 400 garment factories remain closed across Savar and Gazipur, Bangladesh, as workers rejected a newly announced ৳ 17,000 monthly minimum wage as insufficient block the Dhaka–Mymensingh and Dhaka–Tangail highways and clash with police firing tear gas and stun grenades.",
      "contesto": [
-      "Aftermath of the July Uprising, 2026 Bangladesh garment workers protests"
+      "2026 Bangladesh garment workers protests"
      ],
      "categoria": "Business and economy",
      "fonti": [
@@ -1391,7 +1555,40 @@
      ],
      "testo_it": "Circa 400 fabbriche di abbigliamento rimangono chiuse tra Savar e Gazipur, in Bangladesh, mentre i lavoratori rifiutano un salario minimo di  17.000 appena annunciato come blocco insufficiente delle autostrade Dhaka-Mymensingh e Dhaka-Tangail e si scontrano con la polizia che spara gas lacrimogeni e granate stordenti.",
      "contesto_it": [
-      "Dopo la rivolta di luglio, proteste dei lavoratori del Bangladesh (2026)"
+      "Proteste dei lavoratori del Bangladesh (2026)"
+     ]
+    },
+    {
+     "testo": "The Iranian government implements electricity rationing and cut subsidies on bread and gasoline, citing economic struggles under U.S. sanctions as the Iranian rial hits record low value of 3 million compared to the U.S. dollar.",
+     "contesto": [
+      "Economic impact of the 2026 Iran war, Economy of Iran"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar"
+      },
+      {
+       "nome": "The Spokesman-Review",
+       "url": "https://www.spokesman.com/stories/2026/nov/26/iran-imposes-sweeping-austerity-measures-as-us-eco/"
+      },
+      {
+       "nome": "Haaretz",
+       "url": "https://www.haaretz.com/middle-east-news/iran/2026-11-22/ty-article/.premium/iran-announces-daily-power-cuts-amid-fuel-shortages-ahead-of-winter/000001a2-0349-d031-a7bb-1febcd9d0000"
+      }
+     ],
+     "link": [
+      "Iran",
+      "Government of Iran",
+      "Energy rationing",
+      "United States sanctions against Iran",
+      "Iranian rial",
+      "U.S. dollar"
+     ],
+     "testo_it": "Il governo iraniano implementa il razionamento dell'elettricità e taglia i sussidi al pane e alla benzina, citando le lotte economiche sotto le sanzioni statunitensi mentre il rial iraniano raggiunge un valore record basso di 3 milioni rispetto al dollaro USA.",
+     "contesto_it": [
+      "Impatto economico della guerra del 2026 in Iran, economia dell'Iran"
      ]
     },
     {
@@ -2087,7 +2284,7 @@
     {
      "testo": "Border Guard Bangladesh deploys 108 platoons across Dhaka and seven other districts, including 56 in Gopalganj, under instructions from the Ministry of Home Affairs to step up surveillance at key installations and industrial zones.",
      "contesto": [
-      "Aftermath of the July Uprising, 2026 Bangladesh garment workers protests"
+      "2026 Bangladesh garment workers protests"
      ],
      "categoria": "Law and crime",
      "fonti": [
@@ -2105,7 +2302,7 @@
      ],
      "testo_it": "La Guardia di frontiera del Bangladesh distribuisce 108 plotoni in tutto Dhaka e in altri sette distretti, tra cui 56 a Gopalganj, su istruzioni del Ministero degli Affari Interni per intensificare la sorveglianza in impianti chiave e zone industriali.",
      "contesto_it": [
-      "Dopo la rivolta di luglio, proteste dei lavoratori del Bangladesh (2026)"
+      "Proteste dei lavoratori del Bangladesh (2026)"
      ]
     },
     {
@@ -2520,7 +2717,7 @@
     {
      "testo": "Border Guard Bangladesh deploys 101 platoons across Dhaka and seven other districts, including two battalions in Gopalganj, following instructions from the home ministry to increase surveillance at key installations and industrial areas.",
      "contesto": [
-      "Aftermath of the July Uprising, 2026 Bangladesh garment workers protests"
+      "2026 Bangladesh garment workers protests"
      ],
      "categoria": "Law and crime",
      "fonti": [
@@ -2539,7 +2736,7 @@
      ],
      "testo_it": "La Guardia di frontiera del Bangladesh schiera 101 plotoni in tutto Dhaka e in altri sette distretti, tra cui due battaglioni a Gopalganj, seguendo le istruzioni del ministero di casa per aumentare la sorveglianza nelle installazioni chiave e nelle aree industriali.",
      "contesto_it": [
-      "Dopo la rivolta di luglio, proteste dei lavoratori del Bangladesh (2026)"
+      "Proteste dei lavoratori del Bangladesh (2026)"
      ]
     },
     {
