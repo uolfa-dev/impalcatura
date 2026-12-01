@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-11-30T13:54:37Z",
+ "generato": "2026-12-01T05:54:01Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -9,6 +9,42 @@
   "completa": true
  },
  "itn": [
+  {
+   "testo": "The People's Party, led by Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales in the Spanish general election.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+    }
+   ],
+   "link": [
+    "People's Party (Spain)",
+    "Alberto Núñez Feijóo",
+    "Cortes Generales",
+    "2026 Spanish general election"
+   ],
+   "testo_it": "Il Partito Popolare, guidato da Alberto Núñez Feijóo, vince una pluralità di seggi nelle Cortes Generales nelle elezioni generali spagnole."
+  },
+  {
+   "testo": "In association football, the Copa Libertadores concludes with Palmeiras defeating Estudiantes de La Plata in the final.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"
+    }
+   ],
+   "link": [
+    "2026 Copa Libertadores",
+    "SE Palmeiras",
+    "Estudiantes de La Plata",
+    "2026 Copa Libertadores final"
+   ],
+   "testo_it": "In associazione a calcio, la Copa Libertadores si conclude con Palmeiras che sconfigge Estudiantes de La Plata in finale."
+  },
   {
    "testo": "The National Party wins a plurality of seats but the incumbent coalition government falls short of a majority in the New Zealand general election.",
    "contesto": [],
@@ -45,54 +81,180 @@
     "Morocco national football team"
    ],
    "testo_it": "Nel calcio associativo, la Corte Arbitrale per lo Sport ripristina il Senegal come vincitore della finale della Coppa Africa delle Nazioni 2025, ribaltando la decisione della Confederazione del calcio africano di dichiarare il Marocco come vincitore del torneo."
-  },
-  {
-   "testo": "Nvidia reinstates Jensen Huang as CEO after a scandal in which he was allegedly targeted by a Chinese spy and had extramarital affairs.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Jensen_Huang"
-    }
-   ],
-   "link": [
-    "Nvidia",
-    "Jensen Huang",
-    "Jensen Huang scandal"
-   ],
-   "testo_it": "Nvidia ripristina Jensen Huang come CEO dopo uno scandalo in cui è stato presumibilmente preso di mira da una spia cinese e ha avuto affari extraconiugali."
-  },
-  {
-   "testo": "The joint ESA–JAXA mission BepiColombo enters orbit around Mercury.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/BepiColombo"
-    }
-   ],
-   "link": [
-    "European Space Agency",
-    "JAXA",
-    "BepiColombo",
-    "Mercury (planet)"
-   ],
-   "testo_it": "La missione congiunta ESA-JAXA BepiColombo entra in orbita attorno a Mercurio."
   }
  ],
  "giorni": [
   {
+   "data": "2026-12-01",
+   "voci": [
+    {
+     "testo": "The Victorian Greens are projected to form the opposition in the Victorian Legislative Assembly, becoming the first political party to form opposition on a state or federal level outside of the Australian Labor Party and Liberal–National Coalition in modern Australian history.",
+     "contesto": [
+      "2026 Victorian state election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "ABC",
+       "url": "https://www.abc.net.au/news/2026-12-01/victoria-election-results-greens-opposition-williamstown-victory/107445198"
+      }
+     ],
+     "link": [
+      "Victorian Greens",
+      "Opposition (Australia)",
+      "Victorian Legislative Assembly",
+      "Political parties in Australia",
+      "Australian Labor Party",
+      "Liberal–National Coalition"
+     ],
+     "testo_it": "I Verdi vittoriani sono proiettati a formare l'opposizione nell'Assemblea legislativa vittoriana, diventando il primo partito politico a formare opposizione a livello statale o federale al di fuori del partito laburista australiano e della coalizione liberale-nazionale nella storia australiana moderna.",
+     "contesto_it": [
+      "Elezioni statali vittoriane (2026)"
+     ]
+    }
+   ]
+  },
+  {
    "data": "2026-11-30",
    "voci": [
     {
-     "testo": "Twenty-six people are killed and 12 others are injured after a head-on collision between a bus and a dumpster truck in Madhya Pradesh, India.",
+     "testo": "The Sudanese Army says that it has destroyed a FB-10 air defence system in the Blue Nile region. Additionally, the Rapid Support Forces says that they have seized control of a town in the region.",
+     "contesto": [
+      "Sudanese civil war",
+      "Blue Nile campaign"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/321812"
+      }
+     ],
+     "link": [
+      "Sudan",
+      "Sudanese Armed Forces",
+      "FB-10",
+      "Blue Nile State",
+      "States of Sudan",
+      "Rapid Support Forces"
+     ],
+     "testo_it": "L'esercito sudanese dice di aver distrutto un sistema di difesa aerea FB-10 nella regione del Nilo blu. Inoltre, le forze di supporto rapido dicono di aver preso il controllo di una città nella regione.",
+     "contesto_it": [
+      "Guerra civile sudanese",
+      "Campagna Blue Nile"
+     ]
+    },
+    {
+     "testo": "Between 20 and 25 houses in a government shelter project and multiple shops are vandalised, looted, and set on fire in Rangabali Upazila, Patuakhali District, Bangladesh, following clashes between the Bangladesh Nationalist Party and the Awami League, during which a union parishad hall room is also burned.",
+     "contesto": [
+      "Aftermath of the July Uprising"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Prothom Alo",
+       "url": "https://en.prothomalo.com/bangladesh/crime-and-law/t9atfkbjfv"
+      }
+     ],
+     "link": [
+      "Vandalism",
+      "Looting",
+      "Arson",
+      "Rangabali Upazila",
+      "Patuakhali District",
+      "Bangladesh",
+      "Bangladesh Nationalist Party",
+      "Awami League",
+      "Union councils of Bangladesh"
+     ],
+     "testo_it": "Tra le 20 e le 25 case in un progetto di rifugio del governo e più negozi sono vandalizzati, saccheggiati e incendiati a Rangabali Upazila, distretto di Patuakhali, Bangladesh, a seguito di scontri tra il Partito nazionalista del Bangladesh e la Lega Awami, durante i quali viene anche bruciata una sala dell'unione parrocchiale.",
+     "contesto_it": [
+      "Dopo la rivolta di luglio"
+     ]
+    },
+    {
+     "testo": "Members of the Awami League hurl petrol bombs and crude bombs at police and block the Dhaka–Chattogram highway by felling trees in Gazaria Upazila, Munshiganj District, with police firing shotgun rounds to disperse them.",
+     "contesto": [
+      "Aftermath of the July Uprising"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/awami-league-activists-hurl-petrol-bombs-police-block-dhaka-ctg-highway-munshiganj"
+      }
+     ],
+     "link": [
+      "Awami League",
+      "Molotov cocktail",
+      "Improvised explosive device",
+      "Bangladesh Police",
+      "N1 (Bangladesh)",
+      "Felling",
+      "Gazaria Upazila",
+      "Munshiganj District",
+      "Shotgun"
+     ],
+     "testo_it": "I membri della Lega Awami lanciano bombe a benzina e bombe grezze alla polizia e bloccano l'autostrada Dhaka-Chattogram abbattendo alberi a Gazaria Upazila, nel distretto di Munshiganj, con la polizia che spara colpi di fucile per disperderli.",
+     "contesto_it": [
+      "Dopo la rivolta di luglio"
+     ]
+    },
+    {
+     "testo": "The residence of former information minister Murad Hasan is vandalised and set on fire in Sarishabari Upazila, Jamalpur District.",
+     "contesto": [
+      "Aftermath of the July Uprising"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/crime-justice/news/ex-al-minister-murads-house-vandalised-set-ablaze-jamalpur-4336926"
+      }
+     ],
+     "link": [
+      "Ministry of Information and Broadcasting (Bangladesh)",
+      "Murad Hasan",
+      "Vandalism",
+      "Arson",
+      "Sarishabari Upazila",
+      "Jamalpur District"
+     ],
+     "testo_it": "La residenza dell'ex ministro dell'informazione Murad Hasan è stata vandalizzata e incendiata a Sarishabari Upazila, nel distretto di Jamalpur.",
+     "contesto_it": [
+      "Dopo la rivolta di luglio"
+     ]
+    },
+    {
+     "testo": "Six people are killed during an American airstrike against an alleged drug boat in the waters of the Caribbean Sea.",
+     "contesto": [
+      "Operation Southern Spear"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/trump-cartels-boat-strikes-caribbean-5cf921063b8ed2273810e115c97bbae1"
+      }
+     ],
+     "link": [
+      "United States",
+      "Airstrike",
+      "Illegal drug trade",
+      "Caribbean Sea"
+     ],
+     "testo_it": "Sei persone vengono uccise durante un attacco aereo americano contro una presunta nave della droga nelle acque del Mar dei Caraibi.",
+     "contesto_it": [
+      "Operazione Southern Spear"
+     ]
+    },
+    {
+     "testo": "Twenty-six people are killed and 12 others are injured in a head-on collision between a bus and a dumpster truck in Madhya Pradesh, India.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "Xinhua",
+       "nome": "AFP and Xinhua",
        "url": "https://english.news.cn/20261130/4d19a88ef79b423cac86c23111931ebb/c.html"
       }
      ],
@@ -100,10 +262,74 @@
       "Madhya Pradesh",
       "India"
      ],
-     "testo_it": "Ventisei persone sono morte e altre 12 sono rimaste ferite dopo una collisione frontale tra un autobus e un camion di cassonetti nel Madhya Pradesh, in India."
+     "testo_it": "Ventisei persone sono morte e altre 12 sono rimaste ferite in uno scontro frontale tra un autobus e un camion di cassonetti nel Madhya Pradesh, in India."
     },
     {
-     "testo": "The International Criminal Court begins the trial of Rodrigo Duterte, the first former Asian leader to stand trial, who is facing three counts of crimes against humanity in connection with his war on drugs during his tenure as mayor of Davao City and later as president of the Philippines. Duterte pleads not guilty to all charges.",
+     "testo": "A bus returning from a Buddhist ceremony veers off a mountains and falls in to a ravine in Mandalay, Myanmar, killing 24 people and wounding 14 more.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/myanmar-bus-crash-0d2dd80892b9ab7737399fc9092134e4"
+      }
+     ],
+     "link": [
+      "Buddhism",
+      "Ravine",
+      "Mandalay",
+      "Myanmar"
+     ],
+     "testo_it": "Un autobus di ritorno da una cerimonia buddista vira da una montagna e cade in un burrone a Mandalay, Myanmar, uccidendo 24 persone e ferendone altre 14."
+    },
+    {
+     "testo": "The U.S. Food and Drug Administration issues an emergency use authorization for Roche's Lesion panel, a novel test to detect syphilis, HSV-1 and HSV-2, and Mpox in humans, becoming the first FDA-authorized molecular test for syphilis.",
+     "contesto": [],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "Roche",
+       "url": "https://www.roche.com/media/releases/med-cor-2026-11-30"
+      },
+      {
+       "nome": "Yahoo!",
+       "url": "https://finance.yahoo.com/healthcare/articles/roche-receives-fda-emergency-authorization-112422710.html"
+      }
+     ],
+     "link": [
+      "Food and Drug Administration",
+      "Emergency use authorization",
+      "Roche",
+      "Syphilis",
+      "Herpes simplex virus",
+      "Mpox",
+      "Molecular diagnostics"
+     ],
+     "testo_it": "La Food and Drug Administration degli Stati Uniti rilascia un'autorizzazione all'uso di emergenza per il pannello Lesion di Roche, un nuovo test per rilevare la sifilide, HSV-1 e HSV-2 e Mpox negli esseri umani, diventando il primo test molecolare autorizzato dalla FDA per la sifilide."
+    },
+    {
+     "testo": "A federal judge halts the scheduled execution of Nidal Hasan, the perpatrator behind the 2009 Fort Hood shooting.",
+     "contesto": [
+      "Capital punishment in the United States"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Washington Post",
+       "url": "https://www.washingtonpost.com/politics/2026/11/30/judge-halts-fort-hood-shooters-execution-three-days-before-firing-squad/"
+      }
+     ],
+     "link": [
+      "Nidal Hasan",
+      "2009 Fort Hood shooting"
+     ],
+     "testo_it": "Un giudice federale interrompe l'esecuzione programmata di Nidal Hasan, il perpatratore dietro la sparatoria di Fort Hood del 2009.",
+     "contesto_it": [
+      "La pena di morte negli Stati Uniti"
+     ]
+    },
+    {
+     "testo": "The International Criminal Court begins the trial of Rodrigo Duterte, the first former leader of an Asian nation to stand trial before the court, on three counts of crimes against humanity stemming from his war on drugs as Davao City mayor and later as president of the Philippines.",
      "contesto": [
       "International Criminal Court investigation in the Philippines"
      ],
@@ -120,14 +346,96 @@
       "Asia",
       "Crimes against humanity",
       "Philippine drug war",
-      "Mayor of Davao City",
       "Davao City",
+      "Mayor of Davao City",
       "President of the Philippines",
       "Philippines"
      ],
-     "testo_it": "La Corte Penale Internazionale inizia il processo a Rodrigo Duterte, il primo ex leader asiatico ad essere processato, che sta affrontando tre accuse di crimini contro l'umanità in relazione alla sua guerra alla droga durante il suo mandato come sindaco di Davao City e in seguito come presidente delle Filippine. Duterte si dichiara non colpevole di tutte le accuse.",
+     "testo_it": "La Corte Penale Internazionale inizia il processo di Rodrigo Duterte, il primo ex leader di una nazione asiatica ad essere processato davanti al tribunale, su tre capi d'accusa di crimini contro l'umanità derivanti dalla sua guerra alla droga come sindaco di Davao City e in seguito come presidente delle Filippine.",
      "contesto_it": [
       "Indagine della Corte Penale Internazionale nelle Filippine"
+     ]
+    },
+    {
+     "testo": "The Court of Appeal of Paris upholds the criminal conspiracy convictions in the Sarkozy–Qaddafi case. Former French president Nicolas Sarkozy is again sentenced to five years in prison, a €100,000 fine, a five-year ban from holding public office, and an additional five-year loss of voting rights. Former interior minister Brice Hortefeux's two-year sentence for electronic tagging is upheld, while former adviser Claude Guéant's prison sentence is reduced to five years.",
+     "contesto": [
+      "Libyan financing in the 2007 French presidential election"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court"
+      }
+     ],
+     "link": [
+      "Court of Appeal of Paris",
+      "Criminal conspiracy",
+      "France",
+      "President of France",
+      "Nicolas Sarkozy",
+      "Suffrage",
+      "Minister of the Interior (France)",
+      "Brice Hortefeux",
+      "Electronic tagging",
+      "Claude Guéant"
+     ],
+     "testo_it": "La Corte d'Appello di Parigi sostiene le condanne penali per cospirazione nel caso Sarkozy-Qaddafi. L'ex presidente francese Nicolas Sarkozy è di nuovo condannato a cinque anni di carcere, una multa di 100.000 euro, un divieto di cinque anni di ricoprire cariche pubbliche e un'ulteriore perdita di cinque anni di diritti di voto. L'ex ministro dell'Interno Brice Hortefeux condanna a due anni per tagging elettronico è confermato, mentre l'ex consigliere Claude Guéant è ridotto a cinque anni di carcere.",
+     "contesto_it": [
+      "Finanziamento libico alle elezioni presidenziali francesi del 2007"
+     ]
+    },
+    {
+     "testo": "The Riksdag elects Ulf Kristersson for a second consecutive term as Swedish prime minister, following a split in the Centre Party and the abstention of the Sweden Democrats.",
+     "contesto": [
+      "2026 Swedish general election, 2026 Swedish government formation"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/sweden-government-4f34d81527cdd5419b84eca32bc09f17"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/europe/swedish-parliament-expected-approve-centre-rights-kristersson-new-prime-minister-2026-11-30/"
+      }
+     ],
+     "link": [
+      "Riksdag",
+      "Ulf Kristersson",
+      "Sweden",
+      "Prime Minister of Sweden",
+      "Centre Party (Sweden)",
+      "Sweden Democrats"
+     ],
+     "testo_it": "Il Riksdag elegge Ulf Kristersson per il secondo mandato consecutivo come primo ministro svedese, a seguito di una scissione nel partito di centro e l'astensione dei democratici svedesi.",
+     "contesto_it": [
+      "Elezioni generali svedesi (2026), formazione del governo svedese (2026)"
+     ]
+    },
+    {
+     "testo": "Bolivia orders a preventive deployment of its armed forces ahead of a nationwide indefinite general strike by several trade unions to protest a recent increase in diesel prices.",
+     "contesto": [
+      "Cost-of-living crisis"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/americas/bolivia-orders-military-deployment-nationwide-strikes-kick-off-2026-11-30/"
+      }
+     ],
+     "link": [
+      "Bolivia",
+      "Armed Forces of Bolivia",
+      "General strike",
+      "Human rights in Bolivia",
+      "Diesel fuel"
+     ],
+     "testo_it": "La Bolivia ordina un dispiegamento preventivo delle sue forze armate prima di uno sciopero generale a tempo indeterminato a livello nazionale da parte di diversi sindacati per protestare contro un recente aumento dei prezzi del diesel.",
+     "contesto_it": [
+      "Crisi del costo della vita"
      ]
     }
    ]
@@ -136,77 +444,8 @@
    "data": "2026-11-29",
    "voci": [
     {
-     "testo": "At least two people are killed and several others are injured in clashes between the Awami League and the Bangladesh Nationalist Party, with Shariatpur-1 MP Sayeed Ahmed Aslam present at the scene, near the Padma Bridge in Zajira Upazila, during which hundreds of crude bombs are detonated and a restaurant and 12 to 25 motorcycles are set on fire, with police firing tear gas and stun grenades.",
+     "testo": "Pakistan announces that it is deploying 100 troops from the Pakistan Army's Lahore Corps to Saudi Arabia under existing agreements amid attacks on the country from the Houthis.",
      "contesto": [
-      "Aftermath of the July Uprising"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AA",
-       "url": "https://www.aa.com.tr/en/asia-pacific/2-killed-several-injured-as-supporters-of-ousted-leader-hasina-clash-with-ruling-party-activists-in-bangladesh/4141933"
-      },
-      {
-       "nome": "Prothom Alo",
-       "url": "https://en.prothomalo.com/bangladesh/ejwwvbv7lm"
-      },
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/crime-justice/news/1-killed-2-shot-bnp-al-supporters-clash-near-padma-bridge-police-say-4335691"
-      }
-     ],
-     "link": [
-      "Awami League",
-      "Bangladesh Nationalist Party",
-      "Shariatpur-1",
-      "Member of Parliament (Bangladesh)",
-      "Sayeed Ahmed Aslam",
-      "Padma Bridge",
-      "Zajira Upazila",
-      "Improvised explosive device",
-      "Motorcycle",
-      "Bangladesh Police",
-      "Tear gas",
-      "Stun grenade"
-     ],
-     "testo_it": "Almeno due persone vengono uccise e molte altre ferite negli scontri tra la Lega Awami e il Partito nazionalista del Bangladesh, con il deputato Shariatpur-1 Sayeed Ahmed Aslam presente sulla scena, vicino al ponte Padma a Zajira Upazila, durante il quale centinaia di bombe crude vengono fatte esplodere e un ristorante e da 12 a 25 motociclette sono incendiate, con la polizia che spara gas lacrimogeni e granate stordenti.",
-     "contesto_it": [
-      "Dopo la rivolta di luglio"
-     ]
-    },
-    {
-     "testo": "Awami League supporters attack a police station in Bera, Pabna District, Bangladesh, with spears and crude bombs and set a police motorcycle on fire, with police firing tear gas and rubber bullets to disperse them.",
-     "contesto": [
-      "Aftermath of the July Uprising"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Prothom Alo",
-       "url": "https://en.prothomalo.com/bangladesh/id8vrv8i7x"
-      }
-     ],
-     "link": [
-      "Awami League",
-      "Bangladesh Police",
-      "Bera Upazila",
-      "Pabna District",
-      "Bangladesh",
-      "Spear",
-      "Improvised explosive device",
-      "Police motorcycle",
-      "Tear gas",
-      "Rubber bullet"
-     ],
-     "testo_it": "I sostenitori dell'Awami League attaccano una stazione di polizia a Bera, nel distretto di Pabna, in Bangladesh, con lance e bombe grezze e incendiano una moto della polizia, con la polizia che spara gas lacrimogeni e proiettili di gomma per disperderli.",
-     "contesto_it": [
-      "Dopo la rivolta di luglio"
-     ]
-    },
-    {
-     "testo": "Pakistan announces that it is deploying 100 troops from the Pakistan Army's Lahore Corps to Saudi Arabia under existing agreements amid attacks on the country by the Houthis.",
-     "contesto": [
-      "Middle Eastern crisis",
       "Yemeni civil war",
       "Houthi–Saudi conflict"
      ],
@@ -226,11 +465,93 @@
       "Mecca Defence Alliance",
       "Houthis"
      ],
-     "testo_it": "Il Pakistan annuncia che sta schierando 100 truppe dal Corpo di Lahore dell'esercito pakistano in Arabia Saudita in base agli accordi esistenti tra gli attacchi al paese da parte degli Houthi.",
+     "testo_it": "Il Pakistan annuncia che sta dispiegando 100 truppe dal Corpo di Lahore dell'esercito pakistano in Arabia Saudita in base agli accordi esistenti in mezzo agli attacchi al paese dagli Houthi.",
      "contesto_it": [
-      "Crisi del Medio Oriente",
       "Guerra civile yemenita",
       "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "At least two people are killed and several others are injured in clashes between the Awami League and the Bangladesh Nationalist Party near the Padma Bridge in Zajira Upazila, Bangladesh, with MP Sayeed Ahmed Aslam present at the scene. Hundreds of crude bombs are detonated and a restaurant and up to 25 motorcycles are set on fire before police disperse the crowd with tear gas and stun grenades.",
+     "contesto": [
+      "Aftermath of the July Uprising"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AA",
+       "url": "https://www.aa.com.tr/en/asia-pacific/2-killed-several-injured-as-supporters-of-ousted-leader-hasina-clash-with-ruling-party-activists-in-bangladesh/4141933"
+      },
+      {
+       "nome": "Prothom Alo",
+       "url": "https://en.prothomalo.com/bangladesh/ejwwvbv7lm"
+      }
+     ],
+     "link": [
+      "Awami League",
+      "Bangladesh Nationalist Party",
+      "Padma Bridge",
+      "Zajira Upazila",
+      "Bangladesh",
+      "Member of Parliament (Bangladesh)",
+      "Sayeed Ahmed Aslam",
+      "Improvised explosive device",
+      "Motorcycle",
+      "Arson",
+      "Bangladesh Police",
+      "Tear gas",
+      "Stun grenade"
+     ],
+     "testo_it": "Almeno due persone vengono uccise e molte altre ferite negli scontri tra la Lega Awami e il Partito nazionalista del Bangladesh vicino al ponte Padma a Zajira Upazila, in Bangladesh, con il deputato Sayeed Ahmed Aslam presente sulla scena. Centinaia di bombe grezze sono detonate e un ristorante e fino a 25 motociclette sono incendiate prima che la polizia disperda la folla con gas lacrimogeni e granate stordenti.",
+     "contesto_it": [
+      "Dopo la rivolta di luglio"
+     ]
+    },
+    {
+     "testo": "Awami League supporters attack a police station in Bera, Pabna District, with spears and crude bombs, setting a police motorcycle on fire before police disperse them with tear gas and rubber bullets.",
+     "contesto": [
+      "Aftermath of the July Uprising"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Prothom Alo",
+       "url": "https://en.prothomalo.com/bangladesh/id8vrv8i7x"
+      }
+     ],
+     "link": [
+      "Bera Upazila",
+      "Pabna District",
+      "Spear",
+      "Police motorcycle",
+      "Rubber bullet"
+     ],
+     "testo_it": "I sostenitori dell'Awami League attaccano una stazione di polizia a Bera, nel distretto di Pabna, con lance e bombe grezze, incendiando una moto della polizia prima che la polizia li disperda con gas lacrimogeni e proiettili di gomma.",
+     "contesto_it": [
+      "Dopo la rivolta di luglio"
+     ]
+    },
+    {
+     "testo": "Authorities find the body of William Fernando Álvarez, the leader of the Los Reyes Cártel and confirm that his death was the result of an operation earlier this week in Los Reyes, Michoacán, Mexico, that killed seven cartel members and had ten others detained.",
+     "contesto": [
+      "Mexican drug war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "TV Azteca in Spanish",
+       "url": "https://www.tvazteca.com/aztecanoticias/podria-ser-el-maniaco-william-fernando-alvarez-del-cartel-de-los-reyes-investigan-identidad-de-hombre-ejecutado-en-los-reyes-michoacan/"
+      }
+     ],
+     "link": [
+      "Federal Police (Mexico)",
+      "Los Reyes, Michoacán",
+      "Michoacán",
+      "Mexico"
+     ],
+     "testo_it": "Le autorità trovano il corpo di William Fernando Álvarez, il leader del cartello di Los Reyes e confermano che la sua morte è stata il risultato di un'operazione all'inizio di questa settimana a Los Reyes, Michoacán, Messico, che ha ucciso sette membri del cartello e ha avuto altri dieci detenuti.",
+     "contesto_it": [
+      "Guerra alla droga in Messico"
      ]
     },
     {
@@ -337,7 +658,7 @@
      ]
     },
     {
-     "testo": "Amid an historic turnout, the conservative People's Party, led by opposition leader Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales likely ending the premiership of Pedro Sánchez. Feijóo is expected to need the support of Santiago Abascal's populist right Vox to govern.",
+     "testo": "Amid a high turnout, the conservative People's Party, led by opposition leader Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales, likely ending the premiership of Pedro Sánchez. Feijóo is expected to need the support of the populist right party Vox to govern.",
      "contesto": [
       "2026 Spanish general election"
      ],
@@ -360,20 +681,20 @@
       "People's Party (Spain)",
       "Leader of the Opposition (Spain)",
       "Alberto Núñez Feijóo",
+      "Plurality (voting)",
       "Cortes Generales",
       "Prime Minister of Spain",
       "Pedro Sánchez",
-      "Santiago Abascal",
       "Populist right",
       "Vox (political party)"
      ],
-     "testo_it": "In mezzo a un'affluenza storica, il Partito Popolare conservatore, guidato dal leader dell'opposizione Alberto Núñez Feijóo, vince una pluralità di seggi nelle Cortes Generales che probabilmente mette fine alla premiership di Pedro Sánchez.",
+     "testo_it": "Nel bel mezzo di un'alta affluenza, il Partito Popolare conservatore, guidato dal leader dell'opposizione Alberto Núñez Feijóo, vince una pluralità di seggi nelle Cortes Generales, probabilmente ponendo fine alla premiership di Pedro Sánchez. Si prevede che Feijóo abbia bisogno del sostegno del partito populista di destra Vox per governare.",
      "contesto_it": [
       "Elezioni generali in Spagna (2026)"
      ]
     },
     {
-     "testo": "Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons. The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.",
+     "testo": "Swiss citizens vote on four ballot measures, including on increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons. The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.",
      "contesto": [
       "2026 Swiss referendums"
      ],
@@ -398,13 +719,13 @@
       "Married couples",
       "Export restrictions"
      ],
-     "testo_it": "I cittadini svizzeri votano su quattro misure di voto, decidendo in merito all'aumento dell'imposta sul valore aggiunto per il finanziamento delle pensioni, alle proposte di limitare i fuochi d'artificio a ridurre l'inquinamento acustico, alle modifiche alle tasse per le coppie sposate e al potenziale alleggerimento delle restrizioni all'esportazione di armi.",
+     "testo_it": "I cittadini svizzeri votano su quattro misure di voto, tra cui l'aumento dell'imposta sul valore aggiunto per il finanziamento delle pensioni, le proposte per limitare i fuochi d'artificio a ridurre l'inquinamento acustico, le modifiche alle tasse per le coppie sposate e il potenziale alleggerimento delle restrizioni all'esportazione di armi. L'iniziativa antincendio e l'alleggerimento delle restrizioni all'esportazione di armi sono accettati, mentre l'aumento dell'imposta sul valore aggiunto e l'imposizione congiunta per le coppie sposate sono respinti.",
      "contesto_it": [
       "Referendum svizzeri (2026)"
      ]
     },
     {
-     "testo": "In athletics, Brazilian 400-metre hurdler Alison dos Santos and American 100-metre hurdler Masai Russell are named Athletes of the Year by World Athletics, following their unbeaten seasons and world-record performances.",
+     "testo": "In athletics, Brazilian 400-metre hurdler Alison dos Santos and American 100-metre hurdler Masai Russell are named Athletes of the Year by World Athletics, following their undefeated seasons and world-record performances.",
      "contesto": [],
      "categoria": "Sports",
      "fonti": [
@@ -465,7 +786,7 @@
      ]
     },
     {
-     "testo": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. Five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
+     "testo": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. In a separate incident, five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
      "contesto": [
       "Middle Eastern crisis",
       "Israeli settler violence"
@@ -487,7 +808,7 @@
       "Al-Malha",
       "Hebron"
      ],
-     "testo_it": "Decine di coloni israeliani mascherati attaccano e feriscono sei palestinesi, aggrediscono molti altri, sequestrano tre case e distruggono un edificio ad Al-Mughayyir e Deir Jarir vicino a Ramallah in Cisgiordania. Cinque palestinesi sono ricoverati in ospedale dopo essere stati picchiati dai coloni israeliani ad Al-Malha e vicino a Hebron.",
+     "testo_it": "Decine di coloni israeliani mascherati attaccano e feriscono sei palestinesi, aggrediscono molti altri, sequestrano tre case e distruggono un edificio ad Al-Mughayyir e Deir Jarir vicino a Ramallah in Cisgiordania. In un incidente separato, cinque palestinesi sono ricoverati in ospedale dopo essere stati picchiati dai coloni israeliani ad Al-Malha e vicino a Hebron.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Violenza dei coloni israeliani"
@@ -524,7 +845,7 @@
      ]
     },
     {
-     "testo": "The Awami League clashes with police, the Bangladesh Nationalist Party, and Bangladesh Jamaat-e-Islami along the Dhaka–Chattogram Highway in Chauddagram Upazila, Comilla District, Bangladesh, during which several vehicles are vandalised and tires are set on fire, with police firing tear gas to disperse them.",
+     "testo": "The Awami League clashes with police, the Bangladesh Nationalist Party (BNP), and Bangladesh Jamaat-e-Islami along the Dhaka–Chattogram Highway in Chauddagram Upazila, Comilla District, Bangladesh, vandalizing several vehicles and setting tires on fire, with police firing tear gas to disperse them.",
      "contesto": [
       "Aftermath of the July Uprising"
      ],
@@ -548,13 +869,13 @@
       "Tire fire",
       "Tear gas"
      ],
-     "testo_it": "La Lega Awami si scontra con la polizia, il Partito nazionalista del Bangladesh e il Bangladesh Jamaat-e-Islami lungo l'autostrada Dhaka-Chattogram a Chauddagram Upazila, distretto di Comilla, Bangladesh, durante la quale diversi veicoli vengono vandalizzati e le gomme vengono incendiate, con la polizia che spara gas lacrimogeni per disperderli.",
+     "testo_it": "La Lega Awami si scontra con la polizia, il Partito Nazionalista del Bangladesh (BNP) e il Bangladesh Jamaat-e-Islami lungo l'autostrada Dhaka-Chattogram a Chauddagram Upazila, distretto di Comilla, Bangladesh, vandalizzando diversi veicoli e incendiando pneumatici, con la polizia che spara gas lacrimogeni per disperderli.",
      "contesto_it": [
       "Dopo la rivolta di luglio"
      ]
     },
     {
-     "testo": "Several people are injured in clashes between the Awami League and the Bangladesh Nationalist Party in Mollahat Upazila, Bagerhat District, with police firing sound grenades to disperse them.",
+     "testo": "Several people are injured in clashes between the two groups in Mollahat Upazila, Bagerhat District, with police firing stun grenades to disperse them.",
      "contesto": [
       "Aftermath of the July Uprising"
      ],
@@ -566,20 +887,17 @@
       }
      ],
      "link": [
-      "Awami League",
-      "Bangladesh Nationalist Party",
       "Mollahat Upazila",
       "Bagerhat District",
-      "Bangladesh Police",
       "Stun grenade"
      ],
-     "testo_it": "Diverse persone sono rimaste ferite negli scontri tra la Lega Awami e il Partito nazionalista del Bangladesh a Mollahat Upazila, nel distretto di Bagerhat, con la polizia che sparava granate sonore per disperderle.",
+     "testo_it": "Diverse persone sono ferite negli scontri tra i due gruppi a Mollahat Upazila, nel distretto di Bagerhat, con la polizia che spara granate stordenti per disperderli.",
      "contesto_it": [
       "Dopo la rivolta di luglio"
      ]
     },
     {
-     "testo": "In Dakshin Surma, Sylhet District unidentified attackers hurl a petrol bomb onto the roof of BNP MP MA Malek's (Sylhet-3) residence.",
+     "testo": "Unidentified attackers throw a petrol bomb onto the roof of BNP parliament member Mohammad Abdul Malek's residence in Dakshin Surma, Sylhet District.",
      "contesto": [
       "Aftermath of the July Uprising"
      ],
@@ -591,21 +909,19 @@
       }
      ],
      "link": [
-      "Dakshin Surma Upazila",
-      "Sylhet District",
       "Molotov cocktail",
-      "Bangladesh Nationalist Party",
       "Member of Parliament (Bangladesh)",
       "Mohammad Abdul Malek",
-      "Sylhet-3"
+      "Dakshin Surma Upazila",
+      "Sylhet District"
      ],
-     "testo_it": "A Dakshin Surma, gli aggressori non identificati del distretto di Sylhet lanciano una bomba a benzina sul tetto della residenza del deputato del BNP MA Malek (Sylhet-3).",
+     "testo_it": "Gli aggressori non identificati lanciano una bomba a benzina sul tetto della residenza del membro del parlamento BNP Mohammad Abdul Malek a Dakshin Surma, nel distretto di Sylhet.",
      "contesto_it": [
       "Dopo la rivolta di luglio"
      ]
     },
     {
-     "testo": "Crowds vandalise and burn the homes of former Awami League MPs Habibur Rahman Habib and Ahmad Hossain in Dakshin Surma, Sylhet District, and Purbadhala, Netrokona District, Bangladesh.",
+     "testo": "Crowds vandalize and burn the homes of former Awami League MPs Habibur Rahman Habib and Ahmad Hossain in Dakshin Surma, Sylhet District, and Purbadhala, Netrokona District.",
      "contesto": [
       "Aftermath of the July Uprising"
      ],
@@ -621,25 +937,21 @@
       }
      ],
      "link": [
-      "Vandalism",
       "Arson",
-      "Awami League",
       "Member of Parliament (Bangladesh)",
       "Habibur Rahman Habib",
       "Ahmad Hossain",
       "Dakshin Surma Upazila",
-      "Sylhet District",
       "Purbadhala Upazila",
-      "Netrokona District",
-      "Bangladesh"
+      "Netrokona District"
      ],
-     "testo_it": "Le folle vandalizzano e bruciano le case degli ex deputati della Awami League Habibur Rahman Habib e Ahmad Hossain a Dakshin Surma, distretto di Sylhet, e Purbadhala, distretto di Netrokona, Bangladesh.",
+     "testo_it": "Le folle vandalizzano e bruciano le case degli ex deputati della Awami League Habibur Rahman Habib e Ahmad Hossain a Dakshin Surma, distretto di Sylhet, e Purbadhala, distretto di Netrokona.",
      "contesto_it": [
       "Dopo la rivolta di luglio"
      ]
     },
     {
-     "testo": "Six gunmen from Somalia that were hiding among refugees in Yemen hijack the Panama-flagged, United Arab Emirates-operated merchant vessel Marsa Virgo off Balhaf, Yemen.",
+     "testo": "Six gunmen from Somalia hiding among refugees in Yemen hijack the Panama-flagged and United Arab Emirates-operated merchant vessel Marsa Virgo off Balhaf.",
      "contesto": [
       "Piracy off the coast of Somalia"
      ],
@@ -654,19 +966,17 @@
       "Somalia",
       "Yemen",
       "Panama",
-      "Flag state",
       "United Arab Emirates",
       "Merchant vessel",
-      "Balhaf",
-      "Yemen"
+      "Balhaf"
      ],
-     "testo_it": "Sei uomini armati provenienti dalla Somalia che si nascondevano tra i rifugiati nello Yemen dirottano la nave mercantile Marsa Virgo, operata dagli Emirati Arabi Uniti, al largo di Balhaf, nello Yemen.",
+     "testo_it": "Sei uomini armati provenienti dalla Somalia che si nascondono tra i rifugiati nello Yemen dirottano la nave mercantile Marsa Virgo, battente bandiera di Panama e gestita dagli Emirati Arabi Uniti, al largo di Balhaf.",
      "contesto_it": [
       "Pirateria al largo della Somalia"
      ]
     },
     {
-     "testo": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since First Republic Bank's in 2023.",
+     "testo": "The Office of the Comptroller of the Currency shuts down United Fidelity Bank in Indiana, United States, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since First Republic Bank in 2023.",
      "contesto": [],
      "categoria": "Business and economy",
      "fonti": [
@@ -680,16 +990,16 @@
       }
      ],
      "link": [
+      "Office of the Comptroller of the Currency",
       "United Fidelity Bank",
       "Indiana",
       "United States",
-      "Office of the Comptroller of the Currency",
       "Default (finance)",
       "US$",
       "List of largest bank failures in the United States",
       "First Republic Bank"
      ],
-     "testo_it": "United Fidelity Bank of Indiana, Stati Uniti, viene chiusa dall'Ufficio del Controllore della Valuta, dopo che i regolatori hanno scoperto che la banca avrebbe rischiato di fallire sui suoi debiti. Con circa $ 5,9 miliardi di asset, è il più grande fallimento bancario negli Stati Uniti da First Republic Bank nel 2023."
+     "testo_it": "L'Office of the Comptroller of the Currency chiude la United Fidelity Bank in Indiana, Stati Uniti, dopo che i regolatori hanno scoperto che la banca rischiava di default sui suoi debiti. Con circa $ 5,9 miliardi di asset, è il più grande fallimento bancario negli Stati Uniti dal First Republic Bank nel 2023."
     },
     {
      "testo": "Explosives belonging to mining companies explode at a depot in Asadabad, Kunar Province, Afghanistan, killing ten students and wounding 110 more people at a nearby school.",
@@ -757,7 +1067,7 @@
      ]
     },
     {
-     "testo": "Thousands of protesters demanding Albanian prime minister Edi Rama's resignation clash with police in Tirana, where officers use tear gas and water cannons. At least 30 people are injured, and three protesters are arrested.",
+     "testo": "At least 30 people are injured, and three protesters are arrested when thousands of people demanding Albanian prime minister Edi Rama's resignation clash with police in Tirana, where officers use tear gas and water cannons to disperse the crowds.",
      "contesto": [
       "2026 European unrest",
       "Flamingo Revolution"
@@ -782,10 +1092,34 @@
       "Tear gas",
       "Water cannon"
      ],
-     "testo_it": "Migliaia di manifestanti che chiedono le dimissioni del primo ministro albanese Edi Rama si scontrano con la polizia a Tirana, dove gli agenti usano gas lacrimogeni e cannoni ad acqua. Almeno 30 persone sono ferite e tre manifestanti sono arrestati.",
+     "testo_it": "Almeno 30 persone sono ferite e tre manifestanti vengono arrestati quando migliaia di persone che chiedono le dimissioni del primo ministro albanese Edi Rama si scontrano con la polizia di Tirana, dove gli agenti usano gas lacrimogeni e cannoni ad acqua per disperdere la folla.",
      "contesto_it": [
       "Insurrezioni europee (2026)",
       "Rivoluzione Flamingo"
+     ]
+    },
+    {
+     "testo": "Tens of thousands of people rally in Tbilisi, Georgia, on the second anniversary of the Georgian Dream government halting its European Union accession bid, which sparked continuous anti-government demonstrations and an escalating state crackdown.",
+     "contesto": [
+      "2024–2026 Georgian protests"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Euronews",
+       "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path"
+      }
+     ],
+     "link": [
+      "Tbilisi",
+      "Georgia (country)",
+      "Georgian Dream",
+      "European Union",
+      "Government of Georgia (country)"
+     ],
+     "testo_it": "Decine di migliaia di persone si radunano a Tbilisi, in Georgia, nel secondo anniversario del governo georgiano Dream che ha interrotto la sua offerta di adesione all'Unione europea, che ha scatenato continue manifestazioni anti-governative e un'escalation della repressione statale.",
+     "contesto_it": [
+      "Proteste georgiane (2024-2026)"
      ]
     },
     {
@@ -894,7 +1228,8 @@
       "Victorian Labor Party",
       "Ben Carroll",
       "Victorian Liberal Party",
-      "Jess Wilson"
+      "Jess Wilson",
+      "Millennials"
      ],
      "testo_it": "Il premier e leader laburista Ben Carroll concede la sconfitta al leader liberale Jess Wilson, con risultati preliminari che suggeriscono un calo significativo del voto laburista. Wilson è destinato a diventare il primo millenario a guidare Victoria, e la prima donna a farlo vincendo le elezioni generali.",
      "contesto_it": [
@@ -902,33 +1237,10 @@
      ]
     },
     {
-     "testo": "Tens of thousands rally in Georgia's capital of Tbilisi to mark the second anniversary of the Georgian Dream government halting its European Union accession bid—a move that sparked continuous anti-government demonstrations and an escalating state crackdown.",
-     "contesto": [
-      "2024–2026 Georgian protests"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Euronews",
-       "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path"
-      }
-     ],
-     "link": [
-      "Tbilisi",
-      "Georgian Dream",
-      "European Union"
-     ],
-     "testo_it": "Decine di migliaia di persone si sono radunate nella capitale della Georgia, Tbilisi, per celebrare il secondo anniversario del governo georgiano Dream, che ha bloccato la sua offerta di adesione all'Unione europea – una mossa che ha scatenato continue manifestazioni anti-governative e un'escalation della repressione statale.",
-     "contesto_it": [
-      "Proteste georgiane (2024-2026)"
-     ]
-    },
-    {
-     "testo": "In association football, Brazilian team Palmeiras defeats the Argentine team Estudiantes de La Plata 1–0 to win their fourth Copa Libertadores title, becoming, with Flamengo, the most successful Brazilian clubs in the continental competition.",
+     "testo": "In association football, Brazilian team Palmeiras defeats the Argentine team Estudiantes de La Plata 1–0 to win their fourth Copa Libertadores title to become the most successful Brazilian club in the South American competition.",
      "contesto": [
       "2026 Copa Libertadores",
-      "2026 Copa Libertadores final",
-      "SE Palmeiras in international football"
+      "2026 Copa Libertadores final, SE Palmeiras in international football"
      ],
      "categoria": "Sports",
      "fonti": [
@@ -944,14 +1256,12 @@
       "Football in Argentina",
       "Estudiantes de La Plata",
       "Copa Libertadores",
-      "Flamengo",
       "Football in South America"
      ],
-     "testo_it": "In associazione di calcio, la squadra brasiliana Palmeiras sconfigge la squadra argentina Estudiantes de La Plata 1-0 per vincere il loro quarto titolo Copa Libertadores, diventando, con Flamengo, la squadra brasiliana di maggior successo nella competizione continentale.",
+     "testo_it": "In associazione di calcio, la squadra brasiliana Palmeiras sconfigge la squadra argentina Estudiantes de La Plata 1-0 per vincere il loro quarto titolo Copa Libertadores per diventare il club brasiliano di maggior successo nella competizione sudamericana.",
      "contesto_it": [
       "Copa Libertadores (2026)",
-      "Finale della Copa Libertadores (2026)",
-      "SE Palmeiras nel calcio internazionale"
+      "Copa Libertadores finale (2026), SE Palmeiras nel calcio internazionale"
      ]
     }
    ]
@@ -1016,7 +1326,7 @@
      ]
     },
     {
-     "testo": "At least five people are injured in clashes between the Awami League and the Bangladesh Nationalist Party in Kalkini Upazila, Madaripur District, Bangladesh, during which more than 50 crude bombs are detonated.",
+     "testo": "At least five people are injured in clashes between the Awami League and the Bangladesh Nationalist Party in Kalkini Upazila, Madaripur District, during which more than 50 crude bombs are detonated.",
      "contesto": [
       "Aftermath of the July Uprising"
      ],
@@ -1028,14 +1338,11 @@
       }
      ],
      "link": [
-      "Awami League",
-      "Bangladesh Nationalist Party",
       "Kalkini Upazila",
       "Madaripur District",
-      "Bangladesh",
       "Improvised explosive device"
      ],
-     "testo_it": "Almeno cinque persone sono rimaste ferite negli scontri tra la Lega Awami e il Partito nazionalista del Bangladesh a Kalkini Upazila, nel distretto di Madaripur, in Bangladesh, durante i quali sono esplose più di 50 bombe grezze.",
+     "testo_it": "Almeno cinque persone sono rimaste ferite negli scontri tra la Lega Awami e il Partito nazionalista del Bangladesh a Kalkini Upazila, nel distretto di Madaripur, durante i quali sono esplose più di 50 bombe grezze.",
      "contesto_it": [
       "Dopo la rivolta di luglio"
      ]
@@ -1091,7 +1398,7 @@
      ]
     },
     {
-     "testo": "Four gunmen are killed after a gunfight against authorities in Mazatlán, Sinaloa, Mexico.",
+     "testo": "Four gunmen are killed in a gunfight against authorities in Mazatlán, Sinaloa, Mexico.",
      "contesto": [
       "Mexican drug war"
      ],
@@ -1103,11 +1410,12 @@
       }
      ],
      "link": [
+      "Federal Police (Mexico)",
       "Mazatlán",
       "Sinaloa",
       "Mexico"
      ],
-     "testo_it": "Quattro uomini armati vengono uccisi dopo uno scontro a fuoco contro le autorità di Mazatlán, Sinaloa, Messico.",
+     "testo_it": "Quattro uomini armati vengono uccisi in uno scontro a fuoco contro le autorità di Mazatlán, Sinaloa, Messico.",
      "contesto_it": [
       "Guerra alla droga in Messico"
      ]
@@ -1192,7 +1500,7 @@
      "testo_it": "Il bilancio delle vittime del crollo di un edificio in costruzione a Karachi, Sindh, Pakistan, aumenta a otto, con almeno altri dieci ancora dispersi."
     },
     {
-     "testo": "Eight Peruvian soldiers die and one is injured after the crash of a military helicopter in a rural area of Ayacucho Department, Peru.",
+     "testo": "Eight Peruvian soldiers die and one is injured when a military helicopter crashes in a rural area of Ayacucho Department, Peru.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -1206,7 +1514,7 @@
       "Department of Ayacucho",
       "Peru"
      ],
-     "testo_it": "Otto soldati peruviani muoiono e uno è ferito dopo lo schianto di un elicottero militare in una zona rurale del dipartimento di Ayacucho, in Perù."
+     "testo_it": "Otto soldati peruviani muoiono e uno rimane ferito quando un elicottero militare si schianta in una zona rurale del dipartimento di Ayacucho, in Perù."
     },
     {
      "testo": "The Mexican government files a formal complaint with the United States regarding the anonymous tip lines set up by the Drug Enforcement Administration to receive information about members of organized crime and officials allegedly linked to them.",
@@ -1232,7 +1540,7 @@
      ]
     },
     {
-     "testo": "Former Paraguayan economic minister Carlos Fernández Valdovinos surrenders to police following an arrest warrant alleging bribery, money laundering, and other offences linked to the collapse of Ueno Bank.",
+     "testo": "Former Paraguayan economic minister Carlos Fernández Valdovinos surrenders to police after an arrest warrant was issued alleging bribery, money laundering, and other offences linked to the collapse of Ueno Bank.",
      "contesto": [
       "2026 Paraguayan banking crisis"
      ],
@@ -1252,7 +1560,7 @@
       "Money laundering",
       "Ueno Bank"
      ],
-     "testo_it": "L'ex ministro dell'economia paraguaiano Carlos Fernández Valdovinos si arrende alla polizia a seguito di un mandato di arresto per corruzione, riciclaggio di denaro e altri reati legati al crollo della Ueno Bank.",
+     "testo_it": "L'ex ministro dell'economia paraguaiano Carlos Fernández Valdovinos si arrende alla polizia dopo che è stato emesso un mandato di arresto per corruzione, riciclaggio di denaro e altri reati legati al crollo della Ueno Bank.",
      "contesto_it": [
       "Crisi bancaria paraguaiana (2026)"
      ]
@@ -1278,7 +1586,7 @@
      "testo_it": "Undici bulgari sono feriti quando scoppiano scontri violenti tra i tifosi dell'Olympique de Marseille e del PFC Levski Sofia prima e durante la loro partita di UEFA Europa League a Marsiglia, in Francia."
     },
     {
-     "testo": "The counting of special votes results in the National Party losing two electorate seats, including one overhang seat. The National–ACT–NZ First coalition government falls below a majority to 65 seats, placing the Opportunity Party into a kingmaker position.",
+     "testo": "The National Party loses two electorate seats after special votes are counted, including one overhang seat, in the New Zealand general election. The National–ACT–NZ First coalition government falls below a majority to 65 seats, placing the Opportunity Party into a kingmaker position.",
      "contesto": [
       "2026 New Zealand general election"
      ],
@@ -1294,16 +1602,17 @@
       }
      ],
      "link": [
-      "Special vote",
       "New Zealand National Party",
+      "Special vote",
       "Overhang seat",
+      "New Zealand",
       "ACT New Zealand",
       "New Zealand First",
       "Sixth National Government of New Zealand",
       "Opportunity Party (New Zealand)",
       "Kingmaker"
      ],
-     "testo_it": "Il conteggio dei voti speciali ha portato il Partito Nazionale a perdere due seggi elettorali, tra cui un seggio a sbalzo. Il governo della coalizione National-ACT-NZ First scende al di sotto della maggioranza a 65 seggi, ponendo il partito Opportunity in una posizione di re.",
+     "testo_it": "Il partito nazionale perde due seggi elettorali dopo aver contato i voti speciali, tra cui un seggio a sbalzo, nelle elezioni generali della Nuova Zelanda. Il governo della coalizione National-ACT-NZ First scende sotto la maggioranza a 65 seggi, ponendo il partito Opportunity in una posizione di re.",
      "contesto_it": [
       "Elezioni generali in Nuova Zelanda (2026)"
      ]
@@ -1633,6 +1942,22 @@
       "Pipeline"
      ],
      "testo_it": "Un consorzio commerciale guidato dalla società di gestione patrimoniale statunitense Eldridge accetta di acquistare beni internazionali della compagnia petrolifera russa Lukoil, inclusi giacimenti di petrolio e gas, raffinerie, oleodotti e altre infrastrutture."
+    },
+    {
+     "testo": "Eleven members of a family, including six children, are killed after a car collided with a tractor-trolley in Toba Tek Singh District, Pakistan.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261127/1c05a7727e44439083998fe1c325ab91/c.html"
+      }
+     ],
+     "link": [
+      "Toba Tek Singh District",
+      "Pakistan"
+     ],
+     "testo_it": "Undici membri di una famiglia, tra cui sei bambini, vengono uccisi dopo che un'auto si è scontrata con un trattore-trolley nel distretto di Toba Tek Singh, in Pakistan."
     },
     {
      "testo": "One crew member is killed and 16 more are rescued after the sinking of a Malta-flagged tanker off the coast of Ibiza, Spain.",
@@ -2142,6 +2467,25 @@
      "testo_it": "L'Unione europea e il Regno Unito impongono ammende per un totale di oltre 570 milioni di euro (626 milioni di dollari) ai produttori di fragranze Firmenich, Givaudan e International Flavors & Fragrances per lo scambio di informazioni commercialmente sensibili e il comportamento dei cartelli tra il 2019 e il 2023."
     },
     {
+     "testo": "British variety store Poundland collapses into administation, putting around 600 of stores at risk of closure along with 11,000 job losses after failing to secure a new buyer from the Gordon Brothers.",
+     "contesto": [],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "Yahoo! News",
+       "url": "https://uk.news.yahoo.com/poundland-enters-administration-putting-4-124000493.html"
+      }
+     ],
+     "link": [
+      "United Kingdom",
+      "Variety store",
+      "Poundland",
+      "Administration (law)",
+      "Gordon Brothers"
+     ],
+     "testo_it": "Il negozio di varietà britannico Poundland crolla in amministrazione, mettendo circa 600 negozi a rischio di chiusura insieme a 11.000 perdite di posti di lavoro dopo non essere riuscito a garantire un nuovo acquirente dai Gordon Brothers."
+    },
+    {
      "testo": "Thirty-one people are killed and 21 more injured after the overturn and explosion of a fuel tanker on Ring Road in Cairo, Egypt.",
      "contesto": [
       "2026 Giza fuel tanker explosion"
@@ -2452,364 +2796,6 @@
      "testo_it": "L'astronauta pakistano Muhammad Zeeshan Ali diventa il primo pakistano a raggiungere l'orbita e il primo cittadino straniero a salire a bordo della stazione spaziale cinese Tiangong, arrivando a bordo della navicella spaziale Shenzhou-24 insieme a due astronauti cinesi per condurre esperimenti scientifici durante una missione di cinque giorni.",
      "contesto_it": [
       "Shenzhou 24"
-     ]
-    }
-   ]
-  },
-  {
-   "data": "2026-11-24",
-   "voci": [
-    {
-     "testo": "The Saudi Civil Defense announces that 11 people are injured in a strike on the Public Investment Fund Tower in Riyadh.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-tower-riyadh-finance-district-targeted-by-terrorist-2026-11-24/"
-      }
-     ],
-     "link": [
-      "Saudi Civil Defense",
-      "Public Investment Fund Tower",
-      "Riyadh"
-     ],
-     "testo_it": "La difesa civile saudita annuncia che 11 persone sono rimaste ferite in uno sciopero contro la Torre del Fondo di investimento pubblico a Riyadh.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "Israel kills Hamas security official Naeem Abu Nahel in an airstrike in the Gaza Strip.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Gaza war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Washington Post",
-       "url": "https://www.washingtonpost.com/world/2026/11/24/israel-kills-hamas-internal-security-chief-gaza/"
-      }
-     ],
-     "link": [
-      "Israel",
-      "Hamas",
-      "Airstrike",
-      "Gaza Strip"
-     ],
-     "testo_it": "Israele uccide il funzionario di sicurezza di Hamas Naeem Abu Nahel in un attacco aereo nella Striscia di Gaza.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra di Gaza"
-     ]
-    },
-    {
-     "testo": "A Russian airstrike hits a five-story apartment building in Zaporizhzhia, Ukraine, killing two people and wounding 44 others.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Zaporizhzhia strikes, Russian attacks on civilians in the Russo-Ukrainian war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/russia-ukraine-libya-sea-drone-attacks-bfff959fb4c7415f9473b34e78a4f750"
-      }
-     ],
-     "link": [
-      "Russian Armed Forces",
-      "Airstrike",
-      "Zaporizhzhia",
-      "Ukraine"
-     ],
-     "testo_it": "Un attacco aereo russo colpisce un condominio di cinque piani a Zaporizhzhia, in Ucraina, uccidendo due persone e ferendone altre 44.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Attacchi di Zaporizhia, attacchi russi contro i civili nella guerra russo-ucraina"
-     ]
-    },
-    {
-     "testo": "Two Libyan naval officers die of their wounds sustained in the Ukrainian naval drone attack against the Russian corvette Merkury in the Port of Benghazi, two days ago. Libya announces it will respond.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Naval warfare in the Russo-Ukrainian war, Ukrainian attacks on the Russian shadow fleet"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/russia-ukraine-war-libya-drone-attack-warship-officers-5719d6750c0619695c7f23a373cecd7b"
-      }
-     ],
-     "link": [
-      "Libyan Navy",
-      "Ukraine",
-      "Unmanned surface vehicle",
-      "One-way attack drone",
-      "Russian corvette Merkury",
-      "Port of Benghazi",
-      "Libya"
-     ],
-     "testo_it": "Due ufficiali della marina libica muoiono per le ferite riportate nell'attacco dei droni navali ucraini contro la corvetta russa Merkury nel porto di Bengasi, due giorni fa.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Guerra navale nella guerra russo-ucraina, attacchi ucraini alla flotta ombra russa"
-     ]
-    },
-    {
-     "testo": "Eleven soldiers are killed and five more injured during an attack by Boko Haram gunmen against a military patrol in Baroua, Diffa Region, Niger.",
-     "contesto": [
-      "War in the Sahel",
-      "Islamist insurgency in Niger"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [],
-     "link": [
-      "Niger Armed Forces",
-      "Boko Haram",
-      "Diffa Region",
-      "Niger"
-     ],
-     "testo_it": "Undici soldati vengono uccisi e altri cinque feriti durante un attacco di Boko Haram contro una pattuglia militare a Baroua, nella regione di Diffa, in Niger.",
-     "contesto_it": [
-      "La guerra nel Sahel",
-      "Insurrezione islamista in Niger"
-     ]
-    },
-    {
-     "testo": "Jennifer Barreto of Puerto Rico is crowned Miss Universe in San Juan, Puerto Rico, becoming the sixth Puerto-Rican woman, the first mother and married woman to win the title.",
-     "contesto": [
-      "Miss Universe 2026"
-     ],
-     "categoria": "Arts and culture",
-     "fonti": [
-      {
-       "nome": "The Indian Express",
-       "url": "https://indianexpress.com/article/explained/explained-culture/miss-universe-2026-controversies-ownership-judging-five-problems-10977410/"
-      },
-      {
-       "nome": "People",
-       "url": "https://people.com/miss-universe-2026-winner-jennifer-barreto-12267491"
-      }
-     ],
-     "link": [
-      "Jennifer Barreto",
-      "Puerto Rico",
-      "Miss Universe",
-      "San Juan, Puerto Rico"
-     ],
-     "testo_it": "Jennifer Barreto di Porto Rico è incoronata Miss Universo a San Juan, Puerto Rico, diventando la sesta donna portoricana, la prima madre e donna sposata a vincere il titolo.",
-     "contesto_it": [
-      "Miss Universo 2026"
-     ]
-    },
-    {
-     "testo": "Police fire tear gas and stun grenades to disperse protesting garment workers across Gazipur, Savar, and Ashulia, Bangladesh, as production halts at 481 factories amid minimum wage disputes.",
-     "contesto": [
-      "2026 Bangladesh garment workers protests"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/economy/rmg/production-halted-481-garment-factories-amid-minimum-wage-negotiations-1612891"
-      }
-     ],
-     "link": [
-      "Bangladesh Police",
-      "Tear gas",
-      "Stun grenade",
-      "Textile industry in Bangladesh",
-      "Gazipur District",
-      "Savar Upazila",
-      "Ashulia",
-      "Bangladesh",
-      "Minimum wage"
-     ],
-     "testo_it": "La polizia spara gas lacrimogeni e granate stordenti per disperdere i lavoratori che protestano in Gazipur, Savar e Ashulia, Bangladesh, mentre la produzione si ferma a 481 fabbriche in mezzo alle dispute sul salario minimo.",
-     "contesto_it": [
-      "Proteste dei lavoratori del Bangladesh (2026)"
-     ]
-    },
-    {
-     "testo": "Thirteen people are killed and fourteen others are injured when a bus collides with a stationary truck in Ras Al Khaimah, United Arab Emirates.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Gulf News",
-       "url": "https://gulfnews.com/uae/emergencies/ras-al-khaimah-bus-truck-crash-death-toll-rises-to-13-14-injured-what-we-know-so-far-1.500752440"
-      }
-     ],
-     "link": [
-      "Ras Al Khaimah",
-      "United Arab Emirates"
-     ],
-     "testo_it": "Tredici persone vengono uccise e altre quattordici ferite quando un autobus si scontra con un camion fermo a Ras Al Khaimah, negli Emirati Arabi Uniti."
-    },
-    {
-     "testo": "Seven people are killed and nine others are injured in a cooking gas explosion at a hot pot restaurant in Hanoi, Vietnam.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "VnExpress",
-       "url": "https://e.vnexpress.net/news/news/death-toll-from-hanoi-eatery-blast-rises-to-7-5148312.html"
-      }
-     ],
-     "link": [
-      "Fuel gas",
-      "Gas explosion",
-      "Hot pot",
-      "Hanoi",
-      "Vietnam"
-     ],
-     "testo_it": "Sette persone sono morte e altre nove sono rimaste ferite in un'esplosione di gas in un ristorante di Hanoi, in Vietnam."
-    },
-    {
-     "testo": "A Turkish Air Force helicopter crashes during a training flight in Eskişehir, Turkey, killing five crew members.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/turkey-military-helicopter-crash-eskisehir-d807011ff565dcfbce78fcf44d338994"
-      }
-     ],
-     "link": [
-      "Turkish Air Force",
-      "Eskişehir",
-      "Turkey"
-     ],
-     "testo_it": "Un elicottero dell'aeronautica turca si schianta durante un volo di addestramento a Eskişehir, in Turchia, uccidendo cinque membri dell'equipaggio."
-    },
-    {
-     "testo": "The UK Health Security Agency says it recorded the highest number of heat-related deaths in the United Kingdom on record in 2026 at 5,258, surpassing the previous record in 2022.",
-     "contesto": [
-      "Climate change in the United Kingdom",
-      "2026 United Kingdom heatwaves"
-     ],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/business/environment/uk-records-highest-number-heat-related-deaths-2026-2026-11-24/"
-      }
-     ],
-     "link": [
-      "UK Health Security Agency",
-      "Hyperthermia",
-      "United Kingdom"
-     ],
-     "testo_it": "L'Agenzia per la sicurezza sanitaria del Regno Unito ha dichiarato di aver registrato il più alto numero di decessi correlati al calore nel Regno Unito mai registrato nel 2026 a 5.258, superando il precedente record nel 2022.",
-     "contesto_it": [
-      "Cambiamenti climatici nel Regno Unito",
-      "Onde di calore del Regno Unito (2026)"
-     ]
-    },
-    {
-     "testo": "Border Guard Bangladesh deploys 101 platoons across Dhaka and seven other districts, including two battalions in Gopalganj, following instructions from the home ministry to increase surveillance at key installations and industrial areas.",
-     "contesto": [
-      "2026 Bangladesh garment workers protests"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/news/bgb-deploys-101-platoons-dhaka-7-districts-4331806"
-      }
-     ],
-     "link": [
-      "Border Guard Bangladesh",
-      "Platoon",
-      "Dhaka",
-      "Battalion",
-      "Gopalganj District, Bangladesh",
-      "Ministry of Home Affairs (Bangladesh)"
-     ],
-     "testo_it": "La Guardia di frontiera del Bangladesh schiera 101 plotoni in tutto Dhaka e in altri sette distretti, tra cui due battaglioni a Gopalganj, seguendo le istruzioni del ministero di casa per aumentare la sorveglianza nelle installazioni chiave e nelle aree industriali.",
-     "contesto_it": [
-      "Proteste dei lavoratori del Bangladesh (2026)"
-     ]
-    },
-    {
-     "testo": "Twenty people are rescued after a hostage-taking at a supermarket by armed men in Cartagena, Colombia, after a failed armored-car robbery. One assailant is killed by security forces, while the others are arrested.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/amp/news/2026/11/24/hostage-situation-reported-in-colombia-as-armed-men-flee-into-supermarket"
-      }
-     ],
-     "link": [
-      "Hostage",
-      "Cartagena, Colombia",
-      "Colombia",
-      "Armored car (military)",
-      "Public Forces (Colombia)"
-     ],
-     "testo_it": "Venti persone vengono salvate dopo un ostaggio in un supermercato da uomini armati a Cartagena, in Colombia, dopo un fallito furto di auto blindate. Un assalitore viene ucciso dalle forze di sicurezza, mentre gli altri vengono arrestati."
-    },
-    {
-     "testo": "Former Bangladesh prime minister Sheikh Hasina announces she plans to return to the country from exile on December 16, coinciding with Victory Day.",
-     "contesto": [
-      "Aftermath of the July Uprising"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/sheikh-hasina-seeks-return-bangladesh-december-16-state-carrier-2026-11-24/"
-      }
-     ],
-     "link": [
-      "Prime Minister of Bangladesh",
-      "Sheikh Hasina",
-      "Bangladesh",
-      "Resignation of Sheikh Hasina",
-      "Victory Day (Bangladesh)"
-     ],
-     "testo_it": "L'ex primo ministro del Bangladesh Sheikh Hasina ha annunciato che prevede di tornare nel paese dall'esilio il 16 dicembre, in coincidenza con il Giorno della Vittoria.",
-     "contesto_it": [
-      "Dopo la rivolta di luglio"
-     ]
-    },
-    {
-     "testo": "In association football, the Court of Arbitration for Sport rules in favor of the Senegalese Football Federation and against the Confederation of African Football, and reverses the latter's controversial decision to overturn Senegal's 1–0 victory against Morocco in the 2025 Africa Cup of Nations final, thereby restoring Senegal as the 2025 Africa Cup of Nations champions.",
-     "contesto": [
-      "2025 Africa Cup of Nations"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/africa-cup-final-afcon-senegal-morocco-cas-d3804e3923ec1b7e5ca846806e8d6040"
-      },
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/football/2026/nov/24/afcon-verdict-senegal-morocco-africa-cup-of-nations-champions-court-ruling-cas"
-      }
-     ],
-     "link": [
-      "Association football",
-      "Court of Arbitration for Sport",
-      "Senegalese Football Federation",
-      "Confederation of African Football",
-      "Senegal national football team",
-      "Morocco national football team",
-      "2025 Africa Cup of Nations final"
-     ],
-     "testo_it": "Nel calcio associativo, la Corte Arbitrale per lo Sport governa a favore della Federazione calcistica senegalese e contro la Confederazione del calcio africano, e inverte la controversa decisione di quest'ultima di rovesciare la vittoria del Senegal per 1-0 contro il Marocco nella finale della Coppa Africa delle Nazioni 2025, ripristinando così il Senegal come campione della Coppa Africa delle Nazioni 2025.",
-     "contesto_it": [
-      "Coppa d'Africa (2025)"
      ]
     }
    ]
