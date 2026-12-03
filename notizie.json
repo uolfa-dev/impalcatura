@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-02T02:52:03Z",
+ "generato": "2026-12-03T02:33:46Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -9,21 +9,6 @@
   "completa": true
  },
  "itn": [
-  {
-   "testo": "British actor Michael Caine dies at the age of 93.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Michael_Caine"
-    }
-   ],
-   "link": [
-    "Michael Caine"
-   ],
-   "testo_it": "L'attore britannico Michael Caine muore all'età di 93 anni."
-  },
   {
    "testo": "American investor and philanthropist Warren Buffett dies at the age of 96.",
    "contesto": [],
@@ -40,7 +25,22 @@
    "testo_it": "L'investitore e filantropo americano Warren Buffett muore all'età di 96 anni."
   },
   {
-   "testo": "The People's Party, led by Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales in the Spanish general election.",
+   "testo": "British actor Michael Caine dies at the age of 93.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Michael_Caine"
+    }
+   ],
+   "link": [
+    "Michael Caine"
+   ],
+   "testo_it": "L'attore britannico Michael Caine muore all'età di 93 anni."
+  },
+  {
+   "testo": "The People's Party, led by Alberto Núñez Feijóo, wins the most seats in the Cortes Generales in the Spanish general election.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
@@ -55,7 +55,7 @@
     "Cortes Generales",
     "2026 Spanish general election"
    ],
-   "testo_it": "Il Partito Popolare, guidato da Alberto Núñez Feijóo, vince una pluralità di seggi nelle Cortes Generales nelle elezioni generali spagnole."
+   "testo_it": "Il Partito Popolare, guidato da Alberto Núñez Feijóo, ha ottenuto il maggior numero di seggi nelle Cortes Generales nelle elezioni generali spagnole."
   },
   {
    "testo": "In association football, the Copa Libertadores concludes with Palmeiras defeating Estudiantes de La Plata in the final.",
@@ -74,30 +74,397 @@
     "2026 Copa Libertadores final"
    ],
    "testo_it": "In associazione a calcio, la Copa Libertadores si conclude con Palmeiras che sconfigge Estudiantes de La Plata in finale."
-  },
-  {
-   "testo": "The National Party wins a plurality of seats but the incumbent coalition government falls short of a majority in the New Zealand general election.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Results_of_the_2026_New_Zealand_general_election"
-    }
-   ],
-   "link": [
-    "New Zealand National Party",
-    "Results of the 2026 New Zealand general election",
-    "Sixth National Government of New Zealand",
-    "2026 New Zealand general election"
-   ],
-   "testo_it": "Il Partito Nazionale vince una pluralità di seggi, ma il governo di coalizione in carica non è all'altezza della maggioranza nelle elezioni generali della Nuova Zelanda."
   }
  ],
  "giorni": [
   {
-   "data": "2026-12-02",
+   "data": "2026-12-03",
    "voci": []
+  },
+  {
+   "data": "2026-12-02",
+   "voci": [
+    {
+     "testo": "A Russian cruise missile strikes a bus station during morning rush hour in Kharkiv, Ukraine, killing six people and wounding 13 others.",
+     "contesto": [
+      "Russo-Ukrainian war",
+      "Kharkiv strikes, Russian attacks on civilians in the Russo-Ukrainian war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Kyiv Independent",
+       "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/"
+      }
+     ],
+     "link": [
+      "Russian Armed Forces",
+      "Cruise missile",
+      "Bus station",
+      "Rush hour",
+      "Kharkiv",
+      "Ukraine"
+     ],
+     "testo_it": "Un missile da crociera russo colpisce una stazione degli autobus durante l'ora di punta mattutina a Kharkiv, in Ucraina, uccidendo sei persone e ferendone altre 13.",
+     "contesto_it": [
+      "Guerra russo-ucraina",
+      "Attacchi di Kharkiv, attacchi russi contro i civili nella guerra russo-ucraina"
+     ]
+    },
+    {
+     "testo": "An improvised explosive device explodes in Bannu, Khyber Pakhtunkhwa, Pakistan, killing three children and wounding 17 other people.",
+     "contesto": [
+      "Insurgency in Khyber Pakhtunkhwa"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/three-children-killed-blast-pakistan-authorities-say-2026-12-02/"
+      }
+     ],
+     "link": [
+      "Improvised explosive device",
+      "Bannu",
+      "Khyber Pakhtunkhwa",
+      "Pakistan"
+     ],
+     "testo_it": "Un ordigno esplosivo improvvisato esplode a Bannu, Khyber Pakhtunkhwa, in Pakistan, uccidendo tre bambini e ferendone altre 17 persone.",
+     "contesto_it": [
+      "Insurrezione a Khyber Pakhtunkhwa"
+     ]
+    },
+    {
+     "testo": "Carlos Alberto Ahumada Rivera, the leader of a Jalisco New Generation Cartel sicario cell, is arrested in the city of Tepic, Nayarit by Mexican authorities. Cartel blockades are reported on Federal Highways 15 and 15D.",
+     "contesto": [
+      "Mexican drug war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "La Jornada",
+       "url": "https://www.jornada.com.mx/noticia/2026/12/02/politica/emite-eu-alerta-de-seguridad-por-bloqueos-y-quema-de-vehiculos-en-nayarit"
+      }
+     ],
+     "link": [
+      "Jalisco New Generation Cartel",
+      "Tepic",
+      "Nayarit",
+      "Mexican Federal Highway 15",
+      "Mexican Federal Highway 15D"
+     ],
+     "testo_it": "Carlos Alberto Ahumada Rivera, il leader di una cella del cartello di nuova generazione Jalisco sicario, viene arrestato nella città di Tepic, Nayarit dalle autorità messicane. I blocchi del cartello sono segnalati sulle autostrade federali 15 e 15D.",
+     "contesto_it": [
+      "Guerra alla droga in Messico"
+     ]
+    },
+    {
+     "testo": "An improvised device blasts in the headquarters of Radio Caracol, in Cali, Valle del Cauca Department, Colombia, leaving important material damage.",
+     "contesto": [
+      "Colombian conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Noticias Yahoo",
+       "url": "https://es-us.noticias.yahoo.com/ataque-explosivo-edificio-caracol-radio-130000668.html"
+      }
+     ],
+     "link": [
+      "Radio Caracol",
+      "Cali",
+      "Valle del Cauca Department",
+      "Colombia"
+     ],
+     "testo_it": "Un dispositivo improvvisato esplode nella sede di Radio Caracol, a Cali, Dipartimento della Valle del Cauca, Colombia, lasciando importanti danni materiali.",
+     "contesto_it": [
+      "Conflitto colombiano"
+     ]
+    },
+    {
+     "testo": "The United Arab Emirates pulls out of a Quad peace effort to end the civil war in Sudan.",
+     "contesto": [
+      "Sudanese civil war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/"
+      }
+     ],
+     "link": [
+      "United Arab Emirates",
+      "Civil war",
+      "Sudan"
+     ],
+     "testo_it": "Gli Emirati Arabi Uniti si ritirano da uno sforzo di pace Quad per porre fine alla guerra civile in Sudan.",
+     "contesto_it": [
+      "Guerra civile sudanese"
+     ]
+    },
+    {
+     "testo": "At least 17 people, including six children and a police officer, are killed and dozens are injured in arson attacks and clashes across Jayapura and Paniai Regency in Indonesia's Papua region.",
+     "contesto": [
+      "Papua conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/indonesia-papua-military-separatist-insurgent-clashes-8db42b956da9c91183cb512b4b4fabbe"
+      }
+     ],
+     "link": [
+      "Indonesian National Police",
+      "Arson",
+      "Jayapura",
+      "Paniai Regency",
+      "Indonesia",
+      "Western New Guinea"
+     ],
+     "testo_it": "Almeno 17 persone, tra cui sei bambini e un ufficiale di polizia, vengono uccise e decine sono ferite in attacchi incendiari e scontri tra Jayapura e Paniai Regency nella regione indonesiana di Papua.",
+     "contesto_it": [
+      "Conflitto di Papua"
+     ]
+    },
+    {
+     "testo": "Germany's cabinet approves a three-month cap on petrol and diesel prices, scheduled to begin on January 1, 2027, replacing an expiring fuel tax reduction.",
+     "contesto": [
+      "2026 Iran war fuel crisis, German economic crisis"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "The News International",
+       "url": "https://www.thenews.com.pk/latest/1426099-germany-finalises-fuel-price-cap-taking-effect-in-january-2027"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
+      }
+     ],
+     "link": [
+      "Germany",
+      "Merz cabinet",
+      "Price ceiling",
+      "Energy in Germany",
+      "Fuel tax"
+     ],
+     "testo_it": "Il governo tedesco approva un tetto di tre mesi sui prezzi della benzina e del diesel, previsto per il 1 ° gennaio 2027, in sostituzione di una riduzione dell'imposta sul carburante in scadenza.",
+     "contesto_it": [
+      "Crisi dei combustibili da guerra in Iran (2026), crisi economica tedesca"
+     ]
+    },
+    {
+     "testo": "Kenya becomes an oil-producing country as President William Ruto launches commercial crude oil production in Turkana County, with the Gulf Energy-operated project initially targeting 20,000 barrels daily.",
+     "contesto": [
+      "Petroleum industry in Kenya"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/kenya-becomes-oil-producing-nation-turkana-launch"
+      }
+     ],
+     "link": [
+      "Kenya",
+      "List of countries by oil extraction",
+      "President of Kenya",
+      "William Ruto",
+      "Crude oil",
+      "Turkana County",
+      "Gulf Energy SAOC"
+     ],
+     "testo_it": "Il Kenya diventa un paese produttore di petrolio quando il presidente William Ruto lancia la produzione commerciale di greggio nella contea di Turkana, con il progetto gestito dal Gulf Energy che inizialmente ha come obiettivo 20.000 barili al giorno.",
+     "contesto_it": [
+      "Industria petrolifera in Kenya"
+     ]
+    },
+    {
+     "testo": "The International Organization for Migration reports that more than 100 migrants are feared dead during a boat journey from Senegal to Mauritania, with survivors describing severe food and water shortages.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania"
+      }
+     ],
+     "link": [
+      "International Organization for Migration",
+      "Senegal",
+      "Mauritania"
+     ],
+     "testo_it": "L'Organizzazione Internazionale per le Migrazioni riferisce che più di 100 migranti sono temuti morti durante un viaggio in barca dal Senegal alla Mauritania, con i sopravvissuti che descrivono gravi carenze di cibo e acqua."
+    },
+    {
+     "testo": "At least ten people, including four schoolchildren, are killed and two others are injured after a tanker fell onto an auto-rickshaw in Jharkhand, India.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261203/433cfd2f62d14740a1e7ad38c8a21df4/c.html"
+      }
+     ],
+     "link": [
+      "Jharkhand",
+      "India"
+     ],
+     "testo_it": "Almeno dieci persone, tra cui quattro scolari, vengono uccise e altre due ferite dopo che una petroliera è caduta su un auto-risciò a Jharkhand, in India."
+    },
+    {
+     "testo": "Four people are killed and 13 others are injured after a fire in an apartment in Sant Boi de Llobregat, Barcelona, Spain.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261202/0e5c1e240e3844e3913c6e09f3d69577/c.html"
+      }
+     ],
+     "link": [
+      "Sant Boi de Llobregat",
+      "Barcelona",
+      "Spain"
+     ],
+     "testo_it": "Quattro persone sono morte e altre 13 sono rimaste ferite dopo un incendio in un appartamento a Sant Boi de Llobregat, Barcellona, Spagna."
+    },
+    {
+     "testo": "One person is killed and nine others are missing after a bulk carrier sank at an anchorage in the northern port of Anzali, Iran.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261203/b26f6f59caba456c9fb8d789ba6aedbb/c.html"
+      }
+     ],
+     "link": [
+      "Bulk carrier",
+      "Anzali",
+      "Iran"
+     ],
+     "testo_it": "Una persona viene uccisa e altre nove sono scomparse dopo che una portarinfuse è affondata in un ancoraggio nel porto settentrionale di Anzali, in Iran."
+    },
+    {
+     "testo": "Two children and a police officer are killed, and several others are injured in a series of shootings in Stafford and Barnegat townships, New Jersey, United States. The suspected gunman is later shot and killed by police in Lacey.",
+     "contesto": [
+      "2026 Ocean County shootings"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/02/manahawkin-stafford-new-jersey-shooting"
+      },
+      {
+       "nome": "UNN",
+       "url": "https://unn.ua/en/news/a-series-of-shootings-in-new-jersey-claimed-the-lives-of-a-police-officer-and-two-children"
+      }
+     ],
+     "link": [
+      "Spree killer",
+      "Stafford Township, New Jersey",
+      "Barnegat Township, New Jersey",
+      "Township (United States)",
+      "New Jersey",
+      "United States",
+      "Lacey Township, New Jersey"
+     ],
+     "testo_it": "Due bambini e un ufficiale di polizia vengono uccisi, e molti altri sono feriti in una serie di sparatorie a Stafford e Barnegat townships, New Jersey, Stati Uniti. Il sospetto uomo armato viene successivamente sparato e ucciso dalla polizia a Lacey.",
+     "contesto_it": [
+      "Sparatorie della contea di Ocean (2026)"
+     ]
+    },
+    {
+     "testo": "A Chilean court releases 14 French runners accused of damaging the protected Atacama Giant archaeological site in the Atacama Desert, ordering them to pay 50 million pesos (US$48,560) and prohibiting their return for three years.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/lifestyle/chile-fines-french-runners-over-damage-ancient-hillside-site-2026-12-02/"
+      }
+     ],
+     "link": [
+      "Chile",
+      "Judiciary of Chile",
+      "France",
+      "Atacama Giant",
+      "Atacama Desert",
+      "Chilean peso",
+      "US$"
+     ],
+     "testo_it": "Un tribunale cileno rilascia 14 corridori francesi accusati di aver danneggiato il sito archeologico protetto di Atacama Giant nel deserto di Atacama, ordinando loro di pagare 50 milioni di pesos (US $ 48.560) e proibendo il loro ritorno per tre anni."
+    },
+    {
+     "testo": "The parliament of Papua New Guinea rejects the ratification of the 2019 independence referendum in Bougainville. Incumbent prime minister James Marape proposes to Bougainville a 15-year self-government period before another parliamentary vote.",
+     "contesto": [
+      "2019 Bougainvillean independence referendum"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-2026-12-02/"
+      }
+     ],
+     "link": [
+      "National Parliament of Papua New Guinea",
+      "Papua New Guinea",
+      "Autonomous Region of Bougainville",
+      "Prime Minister of Papua New Guinea",
+      "James Marape",
+      "Self-government"
+     ],
+     "testo_it": "Il parlamento della Papua Nuova Guinea respinge la ratifica del referendum sull'indipendenza del 2019 a Bougainville. Il primo ministro James Marape propone a Bougainville un periodo di autogoverno di 15 anni prima di un altro voto parlamentare.",
+     "contesto_it": [
+      "Referendum sull'indipendenza di Bougainville (2019)"
+     ]
+    },
+    {
+     "testo": "The ownership of Major League Baseball begins a lockout of their players association after the parties fail to reach a new collective bargaining agreement the day prior over a salary cap dispute.",
+     "contesto": [
+      "2026 Major League Baseball lockout"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "Major League Baseball",
+       "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
+      },
+      {
+       "nome": "CBS Sports",
+       "url": "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/"
+      }
+     ],
+     "link": [
+      "Major League Baseball",
+      "Major League Baseball Players Association",
+      "Collective agreement",
+      "Salary cap"
+     ],
+     "testo_it": "La proprietà della Major League Baseball inizia un blocco della loro associazione di giocatori dopo che le parti non riescono a raggiungere un nuovo accordo di contrattazione collettiva il giorno prima per una disputa sul tetto salariale.",
+     "contesto_it": [
+      "Lockout della Major League Baseball (2026)"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-01",
@@ -129,7 +496,7 @@
      ]
     },
     {
-     "testo": "An overnight Russian missile and drone attack on Kyiv, Ukraine, kills at least five people and wounds dozens more. A Russian airstrike also destroys a bridge in Cherkasy.",
+     "testo": "An overnight Russian missile and drone attack on Kyiv, Ukraine, kills at least six people and wounds around 27. A Russian airstrike also destroys a bridge in Cherkasy.",
      "contesto": [
       "Russo-Ukrainian war",
       "Kyiv strikes, Russian attacks on civilians in the Russo-Ukrainian war"
@@ -149,14 +516,36 @@
       "Airstrike",
       "Cherkasy"
      ],
-     "testo_it": "Un attacco missilistico e drone russo durante la notte a Kiev, in Ucraina, uccide almeno cinque persone e ne ferisce altre decine. Un attacco aereo russo distrugge anche un ponte a Cherkasy.",
+     "testo_it": "Un attacco missilistico e drone russo durante la notte a Kiev, in Ucraina, uccide almeno sei persone e ferite intorno al 27. Un attacco aereo russo distrugge anche un ponte a Cherkasy.",
      "contesto_it": [
       "Guerra russo-ucraina",
       "Attacchi di Kiev, attacchi russi contro i civili nella guerra russo-ucraina"
      ]
     },
     {
-     "testo": "A Libyan Antonov An-26 crashes near Al-Abraq Air Base, killing multiple crew members.",
+     "testo": "A car bomb explodes in the municipality of Villanueva, Zacatecas. A second explosion occurred shortly after noon in the municipality of Tabasco, about 65 kilometers away, damaging two vehicles and injuring one person.",
+     "contesto": [
+      "Mexican drug war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "DW",
+       "url": "https://www.dw.com/es/estallan-coches-bomba-en-zacatecas-una-regi%C3%B3n-clave-para-el-narcotr%C3%A1fico-en-m%C3%A9xico/a-80112182"
+      }
+     ],
+     "link": [
+      "Villanueva, Zacatecas",
+      "Zacatecas",
+      "Tabasco, Zacatecas"
+     ],
+     "testo_it": "Un'autobomba esplode nel comune di Villanueva, Zacatecas. Una seconda esplosione si è verificata poco dopo mezzogiorno nel comune di Tabasco, a circa 65 chilometri di distanza, danneggiando due veicoli e ferendo una persona.",
+     "contesto_it": [
+      "Guerra alla droga in Messico"
+     ]
+    },
+    {
+     "testo": "A Libyan Air Force Antonov An-26 crashes near Al-Abraq Air Base in Derna District, Libya, killing multiple crew members.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -166,11 +555,31 @@
       }
      ],
      "link": [
-      "Libya",
+      "Libyan Air Force",
       "Antonov An-26",
-      "Al Abraq International Airport"
+      "Al Abraq International Airport",
+      "Derna District",
+      "Libya"
      ],
-     "testo_it": "Un libico Antonov An-26 si schianta vicino alla base aerea di Al-Abraq, uccidendo più membri dell'equipaggio."
+     "testo_it": "Antonov An-26 dell'aeronautica libica si schianta vicino alla base aerea di Al-Abraq nel distretto di Derna, in Libia, uccidendo più membri dell'equipaggio."
+    },
+    {
+     "testo": "Botswana's government reports that at least 41 elephants have died in the Central Kalahari Game Reserve, potentially from prolonged water shortages caused by damaged infrastructure.",
+     "contesto": [],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/forty-one-elephants-die-suspected-thirst-botswana"
+      }
+     ],
+     "link": [
+      "Botswana",
+      "Government of Botswana",
+      "Central Kalahari Game Reserve",
+      "Water scarcity in Africa"
+     ],
+     "testo_it": "Il governo del Botswana riferisce che almeno 41 elefanti sono morti nella riserva del gioco centrale del Kalahari, potenzialmente a causa di una prolungata carenza di acqua causata da infrastrutture danneggiate."
     },
     {
      "testo": "North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured train in his first state visit to China. The visit will reportedly focus on promoting economic and trade ties between both countries.",
@@ -185,6 +594,7 @@
       }
      ],
      "link": [
+      "North Korea",
       "Supreme Leader (North Korean title)",
       "Kim Jong Un",
       "Beijing",
@@ -256,7 +666,54 @@
      ]
     },
     {
-     "testo": "Israel's Yashar party, led by former Israel Defense Forces general Gadi Eisenkot, says it has reached a coalition agreement with opposition leaders Naftali Bennett and Yair Lapid and is ready to form the next Israeli government.",
+     "testo": "The United States House of Representatives passes the Epstein Files Transparency Act II, which allows victims of Jeffrey Epstein to sue the United States Department of Justice over its failure to comply with the Epstein Files Transparency Act.",
+     "contesto": [
+      "Epstein files"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Hill",
+       "url": "https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/amp/"
+      }
+     ],
+     "link": [
+      "United States House of Representatives",
+      "Jeffrey Epstein",
+      "United States Department of Justice",
+      "Epstein Files Transparency Act"
+     ],
+     "testo_it": "La Camera dei Rappresentanti degli Stati Uniti approva l'Epstein Files Transparency Act II, che consente alle vittime di Jeffrey Epstein di citare in giudizio il Dipartimento di Giustizia degli Stati Uniti per il suo mancato rispetto dell'Epstein Files Transparency Act.",
+     "contesto_it": [
+      "File di Epstein"
+     ]
+    },
+    {
+     "testo": "An El Salvadoran court begins the mass trial of 563 alleged Barrio 18 gang members accused of 14,497 offences, including terrorism and rebellion.",
+     "contesto": [
+      "Salvadoran gang crackdown"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/mass-trial-alleged-gang-members-starts-el-salvador"
+      }
+     ],
+     "link": [
+      "El Salvador",
+      "Judiciary of El Salvador",
+      "Barrio 18",
+      "Terrorism",
+      "Rebellion"
+     ],
+     "testo_it": "Un tribunale salvadoregno inizia il processo di massa di 563 presunti membri della banda Barrio 18 accusati di 14.497 reati, tra cui il terrorismo e la ribellione.",
+     "contesto_it": [
+      "Repressione della banda salvadoregna"
+     ]
+    },
+    {
+     "testo": "Israel's Yashar party, led by former Israel Defense Forces general Gadi Eisenkot, says it has reached a coalition agreement with opposition leaders Naftali Bennett of Together and Yair Lapid of Yesh Atid, and is ready to form the next Israeli government.",
      "contesto": [
       "2026 Israeli legislative election",
       "Thirty-eighth government of Israel"
@@ -274,17 +731,19 @@
       "Israel Defense Forces",
       "Gadi Eisenkot",
       "Naftali Bennett",
+      "Together (Israel)",
       "Yair Lapid",
+      "Yesh Atid",
       "Cabinet of Israel"
      ],
-     "testo_it": "Il partito israeliano Yashar, guidato dall'ex generale delle Forze di Difesa israeliane Gadi Eisenkot, afferma di aver raggiunto un accordo di coalizione con i leader dell'opposizione Naftali Bennett e Yair Lapid ed è pronto a formare il prossimo governo israeliano.",
+     "testo_it": "Il partito israeliano Yashar, guidato dall'ex generale delle Forze di Difesa israeliane Gadi Eisenkot, afferma di aver raggiunto un accordo di coalizione con i leader dell'opposizione Naftali Bennett di Together e Yair Lapid di Yesh Atid, ed è pronto a formare il prossimo governo israeliano.",
      "contesto_it": [
       "Elezioni legislative israeliane (2026)",
       "Il trentottesimo governo di Israele"
      ]
     },
     {
-     "testo": "The Victorian Greens are projected to form the opposition in the Victorian Legislative Assembly, becoming the first Green political party to form opposition on a state or federal level, and the first outside of the Australian Labor Party and Liberal–National Coalition in modern Australian history.",
+     "testo": "The Victorian Greens are projected to form the opposition in the Victorian Legislative Assembly, becoming the first political party to form opposition on a state or federal level outside of the Australian Labor Party and Liberal–National Coalition in modern Australian history.",
      "contesto": [
       "2026 Victorian state election"
      ],
@@ -310,22 +769,18 @@
       "Liberal–National Coalition",
       "Australia"
      ],
-     "testo_it": "I Verdi vittoriani sono proiettati a formare l'opposizione nell'Assemblea legislativa vittoriana, diventando il primo partito politico verde a formare opposizione a livello statale o federale, e il primo al di fuori del partito laburista australiano e della coalizione liberale-nazionale nella storia australiana moderna.",
+     "testo_it": "I Verdi vittoriani sono proiettati a formare l'opposizione nell'Assemblea legislativa vittoriana, diventando il primo partito politico a formare opposizione a livello statale o federale al di fuori del partito laburista australiano e della coalizione liberale-nazionale nella storia australiana moderna.",
      "contesto_it": [
       "Elezioni statali vittoriane (2026)"
      ]
     },
     {
-     "testo": "The Lok Sabha of India passes a bill to expand its chamber from 550 to 850 seats. The bill now heads to the Rajya Sabha for approval.",
+     "testo": "The lower house of the Indian Parliament passes a bill to expand its chamber from 550 to 850 seats. The bill now heads to the upper house for approval.",
      "contesto": [
       "The Delimitation (Second) Bill, 2026"
      ],
      "categoria": "Politics and elections",
      "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/c60qjpp72l3go"
-      },
       {
        "nome": "Saudi Gazette",
        "url": "https://saudigazette.com.sa/article/666667/world/modi-governments-bills-to-expand-parliament-clear-first-hurdle"
@@ -334,16 +789,46 @@
      "link": [
       "Lok Sabha",
       "India",
+      "Parliament of India",
       "Rajya Sabha"
      ],
-     "testo_it": "Il Lok Sabha dell'India passa un disegno di legge per espandere la sua camera da 550 a 850 posti. Il disegno di legge ora si dirige al Rajya Sabha per l'approvazione.",
+     "testo_it": "La camera bassa del Parlamento indiano passa un disegno di legge per espandere la sua camera da 550 a 850 posti. Il disegno di legge ora si dirige alla camera alta per l'approvazione.",
      "contesto_it": [
       "Delimitazione (secondo) disegno di legge, 2026"
      ]
     },
     {
+     "testo": "United States Federal Aviation Administration administrator Bryan Bedford reports to the House Committee on Transportation and Infrastructure that the installation of a network router on a faulty fiber-optic line in Arkansas caused the November 13 nationwide ground stop.",
+     "contesto": [
+      "2026 FAA nationwide ground stop"
+     ],
+     "categoria": "Science and technology",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261201-top-us-aviation-regulator-offers-new-details-on-november-outage"
+      }
+     ],
+     "link": [
+      "United States",
+      "Federal Aviation Administration",
+      "Bryan Bedford",
+      "United States House Committee on Transportation and Infrastructure",
+      "Network router",
+      "Fiber-optic",
+      "Arkansas",
+      "Nationwide ground stop"
+     ],
+     "testo_it": "L'amministratore della Federal Aviation Administration degli Stati Uniti Bryan Bedford riferisce alla House Committee on Transportation and Infrastructure che l'installazione di un router di rete su una linea in fibra ottica difettosa in Arkansas ha causato l'arresto a terra nazionale del 13 novembre.",
+     "contesto_it": [
+      "FAA fermata a livello nazionale (2026)"
+     ]
+    },
+    {
      "testo": "Commissioner of Baseball Rob Manfred announces that Major League Baseball will lock out its players once the collective bargaining agreement between the league and its players' union expires at the end of the day.",
-     "contesto": [],
+     "contesto": [
+      "2026 Major League Baseball lockout"
+     ],
      "categoria": "Sports",
      "fonti": [
       {
@@ -363,13 +848,72 @@
       "Collective bargaining agreement",
       "Major League Baseball Players Association"
      ],
-     "testo_it": "Il commissario di Baseball Rob Manfred annuncia che la Major League Baseball chiuderà i suoi giocatori una volta che il contratto collettivo tra la lega e il sindacato dei suoi giocatori scadrà alla fine della giornata."
+     "testo_it": "Il commissario di Baseball Rob Manfred annuncia che la Major League Baseball chiuderà i suoi giocatori una volta che il contratto collettivo tra la lega e il sindacato dei suoi giocatori scadrà alla fine della giornata.",
+     "contesto_it": [
+      "Lockout della Major League Baseball (2026)"
+     ]
     }
    ]
   },
   {
    "data": "2026-11-30",
    "voci": [
+    {
+     "testo": "Gaza's civil defence agency reports that Israeli shelling killed a woman and her three-year-old daughter in Khan Yunis, Palestine, while a separate Israeli drone strike killed a 14-year-old in Az-Zawayda, Deir al-Balah Governorate.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Gaza war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261130-gaza-authorities-say-israeli-strikes-kill-three-including-girl"
+      }
+     ],
+     "link": [
+      "Gaza Strip",
+      "Palestinian Civil Defence",
+      "Israel Defense Forces",
+      "Shell (projectile)",
+      "Khan Yunis",
+      "Palestine",
+      "Drone warfare",
+      "Az-Zawayda",
+      "Deir al-Balah Governorate"
+     ],
+     "testo_it": "L'agenzia di difesa civile di Gaza riferisce che i bombardamenti israeliani hanno ucciso una donna e sua figlia di tre anni a Khan Yunis, in Palestina, mentre un drone israeliano separato ha ucciso un quattordicenne nel governatorato di Az-Zawayda, Deir al-Balah.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra di Gaza"
+     ]
+    },
+    {
+     "testo": "A Houthi missile attack on a Yemeni military unit in Asir, Saudi Arabia, kills 60 soldiers and injures more than 150 others.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261201-houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military-sources-to-afp"
+      }
+     ],
+     "link": [
+      "Houthi",
+      "Yemen",
+      "Yemeni Armed Forces",
+      "Asir",
+      "Saudi Arabia"
+     ],
+     "testo_it": "Un attacco missilistico Houthi contro un'unità militare yemenita ad Asir, in Arabia Saudita, uccide 60 soldati e ne ferisce più di 150.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Conflitto Houthi-saudita"
+     ]
+    },
     {
      "testo": "Six people are killed in an American airstrike against an alleged drug boat in the Caribbean Sea, bringing the total number of people killed since the strikes began to 246.",
      "contesto": [
@@ -501,34 +1045,6 @@
      "testo_it": "La residenza dell'ex ministro dell'informazione Murad Hasan è stata vandalizzata e incendiata a Sarishabari Upazila, nel distretto di Jamalpur.",
      "contesto_it": [
       "Dopo la rivolta di luglio"
-     ]
-    },
-    {
-     "testo": "Gaza's civil defence agency reports that Israeli shelling killed a woman and her three-year-old daughter in Khan Yunis, Palestine, while a separate Israeli drone strike killed a 14-year-old in Az-Zawayda, Deir al-Balah Governorate.",
-     "contesto": [
-      "Gaza war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261130-gaza-authorities-say-israeli-strikes-kill-three-including-girl"
-      }
-     ],
-     "link": [
-      "Gaza Strip",
-      "Palestinian Civil Defence",
-      "Israel Defense Forces",
-      "Shell (projectile)",
-      "Khan Yunis",
-      "Palestine",
-      "Drone warfare",
-      "Az-Zawayda",
-      "Deir al-Balah Governorate"
-     ],
-     "testo_it": "L'agenzia di difesa civile di Gaza riferisce che i bombardamenti israeliani hanno ucciso una donna e sua figlia di tre anni a Khan Yunis, in Palestina, mentre un drone israeliano separato ha ucciso un quattordicenne nel governatorato di Az-Zawayda, Deir al-Balah.",
-     "contesto_it": [
-      "Guerra di Gaza"
      ]
     },
     {
@@ -726,6 +1242,23 @@
       "Welfare state in the United Kingdom"
      ],
      "testo_it": "Il primo ministro britannico Andy Burnham conferma che l'attacco informatico della scorsa settimana al Dipartimento per il lavoro e le pensioni è stato abilitato utilizzando l'intelligenza artificiale e avverte di ulteriori attacchi abilitati all'intelligenza artificiale a venire. Milioni di beneficiari del welfare rimangono bloccati fuori dai servizi online."
+    },
+    {
+     "testo": "The government of Canada reports a suspected artificial intelligence-assisted cyberattack targeting federal networks, including an export permit system, and warns that some government websites and online services may be temporarily suspended while security measures are implemented.",
+     "contesto": [],
+     "categoria": "Science and technology",
+     "fonti": [
+      {
+       "nome": "AFP via ABS-CBN News",
+       "url": "https://www.abs-cbn.com/news/world/2026/12/1/canada-says-it-was-targeted-by-ai-enabled-cyberattack-1252"
+      }
+     ],
+     "link": [
+      "Government of Canada",
+      "Canada",
+      "List of exports of Canada"
+     ],
+     "testo_it": "Il governo del Canada riferisce di un sospetto attacco informatico assistito da intelligenza artificiale che prende di mira le reti federali, tra cui un sistema di permessi di esportazione, e avverte che alcuni siti web governativi e servizi online potrebbero essere temporaneamente sospesi mentre vengono implementate misure di sicurezza."
     }
    ]
   },
@@ -1970,540 +2503,6 @@
       "ISU Gran Premio di pattinaggio di figura (2026-27)",
       "NHK Trophy (2026)"
      ]
-    }
-   ]
-  },
-  {
-   "data": "2026-11-26",
-   "voci": [
-    {
-     "testo": "Two Italian technicians working for Rheinmetall are killed and two other people are injured in a drone strike against a location in Kuwait. Iran has been blamed for the attack but denies responsibility.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "2026 Iranian strikes on Kuwait"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/c39w9y5dx4k5o"
-      }
-     ],
-     "link": [
-      "Italy",
-      "Rheinmetall",
-      "Drone warfare",
-      "Kuwait",
-      "Iran"
-     ],
-     "testo_it": "Due tecnici italiani che lavorano per Rheinmetall vengono uccisi e altre due persone sono ferite in un attacco con droni contro una località in Kuwait. L'Iran è stato accusato dell'attacco ma nega la responsabilità.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "Scioperi iraniani sul Kuwait (2026)"
-     ]
-    },
-    {
-     "testo": "United States Central Command forces fire at and disable the Palau-flagged merchant vessel Pacific Archer in the Gulf of Oman for attempting to breach the blockade of Iranian ports.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "Naval blockade of Iran"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade"
-      }
-     ],
-     "link": [
-      "United States Central Command",
-      "Palau",
-      "Flag state",
-      "Merchant vessel",
-      "Gulf of Oman"
-     ],
-     "testo_it": "Le forze del Comando Centrale degli Stati Uniti sparano e disattivano la nave mercantile Pacific Archer nel Golfo di Oman per aver tentato di violare il blocco dei porti iraniani.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "Blocco navale dell'Iran"
-     ]
-    },
-    {
-     "testo": "Saudi Arabia says it has destroyed 50 Houthi military targets, including weapons depots, ballistic missile and drone launch sites, and command centres, in airstrikes on Sanaa, Al Hudaydah, and Saada Governorates in Yemen.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via AA",
-       "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-50-houthi-military-targets-across-yemen/4139651"
-      },
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate"
-      }
-     ],
-     "link": [
-      "Saudi Arabia",
-      "Houthis",
-      "Ballistic missile",
-      "Sanaa",
-      "Al Hudaydah (governorate)",
-      "Saada Governorate",
-      "Yemen"
-     ],
-     "testo_it": "L'Arabia Saudita afferma di aver distrutto 50 obiettivi militari Houthi, tra cui depositi di armi, missili balistici e siti di lancio di droni e centri di comando, in attacchi aerei su Sanaa, Al Hudaydah e Governatorati di Saada nello Yemen.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "Thirteen members of the National Guard of Niger are killed and 20 more injured during an armed attack by unknown assailants against their compound in Sanam, Niger. Several gunmen are also killed in the ensuing shootout.",
-     "contesto": [
-      "War in the Sahel",
-      "Islamist insurgency in Niger"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack"
-      }
-     ],
-     "link": [
-      "National Guard of Niger",
-      "Compound (enclosure)",
-      "Sanam, Niger",
-      "Niger",
-      "Shootout"
-     ],
-     "testo_it": "Tredici membri della Guardia Nazionale del Niger vengono uccisi e altri 20 feriti durante un attacco armato da parte di sconosciuti assalitori contro il loro complesso a Sanam, in Niger. Diversi uomini armati vengono uccisi anche nella successiva sparatoria.",
-     "contesto_it": [
-      "La guerra nel Sahel",
-      "Insurrezione islamista in Niger"
-     ]
-    },
-    {
-     "testo": "Thirty people are killed and homes are burned by gunmen in Niger State, Nigeria.",
-     "contesto": [
-      "Herder–farmer conflicts in Nigeria"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/suspected-militants-kill-least-30-nigerias-niger-state-residents-say-2026-11-25/"
-      }
-     ],
-     "link": [
-      "Arson",
-      "Niger State",
-      "Nigeria"
-     ],
-     "testo_it": "Trenta persone vengono uccise e le case bruciate da uomini armati nello Stato del Niger, in Nigeria.",
-     "contesto_it": [
-      "Conflitti tra allevatori e allevatori in Nigeria"
-     ]
-    },
-    {
-     "testo": "A clash between rival Bangladesh Nationalist Party factions in Munshiganj Sadar Upazila, Bangladesh, leaves one person dead and five injured by gunfire ahead of upcoming union parishad elections.",
-     "contesto": [
-      "Aftermath of the July Uprising"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/politics/news/one-killed-five-injured-bnp-factional-clash-munshiganj-4333826"
-      }
-     ],
-     "link": [
-      "Bangladesh Nationalist Party",
-      "Munshiganj Sadar Upazila",
-      "Bangladesh",
-      "Gunfire",
-      "Union councils of Bangladesh"
-     ],
-     "testo_it": "Uno scontro tra le fazioni rivali del Partito nazionalista del Bangladesh a Munshiganj Sadar Upazila, in Bangladesh, lascia una persona morta e cinque ferite da colpi di arma da fuoco in vista delle prossime elezioni della parrocchia sindacale.",
-     "contesto_it": [
-      "Dopo la rivolta di luglio"
-     ]
-    },
-    {
-     "testo": "A drone strike against a police station in Condoto, Chocó Department, leaves one officer killed and two more wounded, marking the second drone attack in an urban area in the last week.",
-     "contesto": [
-      "Colombian conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Cambio Colombia in Spanish",
-       "url": "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/11/ataque-con-dron-en-condoto-choco-dejo-un-policia-muerto-y-dos-heridos-de-la-espriella-ordeno-perseguir-a-los-responsables"
-      }
-     ],
-     "link": [
-      "Drone warfare",
-      "Condoto",
-      "Chocó Department"
-     ],
-     "testo_it": "Un attacco di droni contro una stazione di polizia a Condato, nel dipartimento di Chocó, lascia un ufficiale ucciso e altri due feriti, segnando il secondo attacco di droni in un'area urbana nell'ultima settimana.",
-     "contesto_it": [
-      "Conflitto colombiano"
-     ]
-    },
-    {
-     "testo": "Around 400 garment factories remain closed across Savar and Gazipur, Bangladesh, as workers rejected a newly announced ৳ 17,000 monthly minimum wage as insufficient block the Dhaka–Mymensingh and Dhaka–Tangail highways and clash with police firing tear gas and stun grenades.",
-     "contesto": [
-      "2026 Bangladesh garment workers protests"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/economy/rmg/rmg-workers-clash-police-despite-wage-announcement-400-factories-suspend-production"
-      }
-     ],
-     "link": [
-      "Textile industry in Bangladesh",
-      "Savar Upazila",
-      "Gazipur District",
-      "Bangladesh",
-      "Bangladeshi taka",
-      "Minimum wage",
-      "N3 (Bangladesh)",
-      "N4 (Bangladesh)",
-      "Bangladesh Police",
-      "Tear gas",
-      "Stun grenade"
-     ],
-     "testo_it": "Circa 400 fabbriche di abbigliamento rimangono chiuse tra Savar e Gazipur, in Bangladesh, mentre i lavoratori rifiutano un salario minimo di  17.000 appena annunciato come blocco insufficiente delle autostrade Dhaka-Mymensingh e Dhaka-Tangail e si scontrano con la polizia che spara gas lacrimogeni e granate stordenti.",
-     "contesto_it": [
-      "Proteste dei lavoratori del Bangladesh (2026)"
-     ]
-    },
-    {
-     "testo": "The Iranian government implements electricity rationing and cut subsidies on bread and gasoline, citing economic struggles under U.S. sanctions as the Iranian rial hits record low value of 3 million compared to the U.S. dollar.",
-     "contesto": [
-      "Economic impact of the 2026 Iran war, Economy of Iran"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar"
-      },
-      {
-       "nome": "The Spokesman-Review",
-       "url": "https://www.spokesman.com/stories/2026/nov/26/iran-imposes-sweeping-austerity-measures-as-us-eco/"
-      },
-      {
-       "nome": "Haaretz",
-       "url": "https://www.haaretz.com/middle-east-news/iran/2026-11-22/ty-article/.premium/iran-announces-daily-power-cuts-amid-fuel-shortages-ahead-of-winter/000001a2-0349-d031-a7bb-1febcd9d0000"
-      }
-     ],
-     "link": [
-      "Iran",
-      "Government of Iran",
-      "Energy rationing",
-      "United States sanctions against Iran",
-      "Iranian rial",
-      "U.S. dollar"
-     ],
-     "testo_it": "Il governo iraniano implementa il razionamento dell'elettricità e taglia i sussidi al pane e alla benzina, citando le lotte economiche sotto le sanzioni statunitensi mentre il rial iraniano raggiunge un valore record basso di 3 milioni rispetto al dollaro USA.",
-     "contesto_it": [
-      "Impatto economico della guerra del 2026 in Iran, economia dell'Iran"
-     ]
-    },
-    {
-     "testo": "Spanish economist Pablo Hernández de Cos is elected as the new president of the European Central Bank, succeeding French lawyer Christine Lagarde after her resignation.",
-     "contesto": [],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "Financial Times",
-       "url": "https://www.ft.com/content/88a0691a-6ce8-4c97-abf4-7aee0351fd51?syn-25a6b1a6=1"
-      }
-     ],
-     "link": [
-      "Spain",
-      "Pablo Hernández de Cos",
-      "President of the European Central Bank",
-      "European Central Bank",
-      "France",
-      "Christine Lagarde"
-     ],
-     "testo_it": "L'economista spagnolo Pablo Hernández de Cos viene eletto nuovo presidente della Banca centrale europea, succedendo all'avvocato francese Christine Lagarde dopo le sue dimissioni."
-    },
-    {
-     "testo": "A business consortium led by U.S.-based asset management company Eldridge agrees to purchase international assets of Russian oil company Lukoil, including oil and gas fields, refineries, pipelines, and other infrastructure.",
-     "contesto": [],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/russia-ukraine-war-us-sanctions-oil-lukoil-8d5df1befb2ebb2a0ce4f6b259fcdf14"
-      }
-     ],
-     "link": [
-      "Consortium",
-      "Asset management",
-      "Eldridge Industries",
-      "Russia",
-      "Petroleum industry",
-      "Lukoil",
-      "Petroleum reservoir",
-      "Oil refinery",
-      "Pipeline"
-     ],
-     "testo_it": "Un consorzio commerciale guidato dalla società di gestione patrimoniale statunitense Eldridge accetta di acquistare beni internazionali della compagnia petrolifera russa Lukoil, inclusi giacimenti di petrolio e gas, raffinerie, oleodotti e altre infrastrutture."
-    },
-    {
-     "testo": "Eleven members of a family, including six children, are killed after a car collided with a tractor-trolley in Toba Tek Singh District, Pakistan.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261127/1c05a7727e44439083998fe1c325ab91/c.html"
-      }
-     ],
-     "link": [
-      "Toba Tek Singh District",
-      "Pakistan"
-     ],
-     "testo_it": "Undici membri di una famiglia, tra cui sei bambini, vengono uccisi dopo che un'auto si è scontrata con un trattore-trolley nel distretto di Toba Tek Singh, in Pakistan."
-    },
-    {
-     "testo": "One crew member is killed and 16 more are rescued after the sinking of a Malta-flagged tanker off the coast of Ibiza, Spain.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/business/energy/crew-member-dies-after-diesel-tanker-sinks-off-ibiza-spain-launches-pollution-2026-11-26/"
-      }
-     ],
-     "link": [
-      "Sinking",
-      "Malta",
-      "Ibiza",
-      "Spain"
-     ],
-     "testo_it": "Un membro dell'equipaggio viene ucciso e altri 16 vengono salvati dopo l'affondamento di una petroliera battente bandiera maltese al largo delle coste di Ibiza, in Spagna."
-    },
-    {
-     "testo": "At least nine people are injured, including three critically, in an explosion and fire at an Bangchak Corporation oil facility in Bangkok, Thailand.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/thailand-bangkok-explosion-oil-facility-e8098146bfb994dffc14448b1027c5d1"
-      }
-     ],
-     "link": [
-      "Bangchak Corporation",
-      "Bangkok",
-      "Thailand"
-     ],
-     "testo_it": "Almeno nove persone sono rimaste ferite, di cui tre in modo critico, in un'esplosione e un incendio in un impianto petrolifero della Bangchak Corporation a Bangkok, in Thailandia."
-    },
-    {
-     "testo": "The Cambridge Crown Court in the United Kingdom finds 32-year-old Anthony Williams guilty of the attempted murders of 14 people in three separate incidents, including the stabbing of ten people on a LNER train in November 2025.",
-     "contesto": [
-      "2025 Cambridgeshire train stabbing"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/britain-train-stabbings-williams-guilty-attempted-murder-4d8ae19ba73ed8b556417abd910812cf"
-      }
-     ],
-     "link": [
-      "Cambridge Crown Court",
-      "United Kingdom",
-      "Attempted murder",
-      "Mass stabbing",
-      "London North Eastern Railway"
-     ],
-     "testo_it": "La Corte della Corona di Cambridge nel Regno Unito ritiene il 32enne Anthony Williams colpevole del tentato omicidio di 14 persone in tre incidenti separati, tra cui il accoltellamento di dieci persone su un treno LNER nel novembre 2025.",
-     "contesto_it": [
-      "Cambridgeshire treno accoltellamento (2025)"
-     ]
-    },
-    {
-     "testo": "Egyptian prosecutors arrest a driver whose speeding car allegedly collided with a tank truck on Cairo's Ring Road yesterday, causing a fire that killed 31 people and injured 21 others.",
-     "contesto": [
-      "2026 Giza fuel tanker explosion"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/egypt-prosecutors-announce-arrest-man-over-deadly-truck-disaster"
-      }
-     ],
-     "link": [
-      "Egypt",
-      "Tank truck",
-      "Cairo",
-      "Ring Road (Cairo)"
-     ],
-     "testo_it": "I pubblici ministeri egiziani arrestano un autista la cui autovettura si sarebbe scontrata con un camion cisterna sulla Ring Road del Cairo ieri, causando un incendio che ha ucciso 31 persone e ferito altre 21.",
-     "contesto_it": [
-      "Esplosione della petroliera di carburante di Giza (2026)"
-     ]
-    },
-    {
-     "testo": "A shootout between minibus drivers after a quarrel on a street in Beirut, Lebanon, kills two people and injures three more.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "L’Orient Today",
-       "url": "https://today.lorientlejour.com/article/1555723/minibus-drivers-exchange-gunfire-in-broad-daylight-on-a-south-beirut-street.html"
-      }
-     ],
-     "link": [
-      "Shootout",
-      "Minibus",
-      "Beirut",
-      "Lebanon"
-     ],
-     "testo_it": "Una sparatoria tra autisti di minibus dopo una lite in una strada di Beirut, in Libano, uccide due persone e ne ferisce altre tre."
-    },
-    {
-     "testo": "The Serbian parliament schedules the upcoming presidential election for December 27 after former president Aleksandar Vučić resigned in September.",
-     "contesto": [
-      "2026 Serbian presidential election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/serbia-presidential-election-students-vucic-b069d30d098006f9d4ed21e6b82731c4"
-      }
-     ],
-     "link": [
-      "Serbia",
-      "National Assembly (Serbia)",
-      "President of Serbia",
-      "Aleksandar Vučić"
-     ],
-     "testo_it": "Il parlamento serbo pianifica le prossime elezioni presidenziali per il 27 dicembre dopo le dimissioni dell'ex presidente Aleksandar Vučić a settembre.",
-     "contesto_it": [
-      "Elezioni presidenziali in Serbia (2026)"
-     ]
-    },
-    {
-     "testo": "At least 18 golf courses across China announce closures, including ten in Beijing, with many citing government orders following earlier restrictions on golf associated with paramount leader Xi Jinping's anti-corruption campaign.",
-     "contesto": [
-      "Anti-corruption campaign under Xi Jinping"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261126-china-shuts-down-golf-courses-in-apparent-new-clampdown"
-      },
-      {
-       "nome": "The Daily Telegraph",
-       "url": "https://www.telegraph.co.uk/world-news/2026/11/26/china-golf-courses-ccp-western-elites-xi-jinping-corruption/"
-      }
-     ],
-     "link": [
-      "Golf in China",
-      "China",
-      "Beijing",
-      "State Council of China",
-      "Paramount leader",
-      "Xi Jinping",
-      "Corruption in China"
-     ],
-     "testo_it": "Almeno 18 campi da golf in tutta la Cina annunciano chiusure, tra cui dieci a Pechino, con molti citando ordini del governo a seguito di precedenti restrizioni sul golf associate alla campagna anti-corruzione del leader di primo piano Xi Jinping.",
-     "contesto_it": [
-      "Campagna anticorruzione sotto Xi Jinping"
-     ]
-    },
-    {
-     "testo": "The Bissau-Guinean military government postpones presidential and legislative elections from December 2026 to November 2028, citing inadequate resources and logistical preparations, delaying its transition to civilian rule following the November 2025 coup.",
-     "contesto": [
-      "Next Guinea-Bissau general election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/guinea-bissau-delays-elections-extending-military-led-transition-year-after-coup-2026-11-26/"
-      }
-     ],
-     "link": [
-      "Guinea-Bissau",
-      "High Military Command for the Restoration of National Security and Public Order",
-      "President of Guinea-Bissau",
-      "National People's Assembly (Guinea-Bissau)",
-      "2025 Guinea-Bissau coup d'état"
-     ],
-     "testo_it": "Il governo militare di Bissau-Guinean rinvia le elezioni presidenziali e legislative dal dicembre 2026 al novembre 2028, citando risorse inadeguate e preparativi logistici, ritardando la transizione al governo civile dopo il colpo di stato del novembre 2025.",
-     "contesto_it": [
-      "Elezioni generali in Guinea-Bissau"
-     ]
-    },
-    {
-     "testo": "The United States Federal Communications Commission authorizes SpaceX to deploy up to one million satellites for its Starmind space-based data center network, despite concerns about space debris and interference with astronomical objects.",
-     "contesto": [
-      "AI boom, Space policy of the United States"
-     ],
-     "categoria": "Science and technology",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/us-clears-spacex-launch-1-mn-orbital-data-center-satellites"
-      }
-     ],
-     "link": [
-      "United States",
-      "Federal Communications Commission",
-      "SpaceX",
-      "Starmind (satellite)",
-      "Space-based data center",
-      "Space debris",
-      "Astronomical object"
-     ],
-     "testo_it": "La Federal Communications Commission degli Stati Uniti autorizza SpaceX a schierare fino a un milione di satelliti per la sua rete di data center spaziale Starmind, nonostante le preoccupazioni sui detriti spaziali e le interferenze con gli oggetti astronomici.",
-     "contesto_it": [
-      "Boom AI, politica spaziale degli Stati Uniti"
-     ]
-    },
-    {
-     "testo": "A cyberattack on the British government's Department for Work and Pensions (DWP) brings services related to benefits and pensions offline. The National Cyber Security Centre says it is investigating who was behind the attack and how they gained unauthorised access to the DWP's systems.",
-     "contesto": [],
-     "categoria": "Science and technology",
-     "fonti": [
-      {
-       "nome": "ITV News",
-       "url": "https://www.itv.com/news/2026-11-28/dwp-confirms-it-was-targeted-by-cyber-attack"
-      }
-     ],
-     "link": [
-      "Cyberattack",
-      "Government of the United Kingdom",
-      "Department for Work and Pensions",
-      "Welfare state in the United Kingdom",
-      "Pensions in the United Kingdom",
-      "National Cyber Security Centre (United Kingdom)"
-     ],
-     "testo_it": "Un attacco informatico al Dipartimento per il lavoro e le pensioni del governo britannico (DWP) porta offline i servizi relativi alle prestazioni e alle pensioni. Il National Cyber Security Centre afferma che sta indagando su chi c'era dietro l'attacco e su come hanno ottenuto l'accesso non autorizzato ai sistemi del DWP."
     }
    ]
   }
