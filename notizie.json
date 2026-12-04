@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-04T04:29:20Z",
+ "generato": "2026-12-04T14:59:13Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -40,7 +40,7 @@
    "testo_it": "L'investitore e filantropo americano Warren Buffett muore all'età di 96 anni."
   },
   {
-   "testo": "The centre-right wing (M+C+KD+L) coalition forms a minority government led by incumbent PM Ulf Kristersson following the Swedish general election.",
+   "testo": "The centre-right wing (M+C+KD+L) coalition forms a minority government led by incumbent prime minister Ulf Kristersson following the Swedish general election.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
@@ -55,11 +55,10 @@
     "Christian Democrats (Sweden)",
     "Liberals (Sweden)",
     "2026 Swedish government formation",
-    "Prime Minister of Sweden",
     "Ulf Kristersson",
     "2026 Swedish general election"
    ],
-   "testo_it": "La coalizione di centro-destra (M+C+KD+L) forma un governo di minoranza guidato dal premier uscente Ulf Kristersson in seguito alle elezioni generali svedesi."
+   "testo_it": "La coalizione di centro-destra (M+C+KD+L) forma un governo di minoranza guidato dal primo ministro uscente Ulf Kristersson in seguito alle elezioni generali svedesi."
   },
   {
    "testo": "The People's Party, led by Alberto Núñez Feijóo, wins the most seats in the Cortes Generales in the Spanish general election.",
@@ -101,7 +100,87 @@
  "giorni": [
   {
    "data": "2026-12-04",
-   "voci": []
+   "voci": [
+    {
+     "testo": "The toll from the unrest in Jayapura and Paniai Regency in Indonesia's Papua region increases to 62 people killed and 69 more injured.",
+     "contesto": [
+      "Terrorism in Indonesia",
+      "Papua conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+      }
+     ],
+     "link": [
+      "Riot",
+      "Jayapura",
+      "Paniai Regency",
+      "Indonesia",
+      "Western New Guinea"
+     ],
+     "testo_it": "Il bilancio dei disordini a Jayapura e Paniai Regency nella regione indonesiana di Papua aumenta a 62 persone uccise e 69 feriti.",
+     "contesto_it": [
+      "Terrorismo in Indonesia",
+      "Conflitto di Papua"
+     ]
+    },
+    {
+     "testo": "Five people are killed in an accident at the All-Russian Scientific Research Institute of Experimental Physics nuclear facility in Sarov, Nizhny Novgorod Oblast, Russia.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "NBC",
+       "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771"
+      }
+     ],
+     "link": [
+      "All-Russian Scientific Research Institute of Experimental Physics",
+      "Sarov",
+      "Nizhny Novgorod Oblast",
+      "Russia"
+     ],
+     "testo_it": "Cinque persone vengono uccise in un incidente presso l'Istituto di ricerca scientifica russo di fisica sperimentale a Sarov, Oblast' di Nizhny Novgorod, in Russia."
+    },
+    {
+     "testo": "The Shiveluch stratovolcano in Kamchatka Krai, Russia, erupts following months of seismic activity, ejecting an ash column 10 kilometres above sea level.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Times Now News",
+       "url": "https://www.timesnownews.com/world/europe/russias-shiveluch-volcano-erupts-sends-10-km-high-ash-column-into-the-sky-article-156612457"
+      }
+     ],
+     "link": [
+      "Shiveluch",
+      "Stratovolcano",
+      "Kamchatka Krai",
+      "Russia"
+     ],
+     "testo_it": "Lo stratovulcano Shiveluch a Kamchatka Krai, in Russia, erutta dopo mesi di attività sismica, espellendo una colonna di cenere a 10 chilometri sul livello del mare."
+    },
+    {
+     "testo": "Austria announces that it will expand compulsory military service for its male citizens from six months to nine months starting from January 2027, citing the growing threat posed by Russian military aggression as the reason for the extension.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/austria-extend-compulsory-military-service-nine-months-2026-12-04/"
+      }
+     ],
+     "link": [
+      "Austria",
+      "Conscription",
+      "Russian Armed Forces"
+     ],
+     "testo_it": "L'Austria annuncia che amplierà il servizio militare obbligatorio per i suoi cittadini maschi da sei mesi a nove mesi a partire dal gennaio 2027, citando la crescente minaccia rappresentata dall'aggressione militare russa come motivo dell'estensione."
+    }
+   ]
   },
   {
    "data": "2026-12-03",
@@ -264,6 +343,38 @@
      ]
     },
     {
+     "testo": "The German government summons the Russian ambassador Sergey Nechayev in response to a Russian drone strike in Kyiv which damaged the German embassy the day before. German defence minister Boris Pistorius says the incident is part of a wider hybrid warfare campaign being waged against Europe by Vladimir Putin.",
+     "contesto": [
+      "Germany–Russia relations",
+      "Germany and the Russo-Ukrainian war"
+     ],
+     "categoria": "International relations",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/"
+      }
+     ],
+     "link": [
+      "Federal Government of Germany",
+      "Russia",
+      "List of ambassadors of Russia to Germany",
+      "Sergey Nechayev (diplomat)",
+      "Kyiv",
+      "Embassy of Germany, Kyiv",
+      "List of German defence ministers",
+      "Boris Pistorius",
+      "Hybrid warfare",
+      "Europe",
+      "Vladimir Putin"
+     ],
+     "testo_it": "Il governo tedesco convoca l'ambasciatore russo Sergey Nechayev in risposta a un attacco di droni russi a Kiev che ha danneggiato l'ambasciata tedesca il giorno prima. Il ministro della Difesa tedesco Boris Pistorius afferma che l'incidente fa parte di una più ampia campagna di guerra ibrida condotta contro l'Europa da Vladimir Putin.",
+     "contesto_it": [
+      "Relazioni Germania-Russia",
+      "La Germania e la guerra russo-ucraina"
+     ]
+    },
+    {
      "testo": "Denmark signs an agreement to join France's nuclear deterrence force while maintaining the independence of France's nuclear forces and respecting Denmark's existing nuclear weapons policy.",
      "contesto": [
       "Denmark–France relations"
@@ -414,7 +525,8 @@
      "link": [
       "2024 Venezuelan presidential election",
       "President of Venezuela",
-      "Edmundo González"
+      "Edmundo González",
+      "Spain"
      ],
      "testo_it": "Il leader dell'opposizione venezuelana e presidente conteso del Venezuela Edmundo González annuncia che sta tornando in Venezuela dall'esilio in Spagna.",
      "contesto_it": [
@@ -502,6 +614,40 @@
      "contesto_it": [
       "Guerra russo-ucraina",
       "Scioperi di Kiev"
+     ]
+    },
+    {
+     "testo": "The Haitian police and coast guard, supported by Salvadoran troops, take control of a power plant and the coast guard headquarters in Carrefour, Port-au-Prince, from gangs.",
+     "contesto": [
+      "Haitian conflict",
+      "Salvadoran military intervention in Haiti"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "UPI",
+       "url": "https://www.upi.com/Top_News/World-News/2026/12/03/latam-haiti-regains-control-from-gangs/3621796309771/"
+      },
+      {
+       "nome": "Miami Herald",
+       "url": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318375923.html"
+      }
+     ],
+     "link": [
+      "Haiti",
+      "Haitian National Police",
+      "Haitian Coast Guard",
+      "El Salvador",
+      "Armed Forces of El Salvador",
+      "Killick",
+      "Carrefour, Haiti",
+      "Port-au-Prince",
+      "Gangs in Haiti"
+     ],
+     "testo_it": "La polizia e la guardia costiera haitiana, sostenute dalle truppe salvadoregne, prendono il controllo di una centrale elettrica e del quartier generale della guardia costiera a Carrefour, Port-au-Prince, dalle bande.",
+     "contesto_it": [
+      "Conflitto haitiano",
+      "Intervento militare salvadoregno ad Haiti"
      ]
     },
     {
@@ -626,40 +772,6 @@
      "testo_it": "Almeno 17 persone, tra cui sei bambini e un ufficiale di polizia, vengono uccise e decine sono ferite in attacchi incendiari e scontri tra Jayapura e Paniai Regency nella regione indonesiana di Papua.",
      "contesto_it": [
       "Conflitto di Papua"
-     ]
-    },
-    {
-     "testo": "The Haitian police and coast guard, supported by Salvadoran troops, take control of a power plant and the coast guard headquarters in Carrefour, Port-au-Prince, from gangs.",
-     "contesto": [
-      "Haitian conflict",
-      "Salvadoran military intervention in Haiti"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "UPI",
-       "url": "https://www.upi.com/Top_News/World-News/2026/12/03/latam-haiti-regains-control-from-gangs/3621796309771/"
-      },
-      {
-       "nome": "Miami Herald",
-       "url": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318375923.html"
-      }
-     ],
-     "link": [
-      "Haiti",
-      "Haitian National Police",
-      "Haitian Coast Guard",
-      "El Salvador",
-      "Armed Forces of El Salvador",
-      "Killick",
-      "Carrefour, Haiti",
-      "Port-au-Prince",
-      "Gangs in Haiti"
-     ],
-     "testo_it": "La polizia e la guardia costiera haitiana, sostenute dalle truppe salvadoregne, prendono il controllo di una centrale elettrica e del quartier generale della guardia costiera a Carrefour, Port-au-Prince, dalle bande.",
-     "contesto_it": [
-      "Conflitto haitiano",
-      "Intervento militare salvadoregno ad Haiti"
      ]
     },
     {
