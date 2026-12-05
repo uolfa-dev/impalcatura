@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-05T07:58:04Z",
+ "generato": "2026-12-05T18:07:04Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -9,21 +9,6 @@
   "completa": true
  },
  "itn": [
-  {
-   "testo": "British actor Michael Caine dies at the age of 93.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Michael_Caine"
-    }
-   ],
-   "link": [
-    "Michael Caine"
-   ],
-   "testo_it": "L'attore britannico Michael Caine muore all'età di 93 anni."
-  },
   {
    "testo": "American investor and philanthropist Warren Buffett dies at the age of 96.",
    "contesto": [],
@@ -38,6 +23,21 @@
     "Warren Buffett"
    ],
    "testo_it": "L'investitore e filantropo americano Warren Buffett muore all'età di 96 anni."
+  },
+  {
+   "testo": "British actor Michael Caine dies at the age of 93.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Michael_Caine"
+    }
+   ],
+   "link": [
+    "Michael Caine"
+   ],
+   "testo_it": "L'attore britannico Michael Caine muore all'età di 93 anni."
   },
   {
    "testo": "Following the Swedish general election, the M+C+KD+L coalition forms a minority government led by incumbent prime minister Ulf Kristersson.",
@@ -64,7 +64,36 @@
  "giorni": [
   {
    "data": "2026-12-05",
-   "voci": []
+   "voci": [
+    {
+     "testo": "Gambians vote to elect a president amid high unemployment and a cost-of-living crisis. Incumbent president and NPP leader Adama Barrow faces challenges from both UDP leader Ousainou Darboe and UNITE leader Talib Ahmed Bensouda.",
+     "contesto": [
+      "2026 Gambian presidential election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306"
+      }
+     ],
+     "link": [
+      "The Gambia",
+      "President of the Gambia",
+      "Unemployment",
+      "Cost-of-living crisis",
+      "National People's Party (The Gambia)",
+      "Adama Barrow",
+      "United Democratic Party (The Gambia)",
+      "Ousainou Darboe",
+      "Talib Ahmed Bensouda"
+     ],
+     "testo_it": "I gambiani votano per eleggere un presidente in mezzo a un'alta disoccupazione e a una crisi del costo della vita. Il presidente in carica e leader del PNL Adama Barrow affronta le sfide sia del leader UDP Ousainou Darboe che del leader UNITE Talib Ahmed Bensouda.",
+     "contesto_it": [
+      "Elezioni presidenziali in Gambia (2026)"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-04",
@@ -73,7 +102,7 @@
      "testo": "A US F-16 Fighting Falcon is shot down over the Strait of Hormuz. The pilot is rescued by a drone boat.",
      "contesto": [
       "Middle Eastern crisis",
-      "2026 Iran War",
+      "2026 Iran war",
       "Aviation shootdowns during the 2026 Iran war"
      ],
      "categoria": "Armed conflicts and attacks",
@@ -91,7 +120,7 @@
      "testo_it": "Un F-16 Fighting Falcon degli Stati Uniti viene abbattuto sullo Stretto di Hormuz. Il pilota viene salvato da una barca drone.",
      "contesto_it": [
       "Crisi del Medio Oriente",
-      "Guerra dell'Iran (2026)",
+      "Guerra in Iran (2026)",
       "Attacchi aerei durante la guerra del 2026 in Iran"
      ]
     },
@@ -99,7 +128,7 @@
      "testo": "The casualty toll from the riots in Jayapura and Paniai Regency in Indonesia's Papua region increases to 62 people killed and 69 others injured.",
      "contesto": [
       "Papua conflict",
-      "2026 Papuan riots"
+      "2026 Papua riots"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -117,7 +146,7 @@
      "testo_it": "Il bilancio delle vittime delle rivolte a Jayapura e Paniai Regency nella regione indonesiana di Papua aumenta a 62 persone uccise e 69 feriti.",
      "contesto_it": [
       "Conflitto di Papua",
-      "Rivolte papuane (2026)"
+      "Rivolte di Papua (2026)"
      ]
     },
     {
@@ -142,6 +171,31 @@
      "testo_it": "Un piccolo aereo di origine poco chiara lascia cadere una grande quantità di volantini antigovernativi sopra L'Avana, Cuba. Le autorità cubane chiamano l'incidente una violazione dello spazio aereo nazionale, e scrambles aerei da combattimento per rispondere.",
      "contesto_it": [
       "Crisi cubana"
+     ]
+    },
+    {
+     "testo": "Three BGB personnel and one Army personnel killed in an ambush by the Kuki-Chin National Front in Bandarban, Bangladesh, with one BGB personnel and two civilians taken hostage.",
+     "contesto": [
+      "Chittagong Hill Tracts conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Prothom Alo",
+       "url": "https://en.prothomalo.com/amp/story/bangladesh/ayp7atl1j7"
+      }
+     ],
+     "link": [
+      "Border Guard Bangladesh",
+      "Bangladesh Army",
+      "Ambush",
+      "Kuki-Chin National Front",
+      "Bandarban District",
+      "Bangladesh"
+     ],
+     "testo_it": "Tre membri del personale del BGB e un personale dell'esercito uccisi in un'imboscata dal Fronte Nazionale Kuki-Chin a Bandarban, in Bangladesh, con un membro del personale del BGB e due civili presi in ostaggio.",
+     "contesto_it": [
+      "Chittagong Hill Tracts conflicts"
      ]
     },
     {
