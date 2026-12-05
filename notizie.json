@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-04T22:34:33Z",
+ "generato": "2026-12-05T07:58:04Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -40,67 +40,61 @@
    "testo_it": "L'investitore e filantropo americano Warren Buffett muore all'età di 96 anni."
   },
   {
-   "testo": "The M+C+KD+L coalition forms a minority government led by incumbent prime minister Ulf Kristersson following the Swedish general election.",
+   "testo": "Following the Swedish general election, the M+C+KD+L coalition forms a minority government led by incumbent prime minister Ulf Kristersson.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
     {
      "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation"
+     "url": "https://en.wikipedia.org/wiki/2026_Swedish_general_election"
     }
    ],
    "link": [
+    "2026 Swedish general election",
     "Moderate Party",
     "Centre Party (Sweden)",
     "Christian Democrats (Sweden)",
     "Liberals (Sweden)",
     "2026 Swedish government formation",
-    "Ulf Kristersson",
-    "2026 Swedish general election"
+    "Ulf Kristersson"
    ],
-   "testo_it": "La coalizione M+C+KD+L forma un governo di minoranza guidato dal primo ministro uscente Ulf Kristersson in seguito alle elezioni generali svedesi."
-  },
-  {
-   "testo": "The People's Party, led by Alberto Núñez Feijóo, wins the most seats in the Cortes Generales in the Spanish general election.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
-    }
-   ],
-   "link": [
-    "People's Party (Spain)",
-    "Alberto Núñez Feijóo",
-    "Cortes Generales",
-    "2026 Spanish general election"
-   ],
-   "testo_it": "Il Partito Popolare, guidato da Alberto Núñez Feijóo, ha ottenuto il maggior numero di seggi nelle Cortes Generales nelle elezioni generali spagnole."
-  },
-  {
-   "testo": "In association football, the Copa Libertadores concludes with Palmeiras defeating Estudiantes de La Plata in the final.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"
-    }
-   ],
-   "link": [
-    "2026 Copa Libertadores",
-    "SE Palmeiras",
-    "Estudiantes de La Plata",
-    "2026 Copa Libertadores final"
-   ],
-   "testo_it": "In associazione a calcio, la Copa Libertadores si conclude con Palmeiras che sconfigge Estudiantes de La Plata in finale."
+   "testo_it": "A seguito delle elezioni generali svedesi, la coalizione M+C+KD+L forma un governo di minoranza guidato dal primo ministro uscente Ulf Kristersson."
   }
  ],
  "giorni": [
   {
+   "data": "2026-12-05",
+   "voci": []
+  },
+  {
    "data": "2026-12-04",
    "voci": [
+    {
+     "testo": "A US F-16 Fighting Falcon is shot down over the Strait of Hormuz. The pilot is rescued by a drone boat.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Iran War",
+      "Aviation shootdowns during the 2026 Iran war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "CBS",
+       "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+      }
+     ],
+     "link": [
+      "General Dynamics F-16 Fighting Falcon",
+      "Strait of Hormuz",
+      "Unmanned surface vehicle"
+     ],
+     "testo_it": "Un F-16 Fighting Falcon degli Stati Uniti viene abbattuto sullo Stretto di Hormuz. Il pilota viene salvato da una barca drone.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra dell'Iran (2026)",
+      "Attacchi aerei durante la guerra del 2026 in Iran"
+     ]
+    },
     {
      "testo": "The casualty toll from the riots in Jayapura and Paniai Regency in Indonesia's Papua region increases to 62 people killed and 69 others injured.",
      "contesto": [
@@ -127,8 +121,10 @@
      ]
     },
     {
-     "testo": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of the national airspace, and scrambles fighter jets to respond.",
-     "contesto": [],
+     "testo": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of national airspace, and scrambles fighter jets to respond.",
+     "contesto": [
+      "Cuban crisis"
+     ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
@@ -143,7 +139,10 @@
       "Politics of Cuba",
       "Airspace"
      ],
-     "testo_it": "Un piccolo aereo di origine poco chiara lascia cadere una grande quantità di volantini antigovernativi sopra L'Avana, Cuba. Le autorità cubane chiamano l'incidente una violazione dello spazio aereo nazionale, e scrambles aerei da combattimento per rispondere."
+     "testo_it": "Un piccolo aereo di origine poco chiara lascia cadere una grande quantità di volantini antigovernativi sopra L'Avana, Cuba. Le autorità cubane chiamano l'incidente una violazione dello spazio aereo nazionale, e scrambles aerei da combattimento per rispondere.",
+     "contesto_it": [
+      "Crisi cubana"
+     ]
     },
     {
      "testo": "Five people are killed in an accident at the All-Russian Scientific Research Institute of Experimental Physics nuclear facility in Sarov, Nizhny Novgorod Oblast, Russia.",
@@ -913,7 +912,8 @@
     {
      "testo": "At least 17 people, including six children and a police officer, are killed and dozens are injured in arson attacks and clashes across Jayapura and Paniai Regency in Indonesia's Papua region.",
      "contesto": [
-      "Papua conflict"
+      "Papua conflict",
+      "2026 Papuan riots"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -932,7 +932,8 @@
      ],
      "testo_it": "Almeno 17 persone, tra cui sei bambini e un ufficiale di polizia, vengono uccise e decine sono ferite in attacchi incendiari e scontri tra Jayapura e Paniai Regency nella regione indonesiana di Papua.",
      "contesto_it": [
-      "Conflitto di Papua"
+      "Conflitto di Papua",
+      "Rivolte papuane (2026)"
      ]
     },
     {
@@ -1269,32 +1270,6 @@
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Conflitto Hezbollah-Israele, guerra in Libano (2026)"
-     ]
-    },
-    {
-     "testo": "A missile attack by the Houthis in Saudi Arabia, near the border with Yemen, kills 60 Yemeni government troops and injures 150.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
-      }
-     ],
-     "link": [
-      "Houthis",
-      "Saudi Arabia",
-      "Yemen",
-      "Presidential Leadership Council",
-      "Yemeni Armed Forces"
-     ],
-     "testo_it": "Un attacco missilistico da parte degli Houthi in Arabia Saudita, vicino al confine con lo Yemen, uccide 60 truppe governative yemenite e ne ferisce 150.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita"
      ]
     },
     {
@@ -2464,522 +2439,6 @@
       "2026 in the sport of athletics"
      ],
      "testo_it": "Nell'atletica leggera, l'ostacolo brasiliano di 400 metri Alison dos Santos e l'ostacolo americano di 100 metri Masai Russell sono nominati Atleti dell'anno dalla World Athletics, in seguito alle loro stagioni imbattute e alle prestazioni da record del mondo."
-    }
-   ]
-  },
-  {
-   "data": "2026-11-28",
-   "voci": [
-    {
-     "testo": "Médecins Sans Frontières (MSF) reports that an Israeli drone strike killed two of its security guards at a clinic in Gaza City. Israel identified the men as Hamas members, while MSF described them as its employees.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Israeli–Palestinian conflict, Gaza war",
-      "Attacks on health facilities during the Gaza war, Attacks on humanitarian workers"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
-      },
-      {
-       "nome": "The Independent",
-       "url": "https://www.independent.co.uk/news/world/middle-east/doctors-without-borders-gaza-israel-b3093320.html"
-      }
-     ],
-     "link": [
-      "Médecins Sans Frontières",
-      "Israel",
-      "Drone warfare",
-      "Gaza City",
-      "Hamas"
-     ],
-     "testo_it": "Medici Senza Frontiere (MSF) riferisce che un attacco di droni israeliano ha ucciso due delle sue guardie di sicurezza in una clinica a Gaza City. Israele ha identificato gli uomini come membri di Hamas, mentre MSF li ha descritti come suoi dipendenti.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Conflitto israelo-palestinese, guerra di Gaza",
-      "Attacchi alle strutture sanitarie durante la guerra di Gaza, attacchi agli operatori umanitari"
-     ]
-    },
-    {
-     "testo": "Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank. In a separate incident, five Palestinians are hospitalized after being beaten by Israeli settlers in Al-Malha and near Hebron.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Israeli settler violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AA",
-       "url": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726"
-      }
-     ],
-     "link": [
-      "Israeli settlement",
-      "Palestinians",
-      "Al-Mughayyir, Ramallah",
-      "Deir Jarir",
-      "Ramallah",
-      "West Bank",
-      "Al-Malha",
-      "Hebron"
-     ],
-     "testo_it": "Decine di coloni israeliani mascherati attaccano e feriscono sei palestinesi, aggrediscono molti altri, sequestrano tre case e distruggono un edificio ad Al-Mughayyir e Deir Jarir vicino a Ramallah in Cisgiordania. In un incidente separato, cinque palestinesi sono ricoverati in ospedale dopo essere stati picchiati dai coloni israeliani ad Al-Malha e vicino a Hebron.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Violenza dei coloni israeliani"
-     ]
-    },
-    {
-     "testo": "Myanmar's military carries out four airstrikes over three days, killing more than 60 people in Mobye in Shan State, Rakhine State, and Magway Region, according to witnesses and the opposition National Unity Government.",
-     "contesto": [
-      "Myanmar civil war",
-      "Airstrikes in the Myanmar civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/four-myanmar-airstrikes-3-days-leave-scores-dead"
-      }
-     ],
-     "link": [
-      "Myanmar",
-      "Tatmadaw",
-      "Airstrike",
-      "Mobye",
-      "Shan State",
-      "Rakhine State",
-      "Magway Region",
-      "Opposition (politics)",
-      "National Unity Government of Myanmar"
-     ],
-     "testo_it": "L'esercito del Myanmar effettua quattro attacchi aerei in tre giorni, uccidendo più di 60 persone a Mobye nello stato di Shan, nello stato di Rakhine e nella regione di Magway, secondo i testimoni e il governo di unità nazionale dell'opposizione.",
-     "contesto_it": [
-      "Guerra civile del Myanmar",
-      "Attacchi aerei nella guerra civile in Myanmar"
-     ]
-    },
-    {
-     "testo": "The Awami League clashes with police, the Bangladesh Nationalist Party (BNP), and Bangladesh Jamaat-e-Islami along the Dhaka–Chattogram Highway in Chauddagram Upazila, Comilla District, Bangladesh, vandalizing several vehicles and setting tires on fire, with police firing tear gas to disperse them.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Dhaka Tribune",
-       "url": "https://www.dhakatribune.com/bangladesh/nation/426033/vehicles-vandalised-in-blockade-attempt-on"
-      }
-     ],
-     "link": [
-      "Awami League",
-      "Bangladesh Police",
-      "Bangladesh Nationalist Party",
-      "Bangladesh Jamaat-e-Islami",
-      "N1 (Bangladesh)",
-      "Chauddagram Upazila",
-      "Comilla District",
-      "Bangladesh",
-      "Vandalism",
-      "Tire fire",
-      "Tear gas"
-     ],
-     "testo_it": "La Lega Awami si scontra con la polizia, il Partito Nazionalista del Bangladesh (BNP) e il Bangladesh Jamaat-e-Islami lungo l'autostrada Dhaka-Chattogram a Chauddagram Upazila, distretto di Comilla, Bangladesh, vandalizzando diversi veicoli e incendiando pneumatici, con la polizia che spara gas lacrimogeni per disperderli.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Several people are injured in clashes between the two groups in Mollahat Upazila, Bagerhat District, with police firing stun grenades to disperse them.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Financial Express",
-       "url": "https://thefinancialexpress.com.bd/politics/al-men-clash-with-bnp-activists-in-bagerhat"
-      }
-     ],
-     "link": [
-      "Mollahat Upazila",
-      "Bagerhat District",
-      "Stun grenade"
-     ],
-     "testo_it": "Diverse persone sono ferite negli scontri tra i due gruppi a Mollahat Upazila, nel distretto di Bagerhat, con la polizia che spara granate stordenti per disperderli.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Unidentified attackers throw a petrol bomb onto the roof of BNP parliament member Mohammad Abdul Malek's residence in Dakshin Surma, Sylhet District.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "New Age",
-       "url": "https://www.newagebd.net/post/law-order/324473/petrol-bomb-hurled-at-residence-of-ma-malek-mp-in-sylhet"
-      }
-     ],
-     "link": [
-      "Molotov cocktail",
-      "Member of Parliament (Bangladesh)",
-      "Mohammad Abdul Malek",
-      "Dakshin Surma Upazila",
-      "Sylhet District"
-     ],
-     "testo_it": "Gli aggressori non identificati lanciano una bomba a benzina sul tetto della residenza del membro del parlamento BNP Mohammad Abdul Malek a Dakshin Surma, nel distretto di Sylhet.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Crowds vandalize and burn the homes of former Awami League MPs Habibur Rahman Habib and Ahmad Hossain in Dakshin Surma, Sylhet District, and Purbadhala, Netrokona District.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Prothom Alo",
-       "url": "https://en.prothomalo.com/bangladesh/politics/ym7bq4u26w"
-      },
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/crime-justice/news/former-al-mp-ahmad-hossains-house-torched-after-attack-jubo-dal-leader-netrokona-4335446"
-      }
-     ],
-     "link": [
-      "Arson",
-      "Member of Parliament (Bangladesh)",
-      "Habibur Rahman Habib",
-      "Ahmad Hossain",
-      "Dakshin Surma Upazila",
-      "Purbadhala Upazila",
-      "Netrokona District"
-     ],
-     "testo_it": "Le folle vandalizzano e bruciano le case degli ex deputati della Awami League Habibur Rahman Habib e Ahmad Hossain a Dakshin Surma, distretto di Sylhet, e Purbadhala, distretto di Netrokona.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Six gunmen from Somalia hiding among refugees in Yemen hijack the Panama-flagged and United Arab Emirates-operated merchant vessel Marsa Virgo off Balhaf.",
-     "contesto": [
-      "Piracy off the coast of Somalia"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via Arab News",
-       "url": "https://www.arabnews.com/middle-east/somali-pirates-hijack-uae-ship-off-yemen-coast-security-officials-3014353"
-      }
-     ],
-     "link": [
-      "Somalia",
-      "Yemen",
-      "Panama",
-      "United Arab Emirates",
-      "Merchant vessel",
-      "Balhaf"
-     ],
-     "testo_it": "Sei uomini armati provenienti dalla Somalia che si nascondono tra i rifugiati nello Yemen dirottano la nave mercantile Marsa Virgo, battente bandiera di Panama e gestita dagli Emirati Arabi Uniti, al largo di Balhaf.",
-     "contesto_it": [
-      "Pirateria al largo della Somalia"
-     ]
-    },
-    {
-     "testo": "The Office of the Comptroller of the Currency shuts down United Fidelity Bank in Indiana, United States, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since First Republic Bank in 2023.",
-     "contesto": [],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "CNN",
-       "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/sustainability/boards-policy-regulation/united-fidelity-bank-shut-biggest-us-bank-failure-2-years-first-citizens-buys-2026-11-28/"
-      }
-     ],
-     "link": [
-      "Office of the Comptroller of the Currency",
-      "United Fidelity Bank",
-      "Indiana",
-      "United States",
-      "Default (finance)",
-      "US$",
-      "List of largest bank failures in the United States",
-      "First Republic Bank"
-     ],
-     "testo_it": "L'Office of the Comptroller of the Currency chiude la United Fidelity Bank in Indiana, Stati Uniti, dopo che i regolatori hanno scoperto che la banca rischiava di default sui suoi debiti. Con circa $ 5,9 miliardi di asset, è il più grande fallimento bancario negli Stati Uniti dal First Republic Bank nel 2023."
-    },
-    {
-     "testo": "Explosives belonging to mining companies explode at a depot in Asadabad, Kunar Province, Afghanistan, killing ten students and wounding 110 more people at a nearby school.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0"
-      },
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/ckp80jyz6dl8o"
-      }
-     ],
-     "link": [
-      "Mining in Afghanistan",
-      "Asadabad, Afghanistan",
-      "Kunar Province",
-      "Afghanistan"
-     ],
-     "testo_it": "Esplosivi appartenenti a compagnie minerarie esplodono in un deposito ad Asadabad, nella provincia di Kunar, in Afghanistan, uccidendo dieci studenti e ferendone altre 110 in una scuola vicina."
-    },
-    {
-     "testo": "Nine people are killed and 28 more injured after a bus crashes with another vehicle and falls into an abyss near Siguatepeque, Comayagua Department, Honduras.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/americas/honduras-bus-crash-kills-least-9-injures-28-more-2026-11-29/"
-      }
-     ],
-     "link": [
-      "Siguatepeque",
-      "Comayagua Department",
-      "Honduras"
-     ],
-     "testo_it": "Nove persone vengono uccise e altre 28 ferite dopo che un autobus si schianta con un altro veicolo e cade in un abisso vicino a Siguatepeque, Dipartimento di Comayagua, Honduras."
-    },
-    {
-     "testo": "The International Tribunal for the Law of the Sea rejects Argentina's request to suspend a British-Israeli oil project at the Sea Lion Field near the disputed Falkland Islands, citing jurisdictional limits concerning sovereignty.",
-     "contesto": [
-      "Argentina and the United Nations, Falkland Islands sovereignty dispute"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/un-backed-court-rejects-argentine-bid-halt-falklands-oil-project"
-      }
-     ],
-     "link": [
-      "International Tribunal for the Law of the Sea",
-      "Argentina",
-      "United Kingdom",
-      "Israel",
-      "Sea Lion Field",
-      "Falkland Islands",
-      "Sovereignty"
-     ],
-     "testo_it": "Il Tribunale internazionale per il diritto del mare respinge la richiesta dell'Argentina di sospendere un progetto petrolifero britannico-israeliano presso il Sea Lion Field vicino alle contestate isole Falkland, citando limiti giurisdizionali riguardanti la sovranità.",
-     "contesto_it": [
-      "Argentina e Nazioni Unite, disputa sulla sovranità delle Isole Falkland"
-     ]
-    },
-    {
-     "testo": "At least 30 people are injured, and three protesters are arrested when thousands of people demanding Albanian prime minister Edi Rama's resignation clash with police in Tirana, where officers use tear gas and water cannons to disperse the crowds.",
-     "contesto": [
-      "2026 European unrest",
-      "Flamingo Revolution"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/albanian-police-clash-anti-govt-protesters-tirana"
-      },
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/albania-antigovernment-protest-rama-6f9308aae6e5919cdd8b921c1e1287e3"
-      }
-     ],
-     "link": [
-      "Albania",
-      "Prime Minister of Albania",
-      "Edi Rama",
-      "State Police (Albania)",
-      "Tirana",
-      "Tear gas",
-      "Water cannon"
-     ],
-     "testo_it": "Almeno 30 persone sono ferite e tre manifestanti vengono arrestati quando migliaia di persone che chiedono le dimissioni del primo ministro albanese Edi Rama si scontrano con la polizia di Tirana, dove gli agenti usano gas lacrimogeni e cannoni ad acqua per disperdere la folla.",
-     "contesto_it": [
-      "Insurrezioni europee (2026)",
-      "Rivoluzione Flamingo"
-     ]
-    },
-    {
-     "testo": "Tens of thousands of people rally in Tbilisi, Georgia, on the second anniversary of the Georgian Dream government halting its European Union accession bid, which sparked continuous anti-government demonstrations and an escalating state crackdown.",
-     "contesto": [
-      "2024–2026 Georgian protests"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Euronews",
-       "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path"
-      }
-     ],
-     "link": [
-      "Tbilisi",
-      "Georgia (country)",
-      "Georgian Dream",
-      "European Union",
-      "Government of Georgia (country)"
-     ],
-     "testo_it": "Decine di migliaia di persone si radunano a Tbilisi, in Georgia, nel secondo anniversario del governo georgiano Dream che ha interrotto la sua offerta di adesione all'Unione europea, che ha scatenato continue manifestazioni anti-governative e un'escalation della repressione statale.",
-     "contesto_it": [
-      "Proteste georgiane (2024-2026)"
-     ]
-    },
-    {
-     "testo": "Taiwan holds local elections for city mayors, county magistrates, local councilors, township and town chiefs and representatives, Indigenous Area chiefs and councilors, and village and borough chiefs, filling approximately 11,000 positions across 22 cities and counties.",
-     "contesto": [
-      "2026 Taiwanese local elections"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/polls-close-china-critic-close-election-race-taipei-mayor"
-      },
-      {
-       "nome": "DW",
-       "url": "https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086"
-      }
-     ],
-     "link": [
-      "Taiwan",
-      "Local elections in Taiwan",
-      "List of magistrates and mayors in Taiwan",
-      "Councillor",
-      "Township (Taiwan)",
-      "Indigenous Area (Taiwan)",
-      "Village (Taiwan)",
-      "List of cities in Taiwan",
-      "Counties of Taiwan"
-     ],
-     "testo_it": "Taiwan tiene elezioni locali per sindaci, magistrati della contea, consiglieri locali, capi di città e di città e rappresentanti, capi e consiglieri delle aree indigene, e capi di villaggi e distretti, riempiendo circa 11.000 posizioni in 22 città e contee.",
-     "contesto_it": [
-      "Elezioni locali taiwanesi (2026)"
-     ]
-    },
-    {
-     "testo": "The ruling Democratic Progressive Party wins control of 10 of the country's 22 local governments, increasing its share from the previous election, while the opposition Kuomintang wins 12, a decline.",
-     "contesto": [
-      "2026 Taiwanese local elections"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
-      }
-     ],
-     "link": [
-      "Democratic Progressive Party (Taiwan)",
-      "2022 Taiwanese local elections",
-      "Kuomintang"
-     ],
-     "testo_it": "Il Partito Democratico Progressista al potere ottiene il controllo di 10 dei 22 governi locali del paese, aumentando la sua quota dalle elezioni precedenti, mentre l'opposizione Kuomintang vince 12, un declino.",
-     "contesto_it": [
-      "Elezioni locali taiwanesi (2026)"
-     ]
-    },
-    {
-     "testo": "Residents of the Australian state of Victoria vote to elect 88 seats of the Legislative Assembly and 40 seats of the Legislative Council. Incumbent premier Ben Carroll seeks to win a fourth consecutive Labor government over the Liberal–National Coalition, led by opposition leader Jess Wilson.",
-     "contesto": [
-      "2026 Victorian state election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "ABC News Australia",
-       "url": "https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038"
-      },
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/australia-news/2026/nov/28/victorian-election-2026-when-is-it-how-to-vote-date-where-victoria-state-polls-candidates-voting-near-count-ntwnfb"
-      }
-     ],
-     "link": [
-      "Australia",
-      "States and territories of Australia",
-      "Victoria (state)",
-      "Victorian Legislative Assembly",
-      "2026 Victorian Legislative Council election",
-      "Victorian Legislative Council",
-      "Premier of Victoria",
-      "Ben Carroll",
-      "Victorian Labor Party",
-      "Liberal–National Coalition (Victoria)",
-      "Leader of the Opposition (Victoria)",
-      "Jess Wilson"
-     ],
-     "testo_it": "I residenti dello stato australiano di Victoria votano per eleggere 88 seggi dell'Assemblea legislativa e 40 seggi del Consiglio legislativo. Il premier in carica Ben Carroll cerca di vincere un quarto governo laburista consecutivo sulla coalizione liberale-nazionale, guidato dal leader dell'opposizione Jess Wilson.",
-     "contesto_it": [
-      "Elezioni statali vittoriane (2026)"
-     ]
-    },
-    {
-     "testo": "Premier and Labor leader Ben Carroll concedes defeat to Liberal leader Jess Wilson, with preliminary results suggesting a significant decline in the Labor vote. Wilson is set to become the first millennial to lead Victoria, and the first woman to do so by winning a general election.",
-     "contesto": [
-      "2026 Victorian state election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "ABC News Australia",
-       "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320"
-      }
-     ],
-     "link": [
-      "Premier of Victoria",
-      "Victorian Labor Party",
-      "Ben Carroll",
-      "Victorian Liberal Party",
-      "Jess Wilson",
-      "Millennials"
-     ],
-     "testo_it": "Il premier e leader laburista Ben Carroll concede la sconfitta al leader liberale Jess Wilson, con risultati preliminari che suggeriscono un calo significativo del voto laburista. Wilson è destinato a diventare il primo millenario a guidare Victoria, e la prima donna a farlo vincendo le elezioni generali.",
-     "contesto_it": [
-      "Elezioni statali vittoriane (2026)"
-     ]
-    },
-    {
-     "testo": "In association football, Brazilian team Palmeiras defeats the Argentine team Estudiantes de La Plata 1–0 to win their fourth Copa Libertadores title to become the most successful Brazilian club in the South American competition.",
-     "contesto": [
-      "2026 Copa Libertadores",
-      "2026 Copa Libertadores final, SE Palmeiras in international football"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "FIFA",
-       "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/libertadores-final-review"
-      }
-     ],
-     "link": [
-      "Association football",
-      "Football in Brazil",
-      "Palmeiras",
-      "Football in Argentina",
-      "Estudiantes de La Plata",
-      "Copa Libertadores",
-      "Football in South America"
-     ],
-     "testo_it": "In associazione di calcio, la squadra brasiliana Palmeiras sconfigge la squadra argentina Estudiantes de La Plata 1-0 per vincere il loro quarto titolo Copa Libertadores per diventare il club brasiliano di maggior successo nella competizione sudamericana.",
-     "contesto_it": [
-      "Copa Libertadores (2026)",
-      "Copa Libertadores finale (2026), SE Palmeiras nel calcio internazionale"
-     ]
     }
    ]
   }
