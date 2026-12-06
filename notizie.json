@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-06T07:44:28Z",
+ "generato": "2026-12-06T17:58:40Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -26,6 +26,23 @@
     "Kendari"
    ],
    "testo_it": "Le rivolte nella Nuova Guinea occidentale dopo che un manifestante pro-indipendenza è stato ucciso da una folla a Kendari lasciano 62 morti."
+  },
+  {
+   "testo": "The parliament of Papua New Guinea rejects the 2019 independence referendum of Bougainville.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum"
+    }
+   ],
+   "link": [
+    "National Parliament of Papua New Guinea",
+    "2019 Bougainvillean independence referendum",
+    "Autonomous Region of Bougainville"
+   ],
+   "testo_it": "Il parlamento della Papua Nuova Guinea respinge il referendum sull'indipendenza del 2019 di Bougainville."
   },
   {
    "testo": "American investor and philanthropist Warren Buffett dies at the age of 96.",
@@ -56,39 +73,97 @@
     "Michael Caine"
    ],
    "testo_it": "L'attore britannico Michael Caine muore all'età di 93 anni."
-  },
-  {
-   "testo": "Following the Swedish general election, the M+C+KD+L coalition forms a minority government led by incumbent prime minister Ulf Kristersson.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Swedish_general_election"
-    }
-   ],
-   "link": [
-    "2026 Swedish general election",
-    "Moderate Party",
-    "Centre Party (Sweden)",
-    "Christian Democrats (Sweden)",
-    "Liberals (Sweden)",
-    "2026 Swedish government formation",
-    "Ulf Kristersson"
-   ],
-   "testo_it": "A seguito delle elezioni generali svedesi, la coalizione M+C+KD+L forma un governo di minoranza guidato dal primo ministro uscente Ulf Kristersson."
   }
  ],
  "giorni": [
   {
    "data": "2026-12-06",
-   "voci": []
+   "voci": [
+    {
+     "testo": "Six Palestinians, including Nafez Sabih and two children, are killed and nine more injured in an Israeli airstrike against a building in Gaza City, Gaza Strip. Sabih is the fifth Al-Qassam Brigades' commander who has been assassinated since the start of the Gaza war.",
+     "contesto": [
+      "Gaza war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
+      }
+     ],
+     "link": [
+      "Palestinians",
+      "Nafez Sabih",
+      "Israel",
+      "Airstrike",
+      "Gaza City",
+      "Gaza Strip",
+      "Al-Qassam Brigades",
+      "Targeted killing by Israel",
+      "Gaza war"
+     ],
+     "testo_it": "Sei palestinesi, tra cui Nafez Sabih e due bambini, vengono uccisi e altri nove feriti in un attacco aereo israeliano contro un edificio a Gaza City, nella Striscia di Gaza. Sabih è il quinto comandante delle Brigate Al-Qassam che è stato assassinato dall'inizio della guerra di Gaza.",
+     "contesto_it": [
+      "Guerra di Gaza"
+     ]
+    },
+    {
+     "testo": "An Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport.",
+     "contesto": [
+      "Sudanese civil war (2023–present)"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Defense Blog",
+       "url": "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/?amp"
+      }
+     ],
+     "link": [
+      "Ilyushin Il-76",
+      "Rapid Support Forces",
+      "Nyala Airport"
+     ],
+     "testo_it": "Un aereo da carico Ilyushin Il-76TD, appartenente alle forze di supporto rapido, viene distrutto dopo l'atterraggio all'aeroporto di Nyala.",
+     "contesto_it": [
+      "Guerra civile sudanese (2023-oggi)"
+     ]
+    },
+    {
+     "testo": "Turkish Cypriots in Northern Cyprus vote in early parliamentary elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo Jet on 30 August.",
+     "contesto": [
+      "2026 Northern Cypriot parliamentary election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Ilkha",
+       "url": "https://ilkha.com/english/world/trnc-voters-to-head-to-polls-for-parliamentary-and-local-elections-580337"
+      },
+      {
+       "nome": "Policypress",
+       "url": "https://policypress.cy/what-is-driving-turkish-cypriot-voters-to-the-polls/"
+      }
+     ],
+     "link": [
+      "Turkish Cypriots",
+      "Northern Cyprus",
+      "Assembly of the Republic (Northern Cyprus)",
+      "Coalition government",
+      "Sinking of the Filo Jet"
+     ],
+     "testo_it": "I turco-ciprioti a Cipro del Nord votano alle elezioni parlamentari anticipate per 50 seggi della loro assemblea regionale, portati avanti a causa dell'instabilità all'interno di un governo di coalizione in seguito all'affondamento del Filo Jet il 30 agosto.",
+     "contesto_it": [
+      "Elezioni parlamentari cipriote del nord (2026)"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-05",
    "voci": [
     {
-     "testo": "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All attackers are killed in the ensuing shootout with the army.",
+     "testo": "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All the seven attackers and a soldier are also killed in the ensuing shootout.",
      "contesto": [
       "Balochistan insurgency",
       "Reko Diq Mine attack"
@@ -107,10 +182,10 @@
       "Rikodiq Mine",
       "Balochistan, Pakistan",
       "Pakistan",
-      "Shootout",
-      "Pakistan Army"
+      "Pakistan Army",
+      "Shootout"
      ],
-     "testo_it": "Gli uomini armati del Fronte di Liberazione del Balochistan aprono il fuoco e prendono ostaggi nella miniera di Rikodiq in Balochistan, Pakistan, uccidendo otto persone, tra cui tre stranieri, e ferendone altre 14. Tutti gli aggressori vengono uccisi nella successiva sparatoria con l'esercito.",
+     "testo_it": "Gli uomini armati del Fronte di Liberazione del Balochistan aprono il fuoco e prendono ostaggi nella miniera di Rikodiq in Balochistan, Pakistan, uccidendo otto persone, tra cui tre stranieri, e ferendone altre 14. Tutti i sette aggressori e un soldato vengono uccisi anche nella successiva sparatoria.",
      "contesto_it": [
       "Insurrezione del Balochistan",
       "Reko Diq Attacco della miniera"
@@ -200,23 +275,6 @@
      "testo_it": "Tre persone vengono uccise e altre due ferite dopo che una frana ha colpito una casa nella provincia di Kunar, in Afghanistan."
     },
     {
-     "testo": "A truck catches fire in a tunnel in Ningde, Fujian, China, and traps nearby vehicles, killing 26 people.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/china-tunnel-fire-fujian-087df308d73958ecebf6ac71479e2f51"
-      }
-     ],
-     "link": [
-      "Ningde",
-      "Fujian",
-      "China"
-     ],
-     "testo_it": "Un camion prende fuoco in un tunnel a Ningde, Fujian, Cina, e intrappola veicoli nelle vicinanze, uccidendo 26 persone."
-    },
-    {
      "testo": "Nauru introduces compulsory HIV screening for travellers from Fiji following Fiji's declaration of a public health emergency over rising HIV infections. Travellers must provide test results no older than three months or undergo testing within 48 hours of arrival.",
      "contesto": [],
      "categoria": "Health and environment",
@@ -260,32 +318,6 @@
      "testo_it": "I gambiani votano per eleggere un presidente in mezzo a un'alta disoccupazione e a una crisi del costo della vita. Il presidente in carica e leader del Partito Popolare Nazionale Adama Barrow affronta le sfide sia del leader del Partito Democratico Unito Ousainou Darboe che del leader UNITE Talib Ahmed Bensouda.",
      "contesto_it": [
       "Elezioni presidenziali in Gambia (2026)"
-     ]
-    },
-    {
-     "testo": "In Formula One racing, Red Bull Racing driver Isack Hadjar wins pole position at the 2026 Abu Dhabi Grand Prix, the first of his career.",
-     "contesto": [
-      "2026 Formula One World Championship",
-      "2026 Abu Dhabi Grand Prix"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "Road and Track",
-       "url": "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/"
-      }
-     ],
-     "link": [
-      "Formula One",
-      "Red Bull Racing",
-      "Isack Hadjar",
-      "Pole position",
-      "Abu Dhabi Grand Prix"
-     ],
-     "testo_it": "Nelle gare di Formula 1, il pilota della Red Bull Racing Isack Hadjar vince la pole position al Gran Premio di Abu Dhabi del 2026, il primo della sua carriera.",
-     "contesto_it": [
-      "Campionato del Mondo di Formula 1 (2026)",
-      "Gran Premio di Abu Dhabi (2026)"
      ]
     }
    ]
