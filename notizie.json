@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-05T18:07:04Z",
+ "generato": "2026-12-06T00:13:01Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -63,10 +63,120 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-06",
+   "voci": []
+  },
+  {
    "data": "2026-12-05",
    "voci": [
     {
-     "testo": "Gambians vote to elect a president amid high unemployment and a cost-of-living crisis. Incumbent president and NPP leader Adama Barrow faces challenges from both UDP leader Ousainou Darboe and UNITE leader Talib Ahmed Bensouda.",
+     "testo": "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All attackers are killed in the ensuing shootout with the army.",
+     "contesto": [
+      "Balochistan insurgency",
+      "Reko Diq Mine attack"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cm782xw1dw56o"
+      }
+     ],
+     "link": [
+      "Balochistan Liberation Front",
+      "Mass shooting",
+      "Hostage",
+      "Rikodiq Mine",
+      "Balochistan, Pakistan",
+      "Pakistan",
+      "Shootout",
+      "Pakistan Army"
+     ],
+     "testo_it": "Gli uomini armati del Fronte di Liberazione del Balochistan aprono il fuoco e prendono ostaggi nella miniera di Rikodiq in Balochistan, Pakistan, uccidendo otto persone, tra cui tre stranieri, e ferendone altre 14. Tutti gli aggressori vengono uccisi nella successiva sparatoria con l'esercito.",
+     "contesto_it": [
+      "Insurrezione del Balochistan",
+      "Reko Diq Attacco della miniera"
+     ]
+    },
+    {
+     "testo": "Nidal Hasan is executed by a United States Army firing squad for his perpetration of a mass shooting at Fort Hood near Killeen, Texas, U.S., which killed 13 people and injured 32 others.",
+     "contesto": [
+      "2009 Fort Hood shooting"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cv8e0507432jo/"
+      }
+     ],
+     "link": [
+      "Nidal Hasan",
+      "Capital punishment by the United States military",
+      "United States Army",
+      "Execution by firing squad",
+      "Mass shooting in the United States",
+      "Fort Hood",
+      "Killeen, Texas",
+      "Texas"
+     ],
+     "testo_it": "Nidal Hasan viene giustiziato da un plotone di esecuzione dell'esercito degli Stati Uniti per la sua perpetrazione di una sparatoria di massa a Fort Hood vicino a Killeen, Texas, Stati Uniti, che ha ucciso 13 persone e ne ha ferite altre 32.",
+     "contesto_it": [
+      "L'uomo che sparò (2009)"
+     ]
+    },
+    {
+     "testo": "Ten people are killed and six others are seriously injured after a collision between a bus and a taxi in Kassanda District, Uganda.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261206/4e51006131c44659a467444582581d9b/c.html"
+      }
+     ],
+     "link": [
+      "Kassanda District",
+      "Uganda"
+     ],
+     "testo_it": "Dieci persone vengono uccise e altre sei gravemente ferite dopo una collisione tra un autobus e un taxi nel distretto di Kassanda, in Uganda."
+    },
+    {
+     "testo": "Three people are killed and two others are injured after a landslide struck a house in Kunar Province, Afghanistan.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261205/2483c4f702ac4a8abaf37cdb2c256682/c.html"
+      }
+     ],
+     "link": [
+      "Kunar Province",
+      "Afghanistan"
+     ],
+     "testo_it": "Tre persone vengono uccise e altre due ferite dopo che una frana ha colpito una casa nella provincia di Kunar, in Afghanistan."
+    },
+    {
+     "testo": "Nauru introduces compulsory HIV screening for travellers from Fiji following Fiji's declaration of a public health emergency over rising HIV infections. Travellers must provide test results no older than three months or undergo testing within 48 hours of arrival.",
+     "contesto": [],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/nauru-imposes-mandatory-hiv-testing-travellers-fiji"
+      }
+     ],
+     "link": [
+      "Nauru",
+      "HIV screening",
+      "Fiji",
+      "HIV"
+     ],
+     "testo_it": "Nauru introduce lo screening obbligatorio dell'HIV per i viaggiatori delle Figi a seguito della dichiarazione di un'emergenza sanitaria pubblica per l'aumento delle infezioni da HIV. I viaggiatori devono fornire risultati dei test non più vecchi di tre mesi o sottoposti a test entro 48 ore dall'arrivo."
+    },
+    {
+     "testo": "Gambians vote to elect a president amid high unemployment and a cost-of-living crisis. Incumbent president and National People's Party leader Adama Barrow faces challenges from both United Democratic Party leader Ousainou Darboe and UNITE leader Talib Ahmed Bensouda.",
      "contesto": [
       "2026 Gambian presidential election"
      ],
@@ -88,9 +198,35 @@
       "Ousainou Darboe",
       "Talib Ahmed Bensouda"
      ],
-     "testo_it": "I gambiani votano per eleggere un presidente in mezzo a un'alta disoccupazione e a una crisi del costo della vita. Il presidente in carica e leader del PNL Adama Barrow affronta le sfide sia del leader UDP Ousainou Darboe che del leader UNITE Talib Ahmed Bensouda.",
+     "testo_it": "I gambiani votano per eleggere un presidente in mezzo a un'alta disoccupazione e a una crisi del costo della vita. Il presidente in carica e leader del Partito Popolare Nazionale Adama Barrow affronta le sfide sia del leader del Partito Democratico Unito Ousainou Darboe che del leader UNITE Talib Ahmed Bensouda.",
      "contesto_it": [
       "Elezioni presidenziali in Gambia (2026)"
+     ]
+    },
+    {
+     "testo": "In Formula One racing, Red Bull Racing driver Isack Hadjar wins pole position at the 2026 Abu Dhabi Grand Prix, the first of his career.",
+     "contesto": [
+      "2026 Formula One World Championship",
+      "2026 Abu Dhabi Grand Prix"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "Road and Track",
+       "url": "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/"
+      }
+     ],
+     "link": [
+      "Formula One",
+      "Red Bull Racing",
+      "Isack Hadjar",
+      "Pole position",
+      "Abu Dhabi Grand Prix"
+     ],
+     "testo_it": "Nelle gare di Formula 1, il pilota della Red Bull Racing Isack Hadjar vince la pole position al Gran Premio di Abu Dhabi del 2026, il primo della sua carriera.",
+     "contesto_it": [
+      "Campionato del Mondo di Formula 1 (2026)",
+      "Gran Premio di Abu Dhabi (2026)"
      ]
     }
    ]
@@ -99,7 +235,7 @@
    "data": "2026-12-04",
    "voci": [
     {
-     "testo": "A US F-16 Fighting Falcon is shot down over the Strait of Hormuz. The pilot is rescued by a drone boat.",
+     "testo": "A United States F-16 Fighting Falcon is shot down over the Strait of Hormuz. The pilot is rescued by a drone boat.",
      "contesto": [
       "Middle Eastern crisis",
       "2026 Iran war",
@@ -108,11 +244,16 @@
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "CBS",
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/ck868y92xjy6o"
+      },
+      {
+       "nome": "CBS News",
        "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
       }
      ],
      "link": [
+      "United States Air Force",
       "General Dynamics F-16 Fighting Falcon",
       "Strait of Hormuz",
       "Unmanned surface vehicle"
@@ -122,6 +263,32 @@
       "Crisi del Medio Oriente",
       "Guerra in Iran (2026)",
       "Attacchi aerei durante la guerra del 2026 in Iran"
+     ]
+    },
+    {
+     "testo": "Six gunmen are killed by Israeli troops in southern Syria, after they fired at an Israeli drone. A helicopter is also hit by small-arms fire.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Iran war",
+      "Southern Syria conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-armed-suspects-southern-syria-2026-12-04/"
+      }
+     ],
+     "link": [
+      "Israel",
+      "Syria",
+      "Drone warfare"
+     ],
+     "testo_it": "Sei uomini armati vengono uccisi dalle truppe israeliane nel sud della Siria, dopo aver sparato contro un drone israeliano. Un elicottero è anche colpito da un fuoco di piccole armi.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran (2026)",
+      "Il conflitto nel sud della Siria"
      ]
     },
     {
@@ -152,7 +319,7 @@
     {
      "testo": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of national airspace, and scrambles fighter jets to respond.",
      "contesto": [
-      "Cuban crisis"
+      "2026 United States fuel blockade on Cuba"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -170,7 +337,7 @@
      ],
      "testo_it": "Un piccolo aereo di origine poco chiara lascia cadere una grande quantità di volantini antigovernativi sopra L'Avana, Cuba. Le autorità cubane chiamano l'incidente una violazione dello spazio aereo nazionale, e scrambles aerei da combattimento per rispondere.",
      "contesto_it": [
-      "Crisi cubana"
+      "Blocco del carburante degli Stati Uniti su Cuba (2026)"
      ]
     },
     {
@@ -197,6 +364,25 @@
      "contesto_it": [
       "Chittagong Hill Tracts conflicts"
      ]
+    },
+    {
+     "testo": "Twenty-six people are killed and ten others are hospitalized after a semi-trailer truck caught fire inside a tunnel on the G15 Shenyang–Haikou Expressway in Fujian, China. Police detain five people, including the truck driver.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/china-tunnel-fire-kills-26-worlds-deadliest-years"
+      }
+     ],
+     "link": [
+      "Semi-trailer truck",
+      "G15 Shenyang–Haikou Expressway",
+      "Fujian",
+      "China",
+      "People's Police (China)"
+     ],
+     "testo_it": "Ventisei persone vengono uccise e altre dieci sono ricoverate in ospedale dopo che un camion semirimorchio ha preso fuoco all'interno di un tunnel sulla G15 Shenyang-Haikou Expressway a Fujian, in Cina."
     },
     {
      "testo": "Five people are killed in an accident at the All-Russian Scientific Research Institute of Experimental Physics nuclear facility in Sarov, Nizhny Novgorod Oblast, Russia.",
@@ -671,7 +857,7 @@
      ]
     },
     {
-     "testo": "In a joint operation with Germany, the Czech Republic, and the United States, Serbian police arrest two Russian citizens suspected of running an illegal cryptocurrency money laundering operation, and seize electronic equipment and around $21,900 in cryptocurrencies and $22,000 of cash in Euros, Russian rubles, and Serbian dinars.",
+     "testo": "In a joint operation with Germany, the Czech Republic, and the United States, Serbian police arrest two Russian citizens suspected of running an illegal cryptocurrency money laundering operation, and seize electronic equipment and around US$21,900 in cryptocurrencies and $22,000 of cash in Euros, Russian rubles, and Serbian dinars.",
      "contesto": [],
      "categoria": "Law and crime",
      "fonti": [
@@ -689,11 +875,12 @@
       "Russians",
       "Cryptocurrency",
       "Money laundering",
+      "US$",
       "Euro",
       "Russian ruble",
       "Serbian dinar"
      ],
-     "testo_it": "In un'operazione congiunta con la Germania, la Repubblica Ceca e gli Stati Uniti, la polizia serba arresta due cittadini russi sospettati di eseguire un'operazione illegale di riciclaggio di denaro crittografico e sequestra apparecchiature elettroniche e circa $ 21.900 in criptovalute e $ 22.000 in contanti in euro, rubli russi e dinari serbi."
+     "testo_it": "In un'operazione congiunta con la Germania, la Repubblica Ceca e gli Stati Uniti, la polizia serba arresta due cittadini russi sospettati di eseguire un'operazione illegale di riciclaggio di denaro crittografico e sequestra apparecchiature elettroniche e circa 21.900 dollari in criptovalute e 22.000 dollari in contanti in euro, rubli russi e dinari serbi."
     },
     {
      "testo": "The upper house of the Indian Parliament passes a bill to expand the Lok Sabha from 550 to 850 seats. The bill now heads to the state legislatures for ratification.",
@@ -2130,369 +2317,6 @@
       "List of exports of Canada"
      ],
      "testo_it": "Il governo del Canada riferisce di un sospetto attacco informatico assistito da intelligenza artificiale che prende di mira le reti federali, tra cui un sistema di permessi di esportazione, e avverte che alcuni siti web governativi e servizi online potrebbero essere temporaneamente sospesi mentre vengono implementate misure di sicurezza."
-    }
-   ]
-  },
-  {
-   "data": "2026-11-29",
-   "voci": [
-    {
-     "testo": "Israel's security cabinet approves an initial deployment of the International Stabilization Force into the Gaza Strip, restricting the operation to disarming Hamas, despite the force's broader mandate under a United Nations Security Council resolution.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Gaza war",
-      "Gaza peace plan"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261130-israel-approves-pilot-deployment-of-gaza-stabilisation-force"
-      }
-     ],
-     "link": [
-      "Israel",
-      "Security Cabinet of Israel",
-      "International Stabilization Force",
-      "Gaza Strip",
-      "Hamas",
-      "United Nations Security Council",
-      "United Nations resolution"
-     ],
-     "testo_it": "Il gabinetto di sicurezza israeliano approva un primo dispiegamento della forza di stabilizzazione internazionale nella Striscia di Gaza, limitando l'operazione al disarmo di Hamas, nonostante il mandato più ampio della forza sotto una risoluzione del Consiglio di sicurezza delle Nazioni Unite.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra di Gaza",
-      "Piano di pace di Gaza"
-     ]
-    },
-    {
-     "testo": "Pakistan announces that it is deploying 100 troops from the Pakistan Army's Lahore Corps to Saudi Arabia under existing agreements amid attacks on the country from the Houthis.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
-      }
-     ],
-     "link": [
-      "Pakistan",
-      "Pakistan Armed Forces",
-      "Pakistan Army",
-      "Lahore Corps",
-      "Saudi Arabia",
-      "Mecca Defence Alliance",
-      "Houthis"
-     ],
-     "testo_it": "Il Pakistan annuncia che sta dispiegando 100 truppe dal Corpo di Lahore dell'esercito pakistano in Arabia Saudita in base agli accordi esistenti in mezzo agli attacchi al paese dagli Houthi.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "At least two people are killed and several others are injured in clashes between the Awami League and the Bangladesh Nationalist Party near the Padma Bridge in Zajira Upazila, Bangladesh, with MP Sayeed Ahmed Aslam present at the scene. Hundreds of crude bombs are detonated and a restaurant and up to 25 motorcycles are set on fire before police disperse the crowd with tear gas and stun grenades.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AA",
-       "url": "https://www.aa.com.tr/en/asia-pacific/2-killed-several-injured-as-supporters-of-ousted-leader-hasina-clash-with-ruling-party-activists-in-bangladesh/4141933"
-      },
-      {
-       "nome": "Prothom Alo",
-       "url": "https://en.prothomalo.com/bangladesh/ejwwvbv7lm"
-      }
-     ],
-     "link": [
-      "Awami League",
-      "Bangladesh Nationalist Party",
-      "Padma Bridge",
-      "Zajira Upazila",
-      "Bangladesh",
-      "Member of Parliament (Bangladesh)",
-      "Sayeed Ahmed Aslam",
-      "Improvised explosive device",
-      "Motorcycle",
-      "Arson",
-      "Bangladesh Police",
-      "Tear gas",
-      "Stun grenade"
-     ],
-     "testo_it": "Almeno due persone vengono uccise e molte altre ferite negli scontri tra la Lega Awami e il Partito nazionalista del Bangladesh vicino al ponte Padma a Zajira Upazila, in Bangladesh, con il deputato Sayeed Ahmed Aslam presente sulla scena. Centinaia di bombe grezze sono detonate e un ristorante e fino a 25 motociclette sono incendiate prima che la polizia disperda la folla con gas lacrimogeni e granate stordenti.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Awami League supporters attack a police station in Bera, Pabna District, with spears and crude bombs, setting a police motorcycle on fire before police disperse them with tear gas and rubber bullets.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Prothom Alo",
-       "url": "https://en.prothomalo.com/bangladesh/id8vrv8i7x"
-      }
-     ],
-     "link": [
-      "Bera Upazila",
-      "Pabna District",
-      "Spear",
-      "Police motorcycle",
-      "Rubber bullet"
-     ],
-     "testo_it": "I sostenitori dell'Awami League attaccano una stazione di polizia a Bera, nel distretto di Pabna, con lance e bombe grezze, incendiando una moto della polizia prima che la polizia li disperda con gas lacrimogeni e proiettili di gomma.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Authorities find the body of William Fernando Álvarez, the leader of the Los Reyes Cártel and confirm that his death was the result of an operation earlier this week in Los Reyes, Michoacán, Mexico, that killed seven cartel members and had ten others detained.",
-     "contesto": [
-      "Mexican drug war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "TV Azteca in Spanish",
-       "url": "https://www.tvazteca.com/aztecanoticias/podria-ser-el-maniaco-william-fernando-alvarez-del-cartel-de-los-reyes-investigan-identidad-de-hombre-ejecutado-en-los-reyes-michoacan/"
-      }
-     ],
-     "link": [
-      "Federal Police (Mexico)",
-      "Los Reyes, Michoacán",
-      "Michoacán",
-      "Mexico"
-     ],
-     "testo_it": "Le autorità trovano il corpo di William Fernando Álvarez, il leader del cartello di Los Reyes e confermano che la sua morte è stata il risultato di un'operazione all'inizio di questa settimana a Los Reyes, Michoacán, Messico, che ha ucciso sette membri del cartello e ha avuto altri dieci detenuti.",
-     "contesto_it": [
-      "Guerra alla droga in Messico"
-     ]
-    },
-    {
-     "testo": "Twenty-four people are killed and 14 others are injured after a vehicle plunges into a ravine in Pyin Oo Lwin, Mandalay Region, Myanmar.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/myanmar-bus-crash-0d2dd80892b9ab7737399fc9092134e4"
-      }
-     ],
-     "link": [
-      "Pyin Oo Lwin",
-      "Mandalay Region",
-      "Myanmar"
-     ],
-     "testo_it": "Ventiquattro persone sono morte e altre 14 sono rimaste ferite dopo che un veicolo si è precipitato in un burrone a Pyin Oo Lwin, nella regione di Mandalay, in Myanmar."
-    },
-    {
-     "testo": "Thirteen people are killed and one other person is injured after a road accident in Ramgarh district, Jharkhand, India.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261129/a3b12c3b98464219ad8c49a6529cb08c/c.html"
-      }
-     ],
-     "link": [
-      "Ramgarh district",
-      "Jharkhand",
-      "India"
-     ],
-     "testo_it": "Tredici persone vengono uccise e un'altra persona rimane ferita dopo un incidente stradale nel distretto di Ramgarh, Jharkhand, India."
-    },
-    {
-     "testo": "The death toll from the collapse of a six-storey building under construction in Baloch Colony, Karachi, Pakistan, rises to 16.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/pakistan-karachi-building-collapse-death-toll-rises-0b6870d2da0b352655c3703afee02aab"
-      }
-     ],
-     "link": [
-      "Baloch Colony",
-      "Karachi",
-      "Pakistan"
-     ],
-     "testo_it": "Il bilancio delle vittime del crollo di un edificio di sei piani in costruzione a Baloch Colony, Karachi, Pakistan, sale a 16."
-    },
-    {
-     "testo": "Five people, including the driver, are killed and two others are injured after an SUV, traveling home from Koronadal, South Cotabato, crashes along a highway in Datu Odin Sinsuat, Maguindanao del Norte, Philippines.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "The Philippine Star",
-       "url": "https://www.philstar.com/nation/2026/11/30/2573696/5-killed-maguindanao-del-norte-highway-crash"
-      }
-     ],
-     "link": [
-      "SUV",
-      "Koronadal",
-      "South Cotabato",
-      "Datu Odin Sinsuat, Maguindanao del Norte",
-      "Philippines"
-     ],
-     "testo_it": "Cinque persone, tra cui l'autista, vengono uccise e altre due sono ferite dopo che un SUV, che viaggia a casa da Koronadal, South Cotabato, si schianta lungo un'autostrada a Datu Odin Sinsuat, Maguindanao del Norte, Filippine."
-    },
-    {
-     "testo": "Border Guard Bangladesh deploys 120 platoons across Dhaka and six other districts, including 56 in Gopalganj, under instructions from the Ministry of Home Affairs to strengthen security and surveillance at key installations and industrial zones.",
-     "contesto": [
-      "2026 Bangladesh garment workers protests"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/news/120-bgb-platoons-deployed-dhaka-6-other-districts-4335701"
-      }
-     ],
-     "link": [
-      "Border Guard Bangladesh",
-      "Platoon",
-      "Dhaka",
-      "Gopalganj District, Bangladesh",
-      "Ministry of Home Affairs (Bangladesh)"
-     ],
-     "testo_it": "La Guardia di frontiera del Bangladesh distribuisce 120 plotoni in tutto Dhaka e in altri sei distretti, tra cui 56 a Gopalganj, su istruzioni del Ministero degli Affari Interni per rafforzare la sicurezza e la sorveglianza nelle installazioni chiave e nelle zone industriali.",
-     "contesto_it": [
-      "Proteste dei lavoratori del Bangladesh (2026)"
-     ]
-    },
-    {
-     "testo": "In Moldova, independent candidate Alexandr Stoianoglo is elected in the second round as the governor of Gagauzia, defeating PSRM candidate Fiodor Gagauz.",
-     "contesto": [
-      "2026 Gagauz general election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "The Kyiv Independent",
-       "url": "https://kyivindependent.com/autonomous-pro-russian-moldovan-region-elects-leader-open-to-eu-accession/"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/moldovas-pro-russian-gagauzia-region-elects-new-leader-2026-11-29/"
-      }
-     ],
-     "link": [
-      "Moldova",
-      "Independent politician",
-      "Alexandr Stoianoglo",
-      "Governor of Gagauzia",
-      "Gagauzia",
-      "Party of Socialists of the Republic of Moldova",
-      "Fiodor Gagauz"
-     ],
-     "testo_it": "In Moldavia, il candidato indipendente Alexandr Stoianoglo viene eletto al secondo turno come governatore della Gagauzia, sconfiggendo il candidato del PSRM Fiodor Gagauz.",
-     "contesto_it": [
-      "Elezioni generali di Gagauz (2026)"
-     ]
-    },
-    {
-     "testo": "Amid a high turnout, the conservative People's Party, led by opposition leader Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales, likely ending the premiership of Pedro Sánchez. Feijóo is expected to need the support of the populist right party Vox to govern.",
-     "contesto": [
-      "2026 Spanish general election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"
-      },
-      {
-       "nome": "BBC",
-       "url": "https://www.bbc.com/news/articles/cxvg29m9393do"
-      },
-      {
-       "nome": "Razón y Saber",
-       "url": "https://www.razonysaber.com/en/2026/world/spain-election-2026-november-29-results/"
-      }
-     ],
-     "link": [
-      "People's Party (Spain)",
-      "Leader of the Opposition (Spain)",
-      "Alberto Núñez Feijóo",
-      "Plurality (voting)",
-      "Cortes Generales",
-      "Prime Minister of Spain",
-      "Pedro Sánchez",
-      "Populist right",
-      "Vox (political party)"
-     ],
-     "testo_it": "Nel bel mezzo di un'alta affluenza, il Partito Popolare conservatore, guidato dal leader dell'opposizione Alberto Núñez Feijóo, vince una pluralità di seggi nelle Cortes Generales, probabilmente ponendo fine alla premiership di Pedro Sánchez. Si prevede che Feijóo abbia bisogno del sostegno del partito populista di destra Vox per governare.",
-     "contesto_it": [
-      "Elezioni generali in Spagna (2026)"
-     ]
-    },
-    {
-     "testo": "Swiss citizens vote on four ballot measures, including on increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons. The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.",
-     "contesto": [
-      "2026 Swiss referendums"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AFP via MSN",
-       "url": "https://www.msn.com/en-us/news/other/neutral-swiss-vote-on-easing-arms-export-rules/ar-AA2irqF8"
-      },
-      {
-       "nome": "Swissinfo",
-       "url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"
-      }
-     ],
-     "link": [
-      "Switzerland",
-      "Ballot measures",
-      "Value-added tax",
-      "Pensions",
-      "Fireworks",
-      "Noise pollution",
-      "Married couples",
-      "Export restrictions"
-     ],
-     "testo_it": "I cittadini svizzeri votano su quattro misure di voto, tra cui l'aumento dell'imposta sul valore aggiunto per il finanziamento delle pensioni, le proposte per limitare i fuochi d'artificio a ridurre l'inquinamento acustico, le modifiche alle tasse per le coppie sposate e il potenziale alleggerimento delle restrizioni all'esportazione di armi. L'iniziativa antincendio e l'alleggerimento delle restrizioni all'esportazione di armi sono accettati, mentre l'aumento dell'imposta sul valore aggiunto e l'imposizione congiunta per le coppie sposate sono respinti.",
-     "contesto_it": [
-      "Referendum svizzeri (2026)"
-     ]
-    },
-    {
-     "testo": "In athletics, Brazilian 400-metre hurdler Alison dos Santos and American 100-metre hurdler Masai Russell are named Athletes of the Year by World Athletics, following their undefeated seasons and world-record performances.",
-     "contesto": [],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/dos-santos-and-russell-named-world-athletes-year"
-      }
-     ],
-     "link": [
-      "Sport of athletics",
-      "Athletics in Brazil",
-      "400 metres hurdles",
-      "Alison dos Santos",
-      "Athletics in the United States",
-      "100 metres hurdles",
-      "Masai Russell",
-      "World Athletics Awards",
-      "World Athletics",
-      "2026 in the sport of athletics"
-     ],
-     "testo_it": "Nell'atletica leggera, l'ostacolo brasiliano di 400 metri Alison dos Santos e l'ostacolo americano di 100 metri Masai Russell sono nominati Atleti dell'anno dalla World Athletics, in seguito alle loro stagioni imbattute e alle prestazioni da record del mondo."
     }
    ]
   }
