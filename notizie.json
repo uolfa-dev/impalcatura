@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-07T08:34:48Z",
+ "generato": "2026-12-07T22:59:26Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -80,6 +80,91 @@
    "data": "2026-12-07",
    "voci": [
     {
+     "testo": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending extradition.",
+     "contesto": [
+      "Brazilian drug war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss"
+      }
+     ],
+     "link": [
+      "Bolivia",
+      "Bolivian National Police",
+      "Santa Cruz de la Sierra",
+      "Brazil",
+      "Illegal drug trade",
+      "Extradition"
+     ],
+     "testo_it": "La polizia boliviana respinge un attacco di 32 uomini armati in un ospedale di Santa Cruz de la Sierra volto a liberare il trafficante di droga brasiliano Engri Junior de Almeida Maia, che rimane in custodia della polizia in attesa di estradizione.",
+     "contesto_it": [
+      "La guerra alla droga brasiliana"
+     ]
+    },
+    {
+     "testo": "An illegal gold mine collapses in Lilongwe, Malawi, killing six people, including two minors, and wounding three more.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261208/c8fbbd1942064c7dbcc6ad46bcec4fe6/c.html"
+      }
+     ],
+     "link": [
+      "Illegal mining",
+      "Gold mining",
+      "Lilongwe",
+      "Malawi"
+     ],
+     "testo_it": "Una miniera d'oro illegale crolla a Lilongwe, in Malawi, uccidendo sei persone, tra cui due minori, e ferendone altre tre."
+    },
+    {
+     "testo": "Fourteen people in the Bartın Province of Turkey are killed after a explosion at a coal mine.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Turkiye Today",
+       "url": "https://www.turkiyetoday.com/nation/coal-mine-explosion-in-northern-turkiye-injures-14-rescue-operations-underway-3234048"
+      }
+     ],
+     "link": [
+      "Bartın Province",
+      "Provinces of Turkey",
+      "Turkey",
+      "Coal mining"
+     ],
+     "testo_it": "Quattordici persone nella provincia di Bartın in Turchia vengono uccise dopo un'esplosione in una miniera di carbone."
+    },
+    {
+     "testo": "The Nigerian government declares the country Ebola-free after its only confirmed patient was medically evacuated to Switzerland in October.",
+     "contesto": [
+      "2026 Ebola epidemic, Ebola in Nigeria"
+     ],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "All Africa",
+       "url": "https://allafrica.com/stories/202612070242.html"
+      }
+     ],
+     "link": [
+      "Nigeria",
+      "Government of Nigeria",
+      "Ebola fever",
+      "Medical evacuation",
+      "Switzerland"
+     ],
+     "testo_it": "Il governo nigeriano dichiara il paese libero da Ebola dopo che il suo unico paziente confermato è stato evacuato medicalmente in Svizzera nel mese di ottobre.",
+     "contesto_it": [
+      "Epidemia di Ebola (2026), Ebola in Nigeria"
+     ]
+    },
+    {
      "testo": "Results from yesterday's election in Northern Cyprus indicate that the Republican Turkish Party won 25 out of 50 seats, falling one seat short of a majority. The National Unity Party goes into opposition with 18 seats.",
      "contesto": [
       "2026 Northern Cypriot parliamentary election"
@@ -87,13 +172,14 @@
      "categoria": "Politics and elections",
      "fonti": [
       {
-       "nome": "AFP via France24",
+       "nome": "AFP via France 24",
        "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"
       }
      ],
      "link": [
       "Northern Cyprus",
       "Republican Turkish Party",
+      "Plurality block voting",
       "National Unity Party (Northern Cyprus)",
       "Opposition (politics)"
      ],
@@ -101,6 +187,26 @@
      "contesto_it": [
       "Elezioni parlamentari cipriote del nord (2026)"
      ]
+    },
+    {
+     "testo": "NASA releases the first science images taken by the Nancy Grace Roman Space Telescope.",
+     "contesto": [],
+     "categoria": "Science and technology",
+     "fonti": [
+      {
+       "nome": "Space.com",
+       "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+      },
+      {
+       "nome": "ABC News",
+       "url": "https://abcnews.com/US/nasa-unveils-1st-images-new-roman-space-telescope/story?id=138730361"
+      }
+     ],
+     "link": [
+      "NASA",
+      "Nancy Grace Roman Space Telescope"
+     ],
+     "testo_it": "La NASA pubblica le prime immagini scientifiche scattate dal Nancy Grace Roman Space Telescope."
     }
    ]
   },
@@ -108,7 +214,7 @@
    "data": "2026-12-06",
    "voci": [
     {
-     "testo": "Six Palestinians, including Nafez Sabih and two children, are killed and 9 more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades' commander to be assassinated since the start of the war.",
+     "testo": "Six Palestinians, including the commander of Al-Qassam Brigades Nafez Sabih, as well as two children, are killed and nine more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades commander to be assassinated since the start of the war.",
      "contesto": [
       "Middle Eastern crisis",
       "Gaza war"
@@ -122,21 +228,21 @@
      ],
      "link": [
       "Palestinians",
+      "Al-Qassam Brigades",
       "Nafez Sabih",
       "Israel",
       "Airstrike",
       "Gaza City",
-      "Al-Qassam Brigades",
       "Targeted killing by Israel"
      ],
-     "testo_it": "Sei palestinesi, tra cui Nafez Sabih e due bambini, vengono uccisi e altri 9 feriti in un attacco aereo israeliano contro un edificio a Gaza City. Sabih è il quinto comandante delle Brigate Al-Qassam ad essere assassinato dall'inizio della guerra.",
+     "testo_it": "Sei palestinesi, tra cui il comandante delle Brigate Al-Qassam Nafez Sabih, e due bambini, vengono uccisi e altri nove feriti in un attacco aereo israeliano contro un edificio a Gaza City. Sabih è il quinto comandante delle Brigate Al-Qassam ad essere assassinato dall'inizio della guerra.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra di Gaza"
      ]
     },
     {
-     "testo": "The U.S. military launches an airstrike on a boat allegedly linked to drug smuggling in the Caribbean, killing the two people on board.",
+     "testo": "The United States military launches an airstrike on a boat allegedly linked to drug smuggling in the Caribbean, killing the two people on board.",
      "contesto": [
       "Operation Southern Spear",
       "United States strikes on alleged drug traffickers during Operation Southern Spear"
@@ -149,6 +255,7 @@
       }
      ],
      "link": [
+      "United States",
       "U.S. military",
       "Airstrike",
       "Illegal drug trade in Latin America",
@@ -158,6 +265,63 @@
      "contesto_it": [
       "Operazione Southern Spear",
       "Gli Stati Uniti attaccano i presunti trafficanti di droga durante l'operazione Southern Spear"
+     ]
+    },
+    {
+     "testo": "At least one person is killed, 20 others are injured, and several houses are vandalised as Bangladesh Nationalist Party and Awami League supporters clash with locally made weapons in a power grab over onion-cultivating farmland and local dominance in Saltha Upazila, Faridpur District, Bangladesh.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/one-killed-25-injured-clash-between-rival-members-supporters-faridpur-1624496"
+      }
+     ],
+     "link": [
+      "Vandalism",
+      "Bangladesh Nationalist Party",
+      "Awami League",
+      "Onion",
+      "Saltha Upazila",
+      "Faridpur District",
+      "Bangladesh"
+     ],
+     "testo_it": "Almeno una persona viene uccisa, altre 20 sono ferite e diverse case sono vandalizzate mentre i sostenitori del Partito nazionalista del Bangladesh e dell'Awami League si scontrano con le armi prodotte localmente in una presa di potere sui terreni agricoli coltivati a cipolla e sul dominio locale a Saltha Upazila, nel distretto di Faridpur, in Bangladesh.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "At least 20 students and teachers are injured and several are detained during clashes with police firing stun grenades and tear gas at Sher-e-Bangla Agricultural University in Sher-e-Bangla Nagar, Dhaka, Bangladesh, during protests against government plans to move the Bangladesh Secretariat onto university-allocated land.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/police-clash-sher-e-bangla-agricultural-university-students-dhaka-1624816"
+      },
+      {
+       "nome": "New Age",
+       "url": "https://www.newagebd.net/post/country/325756/20-sau-students-injured-in-clash-with-police"
+      }
+     ],
+     "link": [
+      "Bangladesh Police",
+      "Stun grenade",
+      "Tear gas",
+      "Sher-e-Bangla Agricultural University",
+      "Sher-e-Bangla Nagar Thana",
+      "Dhaka",
+      "Bangladesh",
+      "Bangladesh Secretariat"
+     ],
+     "testo_it": "Almeno 20 studenti e insegnanti sono rimasti feriti e diversi sono stati arrestati durante gli scontri con la polizia che sparava granate stordenti e gas lacrimogeni presso la Sher-e-Bangla Agricultural University a Sher-e-Bangla Nagar, Dhaka, Bangladesh, durante le proteste contro i piani del governo di spostare il Segretariato del Bangladesh su terreni assegnati all'università.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
      ]
     },
     {
@@ -229,32 +393,6 @@
      ]
     },
     {
-     "testo": "At least 20 students are injured and several are detained during clashes with police firing stun grenades and tear gas at Sher-e-Bangla Agricultural University in Sher-e-Bangla Nagar, Dhaka, Bangladesh, during protests against government plans to move the Bangladesh Secretariat onto university-allocated land.",
-     "contesto": [],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/bangladesh/news/20-hurt-sher-e-bangla-univ-students-police-clash-4354541"
-      },
-      {
-       "nome": "New Age",
-       "url": "https://www.newagebd.net/post/country/325756/20-sau-students-injured-in-clash-with-police"
-      }
-     ],
-     "link": [
-      "Bangladesh Police",
-      "Stun grenade",
-      "Tear gas",
-      "Sher-e-Bangla Agricultural University",
-      "Sher-e-Bangla Nagar Thana",
-      "Dhaka",
-      "Bangladesh",
-      "Bangladesh Secretariat"
-     ],
-     "testo_it": "Almeno 20 studenti sono rimasti feriti e diversi sono stati arrestati durante gli scontri con la polizia che ha sparato granate stordenti e gas lacrimogeni presso la Sher-e-Bangla Agricultural University a Sher-e-Bangla Nagar, Dhaka, Bangladesh, durante le proteste contro i piani del governo di spostare il Segretariato del Bangladesh su terreni assegnati all'università."
-    },
-    {
      "testo": "At least five children are killed in a landslide caused by heavy rains in Nuevo Israel, Santo Domingo de los Tsáchilas Province, Ecuador, amid a national alert of dangerous weather due to the super El Niño.",
      "contesto": [
       "2026–2027 El Niño event"
@@ -278,6 +416,45 @@
      ]
     },
     {
+     "testo": "At least 25 people are injured and several buildings are destroyed when a tornado makes impact in Siloam Springs, Arkansas, United States.",
+     "contesto": [
+      "December 2026 North American storm complex"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Macomb Daily",
+       "url": "https://www.macombdaily.com/2026/12/07/arkansas-tornado-injures-25/"
+      }
+     ],
+     "link": [
+      "Siloam Springs, Arkansas",
+      "Arkansas",
+      "United States"
+     ],
+     "testo_it": "Almeno 25 persone sono ferite e diversi edifici vengono distrutti quando un tornado colpisce Siloam Springs, Arkansas, Stati Uniti.",
+     "contesto_it": [
+      "Dicembre 2026 Complesso delle tempeste nordamericane"
+     ]
+    },
+    {
+     "testo": "Ten people are killed and 40 others are injured after a bus overturned on the national road between Guelmim and Tiznit, Morocco.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261207/2ab2652017004a75b8c98d1e49072238/c.html"
+      }
+     ],
+     "link": [
+      "Guelmim",
+      "Tiznit",
+      "Morocco"
+     ],
+     "testo_it": "Dieci persone sono morte e altre 40 sono rimaste ferite dopo che un autobus è stato rovesciato sulla strada nazionale tra Guelmim e Tiznit, in Marocco."
+    },
+    {
      "testo": "Two people are killed when a section of a market building collapses in Singosari, Malang Regency, East Java, Indonesia.",
      "contesto": [],
      "categoria": "Disasters and accidents",
@@ -296,7 +473,7 @@
      "testo_it": "Due persone vengono uccise quando una sezione di un edificio di mercato crolla a Singosari, Malang Regency, East Java, Indonesia."
     },
     {
-     "testo": "United States media outlets report that a Canadian pilot, who distributed leaflets advocating political change over Havana, Cuba, on December 4, is missing after his aircraft crashed in Everglades National Park, Florida, U.S.",
+     "testo": "United States media outlets report that a Canadian pilot, who distributed leaflets advocating political change over Havana, Cuba, on December 4, is missing after his aircraft crashed in Everglades National Park, Florida.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -312,10 +489,9 @@
       "Havana",
       "Cuba",
       "Everglades National Park",
-      "Florida",
-      "U.S."
+      "Florida"
      ],
-     "testo_it": "I media statunitensi riferiscono che un pilota canadese, che ha distribuito volantini a favore del cambiamento politico sull'Avana, Cuba, il 4 dicembre, è scomparso dopo che il suo aereo si è schiantato nel Parco Nazionale delle Everglades, Florida, Stati Uniti."
+     "testo_it": "I media statunitensi riferiscono che un pilota canadese, che ha distribuito volantini a favore del cambiamento politico sull'Avana, Cuba, il 4 dicembre, è scomparso dopo che il suo aereo si è schiantato nel Parco Nazionale delle Everglades, in Florida."
     },
     {
      "testo": "Sri Lankan police arrest 120 foreign nationals, including 39 Chinese nationals, 79 Vietnamese nationals, and two Cambodians, in a raid on a suspected scam center in Colombo.",
@@ -481,7 +657,7 @@
      ]
     },
     {
-     "testo": "In alpine skiing, Switzerland's Marco Odermatt wins the men's giant slalom in Beaver Creek, Colorado, United States, defeating Brazil's Lucas Pinheiro Braathen and setting a Swiss record with his 56th career World Cup victory.",
+     "testo": "In alpine skiing, Switzerland's Marco Odermatt wins the men's giant slalom in Beaver Creek, Colorado, U.S., defeating Brazil's Lucas Pinheiro Braathen and setting a Swiss record with his 56th career World Cup victory.",
      "contesto": [
       "2026–27 FIS Alpine Ski World Cup"
      ],
@@ -503,12 +679,11 @@
       "2027 Alpine Skiing World Cup – Men's giant slalom",
       "Beaver Creek, Colorado",
       "Colorado",
-      "United States",
       "Brazil",
       "Lucas Pinheiro Braathen",
       "FIS Alpine Ski World Cup"
      ],
-     "testo_it": "Nello sci alpino, il svizzero Marco Odermatt vince lo slalom gigante maschile a Beaver Creek, Colorado, Stati Uniti, sconfiggendo il brasiliano Lucas Pinheiro Braathen e stabilendo un record svizzero con la sua 56a vittoria nella Coppa del Mondo in carriera.",
+     "testo_it": "Nello sci alpino, il svizzero Marco Odermatt vince lo slalom gigante maschile a Beaver Creek, Colorado, USA, sconfiggendo il brasiliano Lucas Pinheiro Braathen e stabilendo un record svizzero con la sua 56a vittoria nella Coppa del Mondo di carriera.",
      "contesto_it": [
       "Coppa del Mondo di sci alpino FIS (2026-27)"
      ]
@@ -566,7 +741,7 @@
       "Balochistan Liberation Front",
       "Mass shooting",
       "Hostage",
-      "Rikodiq Mine",
+      "Reko Diq Mine",
       "Balochistan, Pakistan",
       "Pakistan",
       "Pakistan Army",
@@ -598,7 +773,8 @@
       "Mass shooting in the United States",
       "Fort Hood",
       "Killeen, Texas",
-      "Texas"
+      "Texas",
+      "U.S."
      ],
      "testo_it": "Nidal Hasan viene giustiziato da un plotone di esecuzione dell'esercito degli Stati Uniti per la sua perpetrazione di una sparatoria di massa a Fort Hood vicino a Killeen, Texas, Stati Uniti, che ha ucciso 13 persone e ne ha ferite altre 32.",
      "contesto_it": [
@@ -1212,7 +1388,7 @@
      ]
     },
     {
-     "testo": "At least one person is killed and 15 people are injured, including several who jumped from windows to escape, after a fire breaks out in a shopping mall in Sylhet, Bangladesh.",
+     "testo": "At least 3 people are killed and 15 other are injured, including several who jumped from windows to escape, after a fire breaks out in a shopping mall in Sylhet, Bangladesh.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -1221,8 +1397,8 @@
        "url": "https://www.tbsnews.net/bangladesh/fire-breaks-out-al-hamra-shopping-city-sylhets-zindabazar-11-firefighting-units-deployed"
       },
       {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/accidents-and-fires/news/youth-injured-sylhet-market-fire-dies-4339906"
+       "nome": "New Age",
+       "url": "https://www.newagebd.net/post/country/325782/another-victim-of-sylhet-shopping-mall-fire-dies-death-toll-reaches-three"
       }
      ],
      "link": [
@@ -1230,7 +1406,7 @@
       "Sylhet",
       "Bangladesh"
      ],
-     "testo_it": "Almeno una persona viene uccisa e 15 persone sono ferite, tra cui diverse che sono saltate dalle finestre per fuggire, dopo un incendio scoppia in un centro commerciale a Sylhet, in Bangladesh."
+     "testo_it": "Almeno 3 persone sono morte e altre 15 sono rimaste ferite, tra cui diverse che sono salte dalle finestre per fuggire, dopo un incendio scoppia in un centro commerciale a Sylhet, in Bangladesh."
     },
     {
      "testo": "France's National Assembly votes 134–0, with 49 abstentions, to approve a bill to create a joint committee with Haiti to assess the indemnity imposed by France in 1825 for the country's independence, and to examine possible restitution. The bill will be submitted to the Senate.",
@@ -2187,9 +2363,9 @@
      ]
     },
     {
-     "testo": "Saudi Arabia and Qatar sign a defense cooperation agreement in Riyadh.",
+     "testo": "Qatar and Saudi Arabia sign a defense cooperation agreement in Riyadh.",
      "contesto": [
-      "Saudi Arabia–Qatar relations"
+      "Qatar–Saudi Arabia relations"
      ],
      "categoria": "International relations",
      "fonti": [
@@ -2199,13 +2375,13 @@
       }
      ],
      "link": [
-      "Saudi Arabia",
       "Qatar",
+      "Saudi Arabia",
       "Riyadh"
      ],
-     "testo_it": "Arabia Saudita e Qatar firmano un accordo di cooperazione per la difesa a Riyadh.",
+     "testo_it": "Qatar e Arabia Saudita firmano un accordo di cooperazione per la difesa a Riyadh.",
      "contesto_it": [
-      "Relazioni Arabia Saudita-Qatar"
+      "Relazioni Qatar-Arabia Saudita"
      ]
     },
     {
@@ -2285,6 +2461,38 @@
      "testo_it": "Un tribunale salvadoregno inizia il processo di massa di 563 presunti membri della banda Barrio 18 accusati di 14.497 reati, tra cui il terrorismo e la ribellione.",
      "contesto_it": [
       "Repressione della banda salvadoregna"
+     ]
+    },
+    {
+     "testo": "A family court in Kobe, Hyōgo Prefecture, Japan, recognizes the marriage of a Japanese woman and her French wife and orders Amagasaki authorities to register it, marking the country's first judicial recognition of a same-sex marriage performed overseas under its family registration law.",
+     "contesto": [
+      "Recognition of same-sex unions in Japan"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via The Manila Times",
+       "url": "https://www.manilatimes.net/2026/12/05/world/asia-oceania/japan-court-recognizes-overseas-same-sex-marriage/2483950"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/japan-court-recognises-overseas-same-sex-marriage-first-of-its-kind-ruling-2026-12-04/"
+      }
+     ],
+     "link": [
+      "Judicial system of Japan",
+      "Kobe",
+      "Hyōgo Prefecture",
+      "Japan",
+      "Marriage in Japan",
+      "France",
+      "Amagasaki",
+      "Same-sex marriage",
+      "Family law in Japan"
+     ],
+     "testo_it": "Un tribunale di famiglia a Kobe, nella prefettura di Hyōgo, in Giappone, riconosce il matrimonio di una donna giapponese e di sua moglie francese e ordina alle autorità di Amagasaki di registrarlo, segnando il primo riconoscimento giudiziario del paese di un matrimonio omosessuale eseguito all'estero in base alla sua legge sulla registrazione della famiglia.",
+     "contesto_it": [
+      "Riconoscimento delle unioni omosessuali in Giappone"
      ]
     },
     {
