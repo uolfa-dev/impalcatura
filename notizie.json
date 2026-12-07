@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-06T17:58:40Z",
+ "generato": "2026-12-07T00:21:05Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -77,12 +77,17 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-07",
+   "voci": []
+  },
+  {
    "data": "2026-12-06",
    "voci": [
     {
-     "testo": "Six Palestinians, including Nafez Sabih and two children, are killed and nine more injured in an Israeli airstrike against a building in Gaza City, Gaza Strip. Sabih is the fifth Al-Qassam Brigades' commander who has been assassinated since the start of the Gaza war.",
+     "testo": "Six Palestinians, including Nafez Sabih and two children, are killed and 9 more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades' commander to be assassinated since the start of the war.",
      "contesto": [
-      "Gaza war"
+      "Gaza war",
+      "Gaza genocide"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -97,20 +102,19 @@
       "Israel",
       "Airstrike",
       "Gaza City",
-      "Gaza Strip",
       "Al-Qassam Brigades",
-      "Targeted killing by Israel",
-      "Gaza war"
+      "Targeted killing by Israel"
      ],
-     "testo_it": "Sei palestinesi, tra cui Nafez Sabih e due bambini, vengono uccisi e altri nove feriti in un attacco aereo israeliano contro un edificio a Gaza City, nella Striscia di Gaza. Sabih è il quinto comandante delle Brigate Al-Qassam che è stato assassinato dall'inizio della guerra di Gaza.",
+     "testo_it": "Sei palestinesi, tra cui Nafez Sabih e due bambini, vengono uccisi e altri 9 feriti in un attacco aereo israeliano contro un edificio a Gaza City. Sabih è il quinto comandante delle Brigate Al-Qassam ad essere assassinato dall'inizio della guerra.",
      "contesto_it": [
-      "Guerra di Gaza"
+      "Guerra di Gaza",
+      "Genocidio di Gaza"
      ]
     },
     {
      "testo": "An Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport.",
      "contesto": [
-      "Sudanese civil war (2023–present)"
+      "Sudanese civil war"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -126,11 +130,67 @@
      ],
      "testo_it": "Un aereo da carico Ilyushin Il-76TD, appartenente alle forze di supporto rapido, viene distrutto dopo l'atterraggio all'aeroporto di Nyala.",
      "contesto_it": [
-      "Guerra civile sudanese (2023-oggi)"
+      "Guerra civile sudanese"
      ]
     },
     {
-     "testo": "Turkish Cypriots in Northern Cyprus vote in early parliamentary elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo Jet on 30 August.",
+     "testo": "The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow has won a third term in office, defeating United Democratic Party leader Ousainou Darboe.",
+     "contesto": [
+      "2026 Gambian presidential election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f"
+      },
+      {
+       "nome": "APA",
+       "url": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/"
+      }
+     ],
+     "link": [
+      "The Gambia",
+      "President of the Gambia",
+      "National People's Party (The Gambia)",
+      "Adama Barrow",
+      "United Democratic Party (The Gambia)",
+      "Ousainou Darboe"
+     ],
+     "testo_it": "La commissione elettorale in Gambia dichiara che il presidente uscente e leader del Partito Popolare Nazionale Adama Barrow ha vinto un terzo mandato in carica, sconfiggendo il leader del Partito Democratico Unito Ousainou Darboe.",
+     "contesto_it": [
+      "Elezioni presidenziali in Gambia (2026)"
+     ]
+    },
+    {
+     "testo": "Yashar politician Gadi Eisenkot informs Israeli president Isaac Herzog that he is in a position to form a government in the Knesset and become prime minister.",
+     "contesto": [
+      "2026 Israeli legislative election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Times Now",
+       "url": "https://www.timesnownews.com/world/middle-east/gadi-eisenkot-israel-new-pm-government-formation-confidence-vote-knesset-benjamin-netanyahu-article-156624500"
+      }
+     ],
+     "link": [
+      "Yashar (political party)",
+      "Gadi Eisenkot",
+      "Israel",
+      "President of Israel",
+      "Isaac Herzog",
+      "Cabinet of Israel",
+      "Knesset",
+      "Prime Minister of Israel"
+     ],
+     "testo_it": "Il politico Yashar Gadi Eisenkot informa il presidente israeliano Isaac Herzog che è in grado di formare un governo nella Knesset e diventare primo ministro.",
+     "contesto_it": [
+      "Elezioni legislative israeliane (2026)"
+     ]
+    },
+    {
+     "testo": "Turkish Cypriots in Northern Cyprus vote in early elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo Jet on 30 August.",
      "contesto": [
       "2026 Northern Cypriot parliamentary election"
      ],
@@ -148,13 +208,101 @@
      "link": [
       "Turkish Cypriots",
       "Northern Cyprus",
+      "Elections in Northern Cyprus",
       "Assembly of the Republic (Northern Cyprus)",
       "Coalition government",
       "Sinking of the Filo Jet"
      ],
-     "testo_it": "I turco-ciprioti a Cipro del Nord votano alle elezioni parlamentari anticipate per 50 seggi della loro assemblea regionale, portati avanti a causa dell'instabilità all'interno di un governo di coalizione in seguito all'affondamento del Filo Jet il 30 agosto.",
+     "testo_it": "I turco-ciprioti a Cipro del Nord votano alle elezioni anticipate per 50 seggi della loro assemblea regionale, portati avanti a causa dell'instabilità all'interno di un governo di coalizione in seguito all'affondamento del Filo Jet il 30 agosto.",
      "contesto_it": [
       "Elezioni parlamentari cipriote del nord (2026)"
+     ]
+    },
+    {
+     "testo": "In Formula One racing, Red Bull Racing driver Max Verstappen wins the 2026 Abu Dhabi Grand Prix for the sixth time, breaking Lewis Hamilton's world record of five wins at the Yas Marina Circuit in Yas Island, Abu Dhabi, United Arab Emirates.",
+     "contesto": [
+      "2026 Formula One World Championship",
+      "2026 Abu Dhabi Grand Prix"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "ESPN",
+       "url": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win"
+      }
+     ],
+     "link": [
+      "Formula One racing",
+      "Red Bull Racing",
+      "Max Verstappen",
+      "Abu Dhabi Grand Prix",
+      "Lewis Hamilton",
+      "Yas Marina Circuit",
+      "Yas Island",
+      "Abu Dhabi",
+      "United Arab Emirates"
+     ],
+     "testo_it": "Nelle gare di Formula 1, il pilota della Red Bull Racing Max Verstappen vince per la sesta volta il Gran Premio di Abu Dhabi 2026, battendo il record mondiale di cinque vittorie di Lewis Hamilton sul circuito di Yas Marina a Yas Island, Abu Dhabi, Emirati Arabi Uniti.",
+     "contesto_it": [
+      "Campionato del Mondo di Formula 1 (2026)",
+      "Gran Premio di Abu Dhabi (2026)"
+     ]
+    },
+    {
+     "testo": "The 2026 Formula One World Championship concludes, with Mercedes driver Kimi Antonelli winning the World Drivers' Championship in his second season, the first Italian to do so since Alberto Ascari in 1953. Mercedes also wins the World Constructors' Championship, with Ferrari placing second, and Red Bull Racing in third.",
+     "contesto": [
+      "2026 Formula One World Championship"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "Sky Sports",
+       "url": "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty"
+      }
+     ],
+     "link": [
+      "Formula One World Championship",
+      "Mercedes-AMG Petronas F1 Team",
+      "Kimi Antonelli",
+      "List of Formula One World Drivers' Champions",
+      "Alberto Ascari",
+      "World Constructors' Championship",
+      "Scuderia Ferrari"
+     ],
+     "testo_it": "Conclude il Campionato del Mondo di Formula Uno 2026, con il pilota Mercedes Kimi Antonelli che vince il Campionato del Mondo Piloti nella sua seconda stagione, il primo italiano a farlo da Alberto Ascari nel 1953. Mercedes vince anche il Campionato del Mondo Costruttori, con la Ferrari al secondo posto, e Red Bull Racing al terzo.",
+     "contesto_it": [
+      "Campionato del Mondo di Formula 1 (2026)"
+     ]
+    },
+    {
+     "testo": "In competitive swimming, American and Hungarian swimmers break five world records in women's 50-metre freestyle, men's and women's 200-metre backstroke, and men's and women's 4×100-metre medley relays at the World Aquatics Swimming Championships (25m) in Beijing, China.",
+     "contesto": [
+      "2026 World Aquatics Swimming Championships (25 m)"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/us-sets-four-more-world-short-course-records-dazzling-night-beijing"
+      }
+     ],
+     "link": [
+      "Competitive swimming",
+      "Swimming in the United States",
+      "Hungary",
+      "List of world records in swimming",
+      "2026 World Aquatics Swimming Championships (25 m) – Women's 50 metre freestyle",
+      "2026 World Aquatics Swimming Championships (25 m) – Men's 200 metre backstroke",
+      "200 metres backstroke",
+      "2026 World Aquatics Swimming Championships (25 m) – Men's 4 × 100 metre medley relay",
+      "2026 World Aquatics Swimming Championships (25 m) – Women's 4 × 100 metre medley relay",
+      "World Aquatics Swimming Championships (25m)",
+      "Beijing",
+      "China"
+     ],
+     "testo_it": "Nel nuoto competitivo, nuotatori americani e ungheresi infrangono cinque record mondiali nel freestyle femminile di 50 metri, nel dorso maschile e femminile di 200 metri e nei relè medici maschili e femminili di 4-100 metri al World Aquatics Swimming Championships (25 metri) a Pechino, in Cina.",
+     "contesto_it": [
+      "Campionati mondiali di nuoto acquatico (25 m) (2026)"
      ]
     }
    ]
@@ -2001,413 +2149,6 @@
      "contesto_it": [
       "Lockout della Major League Baseball (2026)"
      ]
-    }
-   ]
-  },
-  {
-   "data": "2026-11-30",
-   "voci": [
-    {
-     "testo": "Gaza's civil defence agency reports that Israeli shelling killed a woman and her three-year-old daughter in Khan Yunis, Palestine, while a separate Israeli drone strike killed a 14-year-old in Az-Zawayda, Deir al-Balah Governorate.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Gaza war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261130-gaza-authorities-say-israeli-strikes-kill-three-including-girl"
-      }
-     ],
-     "link": [
-      "Gaza Strip",
-      "Palestinian Civil Defence",
-      "Israel Defense Forces",
-      "Shell (projectile)",
-      "Khan Yunis",
-      "Palestine",
-      "Drone warfare",
-      "Az-Zawayda",
-      "Deir al-Balah Governorate"
-     ],
-     "testo_it": "L'agenzia di difesa civile di Gaza riferisce che i bombardamenti israeliani hanno ucciso una donna e sua figlia di tre anni a Khan Yunis, in Palestina, mentre un drone israeliano separato ha ucciso un quattordicenne nel governatorato di Az-Zawayda, Deir al-Balah.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra di Gaza"
-     ]
-    },
-    {
-     "testo": "A Houthi missile attack on a Yemeni military unit in Asir, Saudi Arabia, kills 60 soldiers and injures more than 150 others.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261201-houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military-sources-to-afp"
-      }
-     ],
-     "link": [
-      "Houthi",
-      "Yemen",
-      "Yemeni Armed Forces",
-      "Asir",
-      "Saudi Arabia"
-     ],
-     "testo_it": "Un attacco missilistico Houthi contro un'unità militare yemenita ad Asir, in Arabia Saudita, uccide 60 soldati e ne ferisce più di 150.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "Six people are killed in an American airstrike against an alleged drug boat in the Caribbean Sea, bringing the total number of people killed since the strikes began to 246.",
-     "contesto": [
-      "Operation Southern Spear",
-      "United States strikes on alleged drug traffickers during Operation Southern Spear"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/trump-cartels-boat-strikes-caribbean-5cf921063b8ed2273810e115c97bbae1"
-      }
-     ],
-     "link": [
-      "United States Armed Forces",
-      "Airstrike",
-      "Illegal drug trade",
-      "Caribbean Sea"
-     ],
-     "testo_it": "Sei persone vengono uccise in un attacco aereo americano contro una presunta nave della droga nel Mar dei Caraibi, portando il numero totale di persone uccise da quando gli scioperi hanno iniziato a 246.",
-     "contesto_it": [
-      "Operazione Southern Spear",
-      "Gli Stati Uniti attaccano i presunti trafficanti di droga durante l'operazione Southern Spear"
-     ]
-    },
-    {
-     "testo": "The Sudanese Army says that it has destroyed a FB-10 air defence system in the Blue Nile region. Additionally, the Rapid Support Forces says that they have seized control of a town in the region.",
-     "contesto": [
-      "Sudanese civil war",
-      "Blue Nile campaign"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Sudan Tribune",
-       "url": "https://sudantribune.com/article/321812"
-      }
-     ],
-     "link": [
-      "Sudan",
-      "Sudanese Armed Forces",
-      "FB-10",
-      "Blue Nile State",
-      "States of Sudan",
-      "Rapid Support Forces"
-     ],
-     "testo_it": "L'esercito sudanese dice di aver distrutto un sistema di difesa aerea FB-10 nella regione del Nilo blu. Inoltre, le forze di supporto rapido dicono di aver preso il controllo di una città nella regione.",
-     "contesto_it": [
-      "Guerra civile sudanese",
-      "Campagna Blue Nile"
-     ]
-    },
-    {
-     "testo": "Between 20 and 25 houses in a government shelter project and multiple shops are vandalised, looted, and set on fire in Rangabali Upazila, Patuakhali District, Bangladesh, following clashes between the Bangladesh Nationalist Party and the Awami League, during which a union parishad hall room is also burned.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Prothom Alo",
-       "url": "https://en.prothomalo.com/bangladesh/crime-and-law/t9atfkbjfv"
-      }
-     ],
-     "link": [
-      "Vandalism",
-      "Looting",
-      "Arson",
-      "Rangabali Upazila",
-      "Patuakhali District",
-      "Bangladesh",
-      "Bangladesh Nationalist Party",
-      "Awami League",
-      "Union councils of Bangladesh"
-     ],
-     "testo_it": "Tra le 20 e le 25 case in un progetto di rifugio del governo e più negozi sono vandalizzati, saccheggiati e incendiati a Rangabali Upazila, distretto di Patuakhali, Bangladesh, a seguito di scontri tra il Partito nazionalista del Bangladesh e la Lega Awami, durante i quali viene anche bruciata una sala dell'unione parrocchiale.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Members of the Awami League hurl petrol bombs and crude bombs at police and block the Dhaka–Chattogram highway by felling trees in Gazaria Upazila, Munshiganj District, with police firing shotgun rounds to disperse them.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/awami-league-activists-hurl-petrol-bombs-police-block-dhaka-ctg-highway-munshiganj"
-      }
-     ],
-     "link": [
-      "Awami League",
-      "Molotov cocktail",
-      "Improvised explosive device",
-      "Bangladesh Police",
-      "N1 (Bangladesh)",
-      "Felling",
-      "Gazaria Upazila",
-      "Munshiganj District",
-      "Shotgun"
-     ],
-     "testo_it": "I membri della Lega Awami lanciano bombe a benzina e bombe grezze alla polizia e bloccano l'autostrada Dhaka-Chattogram abbattendo alberi a Gazaria Upazila, nel distretto di Munshiganj, con la polizia che spara colpi di fucile per disperderli.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "The residence of former information minister Murad Hasan is vandalised and set on fire in Sarishabari Upazila, Jamalpur District.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/crime-justice/news/ex-al-minister-murads-house-vandalised-set-ablaze-jamalpur-4336926"
-      }
-     ],
-     "link": [
-      "Ministry of Information and Broadcasting (Bangladesh)",
-      "Murad Hasan",
-      "Vandalism",
-      "Arson",
-      "Sarishabari Upazila",
-      "Jamalpur District"
-     ],
-     "testo_it": "La residenza dell'ex ministro dell'informazione Murad Hasan è stata vandalizzata e incendiata a Sarishabari Upazila, nel distretto di Jamalpur.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Twenty-six people are killed and 12 others are injured in a head-on collision between a bus and a dumpster truck in Satna district, Madhya Pradesh, India.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AFP and Xinhua",
-       "url": "https://english.news.cn/20261130/4d19a88ef79b423cac86c23111931ebb/c.html"
-      }
-     ],
-     "link": [
-      "Satna district",
-      "Madhya Pradesh",
-      "India"
-     ],
-     "testo_it": "Ventisei persone sono morte e altre 12 sono rimaste ferite in una collisione frontale tra un autobus e un camion di cassonetti nel distretto di Satna, Madhya Pradesh, in India."
-    },
-    {
-     "testo": "The International Criminal Court begins the trial of Rodrigo Duterte, the first former leader of an Asian nation to stand trial before the court, on three counts of crimes against humanity stemming from his war on drugs as Davao City mayor and later as president of the Philippines.",
-     "contesto": [
-      "International Criminal Court investigation in the Philippines"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via ABS-CBN News",
-       "url": "https://www.abs-cbn.com/news/nation/2026/11/30/duterte-pleads-not-guilty-at-start-of-icc-trial-1719"
-      }
-     ],
-     "link": [
-      "International Criminal Court",
-      "Rodrigo Duterte",
-      "Asia",
-      "Crimes against humanity",
-      "Philippine drug war",
-      "Davao City",
-      "Mayor of Davao City",
-      "President of the Philippines",
-      "Philippines"
-     ],
-     "testo_it": "La Corte Penale Internazionale inizia il processo di Rodrigo Duterte, il primo ex leader di una nazione asiatica ad essere processato davanti al tribunale, su tre capi d'accusa di crimini contro l'umanità derivanti dalla sua guerra alla droga come sindaco di Davao City e in seguito come presidente delle Filippine.",
-     "contesto_it": [
-      "Indagine della Corte Penale Internazionale nelle Filippine"
-     ]
-    },
-    {
-     "testo": "The Court of Appeal of Paris upholds the criminal conspiracy convictions for former French president Nicolas Sarkozy, who is again sentenced to five years in prison, a €100,000 fine, a five-year ban from holding public office, and an additional five-year loss of voting rights. Former interior minister Brice Hortefeux's two-year sentence for electronic tagging is also upheld, while former adviser Claude Guéant's prison sentence is reduced to five years.",
-     "contesto": [
-      "Libyan financing in the 2007 French presidential election"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court"
-      }
-     ],
-     "link": [
-      "Court of Appeal of Paris",
-      "Criminal conspiracy",
-      "France",
-      "President of France",
-      "Nicolas Sarkozy",
-      "Suffrage",
-      "Minister of the Interior (France)",
-      "Brice Hortefeux",
-      "Electronic tagging",
-      "Claude Guéant"
-     ],
-     "testo_it": "La Corte d'Appello di Parigi sostiene le condanne penali per cospirazione per l'ex presidente francese Nicolas Sarkozy, che è di nuovo condannato a cinque anni di carcere, una multa di 100.000 €, un divieto di cinque anni dalla detenzione di cariche pubbliche e un'ulteriore perdita di cinque anni di diritti di voto. L'ex ministro dell'interno Brice Hortefeux condanna a due anni per tagging elettronico è anche sostenuto, mentre l'ex consigliere Claude Guéant la pena detenziale è ridotta a cinque anni.",
-     "contesto_it": [
-      "Finanziamento libico alle elezioni presidenziali francesi del 2007"
-     ]
-    },
-    {
-     "testo": "A French court sentences former Islamic State propagandist and recruiter Emilie König to 16 years in prison for criminal terrorist conspiracy by assisting women to travel to Syria.",
-     "contesto": [
-      "Terrorism in France"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/cj04wgw4z6zno"
-      }
-     ],
-     "link": [
-      "French judiciary courts",
-      "Islamic State",
-      "Emilie König",
-      "Criminal conspiracy",
-      "Syria"
-     ],
-     "testo_it": "Un tribunale francese condanna l'ex propagandista e reclutatrice dello Stato islamico Emilie König a 16 anni di carcere per cospirazione terroristica criminale aiutando le donne a recarsi in Siria.",
-     "contesto_it": [
-      "Terrorismo in Francia"
-     ]
-    },
-    {
-     "testo": "The Riksdag elects Ulf Kristersson for a second consecutive term as Swedish prime minister, following a split in the Centre Party and the abstention of the Sweden Democrats.",
-     "contesto": [
-      "2026 Swedish general election, 2026 Swedish government formation"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/sweden-government-4f34d81527cdd5419b84eca32bc09f17"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/europe/swedish-parliament-expected-approve-centre-rights-kristersson-new-prime-minister-2026-11-30/"
-      }
-     ],
-     "link": [
-      "Riksdag",
-      "Ulf Kristersson",
-      "Sweden",
-      "Prime Minister of Sweden",
-      "Centre Party (Sweden)",
-      "Sweden Democrats"
-     ],
-     "testo_it": "Il Riksdag elegge Ulf Kristersson per il secondo mandato consecutivo come primo ministro svedese, a seguito di una scissione nel partito di centro e l'astensione dei democratici svedesi.",
-     "contesto_it": [
-      "Elezioni generali svedesi (2026), formazione del governo svedese (2026)"
-     ]
-    },
-    {
-     "testo": "Polish president Karol Nawrocki vetoes two bills that would have permitted abortion in cases of fetal abnormalities and decriminalized assistance in obtaining abortions.",
-     "contesto": [
-      "Abortion in Poland"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion"
-      }
-     ],
-     "link": [
-      "Poland",
-      "President of Poland",
-      "Karol Nawrocki",
-      "Abortion",
-      "Fetal abnormalities"
-     ],
-     "testo_it": "Il presidente polacco Karol Nawrocki ha posto il veto a due leggi che avrebbero permesso l'aborto in caso di anomalie fetali e assistenza depenalizzato per ottenere aborti.",
-     "contesto_it": [
-      "L'aborto in Polonia"
-     ]
-    },
-    {
-     "testo": "Bolivia orders a preventive deployment of its armed forces ahead of a nationwide indefinite general strike by several trade unions to protest a recent increase in diesel prices.",
-     "contesto": [
-      "Cost-of-living crisis"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/americas/bolivia-orders-military-deployment-nationwide-strikes-kick-off-2026-11-30/"
-      }
-     ],
-     "link": [
-      "Bolivia",
-      "Armed Forces of Bolivia",
-      "General strike",
-      "Human rights in Bolivia",
-      "Diesel fuel"
-     ],
-     "testo_it": "La Bolivia ordina un dispiegamento preventivo delle sue forze armate prima di uno sciopero generale a tempo indeterminato a livello nazionale da parte di diversi sindacati per protestare contro un recente aumento dei prezzi del diesel.",
-     "contesto_it": [
-      "Crisi del costo della vita"
-     ]
-    },
-    {
-     "testo": "British prime minister Andy Burnham confirms that last week's cyberattack on the Department for Work and Pensions was enabled using AI and warns of further AI-enabled attacks to come. Millions of welfare recipients remain locked out of online services.",
-     "contesto": [],
-     "categoria": "Science and technology",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
-      }
-     ],
-     "link": [
-      "United Kingdom",
-      "Prime Minister of the United Kingdom",
-      "Andy Burnham",
-      "Cyberattack",
-      "Department for Work and Pensions",
-      "Artificial intelligence",
-      "Welfare state in the United Kingdom"
-     ],
-     "testo_it": "Il primo ministro britannico Andy Burnham conferma che l'attacco informatico della scorsa settimana al Dipartimento per il lavoro e le pensioni è stato abilitato utilizzando l'intelligenza artificiale e avverte di ulteriori attacchi abilitati all'intelligenza artificiale a venire. Milioni di beneficiari del welfare rimangono bloccati fuori dai servizi online."
-    },
-    {
-     "testo": "The government of Canada reports a suspected artificial intelligence-assisted cyberattack targeting federal networks, including an export permit system, and warns that some government websites and online services may be temporarily suspended while security measures are implemented.",
-     "contesto": [],
-     "categoria": "Science and technology",
-     "fonti": [
-      {
-       "nome": "AFP via ABS-CBN News",
-       "url": "https://www.abs-cbn.com/news/world/2026/12/1/canada-says-it-was-targeted-by-ai-enabled-cyberattack-1252"
-      }
-     ],
-     "link": [
-      "Government of Canada",
-      "Canada",
-      "List of exports of Canada"
-     ],
-     "testo_it": "Il governo del Canada riferisce di un sospetto attacco informatico assistito da intelligenza artificiale che prende di mira le reti federali, tra cui un sistema di permessi di esportazione, e avverte che alcuni siti web governativi e servizi online potrebbero essere temporaneamente sospesi mentre vengono implementate misure di sicurezza."
     }
    ]
   }
