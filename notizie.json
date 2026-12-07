@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-07T00:21:05Z",
+ "generato": "2026-12-07T08:34:48Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -10,7 +10,7 @@
  },
  "itn": [
   {
-   "testo": "Riots in Western New Guinea after a pro-independence protester is killed by a mob in Kendari leave 62 people dead.",
+   "testo": "Riots in Western New Guinea erupt following the killing of a pro-independence protester by a mob in Kendari, leaving 62 people dead.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
@@ -25,7 +25,7 @@
     "Papua conflict",
     "Kendari"
    ],
-   "testo_it": "Le rivolte nella Nuova Guinea occidentale dopo che un manifestante pro-indipendenza è stato ucciso da una folla a Kendari lasciano 62 morti."
+   "testo_it": "Le rivolte nella Nuova Guinea occidentale scoppiano dopo l'uccisione di un manifestante pro-indipendenza da parte di una folla a Kendari, lasciando 62 morti."
   },
   {
    "testo": "The parliament of Papua New Guinea rejects the 2019 independence referendum of Bougainville.",
@@ -78,7 +78,31 @@
  "giorni": [
   {
    "data": "2026-12-07",
-   "voci": []
+   "voci": [
+    {
+     "testo": "Results from yesterday's election in Northern Cyprus indicate that the Republican Turkish Party won 25 out of 50 seats, falling one seat short of a majority. The National Unity Party goes into opposition with 18 seats.",
+     "contesto": [
+      "2026 Northern Cypriot parliamentary election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AFP via France24",
+       "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"
+      }
+     ],
+     "link": [
+      "Northern Cyprus",
+      "Republican Turkish Party",
+      "National Unity Party (Northern Cyprus)",
+      "Opposition (politics)"
+     ],
+     "testo_it": "I risultati delle elezioni di ieri a Cipro del Nord indicano che il Partito Repubblicano Turco ha vinto 25 seggi su 50, cadendo un seggio a corto di una maggioranza. Il Partito dell'Unità Nazionale va all'opposizione con 18 seggi.",
+     "contesto_it": [
+      "Elezioni parlamentari cipriote del nord (2026)"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-06",
@@ -86,8 +110,8 @@
     {
      "testo": "Six Palestinians, including Nafez Sabih and two children, are killed and 9 more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades' commander to be assassinated since the start of the war.",
      "contesto": [
-      "Gaza war",
-      "Gaza genocide"
+      "Middle Eastern crisis",
+      "Gaza war"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -107,8 +131,79 @@
      ],
      "testo_it": "Sei palestinesi, tra cui Nafez Sabih e due bambini, vengono uccisi e altri 9 feriti in un attacco aereo israeliano contro un edificio a Gaza City. Sabih è il quinto comandante delle Brigate Al-Qassam ad essere assassinato dall'inizio della guerra.",
      "contesto_it": [
-      "Guerra di Gaza",
-      "Genocidio di Gaza"
+      "Crisi del Medio Oriente",
+      "Guerra di Gaza"
+     ]
+    },
+    {
+     "testo": "The U.S. military launches an airstrike on a boat allegedly linked to drug smuggling in the Caribbean, killing the two people on board.",
+     "contesto": [
+      "Operation Southern Spear",
+      "United States strikes on alleged drug traffickers during Operation Southern Spear"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "DW",
+       "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239"
+      }
+     ],
+     "link": [
+      "U.S. military",
+      "Airstrike",
+      "Illegal drug trade in Latin America",
+      "Caribbean"
+     ],
+     "testo_it": "L'esercito degli Stati Uniti lancia un attacco aereo su una barca presumibilmente legata al traffico di droga nei Caraibi, uccidendo le due persone a bordo.",
+     "contesto_it": [
+      "Operazione Southern Spear",
+      "Gli Stati Uniti attaccano i presunti trafficanti di droga durante l'operazione Southern Spear"
+     ]
+    },
+    {
+     "testo": "Masked gunmen kill at least 72 people and destroy over 1,000 homes in simultaneous attacks across Plateau State, Nigeria, with no group claiming responsibility.",
+     "contesto": [
+      "Herder-farmer conflict in Nigeria"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0"
+      }
+     ],
+     "link": [
+      "Plateau State",
+      "Nigeria"
+     ],
+     "testo_it": "Uomini armati mascherati uccidono almeno 72 persone e distruggono oltre 1.000 case in attacchi simultanei in tutto lo Stato di Plateau, in Nigeria, senza alcun gruppo che ne rivendica la responsabilità.",
+     "contesto_it": [
+      "Conflitto Herder-Agricoltore in Nigeria"
+     ]
+    },
+    {
+     "testo": "One person is killed and 28 others are wounded in fighting between government forces and former state president Abdiaziz Laftagareen's loyalists in Baidoa, South West State, Somalia.",
+     "contesto": [
+      "Somali Civil War"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/somalia-baidoa-clashes-south-west-state-3f9ac1de3b8a7dc8ef6d35a648807776"
+      }
+     ],
+     "link": [
+      "Somali Armed Forces",
+      "List of leaders of South West State of Somalia",
+      "Abdiaziz Laftagareen",
+      "Baidoa",
+      "South West State of Somalia",
+      "Somalia"
+     ],
+     "testo_it": "Una persona viene uccisa e altre 28 sono ferite nei combattimenti tra le forze governative e i lealisti dell'ex presidente dello stato Abdiaziz Laftagareen a Baidoa, nello Stato del Sud Ovest, in Somalia.",
+     "contesto_it": [
+      "Guerra civile somala"
      ]
     },
     {
@@ -132,6 +227,116 @@
      "contesto_it": [
       "Guerra civile sudanese"
      ]
+    },
+    {
+     "testo": "At least 20 students are injured and several are detained during clashes with police firing stun grenades and tear gas at Sher-e-Bangla Agricultural University in Sher-e-Bangla Nagar, Dhaka, Bangladesh, during protests against government plans to move the Bangladesh Secretariat onto university-allocated land.",
+     "contesto": [],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/bangladesh/news/20-hurt-sher-e-bangla-univ-students-police-clash-4354541"
+      },
+      {
+       "nome": "New Age",
+       "url": "https://www.newagebd.net/post/country/325756/20-sau-students-injured-in-clash-with-police"
+      }
+     ],
+     "link": [
+      "Bangladesh Police",
+      "Stun grenade",
+      "Tear gas",
+      "Sher-e-Bangla Agricultural University",
+      "Sher-e-Bangla Nagar Thana",
+      "Dhaka",
+      "Bangladesh",
+      "Bangladesh Secretariat"
+     ],
+     "testo_it": "Almeno 20 studenti sono rimasti feriti e diversi sono stati arrestati durante gli scontri con la polizia che ha sparato granate stordenti e gas lacrimogeni presso la Sher-e-Bangla Agricultural University a Sher-e-Bangla Nagar, Dhaka, Bangladesh, durante le proteste contro i piani del governo di spostare il Segretariato del Bangladesh su terreni assegnati all'università."
+    },
+    {
+     "testo": "At least five children are killed in a landslide caused by heavy rains in Nuevo Israel, Santo Domingo de los Tsáchilas Province, Ecuador, amid a national alert of dangerous weather due to the super El Niño.",
+     "contesto": [
+      "2026–2027 El Niño event"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6"
+      }
+     ],
+     "link": [
+      "Santo Domingo de los Tsáchilas Province",
+      "Ecuador",
+      "Super El Niño events",
+      "El Niño–Southern Oscillation"
+     ],
+     "testo_it": "Almeno cinque bambini vengono uccisi in una frana causata da forti piogge a Nuevo Israel, nella provincia di Santo Domingo de los Tsáchilas, in Ecuador, in mezzo a un allarme nazionale di condizioni meteorologiche pericolose a causa del super El Niño.",
+     "contesto_it": [
+      "Evento El Niño (2026-2027)"
+     ]
+    },
+    {
+     "testo": "Two people are killed when a section of a market building collapses in Singosari, Malang Regency, East Java, Indonesia.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/indonesia-malang-market-collapse-dfdc4c4d8009dd37ae5d5cd070f2fe23"
+      }
+     ],
+     "link": [
+      "Singosari",
+      "Malang Regency",
+      "East Java",
+      "Indonesia"
+     ],
+     "testo_it": "Due persone vengono uccise quando una sezione di un edificio di mercato crolla a Singosari, Malang Regency, East Java, Indonesia."
+    },
+    {
+     "testo": "United States media outlets report that a Canadian pilot, who distributed leaflets advocating political change over Havana, Cuba, on December 4, is missing after his aircraft crashed in Everglades National Park, Florida, U.S.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/pilot-who-dropped-leaflets-over-cuba-missing-after-crash-us-media"
+      }
+     ],
+     "link": [
+      "News media in the United States",
+      "Canada",
+      "Cuban dissident movement",
+      "Havana",
+      "Cuba",
+      "Everglades National Park",
+      "Florida",
+      "U.S."
+     ],
+     "testo_it": "I media statunitensi riferiscono che un pilota canadese, che ha distribuito volantini a favore del cambiamento politico sull'Avana, Cuba, il 4 dicembre, è scomparso dopo che il suo aereo si è schiantato nel Parco Nazionale delle Everglades, Florida, Stati Uniti."
+    },
+    {
+     "testo": "Sri Lankan police arrest 120 foreign nationals, including 39 Chinese nationals, 79 Vietnamese nationals, and two Cambodians, in a raid on a suspected scam center in Colombo.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via Arab News",
+       "url": "https://www.arabnews.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3015406"
+      }
+     ],
+     "link": [
+      "Sri Lanka",
+      "Law enforcement in Sri Lanka",
+      "China",
+      "Vietnam",
+      "Cambodia",
+      "Scam center",
+      "Colombo"
+     ],
+     "testo_it": "La polizia dello Sri Lanka arresta 120 cittadini stranieri, tra cui 39 cittadini cinesi, 79 cittadini vietnamiti e due cambogiani, in un raid su un presunto centro di truffa a Colombo."
     },
     {
      "testo": "The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow has won a third term in office, defeating United Democratic Party leader Ousainou Darboe.",
@@ -265,6 +470,7 @@
       "Mercedes-AMG Petronas F1 Team",
       "Kimi Antonelli",
       "List of Formula One World Drivers' Champions",
+      "Formula One drivers from Italy",
       "Alberto Ascari",
       "World Constructors' Championship",
       "Scuderia Ferrari"
@@ -272,6 +478,39 @@
      "testo_it": "Conclude il Campionato del Mondo di Formula Uno 2026, con il pilota Mercedes Kimi Antonelli che vince il Campionato del Mondo Piloti nella sua seconda stagione, il primo italiano a farlo da Alberto Ascari nel 1953. Mercedes vince anche il Campionato del Mondo Costruttori, con la Ferrari al secondo posto, e Red Bull Racing al terzo.",
      "contesto_it": [
       "Campionato del Mondo di Formula 1 (2026)"
+     ]
+    },
+    {
+     "testo": "In alpine skiing, Switzerland's Marco Odermatt wins the men's giant slalom in Beaver Creek, Colorado, United States, defeating Brazil's Lucas Pinheiro Braathen and setting a Swiss record with his 56th career World Cup victory.",
+     "contesto": [
+      "2026–27 FIS Alpine Ski World Cup"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/odermatt-takes-giant-slalom-title-beaver-creek"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/sports/odermatt-beats-pinheiro-braathen-beaver-creek-giant-slalom-win-sets-swiss-record-2026-12-06/"
+      }
+     ],
+     "link": [
+      "Alpine skiing",
+      "Switzerland",
+      "Marco Odermatt",
+      "2027 Alpine Skiing World Cup – Men's giant slalom",
+      "Beaver Creek, Colorado",
+      "Colorado",
+      "United States",
+      "Brazil",
+      "Lucas Pinheiro Braathen",
+      "FIS Alpine Ski World Cup"
+     ],
+     "testo_it": "Nello sci alpino, il svizzero Marco Odermatt vince lo slalom gigante maschile a Beaver Creek, Colorado, Stati Uniti, sconfiggendo il brasiliano Lucas Pinheiro Braathen e stabilendo un record svizzero con la sua 56a vittoria nella Coppa del Mondo in carriera.",
+     "contesto_it": [
+      "Coppa del Mondo di sci alpino FIS (2026-27)"
      ]
     },
     {
@@ -314,7 +553,7 @@
      "testo": "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All the seven attackers and a soldier are also killed in the ensuing shootout.",
      "contesto": [
       "Balochistan insurgency",
-      "Reko Diq Mine attack"
+      "2026 Reko Diq mine attack"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -336,7 +575,7 @@
      "testo_it": "Gli uomini armati del Fronte di Liberazione del Balochistan aprono il fuoco e prendono ostaggi nella miniera di Rikodiq in Balochistan, Pakistan, uccidendo otto persone, tra cui tre stranieri, e ferendone altre 14. Tutti i sette aggressori e un soldato vengono uccisi anche nella successiva sparatoria.",
      "contesto_it": [
       "Insurrezione del Balochistan",
-      "Reko Diq Attacco della miniera"
+      "Attacco alla miniera di Reko Diq (2026)"
      ]
     },
     {
@@ -367,7 +606,7 @@
      ]
     },
     {
-     "testo": "The remains of six Amerindians of the Kalina and Arawak peoples, who died in 1892 after being exhibited in a human zoo in Paris, France, are repatriated from the Musée de l'Homme and buried in Iracoubo, French Guiana.",
+     "testo": "The remains of six Amerindians of the Kalina and Lokono peoples, who died in 1892 after being exhibited in a human zoo in Paris, France, are repatriated from the Musée de l'Homme and buried in Iracoubo, French Guiana.",
      "contesto": [],
      "categoria": "Arts and culture",
      "fonti": [
@@ -379,7 +618,7 @@
      "link": [
       "Indigenous peoples of the Americas",
       "Kalina people",
-      "Arawak people",
+      "Lokono people",
       "Human zoo",
       "Paris",
       "France",
@@ -388,7 +627,26 @@
       "Iracoubo",
       "French Guiana"
      ],
-     "testo_it": "I resti di sei amerindi dei popoli Kalina e Arawak, morti nel 1892 dopo essere stati esposti in uno zoo umano a Parigi, in Francia, vengono rimpatriati dal Musée de l'Homme e sepolti a Iracoubo, nella Guyana francese."
+     "testo_it": "I resti di sei amerindi dei popoli Kalina e Lokono, morti nel 1892 dopo essere stati esposti in uno zoo umano a Parigi, in Francia, vengono rimpatriati dal Musée de l'Homme e sepolti a Iracoubo, nella Guyana francese."
+    },
+    {
+     "testo": "At least 37 people are killed and 95 others are hospitalized after consuming suspected methanol-contaminated illicit liquor in Balasore district, Odisha, India.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/world/south-asia/37-die-95-hospitalised-after-suspected-illicit-liquor-consumption-india-1624016"
+      }
+     ],
+     "link": [
+      "Methanol",
+      "Moonshine",
+      "Balasore district",
+      "Odisha",
+      "India"
+     ],
+     "testo_it": "Almeno 37 persone vengono uccise e altre 95 sono ricoverate in ospedale dopo aver consumato un sospetto liquore contaminato con metanolo nel distretto di Balasore, Odisha, in India."
     },
     {
      "testo": "Ten people are killed and six others are seriously injured after a collision between a bus and a taxi in Kassanda District, Uganda.",
@@ -727,6 +985,26 @@
       "Russian Armed Forces"
      ],
      "testo_it": "L'Austria annuncia che amplierà il servizio militare obbligatorio per i suoi cittadini maschi da sei mesi a nove mesi a partire dal gennaio 2027, citando la crescente minaccia rappresentata dall'aggressione militare russa come motivo dell'estensione."
+    },
+    {
+     "testo": "A Brazilian federal court provisionally authorizes social platform Discord to resume live streaming services exclusively for users verified as adults, following a nationwide suspension imposed in August 2026 after a 13-year-old girl died by suicide.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via The Manila Times",
+       "url": "https://www.manilatimes.net/2026/12/05/world/americas-emea/brazil-court-allows-discord-livestreams-suspended-over-teen-death/2484133"
+      }
+     ],
+     "link": [
+      "Brazil",
+      "Federal courts of Brazil",
+      "Social platform",
+      "Discord",
+      "Live streaming",
+      "Suicide in Brazil"
+     ],
+     "testo_it": "Un tribunale federale brasiliano autorizza provvisoriamente la piattaforma sociale Discord a riprendere i servizi di live streaming esclusivamente per gli utenti verificati da adulti, a seguito di una sospensione a livello nazionale imposta nell'agosto 2026 dopo che una ragazza di 13 anni è morta per suicidio."
     },
     {
      "testo": "Hundreds of demonstrators march through Yangon and Mandalay, Myanmar, in protest of the International Court of Justice's ruling in the Rohingya genocide case. The march was organized by the Patriotic Myanmar Monks Union and the Nationalist Brothers and Sisters group.",
