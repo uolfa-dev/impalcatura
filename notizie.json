@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-08T11:00:22Z",
+ "generato": "2026-12-08T23:37:46Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -80,8 +80,72 @@
    "data": "2026-12-08",
    "voci": [
     {
-     "testo": "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching 2,230 millimetres in 2026 and exceeding the previous record set in 1938.",
+     "testo": "Clashes break out in Jamalpur, Bangladesh, after Awami League members broadcast robbery alerts over loudspeakers to incite crowds, leading police to team up with Bangladesh Nationalist Party supporters and fire tear gas, rubber bullets, and stun grenades at protesters.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/crime-justice/news/6-arrested-after-clashes-between-police-al-activists-jamalpur-4355656"
+      }
+     ],
+     "link": [
+      "Jamalpur, Bangladesh",
+      "Bangladesh",
+      "Awami League",
+      "Robbery",
+      "Loudspeaker",
+      "Bangladesh Police",
+      "Bangladesh Nationalist Party",
+      "Tear gas",
+      "Rubber bullet",
+      "Stun grenade"
+     ],
+     "testo_it": "Scontri scoppiano a Jamalpur, in Bangladesh, dopo che i membri dell'Awami League hanno trasmesso avvisi di rapina su altoparlanti per incitare la folla, portando la polizia a collaborare con i sostenitori del Partito nazionalista del Bangladesh e gas lacrimogeni, proiettili di gomma e granate stordenti contro i manifestanti.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "Nine people, including five children, are killed as a boat overturns in a river in Bihar, India.",
      "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261209/82487595da214ae1a2b0b27e82f72ccc/c.html"
+      }
+     ],
+     "link": [
+      "Bihar",
+      "India"
+     ],
+     "testo_it": "Nove persone, tra cui cinque bambini, vengono uccise mentre una barca si rovescia in un fiume a Bihar, in India."
+    },
+    {
+     "testo": "A passenger bus plunges in to a ravine in Kohat, Khyber Pakhtunkhwa, Pakistan, killing nine people and wounding three more.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261208/f16909463f9c40359b0460b3dfa07e30/c.html"
+      }
+     ],
+     "link": [
+      "Kohat",
+      "Khyber Pakhtunkhwa",
+      "Pakistan"
+     ],
+     "testo_it": "Un autobus passeggeri si tuffa in un burrone a Kohat, Khyber Pakhtunkhwa, in Pakistan, uccidendo nove persone e ferendone altre tre."
+    },
+    {
+     "testo": "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching 2,230 mm (88 in) in 2026 and exceeding the previous record set in 1938.",
+     "contesto": [
+      "2026–2027 El Niño event"
+     ],
      "categoria": "Health and environment",
      "fonti": [
       {
@@ -94,7 +158,10 @@
       "Tokyo",
       "Climate of Japan"
      ],
-     "testo_it": "La Japan Meteorological Agency riporta le precipitazioni annuali più alte del centro di Tokyo da quando le misurazioni sono iniziate nel 1875, raggiungendo 2.230 millimetri nel 2026 e superando il precedente record stabilito nel 1938."
+     "testo_it": "La Japan Meteorological Agency riporta le precipitazioni annuali più alte del centro di Tokyo da quando le misurazioni sono iniziate nel 1875, raggiungendo 2.230 mm (88 in) nel 2026 e superando il record precedente stabilito nel 1938.",
+     "contesto_it": [
+      "Evento El Niño (2026-2027)"
+     ]
     },
     {
      "testo": "Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack.",
@@ -107,12 +174,13 @@
       }
      ],
      "link": [
-      "Australia Post"
+      "Australia Post",
+      "Cyberattack"
      ],
      "testo_it": "Australia Post annuncia che cinque milioni di clienti e 335.000 dipendenti sono stati trapelati in un attacco informatico."
     },
     {
-     "testo": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, with its website and app being brought down.",
+     "testo": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app.",
      "contesto": [],
      "categoria": "Law and crime",
      "fonti": [
@@ -125,7 +193,140 @@
       "Australia",
       "Woolworths (Australia)"
      ],
-     "testo_it": "La catena di supermercati australiana Woolworths è colpita dal suo secondo attacco informatico in una settimana, con il suo sito Web e l'app che vengono abbattuti."
+     "testo_it": "La catena di supermercati australiana Woolworths è colpita dal suo secondo attacco informatico in una settimana, abbattendo il suo sito web e la sua app."
+    },
+    {
+     "testo": "Brazilian military police detain a man who threatened to blow up his car outside the Ministry of Foreign Affairs headquarters in Brasília, prompting the evacuation of the Itamaraty Palace and the temporary closure of the Monumental Axis.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via CNA",
+       "url": "https://www.channelnewsasia.com/world/man-threatens-blow-up-car-in-front-brazils-foreign-ministry-police-6641531"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/americas/brazil-police-shut-down-key-brasilia-avenue-after-man-threatens-blow-up-car-2026-12-08/"
+      }
+     ],
+     "link": [
+      "Brazil",
+      "Military Police (Brazil)",
+      "Ministry of Foreign Affairs (Brazil)",
+      "Brasília",
+      "Itamaraty Palace",
+      "Monumental Axis"
+     ],
+     "testo_it": "La polizia militare brasiliana ha arrestato un uomo che minacciava di far saltare in aria la sua auto davanti al quartier generale del Ministero degli Affari Esteri a Brasília, provocando l'evacuazione del Palazzo Itamaraty e la chiusura temporanea dell'Asse Monumentale."
+    },
+    {
+     "testo": "Philippine police arrests two suspects during a manhunt operation in Quezon City, in relation to an arson attack that killed seven people in Mabalacat the previous day.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Daily Tribune",
+       "url": "https://tribune.net.ph/2026/12/08/suspected-mabalacat-arsonist-arrested-in-quezon-city"
+      }
+     ],
+     "link": [
+      "Philippines",
+      "Philippine National Police",
+      "Manhunt (law enforcement)",
+      "Quezon City",
+      "Arson",
+      "Mabalacat"
+     ],
+     "testo_it": "La polizia filippina arresta due sospetti durante un'operazione di caccia all'uomo a Quezon City, in relazione a un incendio doloso che ha ucciso sette persone a Mabalacat il giorno precedente."
+    },
+    {
+     "testo": "Turkish officials arrest several Istanbul municipality officials as part of an investigation into alleged illicit overseas transfers made via cryptocurrency platforms.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Hürriyet Daily News",
+       "url": "https://www.hurriyetdailynews.com/istanbul-officials-detained-in-money-laundering-probe-230296"
+      }
+     ],
+     "link": [
+      "Turkey",
+      "Istanbul",
+      "Cryptocurrency"
+     ],
+     "testo_it": "Funzionari turchi arrestano diversi funzionari municipali di Istanbul come parte di un'indagine su presunti trasferimenti illeciti all'estero effettuati tramite piattaforme di criptovaluta."
+    },
+    {
+     "testo": "Students at Amirkabir University of Technology in Tehran, Iran, stage an anti-government demonstration during government spokesperson Fatemeh Mohajerani's visit.",
+     "contesto": [
+      "2025–2026 Iranian protests"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261208-rare-protest-at-tehran-university-over-government-official-s-visit-reports"
+      }
+     ],
+     "link": [
+      "Amirkabir University of Technology",
+      "Tehran",
+      "Iran",
+      "Iranian opposition",
+      "Government of Iran",
+      "Fatemeh Mohajerani"
+     ],
+     "testo_it": "Gli studenti della Amirkabir University of Technology di Teheran, in Iran, organizzano una manifestazione anti-governativa durante la visita del portavoce del governo Fatemeh Mohajerani.",
+     "contesto_it": [
+      "Proteste iraniane (2025-2026)"
+     ]
+    },
+    {
+     "testo": "Over 350 Nepali workers protest at an electrical appliances factory in Ankara, Turkey, accusing the factory owner of underpaying them, denying overtime wages, and failing to provide benefits in their contracts.",
+     "contesto": [
+      "Workers' rights in Turkey"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Kathmandu Post",
+       "url": "https://kathmandupost.com/national/2026/12/08/350-nepali-workers-protest-alleged-exploitation-at-turkish-factory"
+      }
+     ],
+     "link": [
+      "Nepal",
+      "Labour migration from Nepal",
+      "Home appliance",
+      "Ankara",
+      "Turkey",
+      "Wage theft",
+      "Overtime"
+     ],
+     "testo_it": "Oltre 350 lavoratori nepalesi protestano in una fabbrica di elettrodomestici ad Ankara, in Turchia, accusando il proprietario della fabbrica di averli sottopagati, di aver negato i salari straordinari e di non aver fornito benefici nei loro contratti.",
+     "contesto_it": [
+      "Diritti dei lavoratori in Turchia"
+     ]
+    },
+    {
+     "testo": "Ulrich Siegmund of the Alternative for Germany party is elected Minister-President of the German state of Saxony-Anhalt, becoming the first far-right politician to lead a German state since 1945.",
+     "contesto": [],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "SZ.de",
+       "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-ministerpraesident-landtag-siegmund-afd-cdu-spd-li.3591920"
+      }
+     ],
+     "link": [
+      "Ulrich Siegmund",
+      "Alternative for Germany",
+      "Minister-President of Saxony-Anhalt",
+      "Germany",
+      "Saxony-Anhalt",
+      "Far-right politics in Germany",
+      "History of Germany (1990–present)"
+     ],
+     "testo_it": "Ulrich Siegmund del partito Alternativa per la Germania è eletto ministro-presidente dello stato tedesco di Sassonia-Anhalt, diventando il primo politico di estrema destra a guidare uno stato tedesco dal 1945."
     }
    ]
   },
@@ -186,10 +387,9 @@
      ]
     },
     {
-     "testo": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending extradition.",
+     "testo": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra, Santa Cruz Department, aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending extradition.",
      "contesto": [
-      "War on drugs",
-      "Brazilian drug war"
+      "Brazilian drug war, Bolivia–Brazil relations"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -202,26 +402,26 @@
       "Bolivia",
       "Bolivian National Police",
       "Santa Cruz de la Sierra",
+      "Santa Cruz Department",
       "Brazil",
       "Illegal drug trade",
       "Extradition"
      ],
-     "testo_it": "La polizia boliviana respinge un attacco di 32 uomini armati in un ospedale di Santa Cruz de la Sierra volto a liberare il trafficante di droga brasiliano Engri Junior de Almeida Maia, che rimane in custodia della polizia in attesa di estradizione.",
+     "testo_it": "La polizia boliviana respinge un attacco di 32 uomini armati su un ospedale a Santa Cruz de la Sierra, Dipartimento di Santa Cruz, volto a liberare il trafficante di droga brasiliano Engri Junior de Almeida Maia, che rimane in custodia della polizia in attesa di estradizione.",
      "contesto_it": [
-      "Guerra alla droga",
-      "La guerra alla droga brasiliana"
+      "Guerra della droga in Brasile, relazioni Bolivia-Brasile"
      ]
     },
     {
-     "testo": "Clashes continues for the second consecutive day between government forces and former state president Abdiaziz Laftagareen's loyalists in Baidoa, South West State, Somalia, with reports of about 100 fatalities.",
+     "testo": "Clashes continues for the second consecutive day between government forces and former state president Abdiaziz Laftagareen's loyalists in Baidoa, South West State, Somalia, with a total of nearly 200 fatalities confirmed.",
      "contesto": [
       "Somali Civil War"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia"
+       "nome": "AP",
+       "url": "https://apnews.com/article/somalia-clashes-baidoa-shabab-19ad64e111f10a0b29a2f5e74007099e"
       }
      ],
      "link": [
@@ -232,7 +432,7 @@
       "South West State of Somalia",
       "Somalia"
      ],
-     "testo_it": "Gli scontri continuano per il secondo giorno consecutivo tra le forze governative e i lealisti dell'ex presidente Abdiaziz Laftagareen a Baidoa, nel Sud-Ovest dello Stato, in Somalia, con notizie di circa 100 morti.",
+     "testo_it": "Gli scontri continuano per il secondo giorno consecutivo tra le forze governative e i lealisti dell'ex presidente Abdiaziz Laftagareen a Baidoa, nel Sud-Ovest dello Stato, in Somalia, con un totale di quasi 200 morti confermati.",
      "contesto_it": [
       "Guerra civile somala"
      ]
@@ -259,6 +459,30 @@
      "testo_it": "Human Rights Watch riporta di aver trovato prove che gli Emirati Arabi Uniti hanno addestrato mercenari colombiani e combattenti delle forze di supporto rapido e hanno emesso istruzioni operative durante la guerra civile sudanese.",
      "contesto_it": [
       "Guerra civile sudanese"
+     ]
+    },
+    {
+     "testo": "Eight gunmen of the Los Chapito gang are killed and two more arrested during a shootout with security forces in Concordia, Sinaloa, Mexico.",
+     "contesto": [
+      "Mexican drug war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "El Financiero",
+       "url": "https://www.elfinanciero.com.mx/estados/2026/12/06/operativo-en-concordia-sinaloa-abaten-a-8-agresores-y-detienen-a-2-personas-ligadas-a-los-chapitos/"
+      }
+     ],
+     "link": [
+      "Shootout",
+      "National Guard (Mexico)",
+      "Concordia, Sinaloa",
+      "Sinaloa",
+      "Mexico"
+     ],
+     "testo_it": "Otto uomini armati della banda di Los Chapito vengono uccisi e altri due arrestati durante una sparatoria con le forze di sicurezza a Concordia, Sinaloa, in Messico.",
+     "contesto_it": [
+      "Guerra alla droga in Messico"
      ]
     },
     {
@@ -381,7 +605,9 @@
     },
     {
      "testo": "Nine suspected Indian unmanned aerial vehicles violate Bangladeshi airspace before retreating following Bangladesh Air Force countermeasures.",
-     "contesto": [],
+     "contesto": [
+      "Bangladesh–India relations"
+     ],
      "categoria": "International relations",
      "fonti": [
       {
@@ -395,10 +621,13 @@
       "Airspace",
       "Bangladesh Air Force"
      ],
-     "testo_it": "Nove sospetti veicoli aerei indiani senza pilota violano lo spazio aereo del Bangladesh prima di ritirarsi in seguito alle contromisure dell'aeronautica del Bangladesh."
+     "testo_it": "Nove sospetti veicoli aerei indiani senza pilota violano lo spazio aereo del Bangladesh prima di ritirarsi in seguito alle contromisure dell'aeronautica del Bangladesh.",
+     "contesto_it": [
+      "Relazioni Bangladesh-India"
+     ]
     },
     {
-     "testo": "Seven people are killed and another is injured in an arson attack at a resettlement area in Mabalacat, Pampanga, Philippines.",
+     "testo": "Seven people, including four children, are killed, and another person is injured in an arson attack at a resettlement area in Mabalacat, Pampanga, Philippines.",
      "contesto": [],
      "categoria": "Law and crime",
      "fonti": [
@@ -414,7 +643,7 @@
       "Pampanga",
       "Philippines"
      ],
-     "testo_it": "Sette persone vengono uccise e un altro è ferito in un attacco incendiario in una zona di reinsediamento a Mabalacat, Pampanga, Filippine."
+     "testo_it": "Sette persone, tra cui quattro bambini, vengono uccise e un'altra persona è ferita in un incendio doloso in un'area di reinsediamento a Mabalacat, Pampanga, nelle Filippine."
     },
     {
      "testo": "Results from yesterday's election in Northern Cyprus indicate that the Republican Turkish Party won 25 out of 50 seats, falling one seat short of a majority. The National Unity Party goes into opposition with 18 seats.",
@@ -487,7 +716,7 @@
    "data": "2026-12-06",
    "voci": [
     {
-     "testo": "Six Palestinians, including the commander of Al-Qassam Brigades Nafez Sabih, as well as two children, are killed and nine more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades commander to be assassinated since the start of the war.",
+     "testo": "Six Palestinians are killed, including Nafez Sabih, commander of Al-Qassam Brigades, and two children, and nine more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades commander to be assassinated since the start of the war.",
      "contesto": [
       "Middle Eastern crisis",
       "Gaza war"
@@ -501,14 +730,14 @@
      ],
      "link": [
       "Palestinians",
-      "Al-Qassam Brigades",
       "Nafez Sabih",
+      "Al-Qassam Brigades",
       "Israel",
       "Airstrike",
       "Gaza City",
       "Targeted killing by Israel"
      ],
-     "testo_it": "Sei palestinesi, tra cui il comandante delle Brigate Al-Qassam Nafez Sabih, e due bambini, vengono uccisi e altri nove feriti in un attacco aereo israeliano contro un edificio a Gaza City. Sabih è il quinto comandante delle Brigate Al-Qassam ad essere assassinato dall'inizio della guerra.",
+     "testo_it": "Sei palestinesi vengono uccisi, tra cui Nafez Sabih, comandante delle Brigate Al-Qassam, e due bambini, e altri nove sono feriti in un attacco aereo israeliano contro un edificio a Gaza City. Sabih è il quinto comandante delle Brigate Al-Qassam ad essere assassinato dall'inizio della guerra.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra di Gaza"
@@ -541,7 +770,7 @@
      ]
     },
     {
-     "testo": "At least one person is killed, 20 others are injured, and several houses are vandalised as Bangladesh Nationalist Party and Awami League supporters clash with locally made weapons in a power grab over onion-cultivating farmland and local dominance in Saltha Upazila, Faridpur District, Bangladesh.",
+     "testo": "One person is killed, 20 others are injured, and several houses are vandalised as Bangladesh Nationalist Party and Awami League supporters clash with locally made weapons in a power grab over onion-cultivating farmland and local dominance in Saltha Upazila, Faridpur District, Bangladesh.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -561,7 +790,7 @@
       "Faridpur District",
       "Bangladesh"
      ],
-     "testo_it": "Almeno una persona viene uccisa, altre 20 sono ferite e diverse case sono vandalizzate mentre i sostenitori del Partito nazionalista del Bangladesh e dell'Awami League si scontrano con le armi prodotte localmente in una presa di potere sui terreni agricoli coltivati a cipolla e sul dominio locale a Saltha Upazila, nel distretto di Faridpur, in Bangladesh.",
+     "testo_it": "Una persona viene uccisa, altre 20 sono ferite e diverse case sono vandalizzate mentre i sostenitori del Partito nazionalista del Bangladesh e dell'Awami League si scontrano con le armi prodotte localmente in una presa di potere sui terreni agricoli coltivati a cipolla e sul dominio locale a Saltha Upazila, nel distretto di Faridpur, in Bangladesh.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
      ]
