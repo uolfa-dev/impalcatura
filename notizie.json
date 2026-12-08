@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-07T22:59:26Z",
+ "generato": "2026-12-08T11:00:22Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -77,11 +77,118 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-08",
+   "voci": [
+    {
+     "testo": "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching 2,230 millimetres in 2026 and exceeding the previous record set in 1938.",
+     "contesto": [],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/central-tokyo-logs-record-annual-rainfall-japan-weather-agency"
+      }
+     ],
+     "link": [
+      "Japan Meteorological Agency",
+      "Tokyo",
+      "Climate of Japan"
+     ],
+     "testo_it": "La Japan Meteorological Agency riporta le precipitazioni annuali più alte del centro di Tokyo da quando le misurazioni sono iniziate nel 1875, raggiungendo 2.230 millimetri nel 2026 e superando il precedente record stabilito nel 1938."
+    },
+    {
+     "testo": "Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+      }
+     ],
+     "link": [
+      "Australia Post"
+     ],
+     "testo_it": "Australia Post annuncia che cinque milioni di clienti e 335.000 dipendenti sono stati trapelati in un attacco informatico."
+    },
+    {
+     "testo": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, with its website and app being brought down.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+      }
+     ],
+     "link": [
+      "Australia",
+      "Woolworths (Australia)"
+     ],
+     "testo_it": "La catena di supermercati australiana Woolworths è colpita dal suo secondo attacco informatico in una settimana, con il suo sito Web e l'app che vengono abbattuti."
+    }
+   ]
+  },
+  {
    "data": "2026-12-07",
    "voci": [
     {
+     "testo": "Houthis claim that nine people were killed by Saudi airstrikes across the Dhale, Ibb, Sanaa, and Taiz governorates in Yemen, in retaliation for a Houthi drone strike on Al Faisaliah Tower in Riyadh, Saudi Arabia, the day before.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Yemen offensives"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit"
+      }
+     ],
+     "link": [
+      "Houthis",
+      "Dhale Governorate",
+      "Ibb Governorate",
+      "Sanaa",
+      "Taiz Governorate",
+      "Yemen",
+      "Al Faisaliah Tower",
+      "Riyadh",
+      "Saudi Arabia"
+     ],
+     "testo_it": "Gli Houthi sostengono che nove persone sono state uccise da attacchi aerei sauditi attraverso i governatorati di Dhale, Ibb, Sanaa e Taiz nello Yemen, in rappresaglia per un attacco di droni Houthi sulla Torre Al Faisaliah a Riyadh, in Arabia Saudita, il giorno prima.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Yemen offensive (2026)"
+     ]
+    },
+    {
+     "testo": "Pakistan launches airstrikes against a security outpost in Nimruz Province, Afghanistan, killing at least three security personnel and injuring four others.",
+     "contesto": [
+      "2026 Afghanistan–Pakistan war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"
+      }
+     ],
+     "link": [
+      "Pakistan Armed Forces",
+      "Airstrike",
+      "Nimruz Province",
+      "Afghanistan"
+     ],
+     "testo_it": "Il Pakistan lancia attacchi aerei contro un avamposto di sicurezza nella provincia di Nimruz, in Afghanistan, uccidendo almeno tre membri del personale di sicurezza e ferendone altri quattro.",
+     "contesto_it": [
+      "Guerra Afghanistan-Pakistan (2026)"
+     ]
+    },
+    {
      "testo": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending extradition.",
      "contesto": [
+      "War on drugs",
       "Brazilian drug war"
      ],
      "categoria": "Armed conflicts and attacks",
@@ -101,7 +208,107 @@
      ],
      "testo_it": "La polizia boliviana respinge un attacco di 32 uomini armati in un ospedale di Santa Cruz de la Sierra volto a liberare il trafficante di droga brasiliano Engri Junior de Almeida Maia, che rimane in custodia della polizia in attesa di estradizione.",
      "contesto_it": [
+      "Guerra alla droga",
       "La guerra alla droga brasiliana"
+     ]
+    },
+    {
+     "testo": "Clashes continues for the second consecutive day between government forces and former state president Abdiaziz Laftagareen's loyalists in Baidoa, South West State, Somalia, with reports of about 100 fatalities.",
+     "contesto": [
+      "Somali Civil War"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia"
+      }
+     ],
+     "link": [
+      "Somali Armed Forces",
+      "List of leaders of South West State of Somalia",
+      "Abdiaziz Laftagareen",
+      "Baidoa",
+      "South West State of Somalia",
+      "Somalia"
+     ],
+     "testo_it": "Gli scontri continuano per il secondo giorno consecutivo tra le forze governative e i lealisti dell'ex presidente Abdiaziz Laftagareen a Baidoa, nel Sud-Ovest dello Stato, in Somalia, con notizie di circa 100 morti.",
+     "contesto_it": [
+      "Guerra civile somala"
+     ]
+    },
+    {
+     "testo": "Human Rights Watch reports finding evidence that the United Arab Emirates trained Colombian mercenaries and Rapid Support Forces fighters and issued operational instructions during the Sudanese civil war.",
+     "contesto": [
+      "Sudanese civil war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/"
+      }
+     ],
+     "link": [
+      "Human Rights Watch",
+      "United Arab Emirates",
+      "Colombia",
+      "Rapid Support Forces",
+      "Sudan"
+     ],
+     "testo_it": "Human Rights Watch riporta di aver trovato prove che gli Emirati Arabi Uniti hanno addestrato mercenari colombiani e combattenti delle forze di supporto rapido e hanno emesso istruzioni operative durante la guerra civile sudanese.",
+     "contesto_it": [
+      "Guerra civile sudanese"
+     ]
+    },
+    {
+     "testo": "American mass media corporation The New York Times agrees to acquire the New Zealand-based online social cataloguing platform Letterboxd for US$330 million (NZ$610 million). The transaction is expected to conclude in early 2027.",
+     "contesto": [],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/new-york-times-acquires-letterboxd-330-million"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/new-york-times-buy-film-community-platform-letterboxd-330-million-2026-12-07/"
+      }
+     ],
+     "link": [
+      "United States",
+      "Mass media in the United States",
+      "The New York Times Company",
+      "Mergers and acquisitions",
+      "New Zealand",
+      "Social cataloging application",
+      "Letterboxd",
+      "United States dollar",
+      "New Zealand dollar"
+     ],
+     "testo_it": "Il New York Times accetta di acquisire la piattaforma di catalogazione sociale online Letterboxd con sede in Nuova Zelanda per US $ 330 milioni (NZ $ 610 milioni). La transazione dovrebbe concludersi all'inizio del 2027."
+    },
+    {
+     "testo": "Ecuadorian authorities search for up to 12 missing people in San Vicente, Manabí Province, after heavy rainfall associated with El Niño caused floods and landslides that killed at least nine people nationwide, including five children.",
+     "contesto": [
+      "2026–2027 El Niño event"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261207-a-dozen-ecuadorans-missing-in-deadly-el-nino-floods"
+      }
+     ],
+     "link": [
+      "Ecuador",
+      "San Vicente, Ecuador",
+      "Manabí Province",
+      "El Niño–Southern Oscillation"
+     ],
+     "testo_it": "Le autorità ecuadoriane cercano fino a 12 persone scomparse a San Vicente, nella provincia di Manabí, dopo che le forti piogge associate a El Niño hanno causato inondazioni e frane che hanno ucciso almeno nove persone a livello nazionale, tra cui cinque bambini.",
+     "contesto_it": [
+      "Evento El Niño (2026-2027)"
      ]
     },
     {
@@ -123,22 +330,26 @@
      "testo_it": "Una miniera d'oro illegale crolla a Lilongwe, in Malawi, uccidendo sei persone, tra cui due minori, e ferendone altre tre."
     },
     {
-     "testo": "Fourteen people in the Bartın Province of Turkey are killed after a explosion at a coal mine.",
+     "testo": "Fourteen people are injured after an explosion at a coal mine in Amasra District, Bartın Province, Turkey.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "Turkiye Today",
+       "nome": "Türkiye",
        "url": "https://www.turkiyetoday.com/nation/coal-mine-explosion-in-northern-turkiye-injures-14-rescue-operations-underway-3234048"
+      },
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261208/848cfb59f7fe4e4bab54adf7804228a3/c.html"
       }
      ],
      "link": [
+      "Coal mining",
+      "Amasra District",
       "Bartın Province",
-      "Provinces of Turkey",
-      "Turkey",
-      "Coal mining"
+      "Turkey"
      ],
-     "testo_it": "Quattordici persone nella provincia di Bartın in Turchia vengono uccise dopo un'esplosione in una miniera di carbone."
+     "testo_it": "Quattordici persone sono rimaste ferite dopo un'esplosione in una miniera di carbone nel distretto di Amasra, nella provincia di Bartın, in Turchia."
     },
     {
      "testo": "The Nigerian government declares the country Ebola-free after its only confirmed patient was medically evacuated to Switzerland in October.",
@@ -148,7 +359,11 @@
      "categoria": "Health and environment",
      "fonti": [
       {
-       "nome": "All Africa",
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"
+      },
+      {
+       "nome": "AllAfrica",
        "url": "https://allafrica.com/stories/202612070242.html"
       }
      ],
@@ -163,6 +378,43 @@
      "contesto_it": [
       "Epidemia di Ebola (2026), Ebola in Nigeria"
      ]
+    },
+    {
+     "testo": "Nine suspected Indian unmanned aerial vehicles violate Bangladeshi airspace before retreating following Bangladesh Air Force countermeasures.",
+     "contesto": [],
+     "categoria": "International relations",
+     "fonti": [
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/crime-justice/news/nine-indian-drones-violate-bangladesh-airspace-4355386"
+      }
+     ],
+     "link": [
+      "India",
+      "Unmanned aerial vehicle",
+      "Airspace",
+      "Bangladesh Air Force"
+     ],
+     "testo_it": "Nove sospetti veicoli aerei indiani senza pilota violano lo spazio aereo del Bangladesh prima di ritirarsi in seguito alle contromisure dell'aeronautica del Bangladesh."
+    },
+    {
+     "testo": "Seven people are killed and another is injured in an arson attack at a resettlement area in Mabalacat, Pampanga, Philippines.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Philippine Daily Inquirer",
+       "url": "https://newsinfo.inquirer.net/2353960/7-dead-including-4-kids-in-mabalacat-city-arso/"
+      }
+     ],
+     "link": [
+      "Arson attack",
+      "Population transfer",
+      "Mabalacat",
+      "Pampanga",
+      "Philippines"
+     ],
+     "testo_it": "Sette persone vengono uccise e un altro è ferito in un attacco incendiario in una zona di reinsediamento a Mabalacat, Pampanga, Filippine."
     },
     {
      "testo": "Results from yesterday's election in Northern Cyprus indicate that the Republican Turkish Party won 25 out of 50 seats, falling one seat short of a majority. The National Unity Party goes into opposition with 18 seats.",
@@ -189,17 +441,38 @@
      ]
     },
     {
+     "testo": "Brazilian researchers publish a study in Current Biology identifying what they describe as the world's largest tropical marine forest, an underwater ecosystem covering at least 14,500 square kilometres (5,600 sq mi) off the coasts of Bahia and Espírito Santo, Brazil.",
+     "contesto": [],
+     "categoria": "Science and technology",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/legal/litigation/brazil-scientists-map-worlds-largest-tropical-marine-forest-off-its-coast-2026-12-07/"
+      }
+     ],
+     "link": [
+      "Science and technology in Brazil",
+      "Current Biology",
+      "Tropical marine climate",
+      "Ecosystem",
+      "Bahia",
+      "Espírito Santo",
+      "Brazil"
+     ],
+     "testo_it": "I ricercatori brasiliani pubblicano uno studio in Current Biology che identifica quella che descrivono come la più grande foresta marina tropicale del mondo, un ecosistema sottomarino che copre almeno 14.500 chilometri quadrati (5.600 miglia quadrate) al largo delle coste di Bahia e Espírito Santo, in Brasile."
+    },
+    {
      "testo": "NASA releases the first science images taken by the Nancy Grace Roman Space Telescope.",
      "contesto": [],
      "categoria": "Science and technology",
      "fonti": [
       {
-       "nome": "Space.com",
-       "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
       },
       {
-       "nome": "ABC News",
-       "url": "https://abcnews.com/US/nasa-unveils-1st-images-new-roman-space-telescope/story?id=138730361"
+       "nome": "Space.com",
+       "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
       }
      ],
      "link": [
@@ -438,7 +711,7 @@
      ]
     },
     {
-     "testo": "Ten people are killed and 40 others are injured after a bus overturned on the national road between Guelmim and Tiznit, Morocco.",
+     "testo": "In Morocco, ten people are killed and 40 others are injured as a bus overturns on a road between Guelmim and Tiznit.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -448,11 +721,11 @@
       }
      ],
      "link": [
+      "Morocco",
       "Guelmim",
-      "Tiznit",
-      "Morocco"
+      "Tiznit"
      ],
-     "testo_it": "Dieci persone sono morte e altre 40 sono rimaste ferite dopo che un autobus è stato rovesciato sulla strada nazionale tra Guelmim e Tiznit, in Marocco."
+     "testo_it": "In Marocco, dieci persone vengono uccise e altre 40 sono ferite mentre un autobus si ribalta su una strada tra Guelmim e Tiznit."
     },
     {
      "testo": "Two people are killed when a section of a market building collapses in Singosari, Malang Regency, East Java, Indonesia.",
@@ -2144,494 +2417,6 @@
       "Salary cap"
      ],
      "testo_it": "La proprietà della Major League Baseball inizia un blocco della loro associazione di giocatori dopo che le parti non riescono a raggiungere un nuovo accordo di contrattazione collettiva il giorno prima per una disputa sul tetto salariale.",
-     "contesto_it": [
-      "Lockout della Major League Baseball (2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "data": "2026-12-01",
-   "voci": [
-    {
-     "testo": "Iran's Islamic Revolutionary Guard Corps says that three tankers have hit naval mines in the Strait of Hormuz.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "2026 Strait of Hormuz crisis"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/"
-      }
-     ],
-     "link": [
-      "Iran",
-      "Islamic Revolutionary Guard Corps",
-      "Tanker (ship)",
-      "Naval mine",
-      "Strait of Hormuz"
-     ],
-     "testo_it": "Il Corpo delle Guardie Rivoluzionarie Islamiche dell'Iran afferma che tre petroliere hanno colpito le mine navali nello Stretto di Hormuz.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "Stretto di Hormuz (2026)"
-     ]
-    },
-    {
-     "testo": "A United Nations investigation concludes that Israel likely committed war crimes in Lebanon, including murder and forcible transfer of civilians.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Hezbollah–Israel conflict, 2026 Lebanon war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "CNN",
-       "url": "https://edition.cnn.com/2026/12/01/middleeast/israel-committed-war-crimes-un-investigation-intl"
-      }
-     ],
-     "link": [
-      "United Nations",
-      "Israel",
-      "War crime",
-      "Lebanon"
-     ],
-     "testo_it": "Un'indagine delle Nazioni Unite conclude che Israele probabilmente ha commesso crimini di guerra in Libano, tra cui l'omicidio e il trasferimento forzato di civili.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Conflitto Hezbollah-Israele, guerra in Libano (2026)"
-     ]
-    },
-    {
-     "testo": "An overnight Russian missile and drone attack on Kyiv, Ukraine, kills at least six people and wounds around 27. A Russian airstrike also destroys a bridge in Cherkasy.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Kyiv strikes, Russian attacks on civilians in the Russo-Ukrainian war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5"
-      }
-     ],
-     "link": [
-      "Russian Armed Forces",
-      "Drone warfare",
-      "Kyiv",
-      "Ukraine",
-      "Airstrike",
-      "Cherkasy"
-     ],
-     "testo_it": "Un attacco missilistico e drone russo durante la notte a Kiev, in Ucraina, uccide almeno sei persone e ferite intorno al 27. Un attacco aereo russo distrugge anche un ponte a Cherkasy.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Attacchi di Kiev, attacchi russi contro i civili nella guerra russo-ucraina"
-     ]
-    },
-    {
-     "testo": "A car bomb explodes in the municipality of Villanueva, Zacatecas. A second explosion occurred shortly after noon in the municipality of Tabasco, about 65 kilometers away, damaging two vehicles and injuring one person.",
-     "contesto": [
-      "Mexican drug war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "DW",
-       "url": "https://www.dw.com/es/estallan-coches-bomba-en-zacatecas-una-regi%C3%B3n-clave-para-el-narcotr%C3%A1fico-en-m%C3%A9xico/a-80112182"
-      }
-     ],
-     "link": [
-      "Villanueva, Zacatecas",
-      "Zacatecas",
-      "Tabasco, Zacatecas"
-     ],
-     "testo_it": "Un'autobomba esplode nel comune di Villanueva, Zacatecas. Una seconda esplosione si è verificata poco dopo mezzogiorno nel comune di Tabasco, a circa 65 chilometri di distanza, danneggiando due veicoli e ferendo una persona.",
-     "contesto_it": [
-      "Guerra alla droga in Messico"
-     ]
-    },
-    {
-     "testo": "Pantone selects \"Aqua Splash\", a blend of blue and green, as its Color of the Year for 2027.",
-     "contesto": [],
-     "categoria": "Arts and culture",
-     "fonti": [
-      {
-       "nome": "NPR",
-       "url": "https://www.npr.org/2026/12/01/nx-s1-6060273/pantone-waves-in-aqua-splash-as-color-of-the-year-2027"
-      }
-     ],
-     "link": [
-      "Pantone",
-      "Blue",
-      "Green",
-      "Color of the Year"
-     ],
-     "testo_it": "Pantone seleziona \"Aqua Splash\", una miscela di blu e verde, come colore dell'anno per il 2027."
-    },
-    {
-     "testo": "A Libyan Air Force Antonov An-26 crashes near Al-Abraq Air Base in Derna District, Libya, killing multiple crew members.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261202/5676daec45e54ec89a62b6d73b355867/c.html"
-      }
-     ],
-     "link": [
-      "Libyan Air Force",
-      "Antonov An-26",
-      "Al Abraq International Airport",
-      "Derna District",
-      "Libya"
-     ],
-     "testo_it": "Antonov An-26 dell'aeronautica libica si schianta vicino alla base aerea di Al-Abraq nel distretto di Derna, in Libia, uccidendo più membri dell'equipaggio."
-    },
-    {
-     "testo": "Botswana's government reports that at least 41 elephants have died in the Central Kalahari Game Reserve, potentially from prolonged water shortages caused by damaged infrastructure.",
-     "contesto": [],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/forty-one-elephants-die-suspected-thirst-botswana"
-      }
-     ],
-     "link": [
-      "Botswana",
-      "Government of Botswana",
-      "Central Kalahari Game Reserve",
-      "Water scarcity in Africa"
-     ],
-     "testo_it": "Il governo del Botswana riferisce che almeno 41 elefanti sono morti nella riserva del gioco centrale del Kalahari, potenzialmente a causa di una prolungata carenza di acqua causata da infrastrutture danneggiate."
-    },
-    {
-     "testo": "North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured train in his first state visit to China. The visit will reportedly focus on promoting economic and trade ties between both countries.",
-     "contesto": [
-      "China–North Korea relations"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
-      }
-     ],
-     "link": [
-      "North Korea",
-      "Supreme Leader (North Korean title)",
-      "Kim Jong Un",
-      "Beijing",
-      "Taeyangho armoured train",
-      "State visit",
-      "China",
-      "List of international trips made by Kim Jong Un"
-     ],
-     "testo_it": "Il leader nordcoreano Kim Jong Un arriva a Pechino con il suo treno corazzato Taeyangho nella sua prima visita di stato in Cina. La visita si concentrerà sulla promozione dei legami economici e commerciali tra entrambi i paesi.",
-     "contesto_it": [
-      "Relazioni Cina-Corea del Nord"
-     ]
-    },
-    {
-     "testo": "Estonia closes all five border crossings with Russia following an attempted sabotage targeting Estonian defence manufacturers. The Estonian Internal Security Service attributes the incidents to Russian intelligence agencies.",
-     "contesto": [
-      "Estonia–Russia relations, Russian sabotage operations in Europe"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b"
-      }
-     ],
-     "link": [
-      "Estonia",
-      "Estonia–Russia border",
-      "Russia",
-      "Arms industry",
-      "Estonian Internal Security Service",
-      "Intelligence agencies of Russia"
-     ],
-     "testo_it": "L'Estonia chiude tutti e cinque i valichi di frontiera con la Russia a seguito di un tentativo di sabotaggio contro i produttori della difesa estone.",
-     "contesto_it": [
-      "Relazioni Estonia-Russia, operazioni di sabotaggio russo in Europa"
-     ]
-    },
-    {
-     "testo": "Qatar and Saudi Arabia sign a defense cooperation agreement in Riyadh.",
-     "contesto": [
-      "Qatar–Saudi Arabia relations"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement"
-      }
-     ],
-     "link": [
-      "Qatar",
-      "Saudi Arabia",
-      "Riyadh"
-     ],
-     "testo_it": "Qatar e Arabia Saudita firmano un accordo di cooperazione per la difesa a Riyadh.",
-     "contesto_it": [
-      "Relazioni Qatar-Arabia Saudita"
-     ]
-    },
-    {
-     "testo": "Paraguayan police arrest former first lady Leticia Ocampos, wife of ousted president Santiago Peña, on suspicion of illicit enrichment and money laundering in connection with the collapse of Ueno Bank.",
-     "contesto": [
-      "2026 Paraguayan banking crisis"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via RFI",
-       "url": "https://www.rfi.fr/en/international-news/20261201-paraguayan-former-first-lady-held-over-banking-scandal"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/americas/paraguay-orders-arrest-former-first-lady-leticia-ocampos-money-laundering-probe-2026-12-01/"
-      }
-     ],
-     "link": [
-      "Paraguay",
-      "Law enforcement in Paraguay",
-      "First Lady of Paraguay",
-      "Leticia Ocampos",
-      "President of Paraguay",
-      "Santiago Peña",
-      "Illicit enrichment",
-      "Money laundering",
-      "Ueno Bank"
-     ],
-     "testo_it": "La polizia paraguaiana arresta l'ex first lady Leticia Ocampos, moglie del presidente estromesso Santiago Peña, con l'accusa di arricchimento illecito e riciclaggio di denaro in relazione al crollo della Ueno Bank.",
-     "contesto_it": [
-      "Crisi bancaria paraguaiana (2026)"
-     ]
-    },
-    {
-     "testo": "The United States House of Representatives passes the Epstein Files Transparency Act II, which allows victims of Jeffrey Epstein to sue the United States Department of Justice over its failure to comply with the Epstein Files Transparency Act.",
-     "contesto": [
-      "Epstein files"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "The Hill",
-       "url": "https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/amp/"
-      }
-     ],
-     "link": [
-      "United States House of Representatives",
-      "Jeffrey Epstein",
-      "United States Department of Justice",
-      "Epstein Files Transparency Act"
-     ],
-     "testo_it": "La Camera dei Rappresentanti degli Stati Uniti approva l'Epstein Files Transparency Act II, che consente alle vittime di Jeffrey Epstein di citare in giudizio il Dipartimento di Giustizia degli Stati Uniti per il suo mancato rispetto dell'Epstein Files Transparency Act.",
-     "contesto_it": [
-      "File di Epstein"
-     ]
-    },
-    {
-     "testo": "An El Salvadoran court begins the mass trial of 563 alleged Barrio 18 gang members accused of 14,497 offences, including terrorism and rebellion.",
-     "contesto": [
-      "Salvadoran gang crackdown"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/mass-trial-alleged-gang-members-starts-el-salvador"
-      }
-     ],
-     "link": [
-      "El Salvador",
-      "Judiciary of El Salvador",
-      "Barrio 18",
-      "Terrorism",
-      "Rebellion"
-     ],
-     "testo_it": "Un tribunale salvadoregno inizia il processo di massa di 563 presunti membri della banda Barrio 18 accusati di 14.497 reati, tra cui il terrorismo e la ribellione.",
-     "contesto_it": [
-      "Repressione della banda salvadoregna"
-     ]
-    },
-    {
-     "testo": "A family court in Kobe, Hyōgo Prefecture, Japan, recognizes the marriage of a Japanese woman and her French wife and orders Amagasaki authorities to register it, marking the country's first judicial recognition of a same-sex marriage performed overseas under its family registration law.",
-     "contesto": [
-      "Recognition of same-sex unions in Japan"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via The Manila Times",
-       "url": "https://www.manilatimes.net/2026/12/05/world/asia-oceania/japan-court-recognizes-overseas-same-sex-marriage/2483950"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/japan-court-recognises-overseas-same-sex-marriage-first-of-its-kind-ruling-2026-12-04/"
-      }
-     ],
-     "link": [
-      "Judicial system of Japan",
-      "Kobe",
-      "Hyōgo Prefecture",
-      "Japan",
-      "Marriage in Japan",
-      "France",
-      "Amagasaki",
-      "Same-sex marriage",
-      "Family law in Japan"
-     ],
-     "testo_it": "Un tribunale di famiglia a Kobe, nella prefettura di Hyōgo, in Giappone, riconosce il matrimonio di una donna giapponese e di sua moglie francese e ordina alle autorità di Amagasaki di registrarlo, segnando il primo riconoscimento giudiziario del paese di un matrimonio omosessuale eseguito all'estero in base alla sua legge sulla registrazione della famiglia.",
-     "contesto_it": [
-      "Riconoscimento delle unioni omosessuali in Giappone"
-     ]
-    },
-    {
-     "testo": "Israel's Yashar party, led by former Israel Defense Forces general Gadi Eisenkot, says it has reached a coalition agreement with opposition leaders Naftali Bennett of Together and Yair Lapid of Yesh Atid, and is ready to form the next Israeli government.",
-     "contesto": [
-      "2026 Israeli legislative election",
-      "Thirty-eighth government of Israel"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
-      }
-     ],
-     "link": [
-      "Israel",
-      "Yashar (political party)",
-      "Israel Defense Forces",
-      "Gadi Eisenkot",
-      "Naftali Bennett",
-      "Together (Israel)",
-      "Yair Lapid",
-      "Yesh Atid",
-      "Cabinet of Israel"
-     ],
-     "testo_it": "Il partito israeliano Yashar, guidato dall'ex generale delle Forze di Difesa israeliane Gadi Eisenkot, afferma di aver raggiunto un accordo di coalizione con i leader dell'opposizione Naftali Bennett di Together e Yair Lapid di Yesh Atid, ed è pronto a formare il prossimo governo israeliano.",
-     "contesto_it": [
-      "Elezioni legislative israeliane (2026)",
-      "Il trentottesimo governo di Israele"
-     ]
-    },
-    {
-     "testo": "The Victorian Greens are projected to form the opposition in the Victorian Legislative Assembly, becoming the first political party to form opposition on a state or federal level outside of the Australian Labor Party and Liberal–National Coalition in modern Australian history.",
-     "contesto": [
-      "2026 Victorian state election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "ABC News Australia",
-       "url": "https://www.abc.net.au/news/2026-12-01/ellen-sandell-victorian-greens-opposition-leader/107447104"
-      },
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/c6wy07zjwkkro"
-      }
-     ],
-     "link": [
-      "Victorian Greens",
-      "Opposition (Australia)",
-      "Victorian Legislative Assembly",
-      "Political parties in Australia",
-      "States and territories of Australia",
-      "Australian Government",
-      "Australian Labor Party",
-      "Liberal–National Coalition",
-      "Australia"
-     ],
-     "testo_it": "I Verdi vittoriani sono proiettati a formare l'opposizione nell'Assemblea legislativa vittoriana, diventando il primo partito politico a formare opposizione a livello statale o federale al di fuori del partito laburista australiano e della coalizione liberale-nazionale nella storia australiana moderna.",
-     "contesto_it": [
-      "Elezioni statali vittoriane (2026)"
-     ]
-    },
-    {
-     "testo": "The lower house of the Indian Parliament passes a bill to expand its chamber from 550 to 850 seats. The bill now heads to the upper house for approval.",
-     "contesto": [
-      "Constitution (132nd Amendment) Bill, 2026"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Saudi Gazette",
-       "url": "https://saudigazette.com.sa/article/666667/world/modi-governments-bills-to-expand-parliament-clear-first-hurdle"
-      }
-     ],
-     "link": [
-      "Lok Sabha",
-      "India",
-      "Parliament of India",
-      "Rajya Sabha"
-     ],
-     "testo_it": "La camera bassa del Parlamento indiano passa un disegno di legge per espandere la sua camera da 550 a 850 posti. Il disegno di legge ora si dirige alla camera alta per l'approvazione.",
-     "contesto_it": [
-      "Costituzione (132° Emendamento) Bill, 2026"
-     ]
-    },
-    {
-     "testo": "United States Federal Aviation Administration administrator Bryan Bedford reports to the House Committee on Transportation and Infrastructure that the installation of a network router on a faulty fiber-optic line in Arkansas caused the November 13 nationwide ground stop.",
-     "contesto": [
-      "2026 FAA nationwide ground stop"
-     ],
-     "categoria": "Science and technology",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261201-top-us-aviation-regulator-offers-new-details-on-november-outage"
-      }
-     ],
-     "link": [
-      "United States",
-      "Federal Aviation Administration",
-      "Bryan Bedford",
-      "United States House Committee on Transportation and Infrastructure",
-      "Network router",
-      "Fiber-optic",
-      "Arkansas",
-      "Nationwide ground stop"
-     ],
-     "testo_it": "L'amministratore della Federal Aviation Administration degli Stati Uniti Bryan Bedford riferisce alla House Committee on Transportation and Infrastructure che l'installazione di un router di rete su una linea in fibra ottica difettosa in Arkansas ha causato l'arresto a terra nazionale del 13 novembre.",
-     "contesto_it": [
-      "FAA fermata a livello nazionale (2026)"
-     ]
-    },
-    {
-     "testo": "Commissioner of Baseball Rob Manfred announces that Major League Baseball will lock out its players once the collective bargaining agreement between the league and its players' union expires at the end of the day.",
-     "contesto": [
-      "2026 Major League Baseball lockout"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "ESPN",
-       "url": "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/sports/mlb-lock-out-players-after-labor-talks-fail-produce-deal-2026-12-02/"
-      }
-     ],
-     "link": [
-      "Commissioner of Baseball",
-      "Rob Manfred",
-      "Major League Baseball",
-      "Lockout (industry)",
-      "Collective bargaining agreement",
-      "Major League Baseball Players Association"
-     ],
-     "testo_it": "Il commissario di Baseball Rob Manfred annuncia che la Major League Baseball chiuderà i suoi giocatori una volta che il contratto collettivo tra la lega e il sindacato dei suoi giocatori scadrà alla fine della giornata.",
      "contesto_it": [
       "Lockout della Major League Baseball (2026)"
      ]
