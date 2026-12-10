@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-10T03:15:44Z",
+ "generato": "2026-12-10T18:27:21Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -9,6 +9,21 @@
   "completa": true
  },
  "itn": [
+  {
+   "testo": "American comic book writer Frank Miller dies at the age of 69.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+    }
+   ],
+   "link": [
+    "Frank Miller"
+   ],
+   "testo_it": "Lo scrittore di fumetti americano Frank Miller muore all'età di 69 anni."
+  },
   {
    "testo": "Adama Barrow wins re-election to a third consecutive term in the Gambian presidential election.",
    "contesto": [],
@@ -59,56 +74,87 @@
     "Super El Niño events"
    ],
    "testo_it": "L'Organizzazione meteorologica mondiale dichiara l'attuale El Niño come il più forte El Niño da quando i documenti moderni sono iniziati nel 1950."
-  },
-  {
-   "testo": "The parliament of Papua New Guinea rejects the 2019 independence referendum of Bougainville.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum"
-    }
-   ],
-   "link": [
-    "National Parliament of Papua New Guinea",
-    "2019 Bougainvillean independence referendum",
-    "Autonomous Region of Bougainville"
-   ],
-   "testo_it": "Il parlamento della Papua Nuova Guinea respinge il referendum sull'indipendenza del 2019 di Bougainville."
   }
  ],
  "giorni": [
   {
    "data": "2026-12-10",
-   "voci": []
+   "voci": [
+    {
+     "testo": "Three Palestinians are killed, including a child, and 40 more are rescued after two structures collapse in Gaza City amid heavy rains.",
+     "contesto": [
+      "Gaza humanitarian crisis"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/kmds9h?update=5230940"
+      }
+     ],
+     "link": [
+      "Palestinians",
+      "Gaza City"
+     ],
+     "testo_it": "Tre palestinesi vengono uccisi, tra cui un bambino, e altri 40 vengono salvati dopo il crollo di due strutture a Gaza City in mezzo a forti piogge.",
+     "contesto_it": [
+      "Crisi umanitaria di Gaza"
+     ]
+    },
+    {
+     "testo": "The United Kingdom's Home Secretary Shabana Mahmood bans Eritrean nationals from entering the UK after the Eritrean government refused to take back failed asylum seekers.",
+     "contesto": [
+      "Eritrea–United Kingdom relations, English Channel illegal migrant crossings"
+     ],
+     "categoria": "International relations",
+     "fonti": [
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
+      }
+     ],
+     "link": [
+      "United Kingdom",
+      "Home Secretary",
+      "Shabana Mahmood",
+      "Eritrea",
+      "Eritrean government",
+      "Asylum seeker"
+     ],
+     "testo_it": "Il ministro dell'Interno del Regno Unito, Shabana Mahmood, vieta ai cittadini eritrei di entrare nel Regno Unito dopo che il governo eritreo si è rifiutato di riprendere i richiedenti asilo falliti.",
+     "contesto_it": [
+      "Relazioni Eritrea-Regno Unito, traversate illegali di migranti nella Manica"
+     ]
+    },
+    {
+     "testo": "The South Korean National Assembly votes 169–4 to impeach the Chief Justice of the Supreme Court Cho Hee-dae due to various allegations such as failure to safeguard judicial independence during the 2024 martial law crisis and alleged irregularities regarding the handling of an election law case against then-presidential candidate Lee Jae Myung.",
+     "contesto": [],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "The Korea Herald",
+       "url": "https://www.koreaherald.com/article/10966022"
+      }
+     ],
+     "link": [
+      "South Korea",
+      "National Assembly (South Korea)",
+      "Impeachment",
+      "Chief Justice of the Supreme Court of Korea",
+      "Supreme Court of Korea",
+      "Cho Hee-dae",
+      "Judicial independence",
+      "2024 South Korean martial law crisis",
+      "Election law",
+      "Lee Jae Myung"
+     ],
+     "testo_it": "L'Assemblea nazionale sudcoreana vota 169-4 per mettere sotto accusa il giudice supremo della Corte suprema Cho Hee-dae a causa di varie accuse come la mancata salvaguardia dell'indipendenza giudiziaria durante la crisi della legge marziale del 2024 e presunte irregolarità per quanto riguarda la gestione di un caso di legge elettorale contro l'allora candidato presidenziale Lee Jae Myung."
+    }
+   ]
   },
   {
    "data": "2026-12-09",
    "voci": [
-    {
-     "testo": "The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people.",
-     "contesto": [
-      "Houthi–Saudi conflict, Yemeni civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
-      }
-     ],
-     "link": [
-      "Houthis",
-      "Kingdom Centre",
-      "Riyadh",
-      "Saudi Arabia"
-     ],
-     "testo_it": "Gli Houthi lanciano un attacco missilistico contro il grattacielo del Kingdom Centre a Riyadh, in Arabia Saudita, danneggiandolo e ferendo 13 persone.",
-     "contesto_it": [
-      "Conflitto Houthi-saudita, guerra civile yemenita"
-     ]
-    },
     {
      "testo": "Indonesian president Prabowo Subianto directs security forces to prevent further ethnic violence in Papua following riots triggered by an attack on Papuan students in Kendari, Southeast Sulawesi. The military evacuates more than 5,100 people from Wamena, Jayawijaya Regency.",
      "contesto": [
@@ -125,7 +171,7 @@
       "Indonesia",
       "President of Indonesia",
       "Prabowo Subianto",
-      "Indonesian Special Forces",
+      "Indonesian Armed Forces",
       "Papua conflict",
       "Papua (province)",
       "Kendari",
@@ -161,6 +207,29 @@
      "testo_it": "Una persona viene uccisa e un'altra ferita in un tentativo di attacco con droni sull'elicottero del presidente colombiano Abelardo de la Espriella a Pasto, nel dipartimento di Nariño.",
      "contesto_it": [
       "Conflitto colombiano"
+     ]
+    },
+    {
+     "testo": "The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people.",
+     "contesto": [
+      "Houthi–Saudi conflict, Yemeni civil war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
+      }
+     ],
+     "link": [
+      "Houthis",
+      "Kingdom Centre",
+      "Riyadh",
+      "Saudi Arabia"
+     ],
+     "testo_it": "Gli Houthi lanciano un attacco missilistico contro il grattacielo del Kingdom Centre a Riyadh, in Arabia Saudita, danneggiandolo e ferendo 13 persone.",
+     "contesto_it": [
+      "Conflitto Houthi-saudita, guerra civile yemenita"
      ]
     },
     {
@@ -269,7 +338,7 @@
      ]
     },
     {
-     "testo": "The Crown Prosecution Service of England and Wales announces that influencer Andrew Tate has been charged with four counts of sexual activity with a 15-year-old girl in 2012.",
+     "testo": "The Crown Prosecution Service of England and Wales announces that manosphere influencer Andrew Tate has been charged with four counts of sexual activity with a 15-year-old girl in 2012.",
      "contesto": [
       "Legal affairs of the Tate brothers"
      ],
@@ -287,11 +356,12 @@
      "link": [
       "Crown Prosecution Service",
       "England and Wales",
+      "Manosphere",
       "Influencer",
       "Andrew Tate",
       "Sexual offences in the United Kingdom"
      ],
-     "testo_it": "Il Crown Prosecution Service of England and Wales annuncia che l'influencer Andrew Tate è stato accusato di quattro accuse di attività sessuale con una ragazza di 15 anni nel 2012.",
+     "testo_it": "Il Crown Prosecution Service of England and Wales annuncia che l'influencer della manosfera Andrew Tate è stato accusato di quattro accuse di attività sessuale con una ragazza di 15 anni nel 2012.",
      "contesto_it": [
       "Gli affari legali dei fratelli Tate"
      ]
