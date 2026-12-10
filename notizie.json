@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-09T11:37:21Z",
+ "generato": "2026-12-10T03:15:44Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -44,6 +44,23 @@
    "testo_it": "Le rivolte nella Nuova Guinea occidentale scoppiano dopo l'uccisione di un manifestante pro-indipendenza da parte di una folla a Kendari, lasciando 62 morti."
   },
   {
+   "testo": "The World Meteorological Organization declares the current El Niño as the strongest El Niño since modern records began in 1950.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
+    }
+   ],
+   "link": [
+    "World Meteorological Organization",
+    "2026–2027 El Niño event",
+    "Super El Niño events"
+   ],
+   "testo_it": "L'Organizzazione meteorologica mondiale dichiara l'attuale El Niño come il più forte El Niño da quando i documenti moderni sono iniziati nel 1950."
+  },
+  {
    "testo": "The parliament of Papua New Guinea rejects the 2019 independence referendum of Bougainville.",
    "contesto": [],
    "categoria": "In primo piano",
@@ -59,46 +76,20 @@
     "Autonomous Region of Bougainville"
    ],
    "testo_it": "Il parlamento della Papua Nuova Guinea respinge il referendum sull'indipendenza del 2019 di Bougainville."
-  },
-  {
-   "testo": "British actor Michael Caine dies at the age of 93.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Michael_Caine"
-    }
-   ],
-   "link": [
-    "Michael Caine"
-   ],
-   "testo_it": "L'attore britannico Michael Caine muore all'età di 93 anni."
-  },
-  {
-   "testo": "American investor and philanthropist Warren Buffett dies at the age of 96.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
-    }
-   ],
-   "link": [
-    "Warren Buffett"
-   ],
-   "testo_it": "L'investitore e filantropo americano Warren Buffett muore all'età di 96 anni."
   }
  ],
  "giorni": [
   {
+   "data": "2026-12-10",
+   "voci": []
+  },
+  {
    "data": "2026-12-09",
    "voci": [
     {
-     "testo": "Yemen's Houthis launch a missile attack on Kingdom Centre in Riyadh, Saudi Arabia, damaging the skyscraper and injuring 13 people.",
+     "testo": "The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people.",
      "contesto": [
-      "Houthi–Saudi conflict"
+      "Houthi–Saudi conflict, Yemeni civil war"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -108,20 +99,72 @@
       }
      ],
      "link": [
-      "Yemen",
       "Houthis",
       "Kingdom Centre",
       "Riyadh",
-      "Saudi Arabia",
-      "Skyscraper"
+      "Saudi Arabia"
      ],
-     "testo_it": "Gli Houthi dello Yemen lanciano un attacco missilistico contro il Kingdom Centre a Riyadh, in Arabia Saudita, danneggiando il grattacielo e ferendo 13 persone.",
+     "testo_it": "Gli Houthi lanciano un attacco missilistico contro il grattacielo del Kingdom Centre a Riyadh, in Arabia Saudita, danneggiandolo e ferendo 13 persone.",
      "contesto_it": [
-      "Conflitto Houthi-saudita"
+      "Conflitto Houthi-saudita, guerra civile yemenita"
      ]
     },
     {
-     "testo": "Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 billion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company.",
+     "testo": "Indonesian president Prabowo Subianto directs security forces to prevent further ethnic violence in Papua following riots triggered by an attack on Papuan students in Kendari, Southeast Sulawesi. The military evacuates more than 5,100 people from Wamena, Jayawijaya Regency.",
+     "contesto": [
+      "2026 Papua riots"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261209-indonesia-orders-forces-to-prevent-wider-violence-in-papua"
+      }
+     ],
+     "link": [
+      "Indonesia",
+      "President of Indonesia",
+      "Prabowo Subianto",
+      "Indonesian Special Forces",
+      "Papua conflict",
+      "Papua (province)",
+      "Kendari",
+      "Southeast Sulawesi",
+      "Indonesian National Armed Forces",
+      "Wamena",
+      "Jayawijaya Regency"
+     ],
+     "testo_it": "Il presidente indonesiano Prabowo Subianto dirige le forze di sicurezza per prevenire ulteriori violenze etniche in Papua a seguito di rivolte scatenate da un attacco agli studenti papuani a Kendari, nel sud-est del Sulawesi.",
+     "contesto_it": [
+      "Rivolte di Papua (2026)"
+     ]
+    },
+    {
+     "testo": "One person is killed and another injured in an attempted drone attack on the helicopter of Colombian president Abelardo de la Espriella in Pasto, Nariño Department. The president is unharmed.",
+     "contesto": [
+      "Colombian conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09"
+      }
+     ],
+     "link": [
+      "Colombia",
+      "President of Colombia",
+      "Abelardo de la Espriella",
+      "Pasto",
+      "Nariño Department"
+     ],
+     "testo_it": "Una persona viene uccisa e un'altra ferita in un tentativo di attacco con droni sull'elicottero del presidente colombiano Abelardo de la Espriella a Pasto, nel dipartimento di Nariño.",
+     "contesto_it": [
+      "Conflitto colombiano"
+     ]
+    },
+    {
+     "testo": "Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company.",
      "contesto": [
       "AI boom"
      ],
@@ -142,13 +185,35 @@
       "Mergers and acquisitions",
       "Economy of South Korea"
      ],
-     "testo_it": "Samsung Electronics si impegna ad acquistare il produttore americano di sistemi di raffreddamento Modexus Solutions per US $ 14,5 miliardi ( 19,1 miliardi) per espandere la sua attività di infrastruttura AI, in quella che sarebbe la più grande acquisizione all'estero da parte di una società sudcoreana.",
+     "testo_it": "Samsung Electronics si impegna ad acquistare il produttore americano di sistemi di raffreddamento Modexus Solutions per 14,5 miliardi di dollari (19,1 trilioni di sterline) per espandere il suo business delle infrastrutture AI, in quella che sarebbe la più grande acquisizione all'estero da parte di una società sudcoreana.",
      "contesto_it": [
       "Boom AI"
      ]
     },
     {
-     "testo": "The Philippines' Sandiganbayan orders the arrest of Senator Loren Legarda, her son Representative Leandro Leviste, and former energy secretary Alfonso Cusi on plunder charges involving alleged irregularities in government-awarded solar energy contracts worth ₱35.8 billion (US$557 million).",
+     "testo": "At least eleven people are killed and widespread power outages are reported due to violent storms in Asunción, Paraguay.",
+     "contesto": [
+      "2026–2027 El Niño event"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/paraguay-asuncion-storms-el-nino-extreme-weather-power-outage-alliana-a8c49ac0373811f0172a8c92c8662159"
+      }
+     ],
+     "link": [
+      "Power outage",
+      "Asunción",
+      "Paraguay"
+     ],
+     "testo_it": "Almeno undici persone vengono uccise e si registrano interruzioni di corrente diffuse a causa di violente tempeste ad Asunción, in Paraguay.",
+     "contesto_it": [
+      "Evento El Niño (2026-2027)"
+     ]
+    },
+    {
+     "testo": "The Philippines' Sandiganbayan appellate court orders the arrest of senator Loren Legarda, her son, representative Leandro Leviste, and former energy secretary Alfonso Cusi on plunder charges involving alleged irregularities in government-awarded solar energy contracts worth ₱35.8 billion (US$557 million).",
      "contesto": [
       "Corruption in the Philippines"
      ],
@@ -162,6 +227,7 @@
      "link": [
       "Philippines",
       "Sandiganbayan",
+      "Appellate court",
       "Senator of the Philippines",
       "Loren Legarda",
       "House of Representatives of the Philippines",
@@ -173,13 +239,141 @@
       "Renewable energy in the Philippines",
       "Philippine peso"
      ],
-     "testo_it": "Sandiganbayan delle Filippine ordina l'arresto del senatore Loren Legarda, del figlio rappresentante Leandro Leviste e dell'ex segretario all'energia Alfonso Cusi con accuse di saccheggio che coinvolgono presunte irregolarità nei contratti di energia solare assegnati dal governo per un valore di  35,8 miliardi (US $ 557 milioni).",
+     "testo_it": "La corte d'appello filippina Sandiganbayan ordina l'arresto del senatore Loren Legarda, di suo figlio, rappresentante Leandro Leviste, e dell'ex segretario all'energia Alfonso Cusi per accuse di saccheggio che coinvolgono presunte irregolarità nei contratti di energia solare assegnati dal governo per un valore di  35,8 miliardi (557 milioni di dollari).",
      "contesto_it": [
       "La corruzione nelle Filippine"
      ]
     },
     {
-     "testo": "The United Federal Assembly of Switzerland votes to elect a Federal Councillor that will replace president Guy Parmelin, who is retiring at the end of the year.",
+     "testo": "The departmental headquarters of the Justicialist Party in Rosario, Argentina, is targeted in an arson attack involving an improvised incendiary device which damaged its entrance doors but resulted in no injuries.",
+     "contesto": [
+      "Crime in Argentina"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Diario El Clarín in Spanish",
+       "url": "https://www.clarin.com/videos/ataque-incendiario-quemaron-puerta-pj-rosario_3_bIVgpwQa3o.html"
+      }
+     ],
+     "link": [
+      "Justicialist Party",
+      "Rosario",
+      "Argentina",
+      "Arson",
+      "Incendiary device"
+     ],
+     "testo_it": "Il quartier generale del Partito Giusticialista a Rosario, in Argentina, è preso di mira in un attacco incendiario che coinvolge un dispositivo incendiario improvvisato che ha danneggiato le sue porte d'ingresso ma non ha provocato feriti.",
+     "contesto_it": [
+      "Criminalità in Argentina"
+     ]
+    },
+    {
+     "testo": "The Crown Prosecution Service of England and Wales announces that influencer Andrew Tate has been charged with four counts of sexual activity with a 15-year-old girl in 2012.",
+     "contesto": [
+      "Legal affairs of the Tate brothers"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/c6jeqpj7zvwjo"
+      },
+      {
+       "nome": "CNN",
+       "url": "https://edition.cnn.com/2026/12/09/uk/andrew-tate-further-charges-uk-intl"
+      }
+     ],
+     "link": [
+      "Crown Prosecution Service",
+      "England and Wales",
+      "Influencer",
+      "Andrew Tate",
+      "Sexual offences in the United Kingdom"
+     ],
+     "testo_it": "Il Crown Prosecution Service of England and Wales annuncia che l'influencer Andrew Tate è stato accusato di quattro accuse di attività sessuale con una ragazza di 15 anni nel 2012.",
+     "contesto_it": [
+      "Gli affari legali dei fratelli Tate"
+     ]
+    },
+    {
+     "testo": "Israeli forces rearrest Palestinian legislator and Popular Front for the Liberation of Palestine member Khalida Jarrar in Ramallah, West Bank, following her release from Israeli custody in January 2025 under a Gaza ceasefire agreement.",
+     "contesto": [
+      "Palestinians in Israeli custody"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via RFI",
+       "url": "https://www.rfi.fr/en/international-news/20261209-israel-re-arrests-prominent-palestinian-leftist-academic"
+      }
+     ],
+     "link": [
+      "Israel",
+      "Israel Defense Forces",
+      "Palestine",
+      "Palestinian Legislative Council",
+      "Popular Front for the Liberation of Palestine",
+      "Khalida Jarrar",
+      "Ramallah",
+      "West Bank",
+      "January 2025 Gaza war ceasefire"
+     ],
+     "testo_it": "Le forze israeliane riprendono il legislatore palestinese e membro del Fronte Popolare per la Liberazione della Palestina Khalida Jarrar a Ramallah, in Cisgiordania, dopo il suo rilascio dalla custodia israeliana nel gennaio 2025 nell'ambito di un accordo di cessate il fuoco a Gaza.",
+     "contesto_it": [
+      "Palestinesi in custodia israeliana"
+     ]
+    },
+    {
+     "testo": "The United States Department of Education revokes the American Bar Association's status as the federally-recognized accrediting organization of law schools in the country.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/"
+      }
+     ],
+     "link": [
+      "United States",
+      "United States Department of Education",
+      "American Bar Association",
+      "Law school in the United States"
+     ],
+     "testo_it": "Il Dipartimento dell'Istruzione degli Stati Uniti revoca lo status dell'American Bar Association come organizzazione accreditante riconosciuta a livello federale delle scuole di legge nel paese."
+    },
+    {
+     "testo": "The United Federal Assembly of Switzerland elects CoS member Marco Chiesa as a Federal Councillor, replacing president Guy Parmelin, who is retiring from his seat at the end of the year.",
+     "contesto": [
+      "2026 Swiss Federal Council election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/swiss-elect-marco-chiesa-new-right-winger-federal-cabinet-2026-12-09/"
+      },
+      {
+       "nome": "Swissinfo",
+       "url": "https://www.swissinfo.ch/eng/swiss-politics/swiss-parliament-elects-marco-chiesa-to-federal-council/92511081"
+      }
+     ],
+     "link": [
+      "Federal Assembly (Switzerland)",
+      "Switzerland",
+      "Council of States (Switzerland)",
+      "Marco Chiesa",
+      "Federal Council (Switzerland)",
+      "President of the Swiss Confederation",
+      "Guy Parmelin"
+     ],
+     "testo_it": "L'Assemblea federale unita della Svizzera elegge il membro del Cso Marco Chiesa come consigliere federale, in sostituzione del presidente Guy Parmelin, che si ritira dal suo seggio alla fine dell'anno.",
+     "contesto_it": [
+      "Elezioni del Consiglio federale (2026)"
+     ]
+    },
+    {
+     "testo": "Vice president Ignazio Cassis is elected president to succeed Parmelin.",
      "contesto": [
       "2026 Swiss Federal Council election"
      ],
@@ -187,17 +381,14 @@
      "fonti": [
       {
        "nome": "Swissinfo",
-       "url": "https://www.swissinfo.ch/eng/swiss-democracy/svp-candidates-are-heading-to-their-final-pre-election-hearings/92508365"
+       "url": "https://www.swissinfo.ch/eng/swiss-politics/ignazio-cassis-elected-as-next-swiss-president/92512400"
       }
      ],
      "link": [
-      "Federal Assembly (Switzerland)",
-      "Switzerland",
-      "Federal Council (Switzerland)",
-      "President of the Swiss Confederation",
-      "Guy Parmelin"
+      "Vice President of Switzerland",
+      "Ignazio Cassis"
      ],
-     "testo_it": "L'Assemblea federale della Svizzera vota per eleggere un consigliere federale che sostituirà il presidente Guy Parmelin, che si ritira alla fine dell'anno.",
+     "testo_it": "Il vicepresidente Ignazio Cassis viene eletto presidente per succedere a Parmelin.",
      "contesto_it": [
       "Elezioni del Consiglio federale (2026)"
      ]
@@ -234,6 +425,32 @@
      "testo_it": "Scontri scoppiano a Jamalpur, in Bangladesh, dopo che i membri dell'Awami League hanno trasmesso avvisi di rapina su altoparlanti per incitare la folla, portando la polizia a collaborare con i sostenitori del Partito nazionalista del Bangladesh e gas lacrimogeni, proiettili di gomma e granate stordenti contro i manifestanti.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "Around 2,500 garment workers across up to 25 factories in Bangladesh are dismissed or suspended, and over 30 workers and trade union leaders are arrested, following weeks of minumum wage protests.",
+     "contesto": [
+      "2026 Bangladesh garment workers protests"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/economy/rmg/labour-leaders-say-2500-garment-workers-dismissed-suspended-after-wage-protests-1626906"
+      }
+     ],
+     "link": [
+      "Garment",
+      "Textile industry in Bangladesh",
+      "Bangladesh",
+      "Dismissal (employment)",
+      "Suspension (punishment)",
+      "Trade union",
+      "Minumum wage"
+     ],
+     "testo_it": "Circa 2.500 operai di abbigliamento in 25 fabbriche in Bangladesh vengono licenziati o sospesi e oltre 30 lavoratori e dirigenti sindacali vengono arrestati, dopo settimane di proteste salariali.",
+     "contesto_it": [
+      "Proteste dei lavoratori del Bangladesh (2026)"
      ]
     },
     {
@@ -293,7 +510,23 @@
      ]
     },
     {
-     "testo": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app. Five million customers' and 335,000 employees' details have been leaked.",
+     "testo": "Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+      }
+     ],
+     "link": [
+      "Australia Post",
+      "Cyberattack"
+     ],
+     "testo_it": "Australia Post annuncia che cinque milioni di clienti e 335.000 dipendenti sono stati trapelati in un attacco informatico."
+    },
+    {
+     "testo": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app.",
      "contesto": [],
      "categoria": "Law and crime",
      "fonti": [
@@ -306,7 +539,7 @@
       "Australia",
       "Woolworths (Australia)"
      ],
-     "testo_it": "La catena di supermercati australiana Woolworths è stata colpita dal suo secondo attacco informatico in una settimana, abbattendo il suo sito Web e la sua app. Cinque milioni di clienti e 335.000 dipendenti sono stati trapelati."
+     "testo_it": "La catena di supermercati australiana Woolworths è colpita dal suo secondo attacco informatico in una settimana, abbattendo il suo sito web e la sua app."
     },
     {
      "testo": "Brazilian military police detain a man who threatened to blow up his car outside the Ministry of Foreign Affairs headquarters in Brasília, prompting the evacuation of the Itamaraty Palace and the temporary closure of the Monumental Axis.",
@@ -407,6 +640,7 @@
       }
      ],
      "link": [
+      "Labour migration from Nepal",
       "Ankara",
       "Wage theft",
       "Overtime"
@@ -1924,382 +2158,6 @@
      "contesto_it": [
       "Il cricket internazionale nel 2026-27"
      ]
-    }
-   ]
-  },
-  {
-   "data": "2026-12-03",
-   "voci": [
-    {
-     "testo": "Four senior officers of the Syrian Armed Forces, including the commander of the Syrian Navy, are killed and seven others are injured in a Houthi attack at a naval base in Saudi Arabia. The Syrian defense ministry's acknowledgement of the deaths is the first official confirmation that Syrian soldiers were stationed in Saudi Arabia.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Houthi–Saudi conflict, Yemeni civil war",
-      "Saudi Arabia–Syria relations"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/several-syrian-officers-killed-military-exercise-saudi-arabia-syria-says-2026-12-03/"
-      }
-     ],
-     "link": [
-      "Syrian Armed Forces",
-      "Syrian Navy",
-      "Houthi Yemen",
-      "Naval base",
-      "Saudi Arabia",
-      "Ministry of Defense (Syria)"
-     ],
-     "testo_it": "Quattro alti ufficiali delle forze armate siriane, tra cui il comandante della Marina siriana, vengono uccisi e altri sette feriti in un attacco Houthi in una base navale in Arabia Saudita. Il riconoscimento delle morti da parte del ministero della difesa siriano è la prima conferma ufficiale che i soldati siriani erano di stanza in Arabia Saudita.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Conflitto Houthi-saudita, guerra civile yemenita",
-      "Relazioni Arabia Saudita-Siria"
-     ]
-    },
-    {
-     "testo": "Saudi forces intercept a Houthi missile targeting Downtown Riyadh, with falling debris striking an office building and injuring at least four people.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Houthi–Saudi conflict, Yemeni civil war",
-      "Saudi Arabia–Syria relations"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261203-attack-hits-heart-of-saudi-capital-for-first-time-in-houthi-war"
-      }
-     ],
-     "link": [
-      "Saudi Arabian Armed Forces",
-      "Houthis",
-      "Downtown Riyadh"
-     ],
-     "testo_it": "Le forze saudite intercettano un missile Houthi che prende di mira il centro di Riyadh, con detriti che colpiscono un edificio per uffici e feriscono almeno quattro persone.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Conflitto Houthi-saudita, guerra civile yemenita",
-      "Relazioni Arabia Saudita-Siria"
-     ]
-    },
-    {
-     "testo": "A Russian ballistic missile strikes a shopping center in Kyiv, Ukraine, killing four people and wounding 26 others.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Kyiv strikes, Russian attacks on civilians in the Russo-Ukrainian war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6"
-      }
-     ],
-     "link": [
-      "Russian Armed Forces",
-      "Ballistic missile",
-      "Shopping center",
-      "Kyiv",
-      "Ukraine"
-     ],
-     "testo_it": "Un missile balistico russo colpisce un centro commerciale a Kiev, in Ucraina, uccidendo quattro persone e ferendone altre 26.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Attacchi di Kiev, attacchi russi contro i civili nella guerra russo-ucraina"
-     ]
-    },
-    {
-     "testo": "The government of Nepal officially declares 3,915 people who went missing during the floods in August (consisting of 3,292 Nepalis and 623 foreigners) as deceased, allowing their families to seek compensation for their deaths.",
-     "contesto": [
-      "2026–2027 El Niño event",
-      "2026 Nepal–Tibet floods"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "ITV",
-       "url": "https://www.itv.com/news/2026-12-03/thousands-missing-in-nepals-august-inundation-declared-dead-by-authorities"
-      }
-     ],
-     "link": [
-      "Government of Nepal",
-      "Nepal",
-      "Nepalis"
-     ],
-     "testo_it": "Il governo del Nepal dichiara ufficialmente decedute 3.915 persone scomparse durante le inondazioni di agosto (consistenti in 3.292 nepalesi e 623 stranieri), consentendo alle loro famiglie di chiedere un risarcimento per la loro morte.",
-     "contesto_it": [
-      "Evento El Niño (2026-2027)",
-      "Allagamenti Nepal-Tibet (2026)"
-     ]
-    },
-    {
-     "testo": "At least 3 people are killed and 15 other are injured, including several who jumped from windows to escape, after a fire breaks out in a shopping mall in Sylhet, Bangladesh.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/fire-breaks-out-al-hamra-shopping-city-sylhets-zindabazar-11-firefighting-units-deployed"
-      },
-      {
-       "nome": "New Age",
-       "url": "https://www.newagebd.net/post/country/325782/another-victim-of-sylhet-shopping-mall-fire-dies-death-toll-reaches-three"
-      }
-     ],
-     "link": [
-      "Shopping mall",
-      "Sylhet",
-      "Bangladesh"
-     ],
-     "testo_it": "Almeno 3 persone sono morte e altre 15 sono rimaste ferite, tra cui diverse che sono salte dalle finestre per fuggire, dopo un incendio scoppia in un centro commerciale a Sylhet, in Bangladesh."
-    },
-    {
-     "testo": "France's National Assembly votes 134–0, with 49 abstentions, to approve a bill to create a joint committee with Haiti to assess the indemnity imposed by France in 1825 for the country's independence, and to examine possible restitution. The bill will be submitted to the Senate.",
-     "contesto": [
-      "France–Haiti relations",
-      "Haitian independence debt, Haitian crisis"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "The Haitian Times",
-       "url": "https://haitiantimes.com/2026/12/03/french-lawmakers-approve-haiti-indemnity-restitution-bill/"
-      }
-     ],
-     "link": [
-      "France",
-      "National Assembly (France)",
-      "Haiti",
-      "Indemnity",
-      "Independence of Haiti",
-      "Senate of France"
-     ],
-     "testo_it": "L'Assemblea nazionale francese vota 134-0, con 49 astensioni, per approvare un disegno di legge per creare un comitato congiunto con Haiti per valutare l'indennizzo imposto dalla Francia nel 1825 per l'indipendenza del paese e per esaminare la possibile restituzione.",
-     "contesto_it": [
-      "Relazioni Francia-Haiti",
-      "Haiti, debito d'indipendenza, crisi haitiana"
-     ]
-    },
-    {
-     "testo": "The German government summons the Russian ambassador Sergey Nechayev in response to a Russian drone strike in Kyiv which damaged the German embassy the day before. German defence minister Boris Pistorius says the incident is part of a wider hybrid warfare campaign being waged against Europe by Vladimir Putin.",
-     "contesto": [
-      "Germany–Russia relations",
-      "Germany and the Russo-Ukrainian war"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/"
-      }
-     ],
-     "link": [
-      "Federal Government of Germany",
-      "Russia",
-      "List of ambassadors of Russia to Germany",
-      "Sergey Nechayev (diplomat)",
-      "Kyiv",
-      "Embassy of Germany, Kyiv",
-      "List of German defence ministers",
-      "Boris Pistorius",
-      "Hybrid warfare",
-      "Europe",
-      "Vladimir Putin"
-     ],
-     "testo_it": "Il governo tedesco convoca l'ambasciatore russo Sergey Nechayev in risposta a un attacco di droni russi a Kiev che ha danneggiato l'ambasciata tedesca il giorno prima. Il ministro della Difesa tedesco Boris Pistorius afferma che l'incidente fa parte di una più ampia campagna di guerra ibrida condotta contro l'Europa da Vladimir Putin.",
-     "contesto_it": [
-      "Relazioni Germania-Russia",
-      "La Germania e la guerra russo-ucraina"
-     ]
-    },
-    {
-     "testo": "Denmark signs an agreement to join France's nuclear deterrence force while maintaining the independence of France's nuclear forces and respecting Denmark's existing nuclear weapons policy.",
-     "contesto": [
-      "Denmark–France relations"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/"
-      }
-     ],
-     "link": [
-      "Denmark",
-      "France",
-      "Force de dissuasion",
-      "France and weapons of mass destruction"
-     ],
-     "testo_it": "La Danimarca firma un accordo per aderire alla forza di deterrenza nucleare della Francia, pur mantenendo l'indipendenza delle forze nucleari francesi e rispettando l'attuale politica danese in materia di armi nucleari.",
-     "contesto_it": [
-      "Relazioni Danimarca-Francia"
-     ]
-    },
-    {
-     "testo": "Mexican authorities arrest four municipal presidents from the State of Mexico, including those of Valle de Bravo, Villa Guerrero, Jilotzingo, and Texcaltitlán, as part of a nationwide investigation campaign to crack down corruption.",
-     "contesto": [
-      "Corruption in Mexico"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Bloomberg News",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-03/mexico-arrests-four-mayors-in-sheinbaum-crackdown-on-corruption"
-      },
-      {
-       "nome": "SonoraPresente",
-       "url": "https://sonorapresente.com/en/2026/12/operation-swarm-shakes-up-state-of-mexico-four-mayors-and-nine-officials-and-former-officials-arrested/"
-      }
-     ],
-     "link": [
-      "Mexico",
-      "Federal Police (Mexico)",
-      "Municipal president",
-      "State of Mexico",
-      "Valle de Bravo",
-      "Villa Guerrero, State of Mexico",
-      "Jilotzingo",
-      "Texcaltitlán",
-      "Corruption"
-     ],
-     "testo_it": "Le autorità messicane arrestano quattro presidenti municipali dallo Stato del Messico, compresi quelli di Valle de Bravo, Villa Guerrero, Jilotzingo e Texcaltitlán, come parte di una campagna di indagine nazionale per reprimere la corruzione.",
-     "contesto_it": [
-      "Corruzione in Messico"
-     ]
-    },
-    {
-     "testo": "The Supreme Court of South Korea upholds a five-year prison sentence for former first lady Kim Keon Hee, the wife of ousted president Yoon Suk Yeol, on charges of accepting bribery in exchange for political favors.",
-     "contesto": [
-      "Corruption in South Korea"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/south-korea-kim-keon-hee-prison-gifts-874fa43cb39ad60ebffcd7fc0a6b8951"
-      }
-     ],
-     "link": [
-      "Supreme Court of South Korea",
-      "South Korea",
-      "First Lady of South Korea",
-      "Kim Keon Hee",
-      "President of South Korea",
-      "Yoon Suk Yeol",
-      "Bribery",
-      "Influence peddling"
-     ],
-     "testo_it": "La Corte Suprema della Corea del Sud sostiene una pena detentiva di cinque anni per l'ex first lady Kim Keon Hee, la moglie del presidente estromesso Yoon Suk Yeol, con l'accusa di accettare la corruzione in cambio di favori politici.",
-     "contesto_it": [
-      "Corruzione in Corea del Sud"
-     ]
-    },
-    {
-     "testo": "In a joint operation with Germany, the Czech Republic, and the United States, Serbian police arrest two Russian citizens suspected of running an illegal cryptocurrency money laundering operation, and seize electronic equipment and around US$21,900 in cryptocurrencies and $22,000 of cash in Euros, Russian rubles, and Serbian dinars.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/serbia-arrests-russian-citizens-crypto-money-laundering-d46eab91055b200d093f4ba2eb31372c"
-      }
-     ],
-     "link": [
-      "Law enforcement in Germany",
-      "Law enforcement in the Czech Republic",
-      "Federal Bureau of Investigation",
-      "Serbia",
-      "Police of Serbia",
-      "Russians",
-      "Cryptocurrency",
-      "Money laundering",
-      "US$",
-      "Euro",
-      "Russian ruble",
-      "Serbian dinar"
-     ],
-     "testo_it": "In un'operazione congiunta con la Germania, la Repubblica Ceca e gli Stati Uniti, la polizia serba arresta due cittadini russi sospettati di eseguire un'operazione illegale di riciclaggio di denaro crittografico e sequestra apparecchiature elettroniche e circa 21.900 dollari in criptovalute e 22.000 dollari in contanti in euro, rubli russi e dinari serbi."
-    },
-    {
-     "testo": "The upper house of the Indian Parliament passes a bill to expand the Lok Sabha from 550 to 850 seats. The bill now heads to the state legislatures for ratification.",
-     "contesto": [
-      "Constitution (132nd Amendment) Bill, 2026"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/india-parliament-delimitation-modi-boundaries-election-gerrymandering-8cc0a99f68b8a9b778668dc35bf1d019"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/india/indias-parliament-approves-landmark-bill-expand-legislatures-2026-12-03/"
-      }
-     ],
-     "link": [
-      "Rajya Sabha",
-      "India",
-      "Parliament of India",
-      "Lok Sabha",
-      "State Legislative Assemblies of India",
-      "Ratification"
-     ],
-     "testo_it": "La camera alta del Parlamento indiano approva un disegno di legge per espandere la Lok Sabha da 550 a 850 seggi. Il disegno di legge ora si dirige alle legislature statali per la ratifica.",
-     "contesto_it": [
-      "Costituzione (132° Emendamento) Bill, 2026"
-     ]
-    },
-    {
-     "testo": "Venezuelan opposition leader and disputed president of Venezuela Edmundo González announces he is returning to Venezuela from exile in Spain.",
-     "contesto": [
-      "Venezuelan crisis"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "The Straits Times",
-       "url": "https://www.straitstimes.com/world/europe/venezuelan-opposition-leader-gonzalez-returning-home-from-spain"
-      }
-     ],
-     "link": [
-      "2024 Venezuelan presidential election",
-      "President of Venezuela",
-      "Edmundo González",
-      "Spain"
-     ],
-     "testo_it": "Il leader dell'opposizione venezuelana e presidente conteso del Venezuela Edmundo González annuncia che sta tornando in Venezuela dall'esilio in Spagna.",
-     "contesto_it": [
-      "La crisi venezuelana"
-     ]
-    },
-    {
-     "testo": "The Ethiopian parliament approves constitutional amendments to shift the country from a parliamentary system to a presidential system. Incumbent prime minister Abiy Ahmed plans to become president in April 2027.",
-     "contesto": [],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/"
-      }
-     ],
-     "link": [
-      "Ethiopia",
-      "Federal Parliamentary Assembly",
-      "Constitutional amendment",
-      "Parliamentary republic",
-      "Presidential system",
-      "Prime Minister of Ethiopia",
-      "Abiy Ahmed",
-      "President of Ethiopia"
-     ],
-     "testo_it": "Il parlamento etiope approva gli emendamenti costituzionali per spostare il paese da un sistema parlamentare a un sistema presidenziale. Il primo ministro in carica Abiy Ahmed prevede di diventare presidente nell'aprile 2027."
     }
    ]
   }
