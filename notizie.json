@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-10T18:27:21Z",
+ "generato": "2026-12-11T10:57:35Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -9,6 +9,41 @@
   "completa": true
  },
  "itn": [
+  {
+   "testo": "Gadi Eisenkot becomes Prime Minister of Israel following a general election and the formation of a coalition government.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+    }
+   ],
+   "link": [
+    "Gadi Eisenkot",
+    "Prime Minister of Israel",
+    "2026 Israeli legislative election",
+    "Thirty-eighth government of Israel"
+   ],
+   "testo_it": "Gadi Eisenkot diventa primo ministro di Israele dopo le elezioni generali e la formazione di un governo di coalizione."
+  },
+  {
+   "testo": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+    }
+   ],
+   "link": [
+    "Javokhir Sindarov",
+    "Gukesh Dommaraju",
+    "World Chess Championship 2026"
+   ],
+   "testo_it": "Javokhir Sindarov sconfigge Gukesh Dommaraju per vincere il Campionato del Mondo di Scacchi."
+  },
   {
    "testo": "American comic book writer Frank Miller dies at the age of 69.",
    "contesto": [],
@@ -39,47 +74,94 @@
     "2026 Gambian presidential election"
    ],
    "testo_it": "Adama Barrow vince la rielezione per il terzo mandato consecutivo alle elezioni presidenziali del Gambia."
-  },
-  {
-   "testo": "Riots in Western New Guinea erupt following the killing of a pro-independence protester by a mob in Kendari, leaving 62 people dead.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
-    }
-   ],
-   "link": [
-    "2026 Papua riots",
-    "Western New Guinea",
-    "Papua conflict",
-    "Kendari"
-   ],
-   "testo_it": "Le rivolte nella Nuova Guinea occidentale scoppiano dopo l'uccisione di un manifestante pro-indipendenza da parte di una folla a Kendari, lasciando 62 morti."
-  },
-  {
-   "testo": "The World Meteorological Organization declares the current El Niño as the strongest El Niño since modern records began in 1950.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
-    }
-   ],
-   "link": [
-    "World Meteorological Organization",
-    "2026–2027 El Niño event",
-    "Super El Niño events"
-   ],
-   "testo_it": "L'Organizzazione meteorologica mondiale dichiara l'attuale El Niño come il più forte El Niño da quando i documenti moderni sono iniziati nel 1950."
   }
  ],
  "giorni": [
   {
+   "data": "2026-12-11",
+   "voci": [
+    {
+     "testo": "Bunnings announces 70,000 customers' records have been hacked.",
+     "contesto": [
+      "2026 Australian cyberattacks"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
+      }
+     ],
+     "link": [
+      "Bunnings"
+     ],
+     "testo_it": "Bunnings annuncia che i record di 70.000 clienti sono stati violati.",
+     "contesto_it": [
+      "Attacchi informatici australiani (2026)"
+     ]
+    }
+   ]
+  },
+  {
    "data": "2026-12-10",
    "voci": [
+    {
+     "testo": "A Jubo Dal leader is shot dead, while several vehicles and four houses belonging to Bangladesh Jamaat-e-Islami leaders are looted and set on fire in Ishwardi Upazila, Pabna District, Bangladesh, following a gunfight over the local sand business between Bangladesh Nationalist Party, Jamaat-e-Islami, and Awami League-backed groups.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Daily Observer",
+       "url": "https://observerbd.com/news/612590"
+      }
+     ],
+     "link": [
+      "Bangladesh Jatiotabadi Jubo Dal",
+      "Bangladesh Jamaat-e-Islami",
+      "Looting",
+      "Arson",
+      "Ishwardi Upazila",
+      "Pabna District",
+      "Bangladesh",
+      "Shootout",
+      "Sand mining",
+      "Bangladesh Nationalist Party",
+      "Awami League"
+     ],
+     "testo_it": "Un leader di Jubo Dal viene ucciso a colpi di arma da fuoco, mentre diversi veicoli e quattro case appartenenti ai leader del Bangladesh Jamaat-e-Islami vengono saccheggiati e incendiati a Ishwardi Upazila, nel distretto di Pabna, in Bangladesh, a seguito di uno scontro a fuoco tra il Partito nazionalista del Bangladesh, il Jamaat-e-Islami e i gruppi sostenuti dalla Lega Awami.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "The Game Awards takes place at the Peacock Theater in Los Angeles, California, United States, with Rockstar Games' Grand Theft Auto VI winning eight awards, including Game of the Year, from nine nominations.",
+     "contesto": [
+      "The Game Awards 2026"
+     ],
+     "categoria": "Arts and culture",
+     "fonti": [
+      {
+       "nome": "Variety",
+       "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/"
+      }
+     ],
+     "link": [
+      "The Game Awards",
+      "Peacock Theater",
+      "Los Angeles",
+      "California",
+      "United States",
+      "Rockstar Games",
+      "Grand Theft Auto VI",
+      "The Game Award for Game of the Year"
+     ],
+     "testo_it": "I Game Awards si svolgono al Peacock Theater di Los Angeles, California, Stati Uniti, con Grand Theft Auto VI di Rockstar Games che vince otto premi, tra cui Game of the Year, da nove nomination.",
+     "contesto_it": [
+      "I premi del gioco 2026"
+     ]
+    },
     {
      "testo": "Three Palestinians are killed, including a child, and 40 more are rescued after two structures collapse in Gaza City amid heavy rains.",
      "contesto": [
@@ -102,7 +184,7 @@
      ]
     },
     {
-     "testo": "The United Kingdom's Home Secretary Shabana Mahmood bans Eritrean nationals from entering the UK after the Eritrean government refused to take back failed asylum seekers.",
+     "testo": "British home secretary Shabana Mahmood bans Eritrean nationals from entering the UK after the Eritrean government refused to take back failed asylum seekers.",
      "contesto": [
       "Eritrea–United Kingdom relations, English Channel illegal migrant crossings"
      ],
@@ -111,26 +193,79 @@
       {
        "nome": "BBC News",
        "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
+      },
+      {
+       "nome": "CNN",
+       "url": "https://edition.cnn.com/2026/12/10/africa/uk-bans-visitors-from-eritrea-intl"
       }
      ],
      "link": [
       "United Kingdom",
-      "Home Secretary",
+      "Home secretary",
       "Shabana Mahmood",
       "Eritrea",
       "Eritrean government",
       "Asylum seeker"
      ],
-     "testo_it": "Il ministro dell'Interno del Regno Unito, Shabana Mahmood, vieta ai cittadini eritrei di entrare nel Regno Unito dopo che il governo eritreo si è rifiutato di riprendere i richiedenti asilo falliti.",
+     "testo_it": "Il ministro degli Interni britannico Shabana Mahmood vieta ai cittadini eritrei di entrare nel Regno Unito dopo che il governo eritreo si è rifiutato di riprendere i richiedenti asilo falliti.",
      "contesto_it": [
       "Relazioni Eritrea-Regno Unito, traversate illegali di migranti nella Manica"
      ]
     },
     {
-     "testo": "The South Korean National Assembly votes 169–4 to impeach the Chief Justice of the Supreme Court Cho Hee-dae due to various allegations such as failure to safeguard judicial independence during the 2024 martial law crisis and alleged irregularities regarding the handling of an election law case against then-presidential candidate Lee Jae Myung.",
+     "testo": "Gadi Eisenkot becomes prime minister of Israel, ousting Benjamin Netanyahu in a narrow vote in the Knesset.",
+     "contesto": [
+      "2026 Israeli legislative election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates/"
+      }
+     ],
+     "link": [
+      "Gadi Eisenkot",
+      "Prime minister of Israel",
+      "Israel",
+      "Benjamin Netanyahu",
+      "Knesset"
+     ],
+     "testo_it": "Gadi Eisenkot diventa primo ministro di Israele, spodestando Benjamin Netanyahu in un voto ristretto alla Knesset.",
+     "contesto_it": [
+      "Elezioni legislative israeliane (2026)"
+     ]
+    },
+    {
+     "testo": "Canadian prime minister Mark Carney announces the establishment of Canada's first foreign intelligence service, expanding the Canadian Security Intelligence Service's mandate to gather intelligence abroad on geopolitical and economic matters and reduce dependence on the United States' Central Intelligence Agency.",
      "contesto": [],
      "categoria": "Politics and elections",
      "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/canada-launch-foreign-intel-service-carney-says"
+      }
+     ],
+     "link": [
+      "Prime Minister of Canada",
+      "Mark Carney",
+      "Canada",
+      "Intelligence service",
+      "Canadian Security Intelligence Service",
+      "United States",
+      "Central Intelligence Agency"
+     ],
+     "testo_it": "Il primo ministro canadese Mark Carney annuncia l'istituzione del primo servizio di intelligence straniero del Canada, espandendo il mandato del servizio di intelligence di sicurezza canadese per raccogliere informazioni all'estero su questioni geopolitiche ed economiche e ridurre la dipendenza dalla Central Intelligence Agency degli Stati Uniti."
+    },
+    {
+     "testo": "The South Korean National Assembly votes 169–4 to impeach the Chief Justice of the Supreme Court Cho Hee-dae due to various allegations such as failure to safeguard judicial independence during the 2024 martial law crisis and alleged irregularities regarding the handling of an election law case against then-presidential candidate and incumbent president Lee Jae Myung.",
+     "contesto": [],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AFP via RFI",
+       "url": "https://www.rfi.fr/en/international-news/20261210-south-korea-lawmakers-impeach-chief-justice-in-historic-first"
+      },
       {
        "nome": "The Korea Herald",
        "url": "https://www.koreaherald.com/article/10966022"
@@ -139,16 +274,39 @@
      "link": [
       "South Korea",
       "National Assembly (South Korea)",
-      "Impeachment",
+      "Impeachment in South Korea",
       "Chief Justice of the Supreme Court of Korea",
       "Supreme Court of Korea",
       "Cho Hee-dae",
       "Judicial independence",
       "2024 South Korean martial law crisis",
       "Election law",
+      "President of South Korea",
       "Lee Jae Myung"
      ],
-     "testo_it": "L'Assemblea nazionale sudcoreana vota 169-4 per mettere sotto accusa il giudice supremo della Corte suprema Cho Hee-dae a causa di varie accuse come la mancata salvaguardia dell'indipendenza giudiziaria durante la crisi della legge marziale del 2024 e presunte irregolarità per quanto riguarda la gestione di un caso di legge elettorale contro l'allora candidato presidenziale Lee Jae Myung."
+     "testo_it": "L'Assemblea nazionale sudcoreana vota 169-4 per mettere sotto accusa il giudice supremo della Corte suprema Cho Hee-dae a causa di varie accuse come la mancata salvaguardia dell'indipendenza giudiziaria durante la crisi della legge marziale del 2024 e presunte irregolarità per quanto riguarda la gestione di un caso di legge elettorale contro l'allora candidato presidenziale e presidente in carica Lee Jae Myung."
+    },
+    {
+     "testo": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½, becoming the 19th undisputed chess world champion.",
+     "contesto": [
+      "World Chess Championship 2026"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-dethroned-javokhir-sindarov-seals-world-championship-crown-with-draw/articleshow/136635465.cms"
+      }
+     ],
+     "link": [
+      "Javokhir Sindarov",
+      "Gukesh Dommaraju",
+      "World Chess Championship"
+     ],
+     "testo_it": "Javokhir Sindarov sconfigge Gukesh Dommaraju per vincere il Campionato del Mondo di Scacchi con il punteggio 712-512, diventando il 19° indiscusso campione del mondo di scacchi.",
+     "contesto_it": [
+      "Campionato del mondo di scacchi 2026"
+     ]
     }
    ]
   },
@@ -233,6 +391,33 @@
      ]
     },
     {
+     "testo": "Three police officers are injured in a brick and stone throwing attack by Chhatra League and Awami League supporters during an arrest raid in Kanaighat Upazila, Sylhet District, Bangladesh.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/3-police-injured-attack-during-operation-arrest-chhatra-league-leader-sylhet-1628866"
+      }
+     ],
+     "link": [
+      "Bangladesh Police",
+      "Brick",
+      "Stone throwing",
+      "Bangladesh Chhatra League",
+      "Awami League",
+      "Kanaighat Upazila",
+      "Sylhet District",
+      "Bangladesh"
+     ],
+     "testo_it": "Tre agenti di polizia sono rimasti feriti in un attacco di mattoni e pietre da parte dei sostenitori della Chhatra League e dell'Awami League durante un raid di arresto a Kanaighat Upazila, nel distretto di Sylhet, in Bangladesh.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
      "testo": "Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company.",
      "contesto": [
       "AI boom"
@@ -279,6 +464,54 @@
      "testo_it": "Almeno undici persone vengono uccise e si registrano interruzioni di corrente diffuse a causa di violente tempeste ad Asunción, in Paraguay.",
      "contesto_it": [
       "Evento El Niño (2026-2027)"
+     ]
+    },
+    {
+     "testo": "Attacks continue with the National Australia Bank brought offline for five hours.",
+     "contesto": [
+      "2026 Australian cyberattacks"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Sydney Morning Herald",
+       "url": "https://www.smh.com.au/national/australia-hacks-live-updates-woolworths-australia-post-nab-all-hit-by-cyberattacks-in-same-week-as-nation-s-online-security-crisis-deepens-20261210-p61lb6.html"
+      }
+     ],
+     "link": [
+      "National Australia Bank"
+     ],
+     "testo_it": "Gli attacchi continuano con la National Australia Bank messa offline per cinque ore.",
+     "contesto_it": [
+      "Attacchi informatici australiani (2026)"
+     ]
+    },
+    {
+     "testo": "The Federal Court of Australia lifts an injunction blocking the extradition of Australian citizen and former United States Marine Corps pilot Daniel Duggan to the United States over allegations of providing unauthorized training to Chinese military pilots.",
+     "contesto": [
+      "Australia–United States relations, Prosecution of Daniel Duggan"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/australian-court-clears-way-extradition-ex-us-marines-pilot"
+      }
+     ],
+     "link": [
+      "Federal Court of Australia",
+      "Australia",
+      "Injunction",
+      "Extradition",
+      "Australian citizen",
+      "United States Marine Corps",
+      "United States",
+      "China",
+      "People's Liberation Army"
+     ],
+     "testo_it": "La Corte Federale dell'Australia revoca un'ingiunzione che blocca l'estradizione del cittadino australiano ed ex pilota del Corpo dei Marines degli Stati Uniti Daniel Duggan negli Stati Uniti per le accuse di fornire addestramento non autorizzato ai piloti militari cinesi.",
+     "contesto_it": [
+      "Relazioni Australia-Stati Uniti, Procura di Daniel Duggan"
      ]
     },
     {
@@ -581,7 +814,9 @@
     },
     {
      "testo": "Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack.",
-     "contesto": [],
+     "contesto": [
+      "2026 Australian cyberattacks"
+     ],
      "categoria": "Law and crime",
      "fonti": [
       {
@@ -593,11 +828,16 @@
       "Australia Post",
       "Cyberattack"
      ],
-     "testo_it": "Australia Post annuncia che cinque milioni di clienti e 335.000 dipendenti sono stati trapelati in un attacco informatico."
+     "testo_it": "Australia Post annuncia che cinque milioni di clienti e 335.000 dipendenti sono stati trapelati in un attacco informatico.",
+     "contesto_it": [
+      "Attacchi informatici australiani (2026)"
+     ]
     },
     {
      "testo": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app.",
-     "contesto": [],
+     "contesto": [
+      "2026 Australian cyberattacks"
+     ],
      "categoria": "Law and crime",
      "fonti": [
       {
@@ -609,7 +849,10 @@
       "Australia",
       "Woolworths (Australia)"
      ],
-     "testo_it": "La catena di supermercati australiana Woolworths è colpita dal suo secondo attacco informatico in una settimana, abbattendo il suo sito web e la sua app."
+     "testo_it": "La catena di supermercati australiana Woolworths è colpita dal suo secondo attacco informatico in una settimana, abbattendo il suo sito web e la sua app.",
+     "contesto_it": [
+      "Attacchi informatici australiani (2026)"
+     ]
     },
     {
      "testo": "Brazilian military police detain a man who threatened to blow up his car outside the Ministry of Foreign Affairs headquarters in Brasília, prompting the evacuation of the Itamaraty Palace and the temporary closure of the Monumental Axis.",
@@ -1856,377 +2099,6 @@
      "testo_it": "I gambiani votano per eleggere un presidente in mezzo a un'alta disoccupazione e a una crisi del costo della vita. Il presidente in carica e leader del Partito Popolare Nazionale Adama Barrow affronta le sfide sia del leader del Partito Democratico Unito Ousainou Darboe che del leader UNITE Talib Ahmed Bensouda.",
      "contesto_it": [
       "Elezioni presidenziali in Gambia (2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "data": "2026-12-04",
-   "voci": [
-    {
-     "testo": "A United States F-16 Fighting Falcon crashes near the Strait of Hormuz. The pilot is rescued by a drone boat.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "Aviation shootdowns during the 2026 Iran war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/ck868y92xjy6o"
-      },
-      {
-       "nome": "CBS News",
-       "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
-      }
-     ],
-     "link": [
-      "United States Air Force",
-      "General Dynamics F-16 Fighting Falcon",
-      "Strait of Hormuz",
-      "Unmanned surface vehicle"
-     ],
-     "testo_it": "Un F-16 Fighting Falcon degli Stati Uniti si schianta vicino allo Stretto di Hormuz. Il pilota viene salvato da una barca drone.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "Attacchi aerei durante la guerra del 2026 in Iran"
-     ]
-    },
-    {
-     "testo": "Six gunmen are killed by Israeli troops in southern Syria, after they fired at an Israeli drone. A helicopter is also hit by small-arms fire.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "Southern Syria conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-armed-suspects-southern-syria-2026-12-04/"
-      }
-     ],
-     "link": [
-      "Israel",
-      "Syria",
-      "Drone warfare"
-     ],
-     "testo_it": "Sei uomini armati vengono uccisi dalle truppe israeliane nel sud della Siria, dopo aver sparato contro un drone israeliano. Un elicottero è anche colpito da un fuoco di piccole armi.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "Il conflitto nel sud della Siria"
-     ]
-    },
-    {
-     "testo": "The casualty toll from the riots in Jayapura and Paniai Regency in Indonesia's Papua region increases to 62 people killed and 69 others injured.",
-     "contesto": [
-      "Papua conflict",
-      "2026 Papua riots"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
-      }
-     ],
-     "link": [
-      "Jayapura",
-      "Paniai Regency",
-      "Indonesia",
-      "Western New Guinea"
-     ],
-     "testo_it": "Il bilancio delle vittime delle rivolte a Jayapura e Paniai Regency nella regione indonesiana di Papua aumenta a 62 persone uccise e 69 feriti.",
-     "contesto_it": [
-      "Conflitto di Papua",
-      "Rivolte di Papua (2026)"
-     ]
-    },
-    {
-     "testo": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of national airspace, and scrambles fighter jets to respond.",
-     "contesto": [
-      "2026 United States fuel blockade on Cuba"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de"
-      }
-     ],
-     "link": [
-      "Cuban dissident movement",
-      "Havana",
-      "Cuba",
-      "Politics of Cuba",
-      "Airspace"
-     ],
-     "testo_it": "Un piccolo aereo di origine poco chiara lascia cadere una grande quantità di volantini antigovernativi sopra L'Avana, Cuba. Le autorità cubane chiamano l'incidente una violazione dello spazio aereo nazionale, e scrambles aerei da combattimento per rispondere.",
-     "contesto_it": [
-      "Blocco del carburante degli Stati Uniti su Cuba (2026)"
-     ]
-    },
-    {
-     "testo": "Three BGB personnel and one Army personnel killed in an ambush by the Kuki-Chin National Front in Bandarban, Bangladesh, with one BGB personnel and two civilians taken hostage.",
-     "contesto": [
-      "Chittagong Hill Tracts conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Prothom Alo",
-       "url": "https://en.prothomalo.com/amp/story/bangladesh/ayp7atl1j7"
-      }
-     ],
-     "link": [
-      "Border Guard Bangladesh",
-      "Bangladesh Army",
-      "Ambush",
-      "Kuki-Chin National Front",
-      "Bandarban District",
-      "Bangladesh"
-     ],
-     "testo_it": "Tre membri del personale del BGB e un personale dell'esercito uccisi in un'imboscata dal Fronte Nazionale Kuki-Chin a Bandarban, in Bangladesh, con un membro del personale del BGB e due civili presi in ostaggio.",
-     "contesto_it": [
-      "Chittagong Hill Tracts conflicts"
-     ]
-    },
-    {
-     "testo": "Twenty-six people are killed and ten others are hospitalized after a semi-trailer truck caught fire inside a tunnel on the G15 Shenyang–Haikou Expressway in Fujian, China. Police detain five people, including the truck driver.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/china-tunnel-fire-kills-26-worlds-deadliest-years"
-      }
-     ],
-     "link": [
-      "Semi-trailer truck",
-      "G15 Shenyang–Haikou Expressway",
-      "Fujian",
-      "China",
-      "People's Police (China)"
-     ],
-     "testo_it": "Ventisei persone vengono uccise e altre dieci sono ricoverate in ospedale dopo che un camion semirimorchio ha preso fuoco all'interno di un tunnel sulla G15 Shenyang-Haikou Expressway a Fujian, in Cina."
-    },
-    {
-     "testo": "Five people are killed in an accident at the All-Russian Scientific Research Institute of Experimental Physics nuclear facility in Sarov, Nizhny Novgorod Oblast, Russia.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "NBC News",
-       "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771"
-      }
-     ],
-     "link": [
-      "All-Russian Scientific Research Institute of Experimental Physics",
-      "Sarov",
-      "Nizhny Novgorod Oblast",
-      "Russia"
-     ],
-     "testo_it": "Cinque persone vengono uccise in un incidente presso l'Istituto di ricerca scientifica russo di fisica sperimentale a Sarov, Oblast' di Nizhny Novgorod, in Russia."
-    },
-    {
-     "testo": "The Shiveluch stratovolcano in Kamchatka Krai, Russia, erupts following months of seismic activity, ejecting an ash column 10 kilometres above sea level.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Times Now",
-       "url": "https://www.timesnownews.com/world/europe/russias-shiveluch-volcano-erupts-sends-10-km-high-ash-column-into-the-sky-article-156612457"
-      }
-     ],
-     "link": [
-      "Shiveluch",
-      "Stratovolcano",
-      "Kamchatka Krai"
-     ],
-     "testo_it": "Lo stratovulcano Shiveluch a Kamchatka Krai, in Russia, erutta dopo mesi di attività sismica, espellendo una colonna di cenere a 10 chilometri sul livello del mare."
-    },
-    {
-     "testo": "The Seoul High Court reduces former South Korean president Yoon Suk Yeol's prison sentence from 30 to 23 years for ordering drone incursions into North Korea to provoke tensions and justify his December 2024 declaration of martial law.",
-     "contesto": [
-      "2024 South Korean martial law crisis, 2024 South Korean drone intrusion incident in North Korea"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261204-south-korea-cuts-ex-president-s-jail-term-for-drone-flights-to-north-1"
-      }
-     ],
-     "link": [
-      "Seoul",
-      "Seoul High Court",
-      "South Korea",
-      "President of South Korea",
-      "Yoon Suk Yeol",
-      "Arrest of Yoon Suk Yeol",
-      "Unmanned aerial vehicle",
-      "North Korea",
-      "North Korea–South Korea relations",
-      "Martial law"
-     ],
-     "testo_it": "L'Alta Corte di Seoul riduce la pena detentiva dell'ex presidente sudcoreano Yoon Suk Yeol da 30 a 23 anni per aver ordinato incursioni di droni in Corea del Nord per provocare tensioni e giustificare la sua dichiarazione di legge marziale del dicembre 2024.",
-     "contesto_it": [
-      "Crisi della legge marziale sudcoreana (2024), incidente di intrusione dei droni sudcoreani in Corea del Nord (2024)"
-     ]
-    },
-    {
-     "testo": "The Hong Kong High Court sentences model Abby Choi's ex-husband, his father, and his brother to life imprisonment for murdering Choi and dismembering her body in February 2023 following a financial dispute.",
-     "contesto": [
-      "Murder of Abby Choi"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261204-three-sentenced-to-life-for-murder-dismemberment-of-hong-kong-model"
-      }
-     ],
-     "link": [
-      "Hong Kong",
-      "Hong Kong High Court",
-      "Life imprisonment",
-      "Murder in Hong Kong law",
-      "Dismemberment"
-     ],
-     "testo_it": "L'Alta Corte di Hong Kong condanna l'ex marito di Abby Choi, suo padre e suo fratello all'ergastolo per aver ucciso Choi e smembrato il suo corpo nel febbraio 2023 a seguito di una disputa finanziaria.",
-     "contesto_it": [
-      "L'omicidio di Abby Choi"
-     ]
-    },
-    {
-     "testo": "Austria announces that it will expand compulsory military service for its male citizens from six months to nine months starting from January 2027, citing the growing threat posed by Russian military aggression as the reason for the extension.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/austria-extend-compulsory-military-service-nine-months-2026-12-04/"
-      }
-     ],
-     "link": [
-      "Austria",
-      "Conscription",
-      "Russian Armed Forces"
-     ],
-     "testo_it": "L'Austria annuncia che amplierà il servizio militare obbligatorio per i suoi cittadini maschi da sei mesi a nove mesi a partire dal gennaio 2027, citando la crescente minaccia rappresentata dall'aggressione militare russa come motivo dell'estensione."
-    },
-    {
-     "testo": "A Brazilian federal court provisionally authorizes social platform Discord to resume live streaming services exclusively for users verified as adults, following a nationwide suspension imposed in August 2026 after a 13-year-old girl died by suicide.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via The Manila Times",
-       "url": "https://www.manilatimes.net/2026/12/05/world/americas-emea/brazil-court-allows-discord-livestreams-suspended-over-teen-death/2484133"
-      }
-     ],
-     "link": [
-      "Brazil",
-      "Federal courts of Brazil",
-      "Social platform",
-      "Discord",
-      "Live streaming",
-      "Suicide in Brazil"
-     ],
-     "testo_it": "Un tribunale federale brasiliano autorizza provvisoriamente la piattaforma sociale Discord a riprendere i servizi di live streaming esclusivamente per gli utenti verificati da adulti, a seguito di una sospensione a livello nazionale imposta nell'agosto 2026 dopo che una ragazza di 13 anni è morta per suicidio."
-    },
-    {
-     "testo": "Hundreds of demonstrators march through Yangon and Mandalay, Myanmar, in protest of the International Court of Justice's ruling in the Rohingya genocide case. The march was organized by the Patriotic Myanmar Monks Union and the Nationalist Brothers and Sisters group.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling"
-      }
-     ],
-     "link": [
-      "Yangon",
-      "Mandalay",
-      "Myanmar",
-      "International Court of Justice",
-      "Rohingya genocide case"
-     ],
-     "testo_it": "Centinaia di manifestanti marciano attraverso Yangon e Mandalay, in Myanmar, per protestare contro la sentenza della Corte Internazionale di Giustizia nel caso del genocidio dei Rohingya. La marcia è stata organizzata dall'Unione Patriottica dei Monaci del Myanmar e dal gruppo dei Fratelli e Sorelle Nazionalisti."
-    },
-    {
-     "testo": "John Bolton, former national security adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/us-ex-national-security-advisor-bolton-sentenced-six-months-prison"
-      },
-      {
-       "nome": "Politico",
-       "url": "https://www.politico.com/news/2026/12/04/john-bolton-sentence-classified-information"
-      }
-     ],
-     "link": [
-      "John Bolton",
-      "United States National Security Advisor",
-      "United States",
-      "President of the United States",
-      "Donald Trump",
-      "Incarceration in the United States",
-      "Classified information"
-     ],
-     "testo_it": "John Bolton, ex consigliere per la sicurezza nazionale del presidente degli Stati Uniti Donald Trump, è stato condannato a sei mesi di reclusione per aver divulgato informazioni classificate."
-    },
-    {
-     "testo": "Uzbekistan's ruling Liberal Democratic Party unanimously elects Saida Mirziyoyeva, the eldest daughter and chief of staff of President Shavkat Mirziyoyev, as its leader and renames itself the New Uzbekistan Party.",
-     "contesto": [],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AFP via RFI",
-       "url": "https://www.rfi.fr/en/international-news/20261204-uzbek-president-s-daughter-elected-ruling-party-leader"
-      }
-     ],
-     "link": [
-      "Uzbekistan",
-      "Saida Mirziyoyeva",
-      "Chief of staff",
-      "President of Uzbekistan",
-      "Shavkat Mirziyoyev",
-      "New Uzbekistan Party"
-     ],
-     "testo_it": "Il Partito Liberal Democratico dell'Uzbekistan elegge all'unanimità Saida Mirziyoyeva, la figlia maggiore e capo di stato maggiore del presidente Shavkat Mirziyoyev, come suo leader e si rinomina Partito del Nuovo Uzbekistan."
-    },
-    {
-     "testo": "In cricket, South African batsman Lhuan-dre Pretorius becomes the youngest male cricketer to record centuries in all three international formats at 20 years and 252 days, scoring 124 runs in a One Day International against Bangladesh.",
-     "contesto": [
-      "International cricket in 2026–27"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20"
-      }
-     ],
-     "link": [
-      "Cricket",
-      "South Africa national cricket team",
-      "Batsman",
-      "Lhuan-dre Pretorius",
-      "Century (cricket)",
-      "Run (cricket)",
-      "One Day International",
-      "Bangladesh national cricket team"
-     ],
-     "testo_it": "Nel cricket, il battitore sudafricano Lhuan-dre Pretorius diventa il più giovane giocatore di cricket maschile a registrare secoli in tutti e tre i formati internazionali a 20 anni e 252 giorni, segnando 124 punti in un One Day International contro il Bangladesh.",
-     "contesto_it": [
-      "Il cricket internazionale nel 2026-27"
      ]
     }
    ]
