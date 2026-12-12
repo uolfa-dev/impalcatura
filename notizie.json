@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-11T10:57:35Z",
+ "generato": "2026-12-12T05:57:46Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -9,24 +9,6 @@
   "completa": true
  },
  "itn": [
-  {
-   "testo": "Gadi Eisenkot becomes Prime Minister of Israel following a general election and the formation of a coalition government.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
-    }
-   ],
-   "link": [
-    "Gadi Eisenkot",
-    "Prime Minister of Israel",
-    "2026 Israeli legislative election",
-    "Thirty-eighth government of Israel"
-   ],
-   "testo_it": "Gadi Eisenkot diventa primo ministro di Israele dopo le elezioni generali e la formazione di un governo di coalizione."
-  },
   {
    "testo": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.",
    "contesto": [],
@@ -45,43 +27,173 @@
    "testo_it": "Javokhir Sindarov sconfigge Gukesh Dommaraju per vincere il Campionato del Mondo di Scacchi."
   },
   {
-   "testo": "American comic book writer Frank Miller dies at the age of 69.",
+   "testo": "Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
     {
      "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+     "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
     }
    ],
    "link": [
-    "Frank Miller"
+    "Grand Theft Auto VI",
+    "The Game Award for Game of the Year",
+    "The Game Awards 2026"
    ],
-   "testo_it": "Lo scrittore di fumetti americano Frank Miller muore all'età di 69 anni."
+   "testo_it": "Grand Theft Auto VI vince otto premi, tra cui Game of the Year, ai Game Awards."
   },
   {
-   "testo": "Adama Barrow wins re-election to a third consecutive term in the Gambian presidential election.",
+   "testo": "Gadi Eisenkot becomes the prime minister of Israel following a general election and the formation of a coalition government.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
     {
      "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
+     "url": "https://en.wikipedia.org/wiki/2026_Israeli_government_formation"
     }
    ],
    "link": [
-    "Adama Barrow",
-    "2026 Gambian presidential election"
+    "Gadi Eisenkot",
+    "2026 Israeli government formation",
+    "Prime Minister of Israel",
+    "2026 Israeli legislative election",
+    "Thirty-eighth government of Israel"
    ],
-   "testo_it": "Adama Barrow vince la rielezione per il terzo mandato consecutivo alle elezioni presidenziali del Gambia."
+   "testo_it": "Gadi Eisenkot diventa il primo ministro di Israele dopo le elezioni generali e la formazione di un governo di coalizione."
+  },
+  {
+   "testo": "The Mars Odyssey spacecraft is switched off after running out of propellant, ending its 25-year mission.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2001_Mars_Odyssey"
+    }
+   ],
+   "link": [
+    "2001 Mars Odyssey",
+    "Monopropellant"
+   ],
+   "testo_it": "La navicella spaziale Mars Odyssey è spenta dopo aver esaurito il propellente, ponendo fine alla sua missione di 25 anni."
   }
  ],
  "giorni": [
   {
+   "data": "2026-12-12",
+   "voci": [
+    {
+     "testo": "Several explosions and a fire are reported near the Prva Iskra chemical and ordanance factory in the Barič settlement of Belgrade, Serbia.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Fatki",
+       "url": "https://fakti.bg/en/world/1110363-explosions-near-belgrade-defence-factory-affected"
+      }
+     ],
+     "link": [
+      "Barič",
+      "Belgrade",
+      "Serbia"
+     ],
+     "testo_it": "Diverse esplosioni e un incendio sono segnalati nei pressi della fabbrica di prodotti chimici e di ordanance Prva Iskra nell'insediamento barico di Belgrado, in Serbia."
+    }
+   ]
+  },
+  {
    "data": "2026-12-11",
    "voci": [
     {
-     "testo": "Bunnings announces 70,000 customers' records have been hacked.",
+     "testo": "Israeli attacks kill eight people and injure 18 others in Gaza.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Gaza war"
+     ],
+     "categoria": "Armed attacks and conflicts",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/vryjwf?update=5235178"
+      }
+     ],
+     "link": [
+      "Israel",
+      "Gaza Strip"
+     ],
+     "testo_it": "Gli attacchi israeliani uccidono otto persone e ne feriscono altre 18 a Gaza.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra di Gaza"
+     ]
+    },
+    {
+     "testo": "A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian army.",
+     "contesto": [
+      "Russo-Ukrainian war"
+     ],
+     "categoria": "Armed attacks and conflicts",
+     "fonti": [
+      {
+       "nome": "BBC",
+       "url": "https://www.bbc.com/news/videos/cqp86rd69d7ko"
+      }
+     ],
+     "link": [
+      "Car bomb",
+      "Kyiv",
+      "Ukraine",
+      "Ukrainian army"
+     ],
+     "testo_it": "Un'autobomba a Kiev, in Ucraina, esplode e uccide quattro persone, tra cui tre alti ufficiali dell'esercito ucraino.",
+     "contesto_it": [
+      "Guerra russo-ucraina"
+     ]
+    },
+    {
+     "testo": "Russian strikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
+     "contesto": [
+      "Russo-Ukrainian war",
+      "Zaporizhzhia strikes"
+     ],
+     "categoria": "Armed attacks and conflicts",
+     "fonti": [
+      {
+       "nome": "BBC",
+       "url": "https://www.bbc.com/news/articles/cm782y0v445do"
+      }
+     ],
+     "link": [
+      "Russia",
+      "Zaporizhzhia"
+     ],
+     "testo_it": "Gli attacchi russi su due autobus uccidono 25 persone a Zaporizhzhia, in Ucraina.",
+     "contesto_it": [
+      "Guerra russo-ucraina",
+      "Zaporizhzhia scioperi"
+     ]
+    },
+    {
+     "testo": "A Somali Armed Forces helicopter crashes near Baidoa, South West State, Somalia, killing thirteen people.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/africa/thirteen-people-die-somalia-after-helicopter-crash-defence-ministry-says-2026-12-11/"
+      }
+     ],
+     "link": [
+      "Somali Armed Forces",
+      "Baidoa",
+      "South West State of Somalia",
+      "Somalia"
+     ],
+     "testo_it": "Un elicottero delle forze armate somale si schianta vicino a Baidoa, nello stato sud-occidentale della Somalia, uccidendo tredici persone."
+    },
+    {
+     "testo": "Australian hardware chain Bunnings announces 70,000 customers' records have been hacked.",
      "contesto": [
       "2026 Australian cyberattacks"
      ],
@@ -93,11 +205,110 @@
       }
      ],
      "link": [
+      "Australia",
       "Bunnings"
      ],
-     "testo_it": "Bunnings annuncia che i record di 70.000 clienti sono stati violati.",
+     "testo_it": "La catena di hardware australiana Bunnings annuncia che i record di 70.000 clienti sono stati violati.",
      "contesto_it": [
       "Attacchi informatici australiani (2026)"
+     ]
+    },
+    {
+     "testo": "Two people, including the perpetrator, are killed and another person is injured after a shooting at an Islamic center in Milwaukee, Wisconsin, United States.",
+     "contesto": [
+      "2026 Milwaukee Islamic Dawa Center shooting"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "ABC News",
+       "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
+      }
+     ],
+     "link": [
+      "Mosque",
+      "Milwaukee",
+      "Wisconsin",
+      "United States"
+     ],
+     "testo_it": "Due persone, tra cui l'autore, vengono uccise e un'altra persona rimane ferita dopo una sparatoria in un centro islamico a Milwaukee, Wisconsin, Stati Uniti.",
+     "contesto_it": [
+      "sparatoria al Milwaukee Islamic Dawa Center (2026)"
+     ]
+    },
+    {
+     "testo": "Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly.",
+     "contesto": [
+      "2026 Indonesian vice-presidential election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/indonesia-prabowo-widodo-parliament-raka-943d5190d8b067e78798542813d91e45"
+      }
+     ],
+     "link": [
+      "Indonesia",
+      "Ministry of Agriculture (Indonesia)",
+      "Andi Amran Sulaiman",
+      "Vice President of Indonesia",
+      "People's Consultative Assembly"
+     ],
+     "testo_it": "Il ministro dell'agricoltura indonesiano Andi Amran Sulaiman viene eletto vicepresidente dall'Assemblea consultiva del popolo.",
+     "contesto_it": [
+      "Elezioni vicepresidentiali indonesiane (2026)"
+     ]
+    },
+    {
+     "testo": "The Wrestling Federation of India suspends wrestler Vinesh Phogat, who led protests against its leadership in 2023, for six months over disciplinary matters, including her failure to meet weight requirements at the 2024 Summer Olympics.",
+     "contesto": [
+      "2023 Indian wrestlers' protest"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261211-indian-wrestler-who-spearheaded-protests-banned-for-six-months"
+      }
+     ],
+     "link": [
+      "Wrestling Federation of India",
+      "India",
+      "Wrestling in India",
+      "Vinesh Phogat",
+      "2024 Summer Olympics"
+     ],
+     "testo_it": "La Wrestling Federation of India sospende il wrestler Vinesh Phogat, che ha guidato le proteste contro la sua leadership nel 2023, per sei mesi per questioni disciplinari, tra cui la sua incapacità di soddisfare i requisiti di peso alle Olimpiadi estive del 2024.",
+     "contesto_it": [
+      "Protesta dei lottatori indiani (2023)"
+     ]
+    },
+    {
+     "testo": "In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's record of ten consecutive Grand Prix victories.",
+     "contesto": [
+      "2026–27 ISU Grand Prix of Figure Skating"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/malinin-reprises-signature-quad-axel-win-isu-grand-prix-final"
+      }
+     ],
+     "link": [
+      "Figure skating",
+      "Figure skating in the United States",
+      "Ilia Malinin",
+      "ISU Grand Prix Final",
+      "Chongqing",
+      "China",
+      "Nathan Chen",
+      "ISU Grand Prix of Figure Skating"
+     ],
+     "testo_it": "Nel pattinaggio di figura, la pattinatrice americana Ilia Malinin vince il suo quarto titolo maschile consecutivo ISU Grand Prix Final a Chongqing, in Cina, con 298,23 punti, eguagliando il record di dieci vittorie consecutive del connazionale Nathan Chen.",
+     "contesto_it": [
+      "ISU Gran Premio di pattinaggio di figura (2026-27)"
      ]
     }
    ]
@@ -106,7 +317,7 @@
    "data": "2026-12-10",
    "voci": [
     {
-     "testo": "A Jubo Dal leader is shot dead, while several vehicles and four houses belonging to Bangladesh Jamaat-e-Islami leaders are looted and set on fire in Ishwardi Upazila, Pabna District, Bangladesh, following a gunfight over the local sand business between Bangladesh Nationalist Party, Jamaat-e-Islami, and Awami League-backed groups.",
+     "testo": "A Jubodal leader is shot dead, while several vehicles and four houses belonging to Bangladesh Jamaat-e-Islami leaders are looted and set on fire in Ishwardi Upazila, Pabna District, Bangladesh, following a gunfight over the local sand business between Bangladesh Nationalist Party, Jamaat-e-Islami, and Awami League-backed groups.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -130,7 +341,7 @@
       "Bangladesh Nationalist Party",
       "Awami League"
      ],
-     "testo_it": "Un leader di Jubo Dal viene ucciso a colpi di arma da fuoco, mentre diversi veicoli e quattro case appartenenti ai leader del Bangladesh Jamaat-e-Islami vengono saccheggiati e incendiati a Ishwardi Upazila, nel distretto di Pabna, in Bangladesh, a seguito di uno scontro a fuoco tra il Partito nazionalista del Bangladesh, il Jamaat-e-Islami e i gruppi sostenuti dalla Lega Awami.",
+     "testo_it": "Un leader Jubodal viene ucciso a colpi di arma da fuoco, mentre diversi veicoli e quattro case appartenenti ai leader Jamaat-e-Islami del Bangladesh vengono saccheggiati e incendiati a Ishwardi Upazila, nel distretto di Pabna, in Bangladesh, a seguito di uno scontro a fuoco tra il Partito nazionalista del Bangladesh, Jamaat-e-Islami e gruppi sostenuti dalla Lega Awami.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
      ]
@@ -143,8 +354,8 @@
      "categoria": "Arts and culture",
      "fonti": [
       {
-       "nome": "Variety",
-       "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/"
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cwz0k2rrz3g3o"
       }
      ],
      "link": [
@@ -184,6 +395,34 @@
      ]
     },
     {
+     "testo": "The Brazilian state of Mato Grosso establishes the 45,000-hectare (170 sq mi) jaguar wildlife reserve in the Pantanal wetlands, connecting existing protected areas to form a 3.5-million-hectare wildlife corridor between Bolivia and Brazil.",
+     "contesto": [],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/new-brazil-jaguar-reserve-secures-key-wildlife-corridor-bolivia"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/new-giant-reserve-unveiled-protect-jaguar-habitat-brazil-2026-12-10/"
+      }
+     ],
+     "link": [
+      "Brazilian state",
+      "Mato Grosso",
+      "Jaguar",
+      "Wildlife reserve",
+      "Pantanal",
+      "Wetland",
+      "Protected areas of Brazil",
+      "Wildlife corridor",
+      "Bolivia",
+      "Brazil"
+     ],
+     "testo_it": "Lo stato brasiliano del Mato Grosso istituisce la riserva naturale del giaguaro di 45.000 ettari (170 miglia quadrate) nelle zone umide del Pantanal, collegando le aree protette esistenti per formare un corridoio di 3,5 milioni di ettari tra Bolivia e Brasile."
+    },
+    {
      "testo": "British home secretary Shabana Mahmood bans Eritrean nationals from entering the UK after the Eritrean government refused to take back failed asylum seekers.",
      "contesto": [
       "Eritrea–United Kingdom relations, English Channel illegal migrant crossings"
@@ -213,7 +452,7 @@
      ]
     },
     {
-     "testo": "Gadi Eisenkot becomes prime minister of Israel, ousting Benjamin Netanyahu in a narrow vote in the Knesset.",
+     "testo": "The Knesset votes 58–50 with 11 abstentions to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu.",
      "contesto": [
       "2026 Israeli legislative election"
      ],
@@ -225,13 +464,13 @@
       }
      ],
      "link": [
+      "Knesset",
       "Gadi Eisenkot",
       "Prime minister of Israel",
       "Israel",
-      "Benjamin Netanyahu",
-      "Knesset"
+      "Benjamin Netanyahu"
      ],
-     "testo_it": "Gadi Eisenkot diventa primo ministro di Israele, spodestando Benjamin Netanyahu in un voto ristretto alla Knesset.",
+     "testo_it": "La Knesset vota 58-50 con 11 astensioni per confermare Gadi Eisenkot come primo ministro di Israele, spodestando Benjamin Netanyahu.",
      "contesto_it": [
       "Elezioni legislative israeliane (2026)"
      ]
@@ -287,7 +526,7 @@
      "testo_it": "L'Assemblea nazionale sudcoreana vota 169-4 per mettere sotto accusa il giudice supremo della Corte suprema Cho Hee-dae a causa di varie accuse come la mancata salvaguardia dell'indipendenza giudiziaria durante la crisi della legge marziale del 2024 e presunte irregolarità per quanto riguarda la gestione di un caso di legge elettorale contro l'allora candidato presidenziale e presidente in carica Lee Jae Myung."
     },
     {
-     "testo": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½, becoming the 19th undisputed chess world champion.",
+     "testo": "In chess, Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½, becoming the 19th undisputed chess world champion.",
      "contesto": [
       "World Chess Championship 2026"
      ],
@@ -299,11 +538,13 @@
       }
      ],
      "link": [
+      "Chess",
       "Javokhir Sindarov",
       "Gukesh Dommaraju",
-      "World Chess Championship"
+      "World Chess Championship",
+      "Chess"
      ],
-     "testo_it": "Javokhir Sindarov sconfigge Gukesh Dommaraju per vincere il Campionato del Mondo di Scacchi con il punteggio 712-512, diventando il 19° indiscusso campione del mondo di scacchi.",
+     "testo_it": "Negli scacchi, Javokhir Sindarov sconfigge Gukesh Dommaraju per vincere il Campionato del Mondo di Scacchi con il punteggio 712-512, diventando il 19° campione indiscusso del mondo di scacchi.",
      "contesto_it": [
       "Campionato del mondo di scacchi 2026"
      ]
@@ -1916,189 +2157,6 @@
      "testo_it": "Nel nuoto competitivo, nuotatori americani e ungheresi infrangono cinque record mondiali nel freestyle femminile di 50 metri, nel dorso maschile e femminile di 200 metri e nei relè medici maschili e femminili di 4-100 metri al World Aquatics Swimming Championships (25 metri) a Pechino, in Cina.",
      "contesto_it": [
       "Campionati mondiali di nuoto acquatico (25 m) (2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "data": "2026-12-05",
-   "voci": [
-    {
-     "testo": "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All the seven attackers and a soldier are also killed in the ensuing shootout.",
-     "contesto": [
-      "Balochistan insurgency",
-      "2026 Reko Diq mine attack"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/cm782xw1dw56o"
-      }
-     ],
-     "link": [
-      "Balochistan Liberation Front",
-      "Mass shooting",
-      "Hostage",
-      "Reko Diq Mine",
-      "Balochistan, Pakistan",
-      "Pakistan",
-      "Pakistan Army",
-      "Shootout"
-     ],
-     "testo_it": "Gli uomini armati del Fronte di Liberazione del Balochistan aprono il fuoco e prendono ostaggi nella miniera di Rikodiq in Balochistan, Pakistan, uccidendo otto persone, tra cui tre stranieri, e ferendone altre 14. Tutti i sette aggressori e un soldato vengono uccisi anche nella successiva sparatoria.",
-     "contesto_it": [
-      "Insurrezione del Balochistan",
-      "Attacco alla miniera di Reko Diq (2026)"
-     ]
-    },
-    {
-     "testo": "Nidal Hasan is executed by a United States Army firing squad for his perpetration of a mass shooting at Fort Hood near Killeen, Texas, U.S., which killed 13 people and injured 32 others.",
-     "contesto": [
-      "2009 Fort Hood shooting"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/cv8e0507432jo/"
-      }
-     ],
-     "link": [
-      "Nidal Hasan",
-      "Capital punishment by the United States military",
-      "United States Army",
-      "Execution by firing squad",
-      "Mass shooting in the United States",
-      "Fort Hood",
-      "Killeen, Texas",
-      "Texas",
-      "U.S."
-     ],
-     "testo_it": "Nidal Hasan viene giustiziato da un plotone di esecuzione dell'esercito degli Stati Uniti per la sua perpetrazione di una sparatoria di massa a Fort Hood vicino a Killeen, Texas, Stati Uniti, che ha ucciso 13 persone e ne ha ferite altre 32.",
-     "contesto_it": [
-      "L'uomo che sparò (2009)"
-     ]
-    },
-    {
-     "testo": "The remains of six Amerindians of the Kalina and Lokono peoples, who died in 1892 after being exhibited in a human zoo in Paris, France, are repatriated from the Musée de l'Homme and buried in Iracoubo, French Guiana.",
-     "contesto": [],
-     "categoria": "Arts and culture",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14"
-      }
-     ],
-     "link": [
-      "Indigenous peoples of the Americas",
-      "Kalina people",
-      "Lokono people",
-      "Human zoo",
-      "Paris",
-      "France",
-      "Repatriation",
-      "Musée de l'Homme",
-      "Iracoubo",
-      "French Guiana"
-     ],
-     "testo_it": "I resti di sei amerindi dei popoli Kalina e Lokono, morti nel 1892 dopo essere stati esposti in uno zoo umano a Parigi, in Francia, vengono rimpatriati dal Musée de l'Homme e sepolti a Iracoubo, nella Guyana francese."
-    },
-    {
-     "testo": "At least 37 people are killed and 95 others are hospitalized after consuming suspected methanol-contaminated illicit liquor in Balasore district, Odisha, India.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/world/south-asia/37-die-95-hospitalised-after-suspected-illicit-liquor-consumption-india-1624016"
-      }
-     ],
-     "link": [
-      "Methanol",
-      "Moonshine",
-      "Balasore district",
-      "Odisha",
-      "India"
-     ],
-     "testo_it": "Almeno 37 persone vengono uccise e altre 95 sono ricoverate in ospedale dopo aver consumato un sospetto liquore contaminato con metanolo nel distretto di Balasore, Odisha, in India."
-    },
-    {
-     "testo": "Ten people are killed and six others are seriously injured after a collision between a bus and a taxi in Kassanda District, Uganda.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261206/4e51006131c44659a467444582581d9b/c.html"
-      }
-     ],
-     "link": [
-      "Kassanda District",
-      "Uganda"
-     ],
-     "testo_it": "Dieci persone vengono uccise e altre sei gravemente ferite dopo una collisione tra un autobus e un taxi nel distretto di Kassanda, in Uganda."
-    },
-    {
-     "testo": "Three people are killed and two others are injured after a landslide struck a house in Kunar Province, Afghanistan.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261205/2483c4f702ac4a8abaf37cdb2c256682/c.html"
-      }
-     ],
-     "link": [
-      "Kunar Province",
-      "Afghanistan"
-     ],
-     "testo_it": "Tre persone vengono uccise e altre due ferite dopo che una frana ha colpito una casa nella provincia di Kunar, in Afghanistan."
-    },
-    {
-     "testo": "Nauru introduces compulsory HIV screening for travellers from Fiji following Fiji's declaration of a public health emergency over rising HIV infections. Travellers must provide test results no older than three months or undergo testing within 48 hours of arrival.",
-     "contesto": [],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/nauru-imposes-mandatory-hiv-testing-travellers-fiji"
-      }
-     ],
-     "link": [
-      "Nauru",
-      "HIV screening",
-      "Fiji",
-      "HIV"
-     ],
-     "testo_it": "Nauru introduce lo screening obbligatorio dell'HIV per i viaggiatori delle Figi a seguito della dichiarazione di un'emergenza sanitaria pubblica per l'aumento delle infezioni da HIV. I viaggiatori devono fornire risultati dei test non più vecchi di tre mesi o sottoposti a test entro 48 ore dall'arrivo."
-    },
-    {
-     "testo": "Gambians vote to elect a president amid high unemployment and a cost-of-living crisis. Incumbent president and National People's Party leader Adama Barrow faces challenges from both United Democratic Party leader Ousainou Darboe and UNITE leader Talib Ahmed Bensouda.",
-     "contesto": [
-      "2026 Gambian presidential election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306"
-      }
-     ],
-     "link": [
-      "The Gambia",
-      "President of the Gambia",
-      "Unemployment",
-      "Cost-of-living crisis",
-      "National People's Party (The Gambia)",
-      "Adama Barrow",
-      "United Democratic Party (The Gambia)",
-      "Ousainou Darboe",
-      "Talib Ahmed Bensouda"
-     ],
-     "testo_it": "I gambiani votano per eleggere un presidente in mezzo a un'alta disoccupazione e a una crisi del costo della vita. Il presidente in carica e leader del Partito Popolare Nazionale Adama Barrow affronta le sfide sia del leader del Partito Democratico Unito Ousainou Darboe che del leader UNITE Talib Ahmed Bensouda.",
-     "contesto_it": [
-      "Elezioni presidenziali in Gambia (2026)"
      ]
     }
    ]
