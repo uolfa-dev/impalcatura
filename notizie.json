@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-12T05:57:46Z",
+ "generato": "2026-12-12T22:23:26Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -63,20 +63,19 @@
    "testo_it": "Gadi Eisenkot diventa il primo ministro di Israele dopo le elezioni generali e la formazione di un governo di coalizione."
   },
   {
-   "testo": "The Mars Odyssey spacecraft is switched off after running out of propellant, ending its 25-year mission.",
+   "testo": "The first public images from the Nancy Grace Roman Space Telescope are released.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
     {
      "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2001_Mars_Odyssey"
+     "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope"
     }
    ],
    "link": [
-    "2001 Mars Odyssey",
-    "Monopropellant"
+    "Nancy Grace Roman Space Telescope"
    ],
-   "testo_it": "La navicella spaziale Mars Odyssey è spenta dopo aver esaurito il propellente, ponendo fine alla sua missione di 25 anni."
+   "testo_it": "Le prime immagini pubbliche del Nancy Grace Roman Space Telescope sono state rilasciate."
   }
  ],
  "giorni": [
@@ -84,13 +83,54 @@
    "data": "2026-12-12",
    "voci": [
     {
-     "testo": "Several explosions and a fire are reported near the Prva Iskra chemical and ordanance factory in the Barič settlement of Belgrade, Serbia.",
+     "testo": "Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
+     "contesto": [
+      "Gaza war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+      }
+     ],
+     "link": [
+      "Israel",
+      "Gaza Strip",
+      "Palestinians",
+      "Khan Younis",
+      "Jabalia"
+     ],
+     "testo_it": "Gli attacchi israeliani in tutta la Striscia di Gaza uccidono almeno sei palestinesi, tra cui una donna incinta e suo marito a al-Mawasi, Khan Younis e diversi a Jabalia.",
+     "contesto_it": [
+      "Guerra di Gaza"
+     ]
+    },
+    {
+     "testo": "The Bangladesh Air Force shoots down an unidentified flying object at an altitude of 22,000 feet inside Bangladeshi airspace.",
      "contesto": [],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Daily Sun",
+       "url": "https://www.daily-sun.com/bangladesh/914449/air-force-downs-unidentified-flying-object-ispr"
+      }
+     ],
+     "link": [
+      "Bangladesh Air Force"
+     ],
+     "testo_it": "L'aviazione del Bangladesh abbatte un oggetto volante non identificato a un'altitudine di 22.000 piedi all'interno dello spazio aereo del Bangladesh."
+    },
+    {
+     "testo": "A series of explosions at the Prva Iskra munitions factory in the Barič settlement of Belgrade, Serbia, kills at least 11 people, wounds over 1600, and causes damage to several buildings.",
+     "contesto": [
+      "2026 Barič explosion"
+     ],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "Fatki",
-       "url": "https://fakti.bg/en/world/1110363-explosions-near-belgrade-defence-factory-affected"
+       "nome": "AP",
+       "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
       }
      ],
      "link": [
@@ -98,7 +138,76 @@
       "Belgrade",
       "Serbia"
      ],
-     "testo_it": "Diverse esplosioni e un incendio sono segnalati nei pressi della fabbrica di prodotti chimici e di ordanance Prva Iskra nell'insediamento barico di Belgrado, in Serbia."
+     "testo_it": "Una serie di esplosioni nella fabbrica di munizioni Prva Iskra nell'insediamento barico di Belgrado, in Serbia, uccide almeno 11 persone, ferisce oltre 1600 e causa danni a diversi edifici.",
+     "contesto_it": [
+      "Esplosione barica (2026)"
+     ]
+    },
+    {
+     "testo": "One child is killed and two civilians are injured after bomb-like objects explode at five locations in Faridpur District, Bangladesh, with locals alleging that a low-flying helicopter dropped unidentified objects that subsequently blasted.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Dhaka Tribune",
+       "url": "https://www.dhakatribune.com/bangladesh/nation/427370/child-killed-two-injured-in-faridpur-explosions?hl=en-US"
+      }
+     ],
+     "link": [
+      "Faridpur District",
+      "Helicopter"
+     ],
+     "testo_it": "Un bambino viene ucciso e due civili sono feriti dopo che oggetti simili a bombe esplodono in cinque località nel distretto di Faridpur, in Bangladesh, con la gente del posto che sostiene che un elicottero a bassa quota abbia lanciato oggetti non identificati che successivamente sono stati fatti esplodere."
+    },
+    {
+     "testo": "The resignation of Belgian prime minister Bart De Wever, following the failure of budget negotiations, is accepted by King Philippe. De Wever assumes a caretaker position until a new prime minister is appointed.",
+     "contesto": [],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684"
+      }
+     ],
+     "link": [
+      "Resignation",
+      "Belgium",
+      "Prime Minister of Belgium",
+      "Bart De Wever",
+      "Monarchy of Belgium",
+      "Philippe of Belgium",
+      "Caretaker government"
+     ],
+     "testo_it": "Le dimissioni del primo ministro belga Bart De Wever, in seguito al fallimento dei negoziati di bilancio, sono accettate dal re Philippe. De Wever assume una posizione di custode fino a quando non viene nominato un nuovo primo ministro."
+    },
+    {
+     "testo": "In figure skating, Japanese skater Mao Shimada wins her first senior ISU Grand Prix Final women's singles title in Chongqing, China, with a personal best of 247.42 points, ahead of compatriots Ami Nakai and Mone Chiba.",
+     "contesto": [
+      "2026–27 ISU Grand Prix of Figure Skating",
+      "2026–27 Grand Prix of Figure Skating Final"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/teenager-shimada-shines-win-isu-grand-prix-final-gold"
+      }
+     ],
+     "link": [
+      "Figure skating",
+      "Japan",
+      "Mao Shimada",
+      "ISU Grand Prix Final",
+      "Chongqing",
+      "China",
+      "Ami Nakai",
+      "Mone Chiba"
+     ],
+     "testo_it": "Nel pattinaggio artistico, lo skater giapponese Mao Shimada vince il suo primo titolo femminile senior ISU Grand Prix Final a Chongqing, in Cina, con un record personale di 247,42 punti, davanti ai compatrioti Ami Nakai e Mone Chiba.",
+     "contesto_it": [
+      "ISU Gran Premio di pattinaggio di figura (2026-27)",
+      "Gran Premio della finale di pattinaggio di figura (2026-27)"
+     ]
     }
    ]
   },
@@ -106,9 +215,104 @@
    "data": "2026-12-11",
    "voci": [
     {
+     "testo": "Russian strikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
+     "contesto": [
+      "Russo-Ukrainian war",
+      "Zaporizhzhia strikes"
+     ],
+     "categoria": "Armed attacks and conflicts",
+     "fonti": [
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cm782y0v445do"
+      }
+     ],
+     "link": [
+      "Russia",
+      "Zaporizhzhia",
+      "Ukraine"
+     ],
+     "testo_it": "Gli attacchi russi su due autobus uccidono 25 persone a Zaporizhzhia, in Ucraina.",
+     "contesto_it": [
+      "Guerra russo-ucraina",
+      "Zaporizhzhia scioperi"
+     ]
+    },
+    {
+     "testo": "A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian Army.",
+     "contesto": [
+      "Russo-Ukrainian war"
+     ],
+     "categoria": "Armed attacks and conflicts",
+     "fonti": [
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/videos/cqp86rd69d7ko"
+      }
+     ],
+     "link": [
+      "Car bomb",
+      "Kyiv",
+      "Ukrainian Ground Forces"
+     ],
+     "testo_it": "Un'autobomba a Kiev, in Ucraina, esplode e uccide quattro persone, tra cui tre alti ufficiali dell'esercito ucraino.",
+     "contesto_it": [
+      "Guerra russo-ucraina"
+     ]
+    },
+    {
+     "testo": "The United States military launches an airstrike on a small boat allegedly linked to drug smuggling in the Pacific Ocean, killing the two people on board.",
+     "contesto": [
+      "Operation Southern Spear",
+      "United States strikes on alleged drug traffickers during Operation Southern Spear"
+     ],
+     "categoria": "Armed attacks and conflicts",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/drug-traffickers-trump-military-strikes-boat-smuggling-171e6c11ec4aa4860a022bc265879d5f"
+      }
+     ],
+     "link": [
+      "United States",
+      "U.S. military",
+      "Airstrike",
+      "Illegal drug trade in Latin America",
+      "Pacific Ocean"
+     ],
+     "testo_it": "L'esercito degli Stati Uniti lancia un attacco aereo su una piccola barca presumibilmente legata al traffico di droga nell'Oceano Pacifico, uccidendo le due persone a bordo.",
+     "contesto_it": [
+      "Operazione Southern Spear",
+      "Gli Stati Uniti attaccano i presunti trafficanti di droga durante l'operazione Southern Spear"
+     ]
+    },
+    {
+     "testo": "A neo-Nazi opens fire at an Islamic center in Milwaukee, Wisconsin, United States, killing a 21-year-old man and injuring another person. The perpetrator, a 19-year-old man, is shot dead by an armed civilian.",
+     "contesto": [
+      "2026 Milwaukee Islamic Dawa Center shooting"
+     ],
+     "categoria": "Armed attacks and conflicts",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+      }
+     ],
+     "link": [
+      "Neo-Nazism",
+      "Mosque",
+      "Milwaukee",
+      "Wisconsin",
+      "United States"
+     ],
+     "testo_it": "Un neonazista apre il fuoco in un centro islamico a Milwaukee, Wisconsin, Stati Uniti, uccidendo un uomo di 21 anni e ferendo un'altra persona. L'autore, un uomo di 19 anni, viene ucciso da un civile armato.",
+     "contesto_it": [
+      "sparatoria al Milwaukee Islamic Dawa Center (2026)"
+     ]
+    },
+    {
      "testo": "Israeli attacks kill eight people and injure 18 others in Gaza.",
      "contesto": [
-      "Middle Eastern crisis",
       "Gaza war"
      ],
      "categoria": "Armed attacks and conflicts",
@@ -124,54 +328,7 @@
      ],
      "testo_it": "Gli attacchi israeliani uccidono otto persone e ne feriscono altre 18 a Gaza.",
      "contesto_it": [
-      "Crisi del Medio Oriente",
       "Guerra di Gaza"
-     ]
-    },
-    {
-     "testo": "A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian army.",
-     "contesto": [
-      "Russo-Ukrainian war"
-     ],
-     "categoria": "Armed attacks and conflicts",
-     "fonti": [
-      {
-       "nome": "BBC",
-       "url": "https://www.bbc.com/news/videos/cqp86rd69d7ko"
-      }
-     ],
-     "link": [
-      "Car bomb",
-      "Kyiv",
-      "Ukraine",
-      "Ukrainian army"
-     ],
-     "testo_it": "Un'autobomba a Kiev, in Ucraina, esplode e uccide quattro persone, tra cui tre alti ufficiali dell'esercito ucraino.",
-     "contesto_it": [
-      "Guerra russo-ucraina"
-     ]
-    },
-    {
-     "testo": "Russian strikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Zaporizhzhia strikes"
-     ],
-     "categoria": "Armed attacks and conflicts",
-     "fonti": [
-      {
-       "nome": "BBC",
-       "url": "https://www.bbc.com/news/articles/cm782y0v445do"
-      }
-     ],
-     "link": [
-      "Russia",
-      "Zaporizhzhia"
-     ],
-     "testo_it": "Gli attacchi russi su due autobus uccidono 25 persone a Zaporizhzhia, in Ucraina.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Zaporizhzhia scioperi"
      ]
     },
     {
@@ -193,6 +350,24 @@
      "testo_it": "Un elicottero delle forze armate somale si schianta vicino a Baidoa, nello stato sud-occidentale della Somalia, uccidendo tredici persone."
     },
     {
+     "testo": "The Peruvian health ministry reports 154,415 dengue cases and 193 deaths in 2026, more than triple the 2025 figures. The government plans to declare a public health emergency.",
+     "contesto": [],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/peru-dengue-deaths-surge-amid-el-nino-fueled-heat-and-rain"
+      }
+     ],
+     "link": [
+      "Peru",
+      "Ministry of Health (Peru)",
+      "Dengue",
+      "Government of Peru"
+     ],
+     "testo_it": "Il ministero della Salute peruviano riporta 154.415 casi di dengue e 193 morti nel 2026, più del triplo dei dati del 2025. Il governo prevede di dichiarare un'emergenza sanitaria pubblica."
+    },
+    {
      "testo": "Australian hardware chain Bunnings announces 70,000 customers' records have been hacked.",
      "contesto": [
       "2026 Australian cyberattacks"
@@ -211,29 +386,6 @@
      "testo_it": "La catena di hardware australiana Bunnings annuncia che i record di 70.000 clienti sono stati violati.",
      "contesto_it": [
       "Attacchi informatici australiani (2026)"
-     ]
-    },
-    {
-     "testo": "Two people, including the perpetrator, are killed and another person is injured after a shooting at an Islamic center in Milwaukee, Wisconsin, United States.",
-     "contesto": [
-      "2026 Milwaukee Islamic Dawa Center shooting"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "ABC News",
-       "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
-      }
-     ],
-     "link": [
-      "Mosque",
-      "Milwaukee",
-      "Wisconsin",
-      "United States"
-     ],
-     "testo_it": "Due persone, tra cui l'autore, vengono uccise e un'altra persona rimane ferita dopo una sparatoria in un centro islamico a Milwaukee, Wisconsin, Stati Uniti.",
-     "contesto_it": [
-      "sparatoria al Milwaukee Islamic Dawa Center (2026)"
      ]
     },
     {
@@ -261,6 +413,35 @@
      ]
     },
     {
+     "testo": "In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's record of ten consecutive Grand Prix victories.",
+     "contesto": [
+      "2026–27 ISU Grand Prix of Figure Skating",
+      "2026–27 Grand Prix of Figure Skating Final"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/malinin-reprises-signature-quad-axel-win-isu-grand-prix-final"
+      }
+     ],
+     "link": [
+      "Figure skating",
+      "Figure skating in the United States",
+      "Ilia Malinin",
+      "ISU Grand Prix Final",
+      "Chongqing",
+      "China",
+      "Nathan Chen",
+      "ISU Grand Prix of Figure Skating"
+     ],
+     "testo_it": "Nel pattinaggio di figura, la pattinatrice americana Ilia Malinin vince il suo quarto titolo maschile consecutivo ISU Grand Prix Final a Chongqing, in Cina, con 298,23 punti, eguagliando il record di dieci vittorie consecutive del connazionale Nathan Chen.",
+     "contesto_it": [
+      "ISU Gran Premio di pattinaggio di figura (2026-27)",
+      "Gran Premio della finale di pattinaggio di figura (2026-27)"
+     ]
+    },
+    {
      "testo": "The Wrestling Federation of India suspends wrestler Vinesh Phogat, who led protests against its leadership in 2023, for six months over disciplinary matters, including her failure to meet weight requirements at the 2024 Summer Olympics.",
      "contesto": [
       "2023 Indian wrestlers' protest"
@@ -282,33 +463,6 @@
      "testo_it": "La Wrestling Federation of India sospende il wrestler Vinesh Phogat, che ha guidato le proteste contro la sua leadership nel 2023, per sei mesi per questioni disciplinari, tra cui la sua incapacità di soddisfare i requisiti di peso alle Olimpiadi estive del 2024.",
      "contesto_it": [
       "Protesta dei lottatori indiani (2023)"
-     ]
-    },
-    {
-     "testo": "In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's record of ten consecutive Grand Prix victories.",
-     "contesto": [
-      "2026–27 ISU Grand Prix of Figure Skating"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/malinin-reprises-signature-quad-axel-win-isu-grand-prix-final"
-      }
-     ],
-     "link": [
-      "Figure skating",
-      "Figure skating in the United States",
-      "Ilia Malinin",
-      "ISU Grand Prix Final",
-      "Chongqing",
-      "China",
-      "Nathan Chen",
-      "ISU Grand Prix of Figure Skating"
-     ],
-     "testo_it": "Nel pattinaggio di figura, la pattinatrice americana Ilia Malinin vince il suo quarto titolo maschile consecutivo ISU Grand Prix Final a Chongqing, in Cina, con 298,23 punti, eguagliando il record di dieci vittorie consecutive del connazionale Nathan Chen.",
-     "contesto_it": [
-      "ISU Gran Premio di pattinaggio di figura (2026-27)"
      ]
     }
    ]
@@ -372,6 +526,27 @@
      "contesto_it": [
       "I premi del gioco 2026"
      ]
+    },
+    {
+     "testo": "English woman Ethel Caterham dies at age 117, making American woman Naomi Whitehead the oldest living person.",
+     "contesto": [],
+     "categoria": "Arts and culture",
+     "fonti": [
+      {
+       "nome": "AFP via Al Arabiya",
+       "url": "https://english.alarabiya.net/News/world/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117"
+      },
+      {
+       "nome": "CBS News",
+       "url": "https://www.cbsnews.com/pittsburgh/news/mercer-county-woman-named-oldest-living-person-on-earth/"
+      }
+     ],
+     "link": [
+      "England",
+      "Ethel Caterham",
+      "Naomi Whitehead"
+     ],
+     "testo_it": "La donna inglese Ethel Caterham muore all'età di 117 anni, rendendo la donna americana Naomi Whitehead la persona vivente più anziana."
     },
     {
      "testo": "Three Palestinians are killed, including a child, and 40 more are rescued after two structures collapse in Gaza City amid heavy rains.",
