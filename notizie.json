@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-12T22:23:26Z",
+ "generato": "2026-12-13T13:34:17Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -9,6 +9,22 @@
   "completa": true
  },
  "itn": [
+  {
+   "testo": "An explosion at an explosives manufacturing plant in Barič, Serbia, kills at least 13 people and injures more than 1,700 others.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosion"
+    }
+   ],
+   "link": [
+    "2026 Barič explosion",
+    "Barič"
+   ],
+   "testo_it": "Un'esplosione in un impianto di produzione di esplosivi a Barič, in Serbia, uccide almeno 13 persone e ne ferisce più di 1.700."
+  },
   {
    "testo": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.",
    "contesto": [],
@@ -44,44 +60,101 @@
    "testo_it": "Grand Theft Auto VI vince otto premi, tra cui Game of the Year, ai Game Awards."
   },
   {
-   "testo": "Gadi Eisenkot becomes the prime minister of Israel following a general election and the formation of a coalition government.",
+   "testo": "Marco Chiesa is elected to the Swiss Federal Council, succeeding the retiring president Guy Parmelin in his seat as federal councillor.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
     {
      "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Israeli_government_formation"
+     "url": "https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election"
     }
    ],
    "link": [
-    "Gadi Eisenkot",
-    "2026 Israeli government formation",
-    "Prime Minister of Israel",
-    "2026 Israeli legislative election",
-    "Thirty-eighth government of Israel"
+    "Marco Chiesa",
+    "2026 Swiss Federal Council election",
+    "Federal Council (Switzerland)",
+    "Guy Parmelin"
    ],
-   "testo_it": "Gadi Eisenkot diventa il primo ministro di Israele dopo le elezioni generali e la formazione di un governo di coalizione."
-  },
-  {
-   "testo": "The first public images from the Nancy Grace Roman Space Telescope are released.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope"
-    }
-   ],
-   "link": [
-    "Nancy Grace Roman Space Telescope"
-   ],
-   "testo_it": "Le prime immagini pubbliche del Nancy Grace Roman Space Telescope sono state rilasciate."
+   "testo_it": "Marco Chiesa viene eletto al Consiglio federale svizzero, succedendo al presidente in pensione Guy Parmelin nella sua carica di consigliere federale."
   }
  ],
  "giorni": [
   {
+   "data": "2026-12-13",
+   "voci": [
+    {
+     "testo": "Serbia begins three days of national mourning for the victims of the explosions at the Prva Iskra munitions factory.",
+     "contesto": [
+      "2026 Barič explosion"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Channels TV/AFP",
+       "url": "https://www.channelstv.com/2026/12/13/serbia-holds-national-mourning-after-factory-blasts-kill-11-injure-nearly-1800/"
+      }
+     ],
+     "link": [
+      "Serbia",
+      "National mourning",
+      "Munitions factory"
+     ],
+     "testo_it": "La Serbia inizia tre giorni di lutto nazionale per le vittime delle esplosioni nella fabbrica di munizioni Prva Iskra.",
+     "contesto_it": [
+      "Esplosione barica (2026)"
+     ]
+    },
+    {
+     "testo": "Twelve people are killed and two others are seriously injured after a minibus collided head-on with a bus on the Mombasa–Nairobi Expressway, Kenya.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261213/ba6c7b5bd0bb49dea4454b6b8ce28adb/c.html"
+      }
+     ],
+     "link": [
+      "Mombasa–Nairobi Expressway",
+      "Kenya"
+     ],
+     "testo_it": "Dodici persone vengono uccise e altre due gravemente ferite dopo che un minibus si è scontrato frontalmente con un autobus sulla Mombasa-Nairobi Expressway, in Kenya."
+    }
+   ]
+  },
+  {
    "data": "2026-12-12",
    "voci": [
+    {
+     "testo": "The Iranian military says that a supertanker carrying more than two million barrels of crude oil struck a naval mine and caught fire in the southern Strait of Hormuz after taking an unauthorized route, leaving the vessel abandoned with heavy engine room damage.",
+     "contesto": [
+      "2026 Strait of Hormuz crisis"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Dawn",
+       "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz"
+      },
+      {
+       "nome": "Middle East Monitor",
+       "url": "https://www.middleeastmonitor.com/20261212-supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc"
+      }
+     ],
+     "link": [
+      "Iran",
+      "Islamic Revolutionary Guard Corps",
+      "Supertanker",
+      "Barrel (unit)",
+      "Crude oil",
+      "Naval mine",
+      "Strait of Hormuz"
+     ],
+     "testo_it": "L'esercito iraniano dice che una supercisterna che trasportava più di due milioni di barili di greggio ha colpito una miniera navale e ha preso fuoco nello Stretto meridionale di Hormuz dopo aver intrapreso un percorso non autorizzato, lasciando la nave abbandonata con pesanti danni alla sala macchine.",
+     "contesto_it": [
+      "Stretto di Hormuz (2026)"
+     ]
+    },
     {
      "testo": "Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
      "contesto": [
@@ -98,6 +171,7 @@
       "Israel",
       "Gaza Strip",
       "Palestinians",
+      "Al-Mawasi, Rafah",
       "Khan Younis",
       "Jabalia"
      ],
@@ -117,12 +191,13 @@
       }
      ],
      "link": [
-      "Bangladesh Air Force"
+      "Bangladesh Air Force",
+      "Bangladesh"
      ],
      "testo_it": "L'aviazione del Bangladesh abbatte un oggetto volante non identificato a un'altitudine di 22.000 piedi all'interno dello spazio aereo del Bangladesh."
     },
     {
-     "testo": "A series of explosions at the Prva Iskra munitions factory in the Barič settlement of Belgrade, Serbia, kills at least 11 people, wounds over 1600, and causes damage to several buildings.",
+     "testo": "A series of explosions at the Prva Iskra munitions factory in Barič, Belgrade, Serbia, kills at least 11 people, wounds over 1,600 others, and causes damage to several nearby buildings.",
      "contesto": [
       "2026 Barič explosion"
      ],
@@ -134,17 +209,18 @@
       }
      ],
      "link": [
+      "Munitions factory",
       "Barič",
       "Belgrade",
       "Serbia"
      ],
-     "testo_it": "Una serie di esplosioni nella fabbrica di munizioni Prva Iskra nell'insediamento barico di Belgrado, in Serbia, uccide almeno 11 persone, ferisce oltre 1600 e causa danni a diversi edifici.",
+     "testo_it": "Una serie di esplosioni nella fabbrica di munizioni Prva Iskra a Barič, Belgrado, Serbia, uccide almeno 11 persone, ne ferisce oltre 1.600 e provoca danni a diversi edifici vicini.",
      "contesto_it": [
       "Esplosione barica (2026)"
      ]
     },
     {
-     "testo": "One child is killed and two civilians are injured after bomb-like objects explode at five locations in Faridpur District, Bangladesh, with locals alleging that a low-flying helicopter dropped unidentified objects that subsequently blasted.",
+     "testo": "One child is killed and two civilians are injured after bomb-like objects explode at five locations in Faridpur District, Bangladesh, with locals alleging that a low-flying helicopter dropped unidentified objects in the area.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -157,10 +233,38 @@
       "Faridpur District",
       "Helicopter"
      ],
-     "testo_it": "Un bambino viene ucciso e due civili sono feriti dopo che oggetti simili a bombe esplodono in cinque località nel distretto di Faridpur, in Bangladesh, con la gente del posto che sostiene che un elicottero a bassa quota abbia lanciato oggetti non identificati che successivamente sono stati fatti esplodere."
+     "testo_it": "Un bambino viene ucciso e due civili sono feriti dopo che oggetti simili a bombe esplodono in cinque località nel distretto di Faridpur, in Bangladesh, con la gente del posto che sostiene che un elicottero a bassa quota abbia sganciato oggetti non identificati nella zona."
     },
     {
-     "testo": "The resignation of Belgian prime minister Bart De Wever, following the failure of budget negotiations, is accepted by King Philippe. De Wever assumes a caretaker position until a new prime minister is appointed.",
+     "testo": "At least nine people are injured when a 14-vehicle collision causes a fire in the Carlin Tunnel in Elko County, Nevada, United States. State governor Joe Lombardo subsequently declares a state of emergency due to the blockage of the I-80 and US 93 highways.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "KVTN",
+       "url": "https://www.2news.com/news/local/gov-lombardo-declares-state-of-emergency-after-carlin-tunnel-crash-westbound-80-reopens/article_1699c5fa-df15-427d-ac59-b6c267f8473b.html"
+      },
+      {
+       "nome": "Elko Daily Free Press",
+       "url": "https://elkodaily.com/news/local/article_e5a3f018-3f85-401e-a1d2-10425bffbcb1.html"
+      }
+     ],
+     "link": [
+      "Multiple-vehicle collision",
+      "Carlin Tunnel",
+      "Elko County, Nevada",
+      "Nevada",
+      "United States",
+      "Governor of Nevada",
+      "Joe Lombardo",
+      "State of emergency",
+      "Interstate 80 in Nevada",
+      "U.S. Route 93 in Nevada"
+     ],
+     "testo_it": "Almeno nove persone sono ferite quando una collisione di 14 veicoli provoca un incendio nel tunnel Carlin nella contea di Elko, Nevada, Stati Uniti. Il governatore dello stato Joe Lombardo dichiara successivamente lo stato di emergenza a causa del blocco delle autostrade I-80 e US 93."
+    },
+    {
+     "testo": "King Philippe accepts the resignation of Belgian prime minister Bart De Wever following budget negotiations failure. De Wever assumes a caretaker position until a new prime minister is appointed.",
      "contesto": [],
      "categoria": "Politics and elections",
      "fonti": [
@@ -170,15 +274,15 @@
       }
      ],
      "link": [
+      "Monarchy of Belgium",
+      "Philippe of Belgium",
       "Resignation",
       "Belgium",
       "Prime Minister of Belgium",
       "Bart De Wever",
-      "Monarchy of Belgium",
-      "Philippe of Belgium",
       "Caretaker government"
      ],
-     "testo_it": "Le dimissioni del primo ministro belga Bart De Wever, in seguito al fallimento dei negoziati di bilancio, sono accettate dal re Philippe. De Wever assume una posizione di custode fino a quando non viene nominato un nuovo primo ministro."
+     "testo_it": "Re Filippo accetta le dimissioni del primo ministro belga Bart De Wever dopo il fallimento dei negoziati di bilancio. De Wever assume una posizione di custode fino a quando non viene nominato un nuovo primo ministro."
     },
     {
      "testo": "In figure skating, Japanese skater Mao Shimada wins her first senior ISU Grand Prix Final women's singles title in Chongqing, China, with a personal best of 247.42 points, ahead of compatriots Ami Nakai and Mone Chiba.",
@@ -544,7 +648,8 @@
      "link": [
       "England",
       "Ethel Caterham",
-      "Naomi Whitehead"
+      "Naomi Whitehead",
+      "List of oldest living people"
      ],
      "testo_it": "La donna inglese Ethel Caterham muore all'età di 117 anni, rendendo la donna americana Naomi Whitehead la persona vivente più anziana."
     },
@@ -627,7 +732,7 @@
      ]
     },
     {
-     "testo": "The Knesset votes 58–50 with 11 abstentions to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu.",
+     "testo": "The Knesset votes 58–50 with 11 abstentions and one present vote to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu.",
      "contesto": [
       "2026 Israeli legislative election"
      ],
@@ -645,7 +750,7 @@
       "Israel",
       "Benjamin Netanyahu"
      ],
-     "testo_it": "La Knesset vota 58-50 con 11 astensioni per confermare Gadi Eisenkot come primo ministro di Israele, spodestando Benjamin Netanyahu.",
+     "testo_it": "La Knesset vota 58-50 con 11 astensioni e un voto presente per confermare Gadi Eisenkot come primo ministro di Israele, spodestando Benjamin Netanyahu.",
      "contesto_it": [
       "Elezioni legislative israeliane (2026)"
      ]
@@ -1822,517 +1927,6 @@
       "Nancy Grace Roman Space Telescope"
      ],
      "testo_it": "La NASA pubblica le prime immagini scientifiche scattate dal Nancy Grace Roman Space Telescope."
-    }
-   ]
-  },
-  {
-   "data": "2026-12-06",
-   "voci": [
-    {
-     "testo": "Six Palestinians are killed, including Nafez Sabih, commander of Al-Qassam Brigades, and two children, and nine more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades commander to be assassinated since the start of the war.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Gaza war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
-      }
-     ],
-     "link": [
-      "Palestinians",
-      "Nafez Sabih",
-      "Al-Qassam Brigades",
-      "Israel",
-      "Airstrike",
-      "Gaza City",
-      "Targeted killing by Israel"
-     ],
-     "testo_it": "Sei palestinesi vengono uccisi, tra cui Nafez Sabih, comandante delle Brigate Al-Qassam, e due bambini, e altri nove sono feriti in un attacco aereo israeliano contro un edificio a Gaza City. Sabih è il quinto comandante delle Brigate Al-Qassam ad essere assassinato dall'inizio della guerra.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra di Gaza"
-     ]
-    },
-    {
-     "testo": "The United States military launches an airstrike on a boat allegedly linked to drug smuggling in the Caribbean, killing the two people on board.",
-     "contesto": [
-      "Operation Southern Spear",
-      "United States strikes on alleged drug traffickers during Operation Southern Spear"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "DW",
-       "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239"
-      }
-     ],
-     "link": [
-      "United States",
-      "U.S. military",
-      "Airstrike",
-      "Illegal drug trade in Latin America",
-      "Caribbean"
-     ],
-     "testo_it": "L'esercito degli Stati Uniti lancia un attacco aereo su una barca presumibilmente legata al traffico di droga nei Caraibi, uccidendo le due persone a bordo.",
-     "contesto_it": [
-      "Operazione Southern Spear",
-      "Gli Stati Uniti attaccano i presunti trafficanti di droga durante l'operazione Southern Spear"
-     ]
-    },
-    {
-     "testo": "One person is killed, 20 others are injured, and several houses are vandalised as Bangladesh Nationalist Party and Awami League supporters clash with locally made weapons in a power grab over onion-cultivating farmland and local dominance in Saltha Upazila, Faridpur District, Bangladesh.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/one-killed-25-injured-clash-between-rival-members-supporters-faridpur-1624496"
-      }
-     ],
-     "link": [
-      "Vandalism",
-      "Bangladesh Nationalist Party",
-      "Awami League",
-      "Onion",
-      "Saltha Upazila",
-      "Faridpur District",
-      "Bangladesh"
-     ],
-     "testo_it": "Una persona viene uccisa, altre 20 sono ferite e diverse case sono vandalizzate mentre i sostenitori del Partito nazionalista del Bangladesh e dell'Awami League si scontrano con le armi prodotte localmente in una presa di potere sui terreni agricoli coltivati a cipolla e sul dominio locale a Saltha Upazila, nel distretto di Faridpur, in Bangladesh.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "At least 20 students and teachers are injured and several are detained during clashes with police firing stun grenades and tear gas at Sher-e-Bangla Agricultural University in Sher-e-Bangla Nagar, Dhaka, Bangladesh, during protests against government plans to move the Bangladesh Secretariat onto university-allocated land.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/police-clash-sher-e-bangla-agricultural-university-students-dhaka-1624816"
-      },
-      {
-       "nome": "New Age",
-       "url": "https://www.newagebd.net/post/country/325756/20-sau-students-injured-in-clash-with-police"
-      }
-     ],
-     "link": [
-      "Bangladesh Police",
-      "Stun grenade",
-      "Tear gas",
-      "Sher-e-Bangla Agricultural University",
-      "Sher-e-Bangla Nagar Thana",
-      "Dhaka",
-      "Bangladesh",
-      "Bangladesh Secretariat"
-     ],
-     "testo_it": "Almeno 20 studenti e insegnanti sono rimasti feriti e diversi sono stati arrestati durante gli scontri con la polizia che sparava granate stordenti e gas lacrimogeni presso la Sher-e-Bangla Agricultural University a Sher-e-Bangla Nagar, Dhaka, Bangladesh, durante le proteste contro i piani del governo di spostare il Segretariato del Bangladesh su terreni assegnati all'università.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Masked gunmen kill at least 72 people and destroy over 1,000 homes in simultaneous attacks across Plateau State, Nigeria, with no group claiming responsibility.",
-     "contesto": [
-      "Herder-farmer conflict in Nigeria"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0"
-      }
-     ],
-     "link": [
-      "Plateau State",
-      "Nigeria"
-     ],
-     "testo_it": "Uomini armati mascherati uccidono almeno 72 persone e distruggono oltre 1.000 case in attacchi simultanei in tutto lo Stato di Plateau, in Nigeria, senza alcun gruppo che ne rivendica la responsabilità.",
-     "contesto_it": [
-      "Conflitto Herder-Agricoltore in Nigeria"
-     ]
-    },
-    {
-     "testo": "One person is killed and 28 others are wounded in fighting between government forces and former state president Abdiaziz Laftagareen's loyalists in Baidoa, South West State, Somalia.",
-     "contesto": [
-      "Somali Civil War"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/somalia-baidoa-clashes-south-west-state-3f9ac1de3b8a7dc8ef6d35a648807776"
-      }
-     ],
-     "link": [
-      "Somali Armed Forces",
-      "List of leaders of South West State of Somalia",
-      "Abdiaziz Laftagareen",
-      "Baidoa",
-      "South West State of Somalia",
-      "Somalia"
-     ],
-     "testo_it": "Una persona viene uccisa e altre 28 sono ferite nei combattimenti tra le forze governative e i lealisti dell'ex presidente dello stato Abdiaziz Laftagareen a Baidoa, nello Stato del Sud Ovest, in Somalia.",
-     "contesto_it": [
-      "Guerra civile somala"
-     ]
-    },
-    {
-     "testo": "An Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport.",
-     "contesto": [
-      "Sudanese civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Defense Blog",
-       "url": "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/?amp"
-      }
-     ],
-     "link": [
-      "Ilyushin Il-76",
-      "Rapid Support Forces",
-      "Nyala Airport"
-     ],
-     "testo_it": "Un aereo da carico Ilyushin Il-76TD, appartenente alle forze di supporto rapido, viene distrutto dopo l'atterraggio all'aeroporto di Nyala.",
-     "contesto_it": [
-      "Guerra civile sudanese"
-     ]
-    },
-    {
-     "testo": "At least five children are killed in a landslide caused by heavy rains in Nuevo Israel, Santo Domingo de los Tsáchilas Province, Ecuador, amid a national alert of dangerous weather due to the super El Niño.",
-     "contesto": [
-      "2026–2027 El Niño event"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6"
-      }
-     ],
-     "link": [
-      "Santo Domingo de los Tsáchilas Province",
-      "Ecuador",
-      "Super El Niño events",
-      "El Niño–Southern Oscillation"
-     ],
-     "testo_it": "Almeno cinque bambini vengono uccisi in una frana causata da forti piogge a Nuevo Israel, nella provincia di Santo Domingo de los Tsáchilas, in Ecuador, in mezzo a un allarme nazionale di condizioni meteorologiche pericolose a causa del super El Niño.",
-     "contesto_it": [
-      "Evento El Niño (2026-2027)"
-     ]
-    },
-    {
-     "testo": "At least 25 people are injured and several buildings are destroyed when a tornado makes impact in Siloam Springs, Arkansas, United States.",
-     "contesto": [
-      "December 2026 North American storm complex"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Macomb Daily",
-       "url": "https://www.macombdaily.com/2026/12/07/arkansas-tornado-injures-25/"
-      }
-     ],
-     "link": [
-      "Siloam Springs, Arkansas",
-      "Arkansas",
-      "United States"
-     ],
-     "testo_it": "Almeno 25 persone sono ferite e diversi edifici vengono distrutti quando un tornado colpisce Siloam Springs, Arkansas, Stati Uniti.",
-     "contesto_it": [
-      "Dicembre 2026 Complesso delle tempeste nordamericane"
-     ]
-    },
-    {
-     "testo": "In Morocco, ten people are killed and 40 others are injured as a bus overturns on a road between Guelmim and Tiznit.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261207/2ab2652017004a75b8c98d1e49072238/c.html"
-      }
-     ],
-     "link": [
-      "Morocco",
-      "Guelmim",
-      "Tiznit"
-     ],
-     "testo_it": "In Marocco, dieci persone vengono uccise e altre 40 sono ferite mentre un autobus si ribalta su una strada tra Guelmim e Tiznit."
-    },
-    {
-     "testo": "Two people are killed when a section of a market building collapses in Singosari, Malang Regency, East Java, Indonesia.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/indonesia-malang-market-collapse-dfdc4c4d8009dd37ae5d5cd070f2fe23"
-      }
-     ],
-     "link": [
-      "Singosari",
-      "Malang Regency",
-      "East Java",
-      "Indonesia"
-     ],
-     "testo_it": "Due persone vengono uccise quando una sezione di un edificio di mercato crolla a Singosari, Malang Regency, East Java, Indonesia."
-    },
-    {
-     "testo": "United States media outlets report that a Canadian pilot, who distributed leaflets advocating political change over Havana, Cuba, on December 4, is missing after his aircraft crashed in Everglades National Park, Florida.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/pilot-who-dropped-leaflets-over-cuba-missing-after-crash-us-media"
-      }
-     ],
-     "link": [
-      "News media in the United States",
-      "Canada",
-      "Cuban dissident movement",
-      "Havana",
-      "Cuba",
-      "Everglades National Park",
-      "Florida"
-     ],
-     "testo_it": "I media statunitensi riferiscono che un pilota canadese, che ha distribuito volantini a favore del cambiamento politico sull'Avana, Cuba, il 4 dicembre, è scomparso dopo che il suo aereo si è schiantato nel Parco Nazionale delle Everglades, in Florida."
-    },
-    {
-     "testo": "Sri Lankan police arrest 120 foreign nationals, including 39 Chinese nationals, 79 Vietnamese nationals, and two Cambodians, in a raid on a suspected scam center in Colombo.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via Arab News",
-       "url": "https://www.arabnews.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3015406"
-      }
-     ],
-     "link": [
-      "Sri Lanka",
-      "Law enforcement in Sri Lanka",
-      "China",
-      "Vietnam",
-      "Cambodia",
-      "Scam center",
-      "Colombo"
-     ],
-     "testo_it": "La polizia dello Sri Lanka arresta 120 cittadini stranieri, tra cui 39 cittadini cinesi, 79 cittadini vietnamiti e due cambogiani, in un raid su un presunto centro di truffa a Colombo."
-    },
-    {
-     "testo": "The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow has won a third term in office, defeating United Democratic Party leader Ousainou Darboe.",
-     "contesto": [
-      "2026 Gambian presidential election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f"
-      },
-      {
-       "nome": "APA",
-       "url": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/"
-      }
-     ],
-     "link": [
-      "The Gambia",
-      "President of the Gambia",
-      "National People's Party (The Gambia)",
-      "Adama Barrow",
-      "United Democratic Party (The Gambia)",
-      "Ousainou Darboe"
-     ],
-     "testo_it": "La commissione elettorale in Gambia dichiara che il presidente uscente e leader del Partito Popolare Nazionale Adama Barrow ha vinto un terzo mandato in carica, sconfiggendo il leader del Partito Democratico Unito Ousainou Darboe.",
-     "contesto_it": [
-      "Elezioni presidenziali in Gambia (2026)"
-     ]
-    },
-    {
-     "testo": "Yashar politician Gadi Eisenkot informs Israeli president Isaac Herzog that he is in a position to form a government in the Knesset and become prime minister.",
-     "contesto": [
-      "2026 Israeli legislative election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Times Now",
-       "url": "https://www.timesnownews.com/world/middle-east/gadi-eisenkot-israel-new-pm-government-formation-confidence-vote-knesset-benjamin-netanyahu-article-156624500"
-      }
-     ],
-     "link": [
-      "Yashar (political party)",
-      "Gadi Eisenkot",
-      "Israel",
-      "President of Israel",
-      "Isaac Herzog",
-      "Cabinet of Israel",
-      "Knesset",
-      "Prime Minister of Israel"
-     ],
-     "testo_it": "Il politico Yashar Gadi Eisenkot informa il presidente israeliano Isaac Herzog che è in grado di formare un governo nella Knesset e diventare primo ministro.",
-     "contesto_it": [
-      "Elezioni legislative israeliane (2026)"
-     ]
-    },
-    {
-     "testo": "Turkish Cypriots in Northern Cyprus vote in early elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo Jet on 30 August.",
-     "contesto": [
-      "2026 Northern Cypriot parliamentary election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Ilkha",
-       "url": "https://ilkha.com/english/world/trnc-voters-to-head-to-polls-for-parliamentary-and-local-elections-580337"
-      },
-      {
-       "nome": "Policypress",
-       "url": "https://policypress.cy/what-is-driving-turkish-cypriot-voters-to-the-polls/"
-      }
-     ],
-     "link": [
-      "Turkish Cypriots",
-      "Northern Cyprus",
-      "Elections in Northern Cyprus",
-      "Assembly of the Republic (Northern Cyprus)",
-      "Coalition government",
-      "Sinking of the Filo Jet"
-     ],
-     "testo_it": "I turco-ciprioti a Cipro del Nord votano alle elezioni anticipate per 50 seggi della loro assemblea regionale, portati avanti a causa dell'instabilità all'interno di un governo di coalizione in seguito all'affondamento del Filo Jet il 30 agosto.",
-     "contesto_it": [
-      "Elezioni parlamentari cipriote del nord (2026)"
-     ]
-    },
-    {
-     "testo": "In Formula One racing, Red Bull Racing driver Max Verstappen wins the 2026 Abu Dhabi Grand Prix for the sixth time, breaking Lewis Hamilton's world record of five wins at the Yas Marina Circuit in Yas Island, Abu Dhabi, United Arab Emirates.",
-     "contesto": [
-      "2026 Formula One World Championship",
-      "2026 Abu Dhabi Grand Prix"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "ESPN",
-       "url": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win"
-      }
-     ],
-     "link": [
-      "Formula One racing",
-      "Red Bull Racing",
-      "Max Verstappen",
-      "Abu Dhabi Grand Prix",
-      "Lewis Hamilton",
-      "Yas Marina Circuit",
-      "Yas Island",
-      "Abu Dhabi",
-      "United Arab Emirates"
-     ],
-     "testo_it": "Nelle gare di Formula 1, il pilota della Red Bull Racing Max Verstappen vince per la sesta volta il Gran Premio di Abu Dhabi 2026, battendo il record mondiale di cinque vittorie di Lewis Hamilton sul circuito di Yas Marina a Yas Island, Abu Dhabi, Emirati Arabi Uniti.",
-     "contesto_it": [
-      "Campionato del Mondo di Formula 1 (2026)",
-      "Gran Premio di Abu Dhabi (2026)"
-     ]
-    },
-    {
-     "testo": "The 2026 Formula One World Championship concludes, with Mercedes driver Kimi Antonelli winning the World Drivers' Championship in his second season, the first Italian to do so since Alberto Ascari in 1953. Mercedes also wins the World Constructors' Championship, with Ferrari placing second, and Red Bull Racing in third.",
-     "contesto": [
-      "2026 Formula One World Championship"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "Sky Sports",
-       "url": "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty"
-      }
-     ],
-     "link": [
-      "Formula One World Championship",
-      "Mercedes-AMG Petronas F1 Team",
-      "Kimi Antonelli",
-      "List of Formula One World Drivers' Champions",
-      "Formula One drivers from Italy",
-      "Alberto Ascari",
-      "World Constructors' Championship",
-      "Scuderia Ferrari"
-     ],
-     "testo_it": "Conclude il Campionato del Mondo di Formula Uno 2026, con il pilota Mercedes Kimi Antonelli che vince il Campionato del Mondo Piloti nella sua seconda stagione, il primo italiano a farlo da Alberto Ascari nel 1953. Mercedes vince anche il Campionato del Mondo Costruttori, con la Ferrari al secondo posto, e Red Bull Racing al terzo.",
-     "contesto_it": [
-      "Campionato del Mondo di Formula 1 (2026)"
-     ]
-    },
-    {
-     "testo": "In alpine skiing, Switzerland's Marco Odermatt wins the men's giant slalom in Beaver Creek, Colorado, U.S., defeating Brazil's Lucas Pinheiro Braathen and setting a Swiss record with his 56th career World Cup victory.",
-     "contesto": [
-      "2026–27 FIS Alpine Ski World Cup"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/odermatt-takes-giant-slalom-title-beaver-creek"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/sports/odermatt-beats-pinheiro-braathen-beaver-creek-giant-slalom-win-sets-swiss-record-2026-12-06/"
-      }
-     ],
-     "link": [
-      "Alpine skiing",
-      "Switzerland",
-      "Marco Odermatt",
-      "2027 Alpine Skiing World Cup – Men's giant slalom",
-      "Beaver Creek, Colorado",
-      "Colorado",
-      "Brazil",
-      "Lucas Pinheiro Braathen",
-      "FIS Alpine Ski World Cup"
-     ],
-     "testo_it": "Nello sci alpino, il svizzero Marco Odermatt vince lo slalom gigante maschile a Beaver Creek, Colorado, USA, sconfiggendo il brasiliano Lucas Pinheiro Braathen e stabilendo un record svizzero con la sua 56a vittoria nella Coppa del Mondo di carriera.",
-     "contesto_it": [
-      "Coppa del Mondo di sci alpino FIS (2026-27)"
-     ]
-    },
-    {
-     "testo": "In competitive swimming, American and Hungarian swimmers break five world records in women's 50-metre freestyle, men's and women's 200-metre backstroke, and men's and women's 4×100-metre medley relays at the World Aquatics Swimming Championships (25m) in Beijing, China.",
-     "contesto": [
-      "2026 World Aquatics Swimming Championships (25 m)"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/us-sets-four-more-world-short-course-records-dazzling-night-beijing"
-      }
-     ],
-     "link": [
-      "Competitive swimming",
-      "Swimming in the United States",
-      "Hungary",
-      "List of world records in swimming",
-      "2026 World Aquatics Swimming Championships (25 m) – Women's 50 metre freestyle",
-      "2026 World Aquatics Swimming Championships (25 m) – Men's 200 metre backstroke",
-      "200 metres backstroke",
-      "2026 World Aquatics Swimming Championships (25 m) – Men's 4 × 100 metre medley relay",
-      "2026 World Aquatics Swimming Championships (25 m) – Women's 4 × 100 metre medley relay",
-      "World Aquatics Swimming Championships (25m)",
-      "Beijing",
-      "China"
-     ],
-     "testo_it": "Nel nuoto competitivo, nuotatori americani e ungheresi infrangono cinque record mondiali nel freestyle femminile di 50 metri, nel dorso maschile e femminile di 200 metri e nei relè medici maschili e femminili di 4-100 metri al World Aquatics Swimming Championships (25 metri) a Pechino, in Cina.",
-     "contesto_it": [
-      "Campionati mondiali di nuoto acquatico (25 m) (2026)"
-     ]
     }
    ]
   }
