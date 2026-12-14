@@ -61,4 +61,17 @@
   IMP.app = { ridisegna: render };
   IMP.Store.carica();
   render();
+
+  // Senza rete il sito lo serve sw.js, dalla copia che tiene da parte. Alla prima visita i file sono
+  // arrivati prima di lui: glieli si elenca perché li copi subito.
+  if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+    const primaVisita = !navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('sw.js').then(function () {
+      return navigator.serviceWorker.ready;
+    }).then(function (reg) {
+      if (!primaVisita) return;
+      const file = Array.from(document.querySelectorAll('script[src], link[href]')).map(function (x) { return x.src || x.href; });
+      reg.active.postMessage({ copia: [location.href.split('#')[0]].concat(file) });
+    }).catch(function () { /* senza il servizio il sito funziona lo stesso, ma solo con la rete */ });
+  }
 })(window.IMP);

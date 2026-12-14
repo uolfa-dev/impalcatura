@@ -59,6 +59,8 @@ Non serve installare nulla.
 - **Sull'iPhone:** apri il sito in Safari, tocca *Condividi* e poi *Aggiungi alla schermata Home*. Impalcatura si apre a tutto schermo come un'app. È anche più sicuro per i progressi: Safari può cancellare i dati dei siti che non apri per 7 giorni, le app nella schermata Home no.
 - **Su Android:** apri il sito con Chrome (o con un altro browser basato su Chrome, come Samsung Internet). Quando Chrome lo permette, la pagina *Oggi* mostra il pulsante *Installa*: un tocco e Impalcatura arriva nella schermata Home. Chrome lo propone dopo almeno un tocco e mezzo minuto sulla pagina. Prima di allora, o con altri browser, la pagina spiega come fare dal menu.
 
+Dopo la prima visita il sito pubblicato si apre **anche senza rete**: mattoni, ripasso e linea del tempo funzionano come sempre, delle notizie resta l'ultima copia scaricata. Con la rete si legge sempre la versione più recente.
+
 I progressi sono legati al browser e all'indirizzo: quelli fatti aprendo il file non si ritrovano sul sito pubblicato, e viceversa. Per spostarli usa *Esporta* e *Importa*.
 
 ## Struttura
@@ -79,6 +81,7 @@ js/linea.js                linea del tempo
 js/installa.js             invito a mettere il sito nella schermata Home (iPhone e Android)
 js/ui.js, js/viste-*.js    le pagine del sito
 js/app.js                  router (indirizzi con #)
+sw.js                      tiene una copia del sito sul dispositivo, per usarlo senza rete
 notizie.json               notizie tradotte, aggiornate ogni 3 ore dal robot (non modificarlo a mano)
 strumenti/verifica.mjs     controlli sui dati
 strumenti/notizie.py       scarica e traduce le notizie (lo usa il robot)
