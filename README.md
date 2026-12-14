@@ -99,7 +99,7 @@ Ogni 3 ore il workflow [Notizie in italiano](.github/workflows/notizie.yml) eseg
 3. traduce in italiano solo i testi nuovi con [OPUS-MT](https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-en-it), un modello open source dell'Università di Helsinki che gira sui computer di GitHub, senza servizi esterni;
 4. salva tutto in `notizie.json`, con il testo inglese accanto a quello italiano: gli agganci ai mattoni si cercano sull'originale, che è più preciso.
 
-Il sito legge `notizie.json`. Se il file manca o ha più di 12 ore, per esempio perché il workflow si è fermato, il sito legge le notizie in inglese direttamente da Wikipedia, come faceva all'inizio.
+Il sito legge `notizie.json`. Se il file manca o ha più di 24 ore, per esempio perché il workflow si è fermato, il sito legge le notizie in inglese direttamente da Wikipedia, come faceva all'inizio. Il limite è largo perché GitHub ritarda o salta le esecuzioni programmate quando è molto carico: a dicembre 2026 tra una e l'altra passavano spesso 12–19 ore, non 3.
 
 La traduzione automatica è buona ma non perfetta: nomi di aziende e termini tecnici a volte vengono resi alla lettera. Per questo l'originale resta sempre a un tocco di distanza.
 

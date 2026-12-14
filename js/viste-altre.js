@@ -86,7 +86,10 @@
 
     function disegna(dati) {
       const ora = new Date(dati.generato || dati.ts);
-      stato.textContent = 'Aggiornate alle ' + ora.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' }) +
+      const giorno = U.dataStr(ora);
+      // Le notizie tradotte possono essere di ieri, una copia salvata anche più vecchia.
+      const quando = giorno === U.oggi() ? '' : giorno === U.piuGiorni(U.oggi(), -1) ? 'ieri ' : U.dataLeggibile(giorno) + ' ';
+      stato.textContent = 'Aggiornate ' + quando + 'alle ' + ora.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' }) +
         (dati.tradotte ? ' · tradotte automaticamente dall\'inglese: in caso di dubbio apri l\'originale' : ' · in inglese: la traduzione ora non è disponibile') +
         (dati.vecchie ? ' (copia salvata: ora non riesco a collegarmi)' : '');
       let html = '';

@@ -14,7 +14,8 @@
   const PAGINA_EVENTI = 'Portal:Current_events';
   const PAGINA_ITN = 'Template:In_the_news';
   const FILE_TRADOTTE = 'notizie.json';
-  const FRESCHEZZA_TRADOTTE = 12 * 60 * 60 * 1000;
+  // GitHub salta molte esecuzioni programmate del robot: a dicembre 2026 tra una e l'altra passavano spesso 12–19 ore, non 3.
+  const FRESCHEZZA_TRADOTTE = 24 * 60 * 60 * 1000;
   const DURATA_CACHE = 60 * 60 * 1000;
   const CONFINE_PRIMA = '(?<![\\p{L}\\p{N}])';
   const CONFINE_DOPO = '(?![\\p{L}\\p{N}])';
