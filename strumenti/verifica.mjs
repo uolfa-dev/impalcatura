@@ -152,6 +152,7 @@ for (const [testo, attesi, vietati, categoria] of prove) {
 /* ---------- Generazione delle domande ---------- */
 const tipiQuando = ['secolo', 'anno', 'primaDopo', 'ordina'];
 const tipiPerche = ['perche', 'collegamento', 'domanda'];
+const doppiPunti = new Set();
 for (const scenario of ['vuoto', 'avanzato']) {
   if (scenario === 'avanzato') D.percorso.slice(0, 20).forEach((id) => IMP.SRS.impara(id));
   for (const m of D.mattoni) {
@@ -166,6 +167,12 @@ for (const scenario of ['vuoto', 'avanzato']) {
             continue;
           }
           if (!q.testo) errore(`domande: ${m.id}/${faccia}/${pref}: testo vuoto`);
+          // «… a.C..»: un'abbreviazione a fine frase porta già il suo punto
+          const doppio = [q.testo, q.spiegazione, q.risposta].filter(Boolean).join(' ').replace(/<[^>]*>/g, ' ').match(/.{0,30}(?<!\.)\.\.(?!\.)/);
+          if (doppio && !doppiPunti.has(doppio[0])) {
+            doppiPunti.add(doppio[0]);
+            errore(`domande: ${m.id}/${pref || 'casuale'}: due punti di fila («${doppio[0]}»)`);
+          }
           if (q.tipo === 'scelta') {
             const giuste = q.opzioni.filter((o) => o.giusta).length;
             const etichette = new Set(q.opzioni.map((o) => o.etichetta));

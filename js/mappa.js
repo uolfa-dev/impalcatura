@@ -83,10 +83,8 @@
     frasePosizione: function (id) {
       const m = byId[id];
       const v = mappa.vicini(id);
-      // Con date approssimative una cifra precisa («3173 anni») sarebbe falsa precisione.
       function arrotonda(d, circa) {
-        if (!circa) return d;
-        return d >= 1000 ? Math.round(d / 100) * 100 : d >= 100 ? Math.round(d / 10) * 10 : d;
+        return circa ? U.tondo(d) : d;
       }
       const parti = [];
       let approssimato = !!m.circa;

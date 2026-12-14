@@ -48,8 +48,9 @@
 
     // Ripasso
     if (dovute.length) {
+      const minuti = ui.minuti(Math.min(dovute.length, MAX_SESSIONE));
       html += '<div class="scheda"><h3>🔁 Ripasso</h3><div class="cifra">' + dovute.length + '</div>' +
-        '<p class="tenue">' + U.plurale(dovute.length, 'domanda', 'domande') + ' da ripassare, circa ' + ui.minuti(Math.min(dovute.length, MAX_SESSIONE)) + ' minuti.</p>' +
+        '<p class="tenue">' + U.plurale(dovute.length, 'domanda', 'domande') + ' da ripassare, circa ' + minuti + ' ' + U.plurale(minuti, 'minuto', 'minuti') + '.</p>' +
         '<a class="btn" href="#/ripasso">Inizia il ripasso</a></div>';
     } else if (studiati > 0) {
       html += '<div class="scheda"><h3>🔁 Ripasso</h3><p><strong>Niente da ripassare adesso ✓</strong></p><p class="tenue piccolo">' + U.esc(prossimoRipasso()) + '</p></div>';
@@ -83,7 +84,8 @@
       }).join('') + '</div></div>';
 
     // Progressi
-    html += '<div class="scheda"><h3>📈 La tua mappa</h3><p><strong>' + studiati + '</strong> mattoni studiati su ' + tot + ', <strong>' + conta.solido + '</strong> consolidati.' +
+    html += '<div class="scheda"><h3>📈 La tua mappa</h3><p><strong>' + studiati + '</strong> ' + U.plurale(studiati, 'mattone studiato', 'mattoni studiati') + ' su ' + tot +
+      ', <strong>' + conta.solido + '</strong> ' + U.plurale(conta.solido, 'consolidato', 'consolidati') + '.' +
       (serie > 1 ? ' Studi da <strong>' + serie + ' giorni</strong> di fila.' : '') + '</p>' +
       '<div class="barra" title="Consolidati, in crescita, in apprendimento, da imparare">' +
       ['solido', 'cresce', 'impara'].map(function (k) {
@@ -163,10 +165,10 @@
       el.querySelector('.avanzamento .barra span').style.width = '100%';
       const rimasti = SRS.nuoviOggiRimasti();
       area.innerHTML = '<div class="scheda centro"><h2>Ripasso finito! 🎉</h2>' +
-        '<p><strong>' + giuste + '</strong> risposte giuste su ' + fatte + '.</p>' +
+        '<p><strong>' + giuste + '</strong> ' + U.plurale(giuste, 'risposta giusta', 'risposte giuste') + ' su ' + fatte + '.</p>' +
         '<p class="tenue">' + (giuste === fatte ? 'Perfetto: questi mattoni torneranno tra qualche giorno.' : 'Gli errori non sono un problema: quei mattoni torneranno presto, finché non si fissano.') + '</p>' +
         '<p class="riga" style="justify-content:center">' +
-        (restano ? '<a class="btn" href="#/ripasso">Continua: ne restano ' + restano + '</a>' : '') +
+        (restano ? '<a class="btn" href="#/ripasso">Continua: ' + U.plurale(restano, 'ne resta', 'ne restano') + ' ' + restano + '</a>' : '') +
         (rimasti && SRS.prossimiNuovi(1).length ? '<a class="btn' + (restano ? ' secondario' : '') + '" href="#/impara">Impara nuovi mattoni</a>' : '') +
         '<a class="btn secondario" href="#/oggi">Torna a oggi</a></p></div>';
     }

@@ -61,7 +61,8 @@
       tipo: 'scelta',
       testo: 'In che ' + nome + ' ' + m.evento + '?',
       opzioni: scelte.map(function (v) { return { etichetta: U.nomeUnita(v, amp), giusta: v === u }; }),
-      spiegazione: spiegazioneBase(m) + '<p class="piccolo">Il ' + U.esc(U.nomeUnita(u, amp)) + ' va ' + U.esc(U.limitiUnita(u, amp)) + '. ' + U.esc(trucco) + '</p>'
+      // «… a.C.» finisce già con un punto
+      spiegazione: spiegazioneBase(m) + '<p class="piccolo">Il ' + U.esc(U.nomeUnita(u, amp)) + ' va ' + U.esc(U.limitiUnita(u, amp)) + (u < 0 ? ' ' : '. ') + U.esc(trucco) + '</p>'
     };
   };
 
@@ -92,12 +93,13 @@
     const coppia = U.mescola([m, altro]);
     const primo = m.anno < altro.anno ? m : altro;
     const d = Math.abs(U.distanza(Math.min(m.anno, altro.anno), Math.max(m.anno, altro.anno)));
+    const circa = m.circa || altro.circa;
     return {
       tipo: 'scelta',
       testo: 'Che cosa viene prima?',
       opzioni: coppia.map(function (o) { return { etichetta: o.titolo, giusta: o === primo }; }),
       spiegazione: '<p>' + coppia.map(function (o) { return '<strong>' + U.esc(o.titolo) + '</strong>: ' + U.esc(dataBreve(o)); }).join('<br>') +
-        '</p><p class="piccolo">Li separano circa ' + d + ' anni.</p>' + (m.gancio ? '<p class="piccolo">💡 ' + U.esc(m.gancio) + '</p>' : '')
+        '</p><p class="piccolo">Li separano ' + (circa ? 'circa ' + U.numero(U.tondo(d)) : d) + ' anni.</p>' + (m.gancio ? '<p class="piccolo">💡 ' + U.esc(m.gancio) + '</p>' : '')
     };
   };
 
@@ -200,7 +202,12 @@
 
       let tasti = null;
       function staccaTasti() { if (tasti) document.removeEventListener('keydown', tasti); tasti = null; }
-      function attaccaTasti(fn) { staccaTasti(); tasti = fn; document.addEventListener('keydown', tasti); }
+      // Con Ctrl, Alt o Cmd il tasto è una scorciatoia del browser (Ctrl+1 cambia scheda), non una risposta.
+      function attaccaTasti(fn) {
+        staccaTasti();
+        tasti = function (e) { if (!e.ctrlKey && !e.altKey && !e.metaKey) fn(e); };
+        document.addEventListener('keydown', tasti);
+      }
 
       function bottoneAvanti(voto) {
         const b = U.html('<div class="riga" style="margin-top:14px"><a class="btn secondario piccolo" target="_blank" href="#/mattone/' + m.id + '">Apri la scheda ↗</a><span class="spazio"></span><button class="btn">Avanti →</button></div>');

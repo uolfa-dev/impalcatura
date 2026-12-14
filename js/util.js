@@ -63,6 +63,11 @@ window.IMP = window.IMP || {};
     return d;
   };
 
+  // Con date approssimative una cifra precisa («3173 anni») sarebbe falsa precisione.
+  U.tondo = function (d) {
+    return d >= 1000 ? Math.round(d / 100) * 100 : d >= 100 ? Math.round(d / 10) * 10 : d;
+  };
+
   U.romano = function (n) {
     const val = [1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1];
     const sim = ['M', 'CM', 'D', 'CD', 'C', 'XC', 'L', 'XL', 'X', 'IX', 'V', 'IV', 'I'];
