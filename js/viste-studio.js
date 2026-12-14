@@ -77,7 +77,7 @@
     html += '<div class="scheda" id="oggi-notizia"><h3>📰 Dall\'attualità</h3>' + ui.caricamento('Cerco la notizia del giorno su Wikipedia…') + '</div>';
 
     // Spina dorsale
-    html += '<div class="scheda"><h3>🦴 La spina dorsale</h3><p class="tenue piccolo">Sette punti fissi a cui agganciare tutto il resto. Quando li sai a memoria, ogni evento nuovo ha già un posto.</p><div class="spina">' +
+    html += '<div class="scheda larga"><h3>🦴 La spina dorsale</h3><p class="tenue piccolo">Sette punti fissi a cui agganciare tutto il resto. Quando li sai a memoria, ogni evento nuovo ha già un posto.</p><div class="spina">' +
       mappa.fissi.map(function (f) {
         return '<a href="#/mattone/' + f.id + '" title="' + U.esc(f.titolo) + '"><span class="nodo s-' + SRS.stato(f.id) + '"></span><b>' + U.esc(U.anno(f.anno, f.circa)) + '</b>' + U.esc(f.breve || f.titolo) + '</a>';
       }).join('') + '</div></div>';
