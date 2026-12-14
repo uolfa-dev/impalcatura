@@ -14,7 +14,8 @@
       appresi: {},        // idMattone -> data in cui è stato studiato la prima volta
       giorni: {},         // "AAAA-MM-GG" -> { nuovi, risposte, giuste }
       impostazioni: { nuoviAlGiorno: 3 },
-      mieNotizie: []      // notizie agganciate a mano: { id, data, titolo, url, mattone, nota }
+      mieNotizie: [],     // notizie agganciate a mano: { id, data, titolo, url, mattone, nota }
+      cantiere: { record: 0 }   // il gioco: mattoni posati nella partita migliore
     };
   }
 
@@ -61,6 +62,7 @@
         url: stringa(n.url, 2000), mattone: n.mattone.slice(0, 80), nota: stringa(n.nota, 1000)
       };
     });
+    s.cantiere.record = conta(oggetto(d.cantiere).record);
     return s;
   }
 

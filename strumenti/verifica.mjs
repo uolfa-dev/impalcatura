@@ -225,6 +225,7 @@ IMP.SRS.voto('scrittura', 'perche', 0);
 IMP.SRS.voto('augusto', 'quando', 3);
 IMP.Notizie.aggiungiMia({ titolo: 'Titolo di prova', mattone: 'scrittura', nota: 'Nota', url: 'https://example.org/' });
 IMP.Store.get().impostazioni.nuoviAlGiorno = 5;
+IMP.Store.get().cantiere.record = 7;
 const esportato = IMP.Store.esporta();
 IMP.Store.importa(esportato);
 if (IMP.Store.esporta() !== esportato) errore('progressi: esportarli e reimportarli li cambia');
@@ -234,14 +235,15 @@ IMP.Store.importa('{"carte":{"scrittura:quando":{"scad":"2026-01-10","int":"7","
   '"augusto:quando":{"scad":20260110},"__proto__":{"scad":"2026-01-10"}},' +
   '"appresi":{"scrittura":"2026-01-02","augusto":"<img src=x onerror=alert(1)>"},' +
   '"giorni":{"2026-01-03":{"nuovi":"<img src=x onerror=alert(1)>","risposte":4,"giuste":3},"ieri":{"nuovi":1}},' +
-  '"impostazioni":{"nuoviAlGiorno":"tanti","altro":"<script>"},' +
+  '"impostazioni":{"nuoviAlGiorno":"tanti","altro":"<script>"},"cantiere":{"record":"<img src=x onerror=alert(1)>"},' +
   '"mieNotizie":[{"titolo":"Titolo","mattone":"scrittura","data":7},"non una notizia",{"titolo":"senza mattone"}]}');
 const importato = IMP.Store.get();
 const ripuliti = {
   carte: { 'scrittura:quando': { scad: '2026-01-10', int: 0, fac: 10, rip: 0, err: 0, ult: '2026-01-10' } },
   appresi: { scrittura: '2026-01-02' },
   giorni: { '2026-01-03': { nuovi: 0, risposte: 4, giuste: 3 } },
-  impostazioni: { nuoviAlGiorno: 3 }
+  impostazioni: { nuoviAlGiorno: 3 },
+  cantiere: { record: 0 }
 };
 for (const [campo, atteso] of Object.entries(ripuliti)) {
   if (JSON.stringify(importato[campo]) !== JSON.stringify(atteso)) errore(`progressi: da un file manomesso passa «${campo}» = ${JSON.stringify(importato[campo])}`);
@@ -254,6 +256,72 @@ for (const sbagliato of ['', 'ciao', '[]', '{"carte":null}']) {
   } catch (e) { /* giusto così */ }
 }
 IMP.Store.azzera();
+
+/* ---------- Il cantiere ---------- */
+{
+  const C = IMP.Cantiere;
+  // muro, mattone da posare, posto (0 = prima di tutti), giusto?
+  const posti = [
+    [['caduta-roma', 'colombo-1492'], 'carlo-magno', 1, true],
+    [['caduta-roma', 'colombo-1492'], 'carlo-magno', 0, false],
+    [['caduta-roma', 'colombo-1492'], 'carlo-magno', 2, false],
+    [['onu-1945', 'israele-1948'], 'repubblica-italiana', 1, true],
+    [['onu-1945', 'israele-1948'], 'repubblica-italiana', 2, false],
+    [['dante'], 'impero-mali', 0, false],
+    // Stesso anno: va bene da tutte e due le parti.
+    [['guerra-fredda'], 'rivoluzione-cinese', 0, true],
+    [['guerra-fredda'], 'rivoluzione-cinese', 1, true],
+    // Data approssimativa e vicino stretto: va bene da tutte e due le parti, ma non oltre un vicino lontano.
+    [['costantinopoli'], 'stampa', 0, true],
+    [['colombo-1492', 'riforma-protestante'], 'rinascimento', 0, true],
+    [['costantinopoli', 'colombo-1492'], 'rinascimento', 0, false]
+  ];
+  for (const [muro, id, posto, atteso] of posti) {
+    if (C.postoGiusto(muro.map((x) => byId[x]), byId[id], posto) !== atteso) {
+      errore(`cantiere: ${id} nel posto ${posto} di [${muro.join(', ')}] dovrebbe essere ${atteso ? 'giusto' : 'sbagliato'}`);
+    }
+  }
+
+  // Una partita con 12 mattoni studiati, tre dei quali da ripassare, giocata senza errori.
+  D.percorso.slice(0, 12).forEach((id) => IMP.SRS.impara(id));
+  const oggi = IMP.U.oggi();
+  const dovuti = ['prima-guerra-mondiale', 'islam', 'atene-democrazia'];
+  for (const id of dovuti) IMP.Store.get().carte[id + ':quando'].scad = oggi;
+  const altreScadenze = () => Object.entries(IMP.Store.get().carte).filter(([k]) => !dovuti.includes(k.split(':')[0])).map(([k, c]) => k + c.scad).join();
+  const prima = altreScadenze();
+  const inOrdine = (muro) => muro.every((m, i) => i === 0 || muro[i - 1].anno <= m.anno);
+  const partita = C.nuova(false);
+  if (partita.tutti || partita.muro.length !== 1 || !partita.muro[0].fisso || partita.mazzo.length !== 11) errore('cantiere: la partita non parte da un punto fisso con gli altri 11 mattoni studiati nel mazzo');
+  if (partita.mazzo.slice(2, 5).map((m) => m.id).sort().join() !== [...dovuti].sort().join()) errore('cantiere: i mattoni da ripassare non arrivano subito dopo i primi due');
+  while (!C.finita(partita)) {
+    const m = partita.mazzo[0];
+    const posto = partita.muro.findIndex((o) => o.anno > m.anno);
+    if (!C.posa(partita, posto < 0 ? partita.muro.length : posto).giusto) errore(`cantiere: ${m.id}, posato al suo posto, risulta sbagliato`);
+  }
+  if (partita.posati !== 11 || partita.vite !== C.VITE || partita.muro.length !== 12 || !inOrdine(partita.muro)) errore('cantiere: una partita senza errori non finisce con tutti i mattoni sul muro, in ordine');
+  if (partita.ripassati !== 3 || dovuti.some((id) => IMP.SRS.carta(id, 'quando').scad <= oggi)) errore('cantiere: i mattoni da ripassare, una volta posati, non risultano ripassati');
+  if (altreScadenze() !== prima) errore('cantiere: la partita sposta le scadenze di mattoni che non erano da ripassare');
+  const giorno = IMP.Store.giorno(oggi);
+  if (giorno.risposte !== 11 || giorno.giuste !== 11) errore(`cantiere: 11 mattoni posati dovrebbero contare come 11 risposte giuste di oggi (sono ${giorno.giuste} su ${giorno.risposte})`);
+  if (IMP.Store.get().cantiere.record !== 11) errore('cantiere: il record non viene salvato');
+
+  // Tre errori chiudono il cantiere; anche i mattoni sbagliati finiscono al loro posto.
+  const persa = C.nuova(false);
+  while (!C.finita(persa)) {
+    const posto = [...persa.muro.keys(), persa.muro.length].find((i) => !C.postoGiusto(persa.muro, persa.mazzo[0], i));
+    C.posa(persa, posto);
+  }
+  if (persa.vite !== 0 || persa.posati !== 0 || persa.sbagliati.length !== 3 || persa.muro.length !== 4 || !inOrdine(persa.muro)) errore('cantiere: tre errori non chiudono la partita come dovrebbero');
+  if (IMP.Store.get().cantiere.record !== 11) errore('cantiere: una partita peggiore cambia il record');
+
+  // Con pochi mattoni studiati si gioca con tutti.
+  IMP.Store.azzera();
+  D.percorso.slice(0, 5).forEach((id) => IMP.SRS.impara(id));
+  const libera = C.nuova(false);
+  if (!libera.tutti || libera.mazzo.length !== D.mattoni.length - 1) errore('cantiere: con pochi mattoni studiati la partita dovrebbe usare tutti i mattoni');
+  if (C.grado(0) !== 'Manovale' || C.grado(D.mattoni.length - 1) !== 'Brunelleschi') errore('cantiere: i gradi non vanno da Manovale a Brunelleschi');
+  IMP.Store.azzera();
+}
 
 /* ---------- Wikipedia (facoltativo) ---------- */
 async function controllaWiki() {

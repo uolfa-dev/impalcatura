@@ -8,6 +8,8 @@
     { re: /^#\/impara$/, vista: 'impara', menu: 'oggi', titolo: 'Impara' },
     { re: /^#\/impara\/extra$/, vista: 'impara', menu: 'oggi', titolo: 'Impara', p: function () { return { extra: true }; } },
     { re: /^#\/impara\/([\w-]+)$/, vista: 'impara', menu: 'oggi', titolo: 'Impara', p: function (m) { return { id: m[1] }; } },
+    { re: /^#\/cantiere$/, vista: 'cantiere', menu: 'oggi', titolo: 'Il cantiere' },
+    { re: /^#\/cantiere\/tutti$/, vista: 'cantiere', menu: 'oggi', titolo: 'Il cantiere', p: function () { return { tutti: true }; } },
     { re: /^#\/linea$/, vista: 'linea', menu: 'linea', titolo: 'Linea del tempo' },
     { re: /^#\/linea\/([\w-]+)$/, vista: 'linea', menu: 'linea', titolo: 'Linea del tempo', p: function (m) { return { id: m[1] }; } },
     { re: /^#\/mattoni$/, vista: 'mattoni', menu: 'mattoni', titolo: 'Mattoni' },

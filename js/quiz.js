@@ -168,6 +168,9 @@
   };
 
   const Quiz = {
+    // Anni che devono separare due date perché metterle in ordine sia una domanda leale (serve anche al cantiere).
+    scarto: scarto,
+
     genera: function (id, faccia, preferenza) {
       const m = M(id);
       let q = null;

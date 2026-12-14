@@ -37,6 +37,7 @@ Lo scopo non è accumulare nozioni ma avere pochi **mattoni portanti** a cui agg
   - metti in ordine;
   - perché conta;
   - a che cosa ha portato.
+- **Il cantiere**, un gioco per ripassare le date. Arriva un mattone alla volta e lo posi al posto giusto nella linea del tempo; tre errori e la partita finisce. Più il muro cresce, più i vicini sono stretti. I mattoni che erano da ripassare valgono come domande sul *quando*.
 - **Linea del tempo a corsie** (Europa, Medio Oriente, Africa, Asia, Americhe, Mondo, Idee). La scala è a tratti, così gli ultimi secoli non diventano una riga. Toccando un mattone si vedono le frecce dei collegamenti.
 - **Attualità.** Il sito mostra le notizie degli ultimi giorni da Wikipedia, cioè le pagine [Current events](https://en.wikipedia.org/wiki/Portal:Current_events) e *In the news*, e le aggancia al mattone che le spiega: una notizia su Gaza al 1948, una sui dazi alla crisi del 1929, una su destra e sinistra al 1789.
   - Le notizie sono **tradotte automaticamente in italiano** con un traduttore open source (vedi [Notizie in italiano](#notizie-in-italiano)). Sotto ogni notizia c'è l'originale inglese, a portata di tocco.
@@ -76,6 +77,7 @@ js/store.js                salvataggio nel browser
 js/mappa.js                indici, collegamenti nei due sensi, punti fissi, contemporaneità
 js/srs.js                  ripetizione spaziata
 js/quiz.js                 generazione e presentazione delle domande
+js/cantiere.js             il cantiere: mazzo, regole e punteggio del gioco
 js/notizie.js              notizie (tradotte o da Wikipedia) e regole di aggancio
 js/linea.js                linea del tempo
 js/installa.js             invito a mettere il sito nella schermata Home (iPhone e Android)

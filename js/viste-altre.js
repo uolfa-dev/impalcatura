@@ -194,6 +194,7 @@
       '<p><strong>Punti fissi.</strong> Sette date che dividono la storia (3200 a.C., 27 a.C., 476, 1492, 1789, 1945, 1989). Si imparano per primi: ogni mattone nuovo viene collocato rispetto a loro.</p>' +
       '<p><strong>Ripetizione spaziata.</strong> Ogni mattone ha due carte: «quando» e «perché». Dopo una risposta giusta la rivedi dopo 1, 3, 8, 20 giorni e così via; dopo un errore torna il giorno dopo. Si ripassa solo quello che sta per essere dimenticato.</p>' +
       '<p><strong>Richiamo attivo.</strong> Rispondere a una domanda fissa la memoria molto più che rileggere. Per questo il sito ti interroga invece di farti solo leggere.</p>' +
+      '<p><strong>Il cantiere.</strong> Lo stesso esercizio, in forma di gioco: arriva un mattone alla volta e lo posi al suo posto nella linea del tempo. Più il muro cresce, più i vicini sono stretti. I mattoni che erano da ripassare valgono come domande sul «quando».</p>' +
       '<p><strong>Attualità come ripasso.</strong> Quando una notizia si aggancia a un mattone, il mattone si rinforza. Le notizie che non si agganciano a nulla vengono messe da parte.</p></div>';
 
     el.innerHTML = h;

@@ -113,8 +113,11 @@ main.largo { max-width: none; }
 .scheda > h2:first-child, .scheda > h3:first-child { margin-top: 0; }
 .griglia { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; grid-auto-flow: dense; }
 .griglia > .scheda { margin: 0; }
-/* Sopra i 640px la griglia ha almeno due colonne: una scheda larga le prende entrambe */
-@media (min-width: 641px) { .griglia > .scheda.larga { grid-column: span 2; } }
+/* Sopra i 640px la griglia ha almeno due colonne: una scheda larga ne prende due, una intera tutte */
+@media (min-width: 641px) {
+  .griglia > .scheda.larga { grid-column: span 2; }
+  .griglia > .scheda.intera { grid-column: 1 / -1; }
+}
 .tenue { color: var(--tenue); }
 .piccolo { font-size: .88rem; }
 .centro { text-align: center; }
@@ -261,6 +264,41 @@ details > summary { cursor: pointer; font-weight: 600; }
 .voto-2 { background: #2e7d4f; }
 .voto-3 { background: #2c6fa3; }
 .studio .data-grande { font-size: 2.4rem; }
+
+/* Il cantiere */
+.cantiere { display: flex; flex-direction: column; }
+.muro { display: grid; gap: 5px; }
+.posato {
+  display: grid; grid-template-columns: 6.4em 1fr; gap: 10px; align-items: baseline;
+  padding: 8px 12px; border: 1px solid var(--bordo); border-left: 6px solid var(--colore, var(--accento));
+  border-radius: 8px; background: var(--carta); font-size: .95rem;
+}
+.posato b { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.posato.sbagliato { background: var(--ko-chiaro); }
+.posato.nuovo { animation: posa .4s ease-out; box-shadow: 0 0 0 2px var(--ok); }
+.posato.nuovo.sbagliato { animation-name: scuoti; box-shadow: 0 0 0 2px var(--ko); }
+.posto {
+  font: inherit; font-size: .85rem; min-height: 40px; cursor: pointer;
+  color: var(--tenue); background: none; border: 2px dashed var(--bordo); border-radius: 8px;
+}
+.posto:hover, .posto:focus-visible { color: var(--accento); border-color: var(--accento); background: var(--accento-chiaro); }
+/* Il mattone da posare resta in vista in fondo allo schermo mentre si scorre il muro */
+.in-mano { position: sticky; bottom: 0; z-index: 10; margin-top: 6px; padding: 6px 0 max(8px, env(safe-area-inset-bottom)); background: var(--sfondo); }
+.in-mano > .scheda { margin: 0; border-top: 6px solid var(--colore, var(--accento)); box-shadow: 0 -6px 20px rgba(20, 20, 40, .22); }
+.in-mano > .scheda.sbagliata { --colore: var(--ko); }
+.in-mano .scheda > :last-child { margin-bottom: 0; }
+.in-mano .domanda { font-size: 1.25rem; margin: 8px 0 2px; }
+.in-mano .domanda ~ p { margin: 2px 0 0; }
+.in-mano .bravo { margin: 0 0 8px; color: var(--ok); font-weight: 600; font-size: .9rem; }
+.punti { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; white-space: nowrap; color: var(--tenue); font-size: .88rem; }
+/* A partita finita il risultato sta sopra il muro */
+.cantiere.finita .in-mano { position: static; order: 1; margin: 0 0 14px; padding: 0; background: none; }
+.cantiere.finita .in-mano > .scheda { box-shadow: var(--ombra); }
+.cantiere.finita .muro { order: 2; }
+.caschi .persi { opacity: .25; }
+@keyframes posa { from { transform: translateY(-12px); opacity: 0; } }
+@keyframes scuoti { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+@media (prefers-reduced-motion: reduce) { .posato.nuovo { animation: none; } }
 
 /* Linea del tempo */
 .linea-comandi { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }

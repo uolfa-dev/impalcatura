@@ -56,7 +56,7 @@
       html += '<div class="scheda"><h3>🔁 Ripasso</h3><p><strong>Niente da ripassare adesso ✓</strong></p><p class="tenue piccolo">' + U.esc(prossimoRipasso()) + '</p></div>';
     }
 
-    // Nuovi mattoni
+    // Nuovi mattoni e gioco: compaiono da quando si è cominciato a studiare
     if (studiati > 0 || dovute.length) {
       html += '<div class="scheda"><h3>🧱 Nuovi mattoni</h3>';
       if (prossimi.length) {
@@ -72,10 +72,15 @@
           '<p class="piccolo"><a href="#/impara/extra">Voglio impararne un altro comunque</a></p>';
       }
       html += '</div>';
+
+      // Il cantiere
+      html += '<div class="scheda"><h3>🏗️ Il cantiere</h3><p class="tenue">Un gioco: posa i mattoni al posto giusto nella linea del tempo. Tre errori e si chiude.</p>' +
+        '<p class="riga"><a class="btn" href="#/cantiere">Gioca</a>' +
+        (s.cantiere.record ? '<span class="tenue piccolo">Record: ' + s.cantiere.record + ' ' + U.plurale(s.cantiere.record, 'mattone', 'mattoni') + '</span>' : '') + '</p></div>';
     }
 
     // Attualità
-    html += '<div class="scheda" id="oggi-notizia"><h3>📰 Dall\'attualità</h3>' + ui.caricamento('Cerco la notizia del giorno su Wikipedia…') + '</div>';
+    html += '<div class="scheda intera" id="oggi-notizia"><h3>📰 Dall\'attualità</h3>' + ui.caricamento('Cerco la notizia del giorno su Wikipedia…') + '</div>';
 
     // Spina dorsale
     html += '<div class="scheda larga"><h3>🦴 La spina dorsale</h3><p class="tenue piccolo">Sette punti fissi a cui agganciare tutto il resto. Quando li sai a memoria, ogni evento nuovo ha già un posto.</p><div class="spina">' +
