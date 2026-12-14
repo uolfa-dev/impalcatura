@@ -167,6 +167,16 @@ label { font-weight: 600; font-size: .92rem; display: block; margin: 10px 0 4px;
 
 /* Oggi */
 .saluto { margin-bottom: 6px; }
+.griglia.attivita { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); margin-bottom: 16px; }
+.avvio-gioco { display: flex; flex-direction: column; }
+.avvio-gioco > p.tenue { margin-top: 0; }
+.avvio-gioco > .riga { margin: auto 0 0; }
+.segno-mancante { display: inline-block; width: 1.45em; text-align: center; border: 2px dashed var(--giallo); border-radius: 4px; }
+@media (min-width: 720px) {
+  .avvio-gioco:only-child { flex-direction: row; align-items: center; gap: 18px; }
+  .avvio-gioco:only-child > * { margin: 0; }
+  .avvio-gioco:only-child > .tenue { flex: 1; }
+}
 .cifra { font-family: var(--serif); font-size: 2.4rem; font-weight: 700; line-height: 1; }
 .lista-nuovi { margin: 8px 0 14px; padding-left: 1.1em; }
 .spina { display: flex; justify-content: space-between; gap: 4px; position: relative; margin: 14px 0 4px; padding-top: 6px; }
@@ -264,6 +274,37 @@ details > summary { cursor: pointer; font-weight: 600; }
 .voto-2 { background: #2e7d4f; }
 .voto-3 { background: #2c6fa3; }
 .studio .data-grande { font-size: 2.4rem; }
+
+.mancante h1 { font-size: 1.55rem; }
+.catena {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 6px; margin-bottom: 18px;
+}
+.catena .anello {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  text-align: center; padding: 12px 8px; min-height: 104px; overflow-wrap: anywhere; line-height: 1.3;
+  border-radius: 6px; border-top: 5px solid var(--colore); background: var(--accento-chiaro);
+  background: color-mix(in srgb, var(--colore) 10%, var(--carta));
+}
+.catena .vuoto {
+  border: 2px dashed var(--giallo); background: color-mix(in srgb, var(--giallo) 9%, var(--carta));
+  font: 700 2.4rem/1 var(--serif); color: var(--accento);
+}
+.catena .freccia { place-self: center; color: var(--tenue); font-size: 1.4rem; line-height: 1; }
+.mancante .opzione { min-width: 0; overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: no-preference) {
+  .catena .anello:nth-child(3):not(.vuoto) { animation: posa .35s ease-out; }
+}
+@media (max-width: 640px) {
+  .catena { grid-template-columns: minmax(0, 1fr); gap: 2px; margin-bottom: 12px; }
+  .catena .anello { min-height: 48px; padding: 7px 10px; }
+  .catena .anello:not(.vuoto) {
+    display: grid; grid-template-columns: 5rem minmax(0, 1fr); text-align: left;
+    border-top: 0; border-left: 5px solid var(--colore);
+  }
+  .catena .vuoto { font-size: 1.8rem; }
+  .catena .freccia { transform: rotate(90deg); font-size: 1.15rem; }
+}
 
 /* Il cantiere */
 .cantiere { display: flex; flex-direction: column; }

@@ -13,6 +13,13 @@
 
   function chiave(id, faccia) { return id + ':' + faccia; }
 
+  function contaRisposta(oggi, giusta) {
+    const giorno = IMP.Store.giorno(oggi);
+    giorno.risposte += 1;
+    if (giusta) giorno.giuste += 1;
+    IMP.Store.salva();
+  }
+
   const SRS = {
     FACCE: FACCE,
     chiave: chiave,
@@ -72,11 +79,20 @@
       c.ult = oggi;
       s.carte[k] = c;
 
-      const g = IMP.Store.giorno(oggi);
-      g.risposte += 1;
-      if (v >= 2) g.giuste += 1;
-      IMP.Store.salva();
+      contaRisposta(oggi, v >= 2);
       return c.int;
+    },
+
+    daRipassare: function (id, faccia) {
+      const carta = SRS.carta(id, faccia);
+      return !!carta && carta.scad <= U.oggi();
+    },
+
+    rispostaGioco: function (id, faccia, giusta) {
+      const ripasso = SRS.daRipassare(id, faccia);
+      if (ripasso) SRS.voto(id, faccia, giusta ? 2 : 0);
+      else contaRisposta(U.oggi(), giusta);
+      return ripasso;
     },
 
     // Carte da ripassare entro la data indicata, le più in ritardo per prime.

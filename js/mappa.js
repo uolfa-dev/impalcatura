@@ -56,6 +56,28 @@
       });
     },
 
+    catene: function () {
+      function passaggi(id) {
+        return uscenti[id].filter(function (link) { return link.tipo === 'causa' || link.tipo === 'influenza'; });
+      }
+      const catene = [];
+      mattoni.forEach(function (inizio) {
+        const diretti = passaggi(inizio.id);
+        const perArrivo = new Map();
+        diretti.forEach(function (primo) {
+          passaggi(primo.altro).forEach(function (secondo) {
+            const fine = secondo.altro;
+            if (fine === inizio.id || diretti.some(function (link) { return link.altro === fine; })) return;
+            perArrivo.set(fine, perArrivo.has(fine) ? null : {
+              inizio: inizio, centro: byId[primo.altro], fine: byId[fine], primo: primo, secondo: secondo
+            });
+          });
+        });
+        perArrivo.forEach(function (catena) { if (catena) catene.push(catena); });
+      });
+      return catene;
+    },
+
     // Altri mattoni dello stesso periodo, in altre aree del mondo: sono ganci forti per la memoria.
     contemporanei: function (id, max) {
       const m = byId[id];

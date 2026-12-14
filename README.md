@@ -38,6 +38,7 @@ Lo scopo non è accumulare nozioni ma avere pochi **mattoni portanti** a cui agg
   - perché conta;
   - a che cosa ha portato.
 - **Il cantiere**, un gioco per ripassare le date. Arriva un mattone alla volta e lo posi al posto giusto nella linea del tempo; tre errori e la partita finisce. Più il muro cresce, più i vicini sono stretti. I mattoni che erano da ripassare valgono come domande sul *quando*.
+- **Il mattone mancante**, un gioco per ripassare i collegamenti. Dalla pagina *Oggi* puoi giocare anche se non hai ancora studiato. In ogni partita completi cinque catene scegliendo tra tre mattoni. Per esempio: *Rivoluzione scientifica → ? → Rivoluzione francese*. Dopo la scelta scopri perché l'Illuminismo collega i due eventi. Se il mattone centrale era da ripassare, la risposta vale per il *perché*; altrimenti conta solo nelle statistiche della giornata.
 - **Linea del tempo a corsie** (Europa, Medio Oriente, Africa, Asia, Americhe, Mondo, Idee). La scala è a tratti, così gli ultimi secoli non diventano una riga. Toccando un mattone si vedono le frecce dei collegamenti.
 - **Attualità.** Il sito mostra le notizie degli ultimi giorni da Wikipedia, cioè le pagine [Current events](https://en.wikipedia.org/wiki/Portal:Current_events) e *In the news*, e le aggancia al mattone che le spiega: una notizia su Gaza al 1948, una sui dazi alla crisi del 1929, una su destra e sinistra al 1789.
   - Le notizie sono **tradotte automaticamente in italiano** con un traduttore open source (vedi [Notizie in italiano](#notizie-in-italiano)). Sotto ogni notizia c'è l'originale inglese, a portata di tocco.
@@ -76,7 +77,7 @@ js/util.js                 date storiche (niente anno zero), secoli, numeri roma
 js/store.js                salvataggio nel browser
 js/mappa.js                indici, collegamenti nei due sensi, punti fissi, contemporaneità
 js/srs.js                  ripetizione spaziata
-js/quiz.js                 generazione e presentazione delle domande
+js/quiz.js                 domande di studio e ripasso, gioco del mattone mancante
 js/cantiere.js             il cantiere: mazzo, regole e punteggio del gioco
 js/notizie.js              notizie (tradotte o da Wikipedia) e regole di aggancio
 js/linea.js                linea del tempo
@@ -157,6 +158,7 @@ Regole:
 
 - **Mattoni portanti, non curiosità.** Un mattone deve spiegare o collegare altre cose. Se non riesci a scrivergli almeno un collegamento, probabilmente non è portante.
 - **Un collegamento si scrive una volta sola**, sul mattone che viene prima: la pagina dell'altro mostra la frase inversa («Nasce anche da»). Una causa o un'influenza non può venire dopo il suo effetto, e la verifica lo controlla.
+- **Il mattone mancante** usa due collegamenti di causa o influenza, mai di confronto. Scarta le coppie di eventi già collegate direttamente da una causa o influenza e quelle con più di un passaggio intermedio possibile. I due campi `perche` dei collegamenti spiegano la soluzione.
 - **Le regole di attualità** cercano parole intere, in inglese (per le notizie di Wikipedia) e in italiano (per i titoli incollati):
   - le parole con maiuscole rispettano le maiuscole, così «UN» non trova l'articolo «un»;
   - le parole tutte minuscole le ignorano;

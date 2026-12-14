@@ -44,7 +44,7 @@
         '<p><a class="btn grande" href="#/impara">Inizia: impara i primi mattoni →</a></p></div>';
     }
 
-    html += '<div class="griglia">';
+    html += '<div class="griglia attivita">';
 
     // Ripasso
     if (dovute.length) {
@@ -74,10 +74,15 @@
       html += '</div>';
 
       // Il cantiere
-      html += '<div class="scheda"><h3>🏗️ Il cantiere</h3><p class="tenue">Un gioco: posa i mattoni al posto giusto nella linea del tempo. Tre errori e si chiude.</p>' +
+      html += '<div class="scheda avvio-gioco"><h3>🏗️ Il cantiere</h3><p class="tenue">Un gioco: posa i mattoni al posto giusto nella linea del tempo. Tre errori e si chiude.</p>' +
         '<p class="riga"><a class="btn" href="#/cantiere">Gioca</a>' +
         (s.cantiere.record ? '<span class="tenue piccolo">Record: ' + s.cantiere.record + ' ' + U.plurale(s.cantiere.record, 'mattone', 'mattoni') + '</span>' : '') + '</p></div>';
     }
+
+    html += '<div class="scheda avvio-gioco"><h3><span class="segno-mancante" aria-hidden="true">?</span> Il mattone mancante</h3>' +
+      '<p class="tenue">Tra due eventi manca un passaggio. Quale mattone li collega?</p>' +
+      '<p class="riga"><a class="btn" href="#/mancante" aria-label="Gioca al mattone mancante">Gioca</a><span class="tenue piccolo">5 catene</span></p></div>' +
+      '</div><div class="griglia">';
 
     // Attualità
     html += '<div class="scheda intera" id="oggi-notizia"><h3>📰 Dall\'attualità</h3>' + ui.caricamento('Cerco la notizia del giorno su Wikipedia…') + '</div>';

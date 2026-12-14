@@ -10,6 +10,7 @@
     { re: /^#\/impara\/([\w-]+)$/, vista: 'impara', menu: 'oggi', titolo: 'Impara', p: function (m) { return { id: m[1] }; } },
     { re: /^#\/cantiere$/, vista: 'cantiere', menu: 'oggi', titolo: 'Il cantiere' },
     { re: /^#\/cantiere\/tutti$/, vista: 'cantiere', menu: 'oggi', titolo: 'Il cantiere', p: function () { return { tutti: true }; } },
+    { re: /^#\/mancante$/, vista: 'mancante', menu: 'oggi', titolo: 'Il mattone mancante' },
     { re: /^#\/linea$/, vista: 'linea', menu: 'linea', titolo: 'Linea del tempo' },
     { re: /^#\/linea\/([\w-]+)$/, vista: 'linea', menu: 'linea', titolo: 'Linea del tempo', p: function (m) { return { id: m[1] }; } },
     { re: /^#\/mattoni$/, vista: 'mattoni', menu: 'mattoni', titolo: 'Mattoni' },

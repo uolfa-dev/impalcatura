@@ -323,6 +323,48 @@ IMP.Store.azzera();
   IMP.Store.azzera();
 }
 
+{
+  const catene = IMP.mappa.catene();
+  const esempio = catene.find(({ inizio, fine }) => inizio.id === 'rivoluzione-scientifica' && fine.id === 'rivoluzione-francese');
+  if (esempio?.centro.id !== 'illuminismo') errore('mattone mancante: manca la catena che passa per l’Illuminismo');
+  const uscenti = (mattone) => (mattone.link || []).filter((link) => link.tipo !== 'confronto');
+  const estremi = new Set();
+  for (const catena of catene) {
+    const { inizio, centro, fine } = catena;
+    const nome = `mattone mancante: ${inizio.id} → ${fine.id}`;
+    const primi = uscenti(inizio);
+    const intermedi = primi.filter((link) => byId[link.a] && uscenti(byId[link.a]).some((altro) => altro.a === fine.id));
+    if (estremi.has(nome) || primi.some((link) => link.a === fine.id) || intermedi.length !== 1 || intermedi[0].a !== centro.id) {
+      errore(`${nome}: catena duplicata, diretta o senza una soluzione univoca`);
+    }
+    estremi.add(nome);
+    const domanda = IMP.Quiz.mancante(catena);
+    const titoli = new Set(domanda.opzioni.map((opzione) => opzione.etichetta));
+    const giuste = domanda.opzioni.filter((opzione) => opzione.giusta);
+    if (domanda.opzioni.length !== 3 || titoli.size !== 3 || titoli.has(inizio.titolo) || titoli.has(fine.titolo) ||
+        giuste.length !== 1 || giuste[0].etichetta !== centro.titolo) errore(`${nome}: opzioni non valide`);
+    for (const link of [catena.primo, catena.secondo]) {
+      if (!domanda.spiegazione.includes(IMP.U.esc(link.perche))) errore(`${nome}: manca la spiegazione di un passaggio`);
+    }
+  }
+
+  const libera = IMP.Quiz.mazzoMancante();
+  if (libera.length !== 5 || new Set(libera.map((catena) => catena.centro.id)).size !== 5) errore('mattone mancante: servono cinque soluzioni diverse anche senza mattoni studiati');
+  const oggi = IMP.U.oggi();
+  IMP.SRS.impara('illuminismo');
+  const quando = IMP.SRS.carta('illuminismo', 'quando');
+  const perche = IMP.SRS.carta('illuminismo', 'perche');
+  quando.scad = perche.scad = oggi;
+  const mazzo = IMP.Quiz.mazzoMancante();
+  if (mazzo[0]?.centro.id !== 'illuminismo') errore('mattone mancante: manca la precedenza al «perché» da ripassare');
+  const ripassi = mazzo.filter((catena, indice) => IMP.SRS.rispostaGioco(catena.centro.id, 'perche', indice !== 0));
+  const giorno = IMP.Store.giorno(oggi);
+  if (ripassi.length !== 1 || perche.err !== 1 || perche.scad !== IMP.U.piuGiorni(oggi, 1) || quando.scad !== oggi ||
+      Object.keys(IMP.Store.get().carte).length !== 2) errore('mattone mancante: solo il «perché» dovuto deve cambiare');
+  if (giorno.risposte !== 5 || giorno.giuste !== 4) errore('mattone mancante: conteggio delle risposte errato');
+  IMP.Store.azzera();
+}
+
 /* ---------- Wikipedia (facoltativo) ---------- */
 async function controllaWiki() {
   async function interroga(lingua, titoli, conQ) {

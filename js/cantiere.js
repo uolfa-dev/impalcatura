@@ -22,8 +22,7 @@
   }
 
   function daRipassare(m) {
-    const c = SRS.carta(m.id, 'quando');
-    return !!c && c.scad <= U.oggi();
+    return SRS.daRipassare(m.id, 'quando');
   }
 
   const Cantiere = {
@@ -58,21 +57,12 @@
     posa: function (p, i) {
       const m = p.mazzo.shift();
       const giusto = Cantiere.postoGiusto(p.muro, m, i);
-      if (daRipassare(m)) {
-        // Vale come una domanda sul «quando» del ripasso.
-        SRS.voto(m.id, 'quando', giusto ? 2 : 0);
-        p.ripassati += 1;
-      } else {
-        const g = IMP.Store.giorno(U.oggi());
-        g.risposte += 1;
-        if (giusto) g.giuste += 1;
-      }
       if (giusto) p.posati += 1;
       else { p.vite -= 1; p.sbagliati.push(m); }
       p.muro.splice(p.muro.filter(function (o) { return o.anno <= m.anno; }).length, 0, m);
       const s = IMP.Store.get();
       s.cantiere.record = Math.max(s.cantiere.record, p.posati);
-      IMP.Store.salva();
+      if (SRS.rispostaGioco(m.id, 'quando', giusto)) p.ripassati += 1;
       return { mattone: m, giusto: giusto };
     },
 

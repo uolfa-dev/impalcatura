@@ -171,6 +171,43 @@
     // Anni che devono separare due date perché metterle in ordine sia una domanda leale (serve anche al cantiere).
     scarto: scarto,
 
+    mazzoMancante: function () {
+      const catene = U.mescola(IMP.mappa.catene());
+      const dovute = catene.filter(function (catena) { return IMP.SRS.daRipassare(catena.centro.id, 'perche'); });
+      const note = catene.filter(function (catena) {
+        return [catena.inizio, catena.centro, catena.fine].every(function (mattone) { return IMP.SRS.appreso(mattone.id); });
+      });
+      const mazzo = [], centri = new Set();
+      for (const catena of dovute.concat(note, catene)) {
+        if (centri.has(catena.centro.id)) continue;
+        centri.add(catena.centro.id);
+        mazzo.push(catena);
+        if (mazzo.length === 5) break;
+      }
+      return mazzo;
+    },
+
+    mancante: function (catena) {
+      const inizio = catena.inizio, centro = catena.centro, fine = catena.fine;
+      const esclusi = new Set([inizio.id, centro.id, fine.id]);
+      IMP.mappa.collegamenti(inizio.id).concat(IMP.mappa.collegamenti(fine.id)).forEach(function (link) {
+        esclusi.add(link.altro);
+      });
+      const vicini = IMP.mappa.mattoni.filter(function (mattone) { return !esclusi.has(mattone.id); })
+        .sort(function (prima, dopo) { return Math.abs(prima.anno - centro.anno) - Math.abs(dopo.anno - centro.anno); });
+      const alternative = U.mescola(vicini.slice(0, 6)).slice(0, 2);
+      function passaggio(partenza, arrivo, link) {
+        return '<p><strong>' + U.esc(partenza.titolo + ' → ' + arrivo.titolo) + '</strong><br>' + U.esc(link.perche) + '</p>';
+      }
+      return {
+        id: centro.id, faccia: 'perche', tipo: 'scelta', testo: 'Quale mattone li collega?',
+        opzioni: U.mescola([centro].concat(alternative)).map(function (mattone) {
+          return { etichetta: mattone.titolo, giusta: mattone === centro };
+        }),
+        spiegazione: passaggio(inizio, centro, catena.primo) + passaggio(centro, fine, catena.secondo)
+      };
+    },
+
     genera: function (id, faccia, preferenza) {
       const m = M(id);
       let q = null;
@@ -197,9 +234,13 @@
       const m = M(q.id);
       el.innerHTML = '';
       const box = U.html('<div class="scheda"></div>');
-      box.style.setProperty('--colore', IMP.mappa.colore(m.corsia));
-      box.appendChild(U.html('<div class="riga"><span class="pillola">' + (q.faccia === 'quando' ? '📅 Quando' : '🔗 Perché') + '</span>' +
-        '<span class="pillola corsia" style="background:' + IMP.mappa.colore(m.corsia) + '">' + U.esc(IMP.mappa.corsiaById[m.corsia].nome) + '</span></div>'));
+      if (opzioni.intestazione) {
+        box.appendChild(opzioni.intestazione);
+      } else {
+        box.style.setProperty('--colore', IMP.mappa.colore(m.corsia));
+        box.appendChild(U.html('<div class="riga"><span class="pillola">' + (q.faccia === 'quando' ? '📅 Quando' : '🔗 Perché') + '</span>' +
+          '<span class="pillola corsia" style="background:' + IMP.mappa.colore(m.corsia) + '">' + U.esc(IMP.mappa.corsiaById[m.corsia].nome) + '</span></div>'));
+      }
       box.appendChild(U.html('<p class="domanda">' + U.esc(q.testo) + '</p>'));
       el.appendChild(box);
 
@@ -213,7 +254,7 @@
       }
 
       function bottoneAvanti(voto) {
-        const b = U.html('<div class="riga" style="margin-top:14px"><a class="btn secondario piccolo" target="_blank" href="#/mattone/' + m.id + '">Apri la scheda ↗</a><span class="spazio"></span><button class="btn">Avanti →</button></div>');
+        const b = U.html('<div class="riga" style="margin-top:14px"><a class="btn secondario piccolo" target="_blank" href="#/mattone/' + m.id + '">Apri la scheda ↗</a><span class="spazio"></span><button class="btn">' + (opzioni.ultima ? 'Risultato' : 'Avanti →') + '</button></div>');
         b.querySelector('button').addEventListener('click', function () { staccaTasti(); fatto(voto); });
         box.appendChild(b);
         b.querySelector('button').focus();
@@ -246,6 +287,7 @@
           const ok = q.opzioni[i].giusta;
           esito(ok, q.spiegazione);
           bottoneAvanti(ok ? 2 : 0);
+          if (opzioni.dopoScelta) opzioni.dopoScelta(ok);
         };
         attaccaTasti(function (e) {
           const n = parseInt(e.key, 10);

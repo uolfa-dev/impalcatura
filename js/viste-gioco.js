@@ -1,4 +1,4 @@
-/* Il cantiere: la pagina del gioco. Mazzo, regole e punteggio sono in js/cantiere.js. */
+/* Viste dei giochi: Il cantiere e Il mattone mancante. */
 (function (IMP) {
   'use strict';
 
@@ -8,6 +8,71 @@
   function data(m) {
     return U.anno(m.anno, m.circa);
   }
+
+  IMP.viste.mancante = function (el) {
+    const mazzo = IMP.Quiz.mazzoMancante();
+    const sbagliati = [];
+    let fatte = 0, ripassati = 0, stacca = null;
+    el.innerHTML = '<div class="sessione mancante"><div class="riga"><h1>Il mattone mancante</h1><span class="spazio"></span><a href="#/oggi" class="piccolo">Esci</a></div>' +
+      '<div class="avanzamento"><span class="conteggio"></span><div class="barra"><span></span></div><span class="punteggio"></span></div>' +
+      '<div class="area"></div></div>';
+    const area = el.querySelector('.area');
+
+    function nodo(mattone) {
+      return '<div class="anello" style="--colore:' + mappa.colore(mattone.corsia) + '"><span class="piccolo tenue">' + U.esc(data(mattone)) +
+        '</span><strong>' + U.esc(mattone.titolo) + '</strong></div>';
+    }
+
+    function punteggio() {
+      const giuste = fatte - sbagliati.length;
+      el.querySelector('.punteggio').textContent = giuste + ' ' + U.plurale(giuste, 'giusta', 'giuste');
+      el.querySelector('.barra span').style.width = fatte / mazzo.length * 100 + '%';
+    }
+
+    function prossima() {
+      window.scrollTo(0, 0);
+      if (fatte === mazzo.length) return fine();
+      const catena = mazzo[fatte];
+      const domanda = IMP.Quiz.mancante(catena);
+      const freccia = '<span class="freccia" aria-hidden="true">→</span>';
+      const traccia = U.html('<div class="catena">' + nodo(catena.inizio) + freccia +
+        '<div class="anello vuoto" role="img" aria-label="Mattone mancante">?</div>' + freccia + nodo(catena.fine) + '</div>');
+      el.querySelector('.conteggio').textContent = 'Catena ' + (fatte + 1) + ' di ' + mazzo.length;
+      stacca = IMP.Quiz.mostra(area, domanda, prossima, {
+        intestazione: traccia,
+        ultima: fatte === mazzo.length - 1,
+        dopoScelta: function (giusta) {
+          if (IMP.SRS.rispostaGioco(domanda.id, domanda.faccia, giusta)) ripassati += 1;
+          if (!giusta) sbagliati.push(catena.centro);
+          fatte += 1;
+          traccia.querySelector('.vuoto').replaceWith(U.html(nodo(catena.centro)));
+          punteggio();
+          const esito = area.querySelector('.esito');
+          const margine = document.querySelector('.testata').getBoundingClientRect().bottom + 12;
+          const scarto = esito.getBoundingClientRect().top - margine;
+          if (scarto < 0) {
+            esito.tabIndex = -1;
+            esito.focus({ preventScroll: true });
+            window.scrollBy(0, scarto);
+          }
+        }
+      });
+    }
+
+    function fine() {
+      const giuste = fatte - sbagliati.length;
+      area.innerHTML = '<div class="scheda centro"><h2>' + (!fatte ? 'Nessuna catena disponibile' : sbagliati.length ? 'Partita finita' : 'Tutte le catene complete!') + '</h2>' +
+        (fatte ? '<div class="cifra">' + giuste + ' su ' + fatte + '</div>' : '') +
+        (ripassati ? '<p class="tenue piccolo">Hai ripassato ' + ripassati + ' ' + U.plurale(ripassati, 'domanda', 'domande') + ' sul «perché».</p>' : '') +
+        (sbagliati.length ? '<p>Da rivedere: ' + sbagliati.map(ui.linkMattone).join(', ') + '.</p>' : '') +
+        '<p class="riga" style="justify-content:center">' + (fatte ? '<a class="btn" href="#/mancante">Gioca ancora</a>' : '') +
+        '<a class="btn secondario" href="#/oggi">Torna a oggi</a></p></div>';
+    }
+
+    if (mazzo.length) punteggio();
+    prossima();
+    return function () { if (stacca) stacca(); };
+  };
 
   IMP.viste.cantiere = function (el, params) {
     const p = Cantiere.nuova(!!params.tutti);
