@@ -20,12 +20,55 @@
 
   let stato = null;
 
+  function eData(x) { return typeof x === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x); }
+  function oggetto(x) { return x && typeof x === 'object' && !Array.isArray(x) ? x : {}; }
+  function stringa(x, max) { return typeof x === 'string' ? x.slice(0, max) : ''; }
+  function numero(x, min, max, predefinito) {
+    return typeof x === 'number' && isFinite(x) ? Math.min(max, Math.max(min, x)) : predefinito;
+  }
+  function conta(x) { return Math.round(numero(x, 0, 1e6, 0)); }
+
+  /*
+   * Ricostruisce lo stato campo per campo da quello che si legge dal browser o da un file importato.
+   * Ciò che non ha la forma attesa si scarta: un file sbagliato o manomesso non può bloccare il sito
+   * né infilare codice nelle pagine. Un campo nuovo dello stato va aggiunto anche qui.
+   */
+  function normalizza(letto) {
+    const d = oggetto(letto), s = vuoto();
+    const carte = oggetto(d.carte), appresi = oggetto(d.appresi), giorni = oggetto(d.giorni), imp = oggetto(d.impostazioni);
+    Object.keys(carte).forEach(function (k) {
+      const c = oggetto(carte[k]);
+      if (!/^[a-z0-9-]+:[a-z]+$/.test(k) || !eData(c.scad)) return;
+      s.carte[k] = {
+        scad: c.scad, int: Math.round(numero(c.int, 0, 365, 0)), fac: numero(c.fac, 1.3, 10, 2.5),
+        rip: conta(c.rip), err: conta(c.err), ult: eData(c.ult) ? c.ult : c.scad
+      };
+    });
+    Object.keys(appresi).forEach(function (id) {
+      if (/^[a-z0-9-]+$/.test(id) && eData(appresi[id])) s.appresi[id] = appresi[id];
+    });
+    Object.keys(giorni).forEach(function (g) {
+      const n = oggetto(giorni[g]);
+      if (eData(g)) s.giorni[g] = { nuovi: conta(n.nuovi), risposte: conta(n.risposte), giuste: conta(n.giuste) };
+    });
+    s.impostazioni.nuoviAlGiorno = Math.round(numero(imp.nuoviAlGiorno, 1, 20, s.impostazioni.nuoviAlGiorno));
+    ['consiglioHomeVisto', 'consiglioIosVisto'].forEach(function (k) { if (imp[k] === true) s.impostazioni[k] = true; });
+    s.mieNotizie = (Array.isArray(d.mieNotizie) ? d.mieNotizie : []).filter(function (n) {
+      return n && typeof n === 'object' && typeof n.mattone === 'string';
+    }).map(function (n, i) {
+      return {
+        id: stringa(n.id, 40) || 'n' + i, data: eData(n.data) ? n.data : IMP.U.oggi(), titolo: stringa(n.titolo, 300),
+        url: stringa(n.url, 2000), mattone: n.mattone.slice(0, 80), nota: stringa(n.nota, 1000)
+      };
+    });
+    return s;
+  }
+
   const Store = {
     carica: function () {
       try {
         const raw = localStorage.getItem(CHIAVE);
-        stato = raw ? Object.assign(vuoto(), JSON.parse(raw)) : vuoto();
-        stato.impostazioni = Object.assign(vuoto().impostazioni, stato.impostazioni || {});
+        stato = raw ? normalizza(JSON.parse(raw)) : vuoto();
       } catch (e) {
         console.warn('Impossibile leggere i progressi, riparto da zero.', e);
         stato = vuoto();
@@ -49,9 +92,10 @@
       return JSON.stringify(Store.get(), null, 2);
     },
     importa: function (testo) {
-      const dati = JSON.parse(testo);
+      let dati = null;
+      try { dati = JSON.parse(testo); } catch (e) { /* non è nemmeno JSON */ }
       if (!dati || typeof dati !== 'object' || !dati.carte) throw new Error('Il file non sembra un salvataggio di Impalcatura.');
-      stato = Object.assign(vuoto(), dati);
+      stato = normalizza(dati);
       Store.salva();
     },
     azzera: function () {

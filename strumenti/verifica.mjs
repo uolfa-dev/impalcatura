@@ -219,6 +219,42 @@ for (const scenario of ['vuoto', 'avanzato']) {
   }
 }
 
+/* ---------- Progressi: esportare e importare ---------- */
+IMP.SRS.voto('scrittura', 'quando', 2);
+IMP.SRS.voto('scrittura', 'perche', 0);
+IMP.SRS.voto('augusto', 'quando', 3);
+IMP.Notizie.aggiungiMia({ titolo: 'Titolo di prova', mattone: 'scrittura', nota: 'Nota', url: 'https://example.org/' });
+IMP.Store.get().impostazioni.nuoviAlGiorno = 5;
+const esportato = IMP.Store.esporta();
+IMP.Store.importa(esportato);
+if (IMP.Store.esporta() !== esportato) errore('progressi: esportarli e reimportarli li cambia');
+
+// Un file manomesso: passa solo ciò che ha la forma giusta, e i numeri restano numeri.
+IMP.Store.importa('{"carte":{"scrittura:quando":{"scad":"2026-01-10","int":"7","fac":99,"rip":-3,"err":null,"ult":5},' +
+  '"augusto:quando":{"scad":20260110},"__proto__":{"scad":"2026-01-10"}},' +
+  '"appresi":{"scrittura":"2026-01-02","augusto":"<img src=x onerror=alert(1)>"},' +
+  '"giorni":{"2026-01-03":{"nuovi":"<img src=x onerror=alert(1)>","risposte":4,"giuste":3},"ieri":{"nuovi":1}},' +
+  '"impostazioni":{"nuoviAlGiorno":"tanti","altro":"<script>"},' +
+  '"mieNotizie":[{"titolo":"Titolo","mattone":"scrittura","data":7},"non una notizia",{"titolo":"senza mattone"}]}');
+const importato = IMP.Store.get();
+const ripuliti = {
+  carte: { 'scrittura:quando': { scad: '2026-01-10', int: 0, fac: 10, rip: 0, err: 0, ult: '2026-01-10' } },
+  appresi: { scrittura: '2026-01-02' },
+  giorni: { '2026-01-03': { nuovi: 0, risposte: 4, giuste: 3 } },
+  impostazioni: { nuoviAlGiorno: 3 }
+};
+for (const [campo, atteso] of Object.entries(ripuliti)) {
+  if (JSON.stringify(importato[campo]) !== JSON.stringify(atteso)) errore(`progressi: da un file manomesso passa «${campo}» = ${JSON.stringify(importato[campo])}`);
+}
+if (importato.mieNotizie.length !== 1 || importato.mieNotizie[0].data !== IMP.U.oggi()) errore('progressi: le notizie di un file manomesso non vengono ripulite');
+for (const sbagliato of ['', 'ciao', '[]', '{"carte":null}']) {
+  try {
+    IMP.Store.importa(sbagliato);
+    errore(`progressi: «${sbagliato}» non è un salvataggio, ma viene importato`);
+  } catch (e) { /* giusto così */ }
+}
+IMP.Store.azzera();
+
 /* ---------- Wikipedia (facoltativo) ---------- */
 async function controllaWiki() {
   async function interroga(lingua, titoli, conQ) {
