@@ -149,6 +149,36 @@ for (const [testo, attesi, vietati, categoria] of prove) {
   for (const v of vietati || []) if (trovati.includes(v)) errore(`attualità: «${testo}» non dovrebbe agganciarsi a ${v}`);
 }
 
+// Le notizie in primo piano non hanno categoria: la prendono dalle voci dei giorni sullo stesso articolo.
+const primoPiano = (testo, articolo) => ({
+  testo, contesto: [], categoria: 'In primo piano', link: [articolo],
+  fonti: [{ nome: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(articolo.replace(/ /g, '_')) }]
+});
+const delGiorno = (testo, contesto, categoria, link) => ({ testo, contesto, categoria, link, fonti: [] });
+const notizie = IMP.Notizie.deduciCategorie({
+  itn: [
+    primoPiano('Explosions at an explosives plant in Barič, Serbia, kill at least 13 people.', '2026 Barič explosions'),
+    primoPiano('In the Serbian parliamentary election, the Student List wins a majority.', '2026 Serbian parliamentary election'),
+    primoPiano('A ceasefire is signed in the Iran war.', '2026 Iran war'),
+    primoPiano('A magnitude 7.1 earthquake strikes Japan.', '2026 Noto earthquake')
+  ],
+  giorni: [{ data: '2026-12-12', voci: [
+    delGiorno('Serbia begins three days of national mourning.', ['2026 Barič explosion'], 'Disasters and accidents', ['Serbia']),
+    delGiorno('Police arrest the director of the plant.', ['2026 Barič explosion'], 'Law and crime', ['Serbia']),
+    delGiorno('The Student List wins the election in Serbia.', ['2026 Serbian parliamentary election'], 'Politics and elections', ['Serbia']),
+    delGiorno('Iranian missiles hit Haifa.', ['Middle Eastern crisis', '2026 Iran war'], 'Armed conflicts and attacks', ['Haifa']),
+    delGiorno('A tanker sinks after striking a mine laid during the war.', [], 'Disasters and accidents', ['2026 Iran war']),
+    delGiorno('An earthquake strikes the Noto Peninsula in Japan.', [], 'Disasters and accidents', ['2026 Noto earthquake', 'Japan'])
+  ] }]
+});
+[[], ['fine-guerra-fredda'], ['rivoluzione-iraniana'], []].forEach((attesi, i) => {
+  const v = notizie.itn[i];
+  const trovati = IMP.Notizie.abbinaVoce(v).map((a) => a.mattone.id);
+  if (attesi.length ? !attesi.every((a) => trovati.includes(a)) : trovati.length) {
+    errore(`attualità: in primo piano, «${v.testo}» dovrebbe agganciarsi a ${attesi.join(', ') || 'nulla'} (trovati: ${trovati.join(', ') || 'nessuno'})`);
+  }
+});
+
 /* ---------- Generazione delle domande ---------- */
 const tipiQuando = ['secolo', 'anno', 'primaDopo', 'ordina'];
 const tipiPerche = ['perche', 'collegamento', 'domanda'];

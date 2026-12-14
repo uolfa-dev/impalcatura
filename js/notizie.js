@@ -18,6 +18,8 @@
   const DURATA_CACHE = 60 * 60 * 1000;
   const CONFINE_PRIMA = '(?<![\\p{L}\\p{N}])';
   const CONFINE_DOPO = '(?![\\p{L}\\p{N}])';
+  // Categorie di Wikipedia in cui il paese della notizia non conta: un tifone a Taiwan non c'entra con Mao.
+  const SENZA_PAESE = /disaster|accident|sport/i;
 
   /* ---------- Regole di abbinamento ---------- */
 
@@ -166,40 +168,75 @@
     return { ts: Date.now(), generato: generato, tradotte: true, giorni: d.giorni, itn: d.itn || [] };
   }
 
+  async function leggi(forza) {
+    const cache = IMP.Store.leggiNotizie();
+    if (!forza && cache && Date.now() - cache.ts < DURATA_CACHE) return cache;
+    try {
+      const tradotte = await caricaTradotte();
+      IMP.Store.scriviNotizie(tradotte);
+      return tradotte;
+    } catch (e) {
+      // Niente traduzioni recenti: si leggono le notizie originali direttamente da Wikipedia.
+    }
+    const esiti = await Promise.allSettled([scarica(PAGINA_EVENTI), scarica(PAGINA_ITN)]);
+    const ev = esiti[0], itn = esiti[1];
+    if (ev.status !== 'fulfilled' && itn.status !== 'fulfilled') {
+      if (cache) return Object.assign({}, cache, { vecchie: true });
+      throw ev.reason;
+    }
+    const dati = {
+      ts: Date.now(),
+      giorni: ev.status === 'fulfilled' ? analizzaEventi(ev.value) : (cache ? cache.giorni : []),
+      itn: itn.status === 'fulfilled' ? analizzaITN(itn.value) : (cache ? cache.itn : [])
+    };
+    IMP.Store.scriviNotizie(dati);
+    return dati;
+  }
+
+  /* ---------- Categoria delle notizie in primo piano ---------- */
+
+  // «2026 Barič explosions» e «2026 Barič explosion» sono la stessa voce: Wikipedia la cita in tutti e due i modi.
+  function chiaveArticolo(titolo) {
+    return titolo.toLowerCase().replace(/s(?= |$)/g, '');
+  }
+
+  // Le notizie in primo piano arrivano senza categoria: prendono quella delle voci dei giorni che parlano
+  // dello stesso articolo, così anche per loro le regole «paese» saltano incidenti, catastrofi e sport.
+  function deduciCategorie(dati) {
+    const daContesto = new Map(), daLink = new Map();
+    function segna(mappa, titolo, categoria) {
+      const k = chiaveArticolo(titolo);
+      if (k && (!mappa.has(k) || SENZA_PAESE.test(categoria))) mappa.set(k, categoria);
+    }
+    (dati.giorni || []).forEach(function (g) {
+      g.voci.forEach(function (v) {
+        // Il contesto può mettere in fila più titoli, separati da virgole.
+        v.contesto.forEach(function (c) { [c].concat(c.split(', ')).forEach(function (t) { segna(daContesto, t, v.categoria); }); });
+        (v.link || []).forEach(function (t) { segna(daLink, t, v.categoria); });
+      });
+    });
+    (dati.itn || []).forEach(function (v) {
+      const fonte = (v.fonti || [])[0];
+      const k = fonte ? chiaveArticolo(titoloDaHref(fonte.url.replace(/^https?:\/\/[^/]+/, ''))) : '';
+      // Una voce che ha l'articolo come argomento conta più di una che lo cita soltanto.
+      v.categoriaDedotta = (k && (daContesto.get(k) || daLink.get(k))) || '';
+    });
+    return dati;
+  }
+
   /* ---------- API pubblica ---------- */
 
   const Notizie = {
-    carica: async function (forza) {
-      const cache = IMP.Store.leggiNotizie();
-      if (!forza && cache && Date.now() - cache.ts < DURATA_CACHE) return cache;
-      try {
-        const tradotte = await caricaTradotte();
-        IMP.Store.scriviNotizie(tradotte);
-        return tradotte;
-      } catch (e) {
-        // Niente traduzioni recenti: si leggono le notizie originali direttamente da Wikipedia.
-      }
-      const esiti = await Promise.allSettled([scarica(PAGINA_EVENTI), scarica(PAGINA_ITN)]);
-      const ev = esiti[0], itn = esiti[1];
-      if (ev.status !== 'fulfilled' && itn.status !== 'fulfilled') {
-        if (cache) return Object.assign({}, cache, { vecchie: true });
-        throw ev.reason;
-      }
-      const dati = {
-        ts: Date.now(),
-        giorni: ev.status === 'fulfilled' ? analizzaEventi(ev.value) : (cache ? cache.giorni : []),
-        itn: itn.status === 'fulfilled' ? analizzaITN(itn.value) : (cache ? cache.itn : [])
-      };
-      IMP.Store.scriviNotizie(dati);
-      return dati;
+    carica: function (forza) {
+      return leggi(forza).then(deduciCategorie);
     },
 
     // Restituisce i mattoni a cui si aggancia un testo, dal più pertinente.
-    // Le regole «paese» non valgono per incidenti, catastrofi e sport: un tifone a Taiwan non c'entra con Mao.
+    // Le regole «paese» non valgono per incidenti, catastrofi e sport.
     abbina: function (testo, link, categoria) {
       preparaRegole();
       const t = testo + ' \n ' + (link || []).join(' \n ');
-      const soloTemi = categoria && /disaster|accident|sport/i.test(categoria);
+      const soloTemi = categoria && SENZA_PAESE.test(categoria);
       const per = {};
       regole.forEach(function (r) {
         if (r.paese && soloTemi) return;
@@ -217,19 +254,23 @@
     },
 
     abbinaVoce: function (v) {
-      return Notizie.abbina(v.contesto.concat([v.testo]).join(' \n '), v.link, v.categoria);
+      return Notizie.abbina(v.contesto.concat([v.testo]).join(' \n '), v.link, v.categoriaDedotta || v.categoria);
     },
 
     // Esposte per confrontarle con la scomposizione di strumenti/notizie.py, che deve dare lo stesso risultato.
     analizzaEventi: analizzaEventi,
     analizzaITN: analizzaITN,
+    // Esposta per la verifica.
+    deduciCategorie: deduciCategorie,
 
     // La notizia del giorno: preferisce i mattoni che stai già imparando, così l'attualità diventa un ripasso gratuito.
     delGiorno: function (dati) {
       const candidati = [];
+      // Nelle prime ore il giorno di oggi è ancora vuoto: contano gli ultimi due giorni che hanno notizie.
+      const giorni = (dati.giorni || []).filter(function (g) { return g.voci.length; });
       const recenti = (dati.itn || []).map(function (v) { return { voce: v, peso: 3 }; })
-        .concat(((dati.giorni || [])[0] || { voci: [] }).voci.map(function (v) { return { voce: v, peso: 2 }; }))
-        .concat(((dati.giorni || [])[1] || { voci: [] }).voci.map(function (v) { return { voce: v, peso: 1 }; }));
+        .concat((giorni[0] || { voci: [] }).voci.map(function (v) { return { voce: v, peso: 2 }; }))
+        .concat((giorni[1] || { voci: [] }).voci.map(function (v) { return { voce: v, peso: 1 }; }));
       recenti.forEach(function (c) {
         const ab = Notizie.abbinaVoce(c.voce);
         if (!ab.length) return;

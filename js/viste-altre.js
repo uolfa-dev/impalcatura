@@ -97,6 +97,8 @@
         }).join('') + '</div>';
       }
       (dati.giorni || []).forEach(function (g) {
+        // Nelle prime ore il giorno di oggi c'è già, ma senza notizie.
+        if (!g.voci.length) return;
         const agganciate = [], altre = [];
         g.voci.forEach(function (v) {
           const ab = IMP.Notizie.abbinaVoce(v);
