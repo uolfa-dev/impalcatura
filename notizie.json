@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-13T13:34:17Z",
+ "generato": "2026-12-14T05:43:32Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -10,20 +10,20 @@
  },
  "itn": [
   {
-   "testo": "An explosion at an explosives manufacturing plant in Barič, Serbia, kills at least 13 people and injures more than 1,700 others.",
+   "testo": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 13 people and injure more than 1,700 others.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
     {
      "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosion"
+     "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
     }
    ],
    "link": [
-    "2026 Barič explosion",
+    "2026 Barič explosions",
     "Barič"
    ],
-   "testo_it": "Un'esplosione in un impianto di produzione di esplosivi a Barič, in Serbia, uccide almeno 13 persone e ne ferisce più di 1.700."
+   "testo_it": "Esplosioni in un impianto di produzione di esplosivi a Barič, in Serbia, uccidono almeno 13 persone e ne feriscono più di 1.700."
   },
   {
    "testo": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.",
@@ -80,8 +80,87 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-14",
+   "voci": []
+  },
+  {
    "data": "2026-12-13",
    "voci": [
+    {
+     "testo": "A drone attack kills six soldiers and injures four others in Ábrego, Norte de Santander Department, Colombia. Separate attacks in Bolívar and Nariño departments injure eleven additional people, including five civilians.",
+     "contesto": [
+      "Colombian conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/six-soldiers-killed-drone-attack-colombia-army"
+      }
+     ],
+     "link": [
+      "Drone warfare",
+      "National Army of Colombia",
+      "Ábrego",
+      "Norte de Santander Department",
+      "Colombia",
+      "Bolívar Department",
+      "Nariño Department",
+      "Departments of Colombia"
+     ],
+     "testo_it": "Un attacco con droni uccide sei soldati e ne ferisce altri quattro ad Ábrego, nel dipartimento di Norte de Santander, in Colombia. Attacchi separati nei dipartimenti di Bolívar e Nariño feriscono altre undici persone, tra cui cinque civili.",
+     "contesto_it": [
+      "Conflitto colombiano"
+     ]
+    },
+    {
+     "testo": "At least 12 people, including an Ansar member, are injured after over 200 crude bombs explode during clashes between Bangladesh Nationalist Party and Awami League supporters in Madaripur and Shariatpur District, Bangladesh.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Prothom Alo",
+       "url": "https://en.prothomalo.com/bangladesh/politics/a416ucnb6d"
+      }
+     ],
+     "link": [
+      "Bangladesh Ansar",
+      "Improvised explosive device",
+      "Bangladesh Nationalist Party",
+      "Awami League",
+      "Madaripur District",
+      "Shariatpur District",
+      "Bangladesh"
+     ],
+     "testo_it": "Almeno 12 persone, tra cui un membro dell'Ansar, sono rimaste ferite dopo l'esplosione di oltre 200 bombe grezze durante gli scontri tra i sostenitori del Partito nazionalista del Bangladesh e dell'Awami League a Madaripur e nel distretto di Shariatpur, in Bangladesh.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "At least 61 people are killed, 121 others are injured and 44 are reportedly trapped after a Mww 5.4 earthquake strikes Xiji County, Ningxia, China.",
+     "contesto": [
+      "2026 Xiji earthquake"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua in Chinese",
+       "url": "https://www.news.cn/politics/20261214/50ad22b730fd4620917de26fd5fb10bd/c.html"
+      }
+     ],
+     "link": [
+      "Earthquake",
+      "Xiji County",
+      "Ningxia"
+     ],
+     "testo_it": "Almeno 61 persone sono morte, 121 sono rimaste ferite e 44 sono rimaste intrappolate dopo un terremoto di 5,4 Mww che ha colpito la contea di Xiji, Ningxia, in Cina.",
+     "contesto_it": [
+      "Terremoto di Xiji (2026)"
+     ]
+    },
     {
      "testo": "Serbia begins three days of national mourning for the victims of the explosions at the Prva Iskra munitions factory.",
      "contesto": [
@@ -90,7 +169,7 @@
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "Channels TV/AFP",
+       "nome": "AFP via Channels TV",
        "url": "https://www.channelstv.com/2026/12/13/serbia-holds-national-mourning-after-factory-blasts-kill-11-injure-nearly-1800/"
       }
      ],
@@ -105,7 +184,7 @@
      ]
     },
     {
-     "testo": "Twelve people are killed and two others are seriously injured after a minibus collided head-on with a bus on the Mombasa–Nairobi Expressway, Kenya.",
+     "testo": "Twelve people are killed and two others are seriously injured after a minibus collides head-on with a bus on the Mombasa–Nairobi Expressway, Kenya.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -118,7 +197,78 @@
       "Mombasa–Nairobi Expressway",
       "Kenya"
      ],
-     "testo_it": "Dodici persone vengono uccise e altre due gravemente ferite dopo che un minibus si è scontrato frontalmente con un autobus sulla Mombasa-Nairobi Expressway, in Kenya."
+     "testo_it": "Dodici persone vengono uccise e altre due gravemente ferite dopo che un minibus si scontra a testa alta con un autobus sulla Mombasa-Nairobi Expressway, in Kenya."
+    },
+    {
+     "testo": "An Indonesian Bell-412EP military helicopter crashes during a training exercise, killing six soldiers and injuring one other.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AFP via CNA",
+       "url": "https://www.channelnewsasia.com/asia/indonesia-helicopter-crash-military-kills-six-6713311"
+      }
+     ],
+     "link": [
+      "Indonesian National Armed Forces",
+      "Bell-412"
+     ],
+     "testo_it": "Un elicottero militare indonesiano Bell-412EP si schianta durante un allenamento, uccidendo sei soldati e ferendo l'un l'altro."
+    },
+    {
+     "testo": "Moldova's unrecognized separatist region of Transnistria holds presidential elections. The only two approved candidates are deputy prime minister Vitali Neagu and parliament member Vadim Kravchuk.",
+     "contesto": [
+      "2026 Transnistrian presidential election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/separatist-moldovan-region-voting-new-leader-2026-12-13/"
+      }
+     ],
+     "link": [
+      "Moldova",
+      "List of states with limited recognition",
+      "Transnistria",
+      "President of Transnistria",
+      "Prime Minister of Transnistria",
+      "Vitali Neagu",
+      "Supreme Council (Transnistria)"
+     ],
+     "testo_it": "La regione separatista della Transnistria, non riconosciuta dalla Moldavia, ha indetto le elezioni presidenziali. Gli unici due candidati approvati sono il vice primo ministro Vitali Neagu e il parlamentare Vadim Kravchuk.",
+     "contesto_it": [
+      "Elezioni presidenziali in Transnistria (2026)"
+     ]
+    },
+    {
+     "testo": "In badminton, Danish player Anders Antonsen and Chinese player Wang Zhiyi win their second BWF World Tour Finals men's and women's singles titles, respectively, in Hangzhou, China, defeating Indonesian player Alwi Farhan and Chinese player Chen Yufei.",
+     "contesto": [
+      "2026 BWF World Tour Finals"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/denmarks-antonsen-chinas-wang-win-season-ending-badminton-titles"
+      }
+     ],
+     "link": [
+      "Badminton",
+      "Denmark",
+      "Anders Antonsen",
+      "China",
+      "Wang Zhiyi",
+      "BWF World Tour Finals",
+      "Hangzhou",
+      "Indonesia",
+      "Alwi Farhan",
+      "Chen Yufei"
+     ],
+     "testo_it": "In badminton, il giocatore danese Anders Antonsen e il giocatore cinese Wang Zhiyi vincono il loro secondo titolo maschile e femminile delle BWF World Tour Finals, rispettivamente ad Hangzhou, in Cina, sconfiggendo il giocatore indonesiano Alwi Farhan e il giocatore cinese Chen Yufei.",
+     "contesto_it": [
+      "BWF World Tour Finals (2026)"
+     ]
     }
    ]
   },
@@ -126,8 +276,10 @@
    "data": "2026-12-12",
    "voci": [
     {
-     "testo": "The Iranian military says that a supertanker carrying more than two million barrels of crude oil struck a naval mine and caught fire in the southern Strait of Hormuz after taking an unauthorized route, leaving the vessel abandoned with heavy engine room damage.",
+     "testo": "The Iranian Islamic Revolutionary Guard Corps says that a supertanker carrying more than two million barrels of crude oil struck a naval mine and caught fire in the southern Strait of Hormuz after taking an unauthorized route, leaving the vessel abandoned with heavy engine room damage.",
      "contesto": [
+      "Middle Eastern crisis",
+      "2026 Iran war",
       "2026 Strait of Hormuz crisis"
      ],
      "categoria": "Armed conflicts and attacks",
@@ -150,14 +302,17 @@
       "Naval mine",
       "Strait of Hormuz"
      ],
-     "testo_it": "L'esercito iraniano dice che una supercisterna che trasportava più di due milioni di barili di greggio ha colpito una miniera navale e ha preso fuoco nello Stretto meridionale di Hormuz dopo aver intrapreso un percorso non autorizzato, lasciando la nave abbandonata con pesanti danni alla sala macchine.",
+     "testo_it": "Il Corpo delle Guardie Rivoluzionarie Islamiche Iraniane dice che una supercisterna che trasportava più di due milioni di barili di greggio ha colpito una miniera navale e ha preso fuoco nello Stretto meridionale di Hormuz dopo aver intrapreso un percorso non autorizzato, lasciando la nave abbandonata con pesanti danni alla sala macchine.",
      "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran (2026)",
       "Stretto di Hormuz (2026)"
      ]
     },
     {
      "testo": "Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
      "contesto": [
+      "Middle Eastern crisis",
       "Gaza war"
      ],
      "categoria": "Armed conflicts and attacks",
@@ -177,6 +332,7 @@
      ],
      "testo_it": "Gli attacchi israeliani in tutta la Striscia di Gaza uccidono almeno sei palestinesi, tra cui una donna incinta e suo marito a al-Mawasi, Khan Younis e diversi a Jabalia.",
      "contesto_it": [
+      "Crisi del Medio Oriente",
       "Guerra di Gaza"
      ]
     },
@@ -312,6 +468,25 @@
       "ISU Gran Premio di pattinaggio di figura (2026-27)",
       "Gran Premio della finale di pattinaggio di figura (2026-27)"
      ]
+    },
+    {
+     "testo": "In college football, Ohio State Buckeyes wide receiver Jeremiah Smith wins the 2026 Heisman Trophy.",
+     "contesto": [],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "ESPN",
+       "url": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume"
+      }
+     ],
+     "link": [
+      "College football",
+      "Ohio State Buckeyes football",
+      "Wide receiver",
+      "Jeremiah Smith (American football)",
+      "Heisman Trophy"
+     ],
+     "testo_it": "Nel college football, Ohio State Buckeyes wide receiver Jeremiah Smith vince il Trofeo Heisman 2026."
     }
    ]
   },
@@ -1529,404 +1704,6 @@
       "World War II"
      ],
      "testo_it": "Ulrich Siegmund del partito Alternativa per la Germania viene eletto ministro-presidente della Sassonia-Anhalt, diventando il primo politico di estrema destra a guidare uno stato tedesco dalla seconda guerra mondiale."
-    }
-   ]
-  },
-  {
-   "data": "2026-12-07",
-   "voci": [
-    {
-     "testo": "Houthis claim that nine people were killed by Saudi airstrikes across the Dhale, Ibb, Sanaa, and Taiz governorates in Yemen, in retaliation for a Houthi drone strike on Al Faisaliah Tower in Riyadh, Saudi Arabia, the day before.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Yemen offensives"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit"
-      }
-     ],
-     "link": [
-      "Houthis",
-      "Dhale Governorate",
-      "Ibb Governorate",
-      "Sanaa",
-      "Taiz Governorate",
-      "Yemen",
-      "Al Faisaliah Tower",
-      "Riyadh",
-      "Saudi Arabia"
-     ],
-     "testo_it": "Gli Houthi sostengono che nove persone sono state uccise da attacchi aerei sauditi attraverso i governatorati di Dhale, Ibb, Sanaa e Taiz nello Yemen, in rappresaglia per un attacco di droni Houthi sulla Torre Al Faisaliah a Riyadh, in Arabia Saudita, il giorno prima.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Yemen offensive (2026)"
-     ]
-    },
-    {
-     "testo": "Pakistan launches airstrikes against a security outpost in Nimruz Province, Afghanistan, killing at least three security personnel and injuring four others.",
-     "contesto": [
-      "2026 Afghanistan–Pakistan war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"
-      }
-     ],
-     "link": [
-      "Pakistan Armed Forces",
-      "Airstrike",
-      "Nimruz Province",
-      "Afghanistan"
-     ],
-     "testo_it": "Il Pakistan lancia attacchi aerei contro un avamposto di sicurezza nella provincia di Nimruz, in Afghanistan, uccidendo almeno tre membri del personale di sicurezza e ferendone altri quattro.",
-     "contesto_it": [
-      "Guerra Afghanistan-Pakistan (2026)"
-     ]
-    },
-    {
-     "testo": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra, Santa Cruz Department, aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending extradition.",
-     "contesto": [
-      "Brazilian drug war, Bolivia–Brazil relations"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss"
-      }
-     ],
-     "link": [
-      "Bolivia",
-      "Bolivian National Police",
-      "Santa Cruz de la Sierra",
-      "Santa Cruz Department",
-      "Brazil",
-      "Illegal drug trade",
-      "Extradition"
-     ],
-     "testo_it": "La polizia boliviana respinge un attacco di 32 uomini armati su un ospedale a Santa Cruz de la Sierra, Dipartimento di Santa Cruz, volto a liberare il trafficante di droga brasiliano Engri Junior de Almeida Maia, che rimane in custodia della polizia in attesa di estradizione.",
-     "contesto_it": [
-      "Guerra della droga in Brasile, relazioni Bolivia-Brasile"
-     ]
-    },
-    {
-     "testo": "Clashes continues for the second consecutive day between government forces and former state president Abdiaziz Laftagareen's loyalists in Baidoa, South West State, Somalia, with a total of nearly 200 fatalities confirmed.",
-     "contesto": [
-      "Somali Civil War"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/somalia-clashes-baidoa-shabab-19ad64e111f10a0b29a2f5e74007099e"
-      }
-     ],
-     "link": [
-      "Somali Armed Forces",
-      "List of leaders of South West State of Somalia",
-      "Abdiaziz Laftagareen",
-      "Baidoa",
-      "South West State of Somalia",
-      "Somalia"
-     ],
-     "testo_it": "Gli scontri continuano per il secondo giorno consecutivo tra le forze governative e i lealisti dell'ex presidente Abdiaziz Laftagareen a Baidoa, nel Sud-Ovest dello Stato, in Somalia, con un totale di quasi 200 morti confermati.",
-     "contesto_it": [
-      "Guerra civile somala"
-     ]
-    },
-    {
-     "testo": "Human Rights Watch reports finding evidence that the United Arab Emirates trained Colombian mercenaries and Rapid Support Forces fighters and issued operational instructions during the Sudanese civil war.",
-     "contesto": [
-      "Sudanese civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/"
-      }
-     ],
-     "link": [
-      "Human Rights Watch",
-      "United Arab Emirates",
-      "Colombia",
-      "Rapid Support Forces",
-      "Sudan"
-     ],
-     "testo_it": "Human Rights Watch riporta di aver trovato prove che gli Emirati Arabi Uniti hanno addestrato mercenari colombiani e combattenti delle forze di supporto rapido e hanno emesso istruzioni operative durante la guerra civile sudanese.",
-     "contesto_it": [
-      "Guerra civile sudanese"
-     ]
-    },
-    {
-     "testo": "Eight gunmen of the Los Chapito gang are killed and two more arrested during a shootout with security forces in Concordia, Sinaloa, Mexico.",
-     "contesto": [
-      "Mexican drug war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "El Financiero",
-       "url": "https://www.elfinanciero.com.mx/estados/2026/12/06/operativo-en-concordia-sinaloa-abaten-a-8-agresores-y-detienen-a-2-personas-ligadas-a-los-chapitos/"
-      }
-     ],
-     "link": [
-      "Shootout",
-      "National Guard (Mexico)",
-      "Concordia, Sinaloa",
-      "Sinaloa",
-      "Mexico"
-     ],
-     "testo_it": "Otto uomini armati della banda di Los Chapito vengono uccisi e altri due arrestati durante una sparatoria con le forze di sicurezza a Concordia, Sinaloa, in Messico.",
-     "contesto_it": [
-      "Guerra alla droga in Messico"
-     ]
-    },
-    {
-     "testo": "American mass media corporation The New York Times agrees to acquire the New Zealand-based online social cataloguing platform Letterboxd for US$330 million (NZ$610 million). The transaction is expected to conclude in early 2027.",
-     "contesto": [],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/new-york-times-acquires-letterboxd-330-million"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/new-york-times-buy-film-community-platform-letterboxd-330-million-2026-12-07/"
-      }
-     ],
-     "link": [
-      "United States",
-      "Mass media in the United States",
-      "The New York Times Company",
-      "Mergers and acquisitions",
-      "New Zealand",
-      "Social cataloging application",
-      "Letterboxd",
-      "United States dollar",
-      "New Zealand dollar"
-     ],
-     "testo_it": "Il New York Times accetta di acquisire la piattaforma di catalogazione sociale online Letterboxd con sede in Nuova Zelanda per US $ 330 milioni (NZ $ 610 milioni). La transazione dovrebbe concludersi all'inizio del 2027."
-    },
-    {
-     "testo": "Ecuadorian authorities search for up to 12 missing people in San Vicente, Manabí Province, after heavy rainfall associated with El Niño caused floods and landslides that killed at least nine people nationwide, including five children.",
-     "contesto": [
-      "2026–2027 El Niño event"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261207-a-dozen-ecuadorans-missing-in-deadly-el-nino-floods"
-      }
-     ],
-     "link": [
-      "Ecuador",
-      "San Vicente, Ecuador",
-      "Manabí Province",
-      "El Niño–Southern Oscillation"
-     ],
-     "testo_it": "Le autorità ecuadoriane cercano fino a 12 persone scomparse a San Vicente, nella provincia di Manabí, dopo che le forti piogge associate a El Niño hanno causato inondazioni e frane che hanno ucciso almeno nove persone a livello nazionale, tra cui cinque bambini.",
-     "contesto_it": [
-      "Evento El Niño (2026-2027)"
-     ]
-    },
-    {
-     "testo": "An illegal gold mine collapses in Lilongwe, Malawi, killing six people, including two minors, and wounding three more.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261208/c8fbbd1942064c7dbcc6ad46bcec4fe6/c.html"
-      }
-     ],
-     "link": [
-      "Illegal mining",
-      "Gold mining",
-      "Lilongwe",
-      "Malawi"
-     ],
-     "testo_it": "Una miniera d'oro illegale crolla a Lilongwe, in Malawi, uccidendo sei persone, tra cui due minori, e ferendone altre tre."
-    },
-    {
-     "testo": "Fourteen people are injured after an explosion at a coal mine in Amasra District, Bartın Province, Turkey.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Türkiye",
-       "url": "https://www.turkiyetoday.com/nation/coal-mine-explosion-in-northern-turkiye-injures-14-rescue-operations-underway-3234048"
-      },
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261208/848cfb59f7fe4e4bab54adf7804228a3/c.html"
-      }
-     ],
-     "link": [
-      "Coal mining",
-      "Amasra District",
-      "Bartın Province",
-      "Turkey"
-     ],
-     "testo_it": "Quattordici persone sono rimaste ferite dopo un'esplosione in una miniera di carbone nel distretto di Amasra, nella provincia di Bartın, in Turchia."
-    },
-    {
-     "testo": "Six people are killed in a residential fire in Antipolo, Rizal, Philippines.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Manila Bulletin",
-       "url": "https://mb.com.ph/2026/12/08/family-wiped-out-as-antipolo-house-goes-up-in-flames"
-      }
-     ],
-     "link": [
-      "Structure fire",
-      "Antipolo",
-      "Rizal (province)",
-      "Philippines"
-     ],
-     "testo_it": "Sei persone sono morte in un incendio residenziale a Antipolo, Rizal, Filippine."
-    },
-    {
-     "testo": "The Nigerian government declares the country Ebola-free after its only confirmed patient was medically evacuated to Switzerland in October.",
-     "contesto": [
-      "2026 Ebola epidemic, Ebola in Nigeria"
-     ],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"
-      },
-      {
-       "nome": "AllAfrica",
-       "url": "https://allafrica.com/stories/202612070242.html"
-      }
-     ],
-     "link": [
-      "Nigeria",
-      "Government of Nigeria",
-      "Ebola fever",
-      "Medical evacuation",
-      "Switzerland"
-     ],
-     "testo_it": "Il governo nigeriano dichiara il paese libero da Ebola dopo che il suo unico paziente confermato è stato evacuato medicalmente in Svizzera nel mese di ottobre.",
-     "contesto_it": [
-      "Epidemia di Ebola (2026), Ebola in Nigeria"
-     ]
-    },
-    {
-     "testo": "Nine suspected Indian unmanned aerial vehicles violate Bangladeshi airspace before retreating following Bangladesh Air Force countermeasures.",
-     "contesto": [
-      "Bangladesh–India relations"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/crime-justice/news/nine-indian-drones-violate-bangladesh-airspace-4355386"
-      }
-     ],
-     "link": [
-      "India",
-      "Unmanned aerial vehicle",
-      "Airspace",
-      "Bangladesh Air Force"
-     ],
-     "testo_it": "Nove sospetti veicoli aerei indiani senza pilota violano lo spazio aereo del Bangladesh prima di ritirarsi in seguito alle contromisure dell'aeronautica del Bangladesh.",
-     "contesto_it": [
-      "Relazioni Bangladesh-India"
-     ]
-    },
-    {
-     "testo": "Seven people, including four children, are killed, and another person is injured in an arson attack at a resettlement area in Mabalacat, Pampanga, Philippines.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Philippine Daily Inquirer",
-       "url": "https://newsinfo.inquirer.net/2353960/7-dead-including-4-kids-in-mabalacat-city-arso/"
-      }
-     ],
-     "link": [
-      "Arson attack",
-      "Population transfer",
-      "Mabalacat",
-      "Pampanga"
-     ],
-     "testo_it": "Sette persone, tra cui quattro bambini, vengono uccise e un'altra persona è ferita in un incendio doloso in un'area di reinsediamento a Mabalacat, Pampanga, nelle Filippine."
-    },
-    {
-     "testo": "Results from yesterday's election in Northern Cyprus indicate that the Republican Turkish Party won 25 out of 50 seats, falling one seat short of a majority. The National Unity Party goes into opposition with 18 seats.",
-     "contesto": [
-      "2026 Northern Cypriot parliamentary election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"
-      }
-     ],
-     "link": [
-      "Northern Cyprus",
-      "Republican Turkish Party",
-      "Plurality block voting",
-      "National Unity Party (Northern Cyprus)",
-      "Opposition (politics)"
-     ],
-     "testo_it": "I risultati delle elezioni di ieri a Cipro del Nord indicano che il Partito Repubblicano Turco ha vinto 25 seggi su 50, cadendo un seggio a corto di una maggioranza. Il Partito dell'Unità Nazionale va all'opposizione con 18 seggi.",
-     "contesto_it": [
-      "Elezioni parlamentari cipriote del nord (2026)"
-     ]
-    },
-    {
-     "testo": "Brazilian researchers publish a study in Current Biology identifying what they describe as the world's largest tropical marine forest, an underwater ecosystem covering at least 14,500 square kilometres (5,600 sq mi) off the coasts of Bahia and Espírito Santo, Brazil.",
-     "contesto": [],
-     "categoria": "Science and technology",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/legal/litigation/brazil-scientists-map-worlds-largest-tropical-marine-forest-off-its-coast-2026-12-07/"
-      }
-     ],
-     "link": [
-      "Science and technology in Brazil",
-      "Current Biology",
-      "Ecosystem",
-      "Bahia",
-      "Espírito Santo",
-      "Brazil"
-     ],
-     "testo_it": "I ricercatori brasiliani pubblicano uno studio in Current Biology che identifica quella che descrivono come la più grande foresta marina tropicale del mondo, un ecosistema sottomarino che copre almeno 14.500 chilometri quadrati (5.600 miglia quadrate) al largo delle coste di Bahia e Espírito Santo, in Brasile."
-    },
-    {
-     "testo": "NASA releases the first science images taken by the Nancy Grace Roman Space Telescope.",
-     "contesto": [],
-     "categoria": "Science and technology",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
-      },
-      {
-       "nome": "Space.com",
-       "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
-      }
-     ],
-     "link": [
-      "NASA",
-      "Nancy Grace Roman Space Telescope"
-     ],
-     "testo_it": "La NASA pubblica le prime immagini scientifiche scattate dal Nancy Grace Roman Space Telescope."
     }
    ]
   }
