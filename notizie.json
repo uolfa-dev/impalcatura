@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-14T05:43:32Z",
+ "generato": "2026-12-15T02:01:15Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -10,7 +10,7 @@
  },
  "itn": [
   {
-   "testo": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 13 people and injure more than 1,700 others.",
+   "testo": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 14 people and injure more than 1,700 others.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
@@ -23,7 +23,25 @@
     "2026 Barič explosions",
     "Barič"
    ],
-   "testo_it": "Esplosioni in un impianto di produzione di esplosivi a Barič, in Serbia, uccidono almeno 13 persone e ne feriscono più di 1.700."
+   "testo_it": "Esplosioni in un impianto di produzione di esplosivi a Barič, in Serbia, uccidono almeno 14 persone e ne feriscono più di 1.700."
+  },
+  {
+   "testo": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 South Korean martial law crisis.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cho_Hee-dae"
+    }
+   ],
+   "link": [
+    "National Assembly (South Korea)",
+    "Impeachment in South Korea",
+    "Cho Hee-dae",
+    "2024 South Korean martial law crisis"
+   ],
+   "testo_it": "L'Assemblea Nazionale della Corea del Sud vota per mettere sotto accusa il Giudice Capo della Corte Suprema Cho Hee-dae per la sua condotta durante la crisi della legge marziale sudcoreana del 2024."
   },
   {
    "testo": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.",
@@ -58,34 +76,184 @@
     "The Game Awards 2026"
    ],
    "testo_it": "Grand Theft Auto VI vince otto premi, tra cui Game of the Year, ai Game Awards."
-  },
-  {
-   "testo": "Marco Chiesa is elected to the Swiss Federal Council, succeeding the retiring president Guy Parmelin in his seat as federal councillor.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election"
-    }
-   ],
-   "link": [
-    "Marco Chiesa",
-    "2026 Swiss Federal Council election",
-    "Federal Council (Switzerland)",
-    "Guy Parmelin"
-   ],
-   "testo_it": "Marco Chiesa viene eletto al Consiglio federale svizzero, succedendo al presidente in pensione Guy Parmelin nella sua carica di consigliere federale."
   }
  ],
  "giorni": [
   {
-   "data": "2026-12-14",
+   "data": "2026-12-15",
    "voci": []
+  },
+  {
+   "data": "2026-12-14",
+   "voci": [
+    {
+     "testo": "A politician from the Norwegian Progress Party in Sveio, near Haugesund is found killed in his own garage, and a Romanian Muslim convert is apprehended and arrested on suspicion of murder. The Norwegian Police Security Service does not yet rule out an Islamic extremist motive; the suspect is wanted internationally and is not a Norwegian citizen.",
+     "contesto": [
+      "Islamic terrorism in Europe",
+      "Terrorism in Norway"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "informant",
+       "url": "https://informat.ro/en/diaspora/romanian-man-wanted-in-norway-suspected-of-killing-local-politician-152308"
+      },
+      {
+       "nome": "Uten Filter",
+       "url": "https://www.utenfilter.no/2026/12/14/muslimske-baciu-cosmin-pagrepet-etter-sveio-drapet/"
+      }
+     ],
+     "link": [
+      "Progress Party (Norway)",
+      "Sveio (village)",
+      "Haugesund",
+      "Romanian",
+      "Norwegian Police Security Service",
+      "Islamic extremist"
+     ],
+     "testo_it": "Un politico del Partito norvegese per il progresso a Sveio, nei pressi di Haugesund, viene trovato ucciso nel suo garage e un musulmano rumeno convertito viene arrestato e arrestato con il sospetto di omicidio. Il servizio di sicurezza della polizia norvegese non esclude ancora un motivo estremista islamico; il sospetto è ricercato a livello internazionale e non è un cittadino norvegese.",
+     "contesto_it": [
+      "Il terrorismo islamico in Europa",
+      "Terrorismo in Norvegia"
+     ]
+    },
+    {
+     "testo": "The European Central Bank announced that design proposal H, based on the theme Rivers and birds: resilience in diversity, has been selected for the next series of euro banknotes.",
+     "contesto": [],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "Euronews",
+       "url": "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows"
+      },
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/euro-banknotes-redesign-ecb-lagarde-4239e5fa686910e1f6e0313aeb081837"
+      }
+     ],
+     "link": [
+      "European Central Bank",
+      "Euro"
+     ],
+     "testo_it": "La Banca centrale europea ha annunciato che la proposta di design H, basata sul tema Fiumi e uccelli: resilienza nella diversità, è stata selezionata per la prossima serie di banconote in euro."
+    },
+    {
+     "testo": "Six people are killed and two others are injured after a fire razes a residential area in Santa Rosa, Nueva Ecija, Philippines.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Philippine Daily Inquirer",
+       "url": "https://newsinfo.inquirer.net/2357632/6-including-7-year-old-boy-dead-in-nueva-ecija-fire/"
+      }
+     ],
+     "link": [
+      "Structure fire",
+      "Residential area",
+      "Santa Rosa, Nueva Ecija",
+      "Philippines"
+     ],
+     "testo_it": "Sei persone vengono uccise e altre due ferite dopo un incendio rade al suolo una zona residenziale a Santa Rosa, Nueva Ecija, Filippine."
+    },
+    {
+     "testo": "The Peruvian health ministry declares a 90-day nationwide public health emergency following an increase in dengue infections associated with El Niño, having recorded 154,415 cases and 193 deaths in 2026 as of December 10.",
+     "contesto": [
+      "2026–2027 El Niño event"
+     ],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/peru-declares-90-day-health-emergency-over-dengue"
+      }
+     ],
+     "link": [
+      "Peru",
+      "Ministry of Health (Peru)",
+      "Dengue",
+      "El Niño–Southern Oscillation"
+     ],
+     "testo_it": "Il ministero della salute peruviano dichiara un'emergenza sanitaria nazionale di 90 giorni a seguito di un aumento delle infezioni da dengue associate a El Niño, dopo aver registrato 154.415 casi e 193 morti nel 2026 al 10 dicembre.",
+     "contesto_it": [
+      "Evento El Niño (2026-2027)"
+     ]
+    },
+    {
+     "testo": "In the Philippines, Romblon governor Trina Firmalo-Fabic reports that at least 85 sea turtles were found dead along the province's coastline between November 27 and December 13, marking the country's largest recorded mass mortality of sea turtles.",
+     "contesto": [],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261214-dozens-of-sea-turtles-wash-up-dead-on-philippine-shores"
+      }
+     ],
+     "link": [
+      "Romblon",
+      "Governor of Romblon",
+      "Trina Firmalo-Fabic",
+      "Sea turtle",
+      "Provinces of the Philippines",
+      "Mass mortality event"
+     ],
+     "testo_it": "Nelle Filippine, il governatore di Romblon Trina Firmalo-Fabic riferisce che almeno 85 tartarughe marine sono state trovate morte lungo la costa della provincia tra il 27 novembre e il 13 dicembre, segnando la più grande mortalità di massa registrata nel paese di tartarughe marine."
+    },
+    {
+     "testo": "In preliminary results from yesterday's election in Moldova's unrecognized separatist region of Transnistria, deputy prime minister Vitali Neagu is elected as president.",
+     "contesto": [
+      "2026 Transnistrian presidential election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/"
+      }
+     ],
+     "link": [
+      "Moldova",
+      "List of states with limited recognition",
+      "Transnistria",
+      "Prime Minister of Transnistria",
+      "Vitali Neagu",
+      "President of Transnistria"
+     ],
+     "testo_it": "Nei risultati preliminari delle elezioni di ieri nella regione separatista non riconosciuta della Transnistria, il vice primo ministro Vitali Neagu è eletto presidente.",
+     "contesto_it": [
+      "Elezioni presidenziali in Transnistria (2026)"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-13",
    "voci": [
+    {
+     "testo": "At least 12 people, including an Ansar member, are injured after over 200 crude bombs explode during clashes between Bangladesh Nationalist Party and Awami League supporters in Madaripur and Shariatpur District, Bangladesh.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Prothom Alo",
+       "url": "https://en.prothomalo.com/bangladesh/politics/a416ucnb6d"
+      }
+     ],
+     "link": [
+      "Bangladesh Ansar",
+      "Improvised explosive device",
+      "Bangladesh Nationalist Party",
+      "Awami League",
+      "Madaripur District",
+      "Shariatpur District",
+      "Bangladesh"
+     ],
+     "testo_it": "Almeno 12 persone, tra cui un membro dell'Ansar, sono rimaste ferite dopo l'esplosione di oltre 200 bombe grezze durante gli scontri tra i sostenitori del Partito nazionalista del Bangladesh e dell'Awami League a Madaripur e nel distretto di Shariatpur, in Bangladesh.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
     {
      "testo": "A drone attack kills six soldiers and injures four others in Ábrego, Norte de Santander Department, Colombia. Separate attacks in Bolívar and Nariño departments injure eleven additional people, including five civilians.",
      "contesto": [
@@ -114,57 +282,9 @@
      ]
     },
     {
-     "testo": "At least 12 people, including an Ansar member, are injured after over 200 crude bombs explode during clashes between Bangladesh Nationalist Party and Awami League supporters in Madaripur and Shariatpur District, Bangladesh.",
+     "testo": "Serbia begins three days of national mourning for the victims of the explosions at the Prva Iskra munitions factory in Barič, Belgrade.",
      "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Prothom Alo",
-       "url": "https://en.prothomalo.com/bangladesh/politics/a416ucnb6d"
-      }
-     ],
-     "link": [
-      "Bangladesh Ansar",
-      "Improvised explosive device",
-      "Bangladesh Nationalist Party",
-      "Awami League",
-      "Madaripur District",
-      "Shariatpur District",
-      "Bangladesh"
-     ],
-     "testo_it": "Almeno 12 persone, tra cui un membro dell'Ansar, sono rimaste ferite dopo l'esplosione di oltre 200 bombe grezze durante gli scontri tra i sostenitori del Partito nazionalista del Bangladesh e dell'Awami League a Madaripur e nel distretto di Shariatpur, in Bangladesh.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "At least 61 people are killed, 121 others are injured and 44 are reportedly trapped after a Mww 5.4 earthquake strikes Xiji County, Ningxia, China.",
-     "contesto": [
-      "2026 Xiji earthquake"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua in Chinese",
-       "url": "https://www.news.cn/politics/20261214/50ad22b730fd4620917de26fd5fb10bd/c.html"
-      }
-     ],
-     "link": [
-      "Earthquake",
-      "Xiji County",
-      "Ningxia"
-     ],
-     "testo_it": "Almeno 61 persone sono morte, 121 sono rimaste ferite e 44 sono rimaste intrappolate dopo un terremoto di 5,4 Mww che ha colpito la contea di Xiji, Ningxia, in Cina.",
-     "contesto_it": [
-      "Terremoto di Xiji (2026)"
-     ]
-    },
-    {
-     "testo": "Serbia begins three days of national mourning for the victims of the explosions at the Prva Iskra munitions factory.",
-     "contesto": [
-      "2026 Barič explosion"
+      "2026 Barič explosions"
      ],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -176,12 +296,53 @@
      "link": [
       "Serbia",
       "National mourning",
-      "Munitions factory"
+      "Munitions factory",
+      "Barič",
+      "Belgrade"
      ],
-     "testo_it": "La Serbia inizia tre giorni di lutto nazionale per le vittime delle esplosioni nella fabbrica di munizioni Prva Iskra.",
+     "testo_it": "La Serbia inizia tre giorni di lutto nazionale per le vittime delle esplosioni nella fabbrica di munizioni Prva Iskra a Barič, Belgrado.",
      "contesto_it": [
-      "Esplosione barica (2026)"
+      "Esplosioni bariche (2026)"
      ]
+    },
+    {
+     "testo": "At least 61 people are killed, 121 others are injured, and 44 are reportedly trapped after a Mww 5.4 earthquake strikes Xiji County, Ningxia, China.",
+     "contesto": [
+      "2026 Huining earthquake"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
+      }
+     ],
+     "link": [
+      "Earthquake",
+      "Xiji County",
+      "Ningxia",
+      "China"
+     ],
+     "testo_it": "Almeno 61 persone sono morte, 121 sono rimaste ferite e 44 sono rimaste intrappolate dopo un terremoto di 5,4 Mww che ha colpito la contea di Xiji, Ningxia, in Cina.",
+     "contesto_it": [
+      "Terremoto di Huining (2026)"
+     ]
+    },
+    {
+     "testo": "At least nineteen people are killed after an under construction building collapsed in Bukavu, Democratic Republic of the Congo.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261214/afcb2c4020cb4db9b3998cdb9ea9c917/c.html"
+      }
+     ],
+     "link": [
+      "Bukavu",
+      "Democratic Republic of the Congo"
+     ],
+     "testo_it": "Almeno diciannove persone vengono uccise dopo che un edificio in costruzione è crollato a Bukavu, nella Repubblica Democratica del Congo."
     },
     {
      "testo": "Twelve people are killed and two others are seriously injured after a minibus collides head-on with a bus on the Mombasa–Nairobi Expressway, Kenya.",
@@ -355,7 +516,7 @@
     {
      "testo": "A series of explosions at the Prva Iskra munitions factory in Barič, Belgrade, Serbia, kills at least 11 people, wounds over 1,600 others, and causes damage to several nearby buildings.",
      "contesto": [
-      "2026 Barič explosion"
+      "2026 Barič explosions"
      ],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -372,7 +533,7 @@
      ],
      "testo_it": "Una serie di esplosioni nella fabbrica di munizioni Prva Iskra a Barič, Belgrado, Serbia, uccide almeno 11 persone, ne ferisce oltre 1.600 e provoca danni a diversi edifici vicini.",
      "contesto_it": [
-      "Esplosione barica (2026)"
+      "Esplosioni bariche (2026)"
      ]
     },
     {
@@ -566,30 +727,6 @@
      ]
     },
     {
-     "testo": "A neo-Nazi opens fire at an Islamic center in Milwaukee, Wisconsin, United States, killing a 21-year-old man and injuring another person. The perpetrator, a 19-year-old man, is shot dead by an armed civilian.",
-     "contesto": [
-      "2026 Milwaukee Islamic Dawa Center shooting"
-     ],
-     "categoria": "Armed attacks and conflicts",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
-      }
-     ],
-     "link": [
-      "Neo-Nazism",
-      "Mosque",
-      "Milwaukee",
-      "Wisconsin",
-      "United States"
-     ],
-     "testo_it": "Un neonazista apre il fuoco in un centro islamico a Milwaukee, Wisconsin, Stati Uniti, uccidendo un uomo di 21 anni e ferendo un'altra persona. L'autore, un uomo di 19 anni, viene ucciso da un civile armato.",
-     "contesto_it": [
-      "sparatoria al Milwaukee Islamic Dawa Center (2026)"
-     ]
-    },
-    {
      "testo": "Israeli attacks kill eight people and injure 18 others in Gaza.",
      "contesto": [
       "Gaza war"
@@ -665,6 +802,30 @@
      "testo_it": "La catena di hardware australiana Bunnings annuncia che i record di 70.000 clienti sono stati violati.",
      "contesto_it": [
       "Attacchi informatici australiani (2026)"
+     ]
+    },
+    {
+     "testo": "A neo-Nazi opens fire at an Islamic center in Milwaukee, Wisconsin, United States, killing a 21-year-old man and injuring another person. The perpetrator, a 19-year-old man, is shot dead by an armed civilian.",
+     "contesto": [
+      "2026 Milwaukee mosque shooting"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+      }
+     ],
+     "link": [
+      "Neo-Nazism",
+      "Mosque",
+      "Milwaukee",
+      "Wisconsin",
+      "United States"
+     ],
+     "testo_it": "Un neonazista apre il fuoco in un centro islamico a Milwaukee, Wisconsin, Stati Uniti, uccidendo un uomo di 21 anni e ferendo un'altra persona. L'autore, un uomo di 19 anni, viene ucciso da un civile armato.",
+     "contesto_it": [
+      "sparatoria alla moschea di Milwaukee (2026)"
      ]
     },
     {
@@ -1391,319 +1552,6 @@
      "contesto_it": [
       "Elezioni del Consiglio federale (2026)"
      ]
-    }
-   ]
-  },
-  {
-   "data": "2026-12-08",
-   "voci": [
-    {
-     "testo": "Clashes break out in Jamalpur, Bangladesh, after Awami League members broadcast robbery alerts over loudspeakers to incite crowds, leading police to team up with Bangladesh Nationalist Party supporters and fire tear gas, rubber bullets, and stun grenades at protesters.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/crime-justice/news/6-arrested-after-clashes-between-police-al-activists-jamalpur-4355656"
-      }
-     ],
-     "link": [
-      "Jamalpur, Bangladesh",
-      "Bangladesh",
-      "Awami League",
-      "Robbery",
-      "Loudspeaker",
-      "Bangladesh Police",
-      "Bangladesh Nationalist Party",
-      "Tear gas",
-      "Rubber bullet",
-      "Stun grenade"
-     ],
-     "testo_it": "Scontri scoppiano a Jamalpur, in Bangladesh, dopo che i membri dell'Awami League hanno trasmesso avvisi di rapina su altoparlanti per incitare la folla, portando la polizia a collaborare con i sostenitori del Partito nazionalista del Bangladesh e gas lacrimogeni, proiettili di gomma e granate stordenti contro i manifestanti.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Around 2,500 garment workers across up to 25 factories in Bangladesh are dismissed or suspended, and over 30 workers and trade union leaders are arrested, following weeks of minumum wage protests.",
-     "contesto": [
-      "2026 Bangladesh garment workers protests"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/economy/rmg/labour-leaders-say-2500-garment-workers-dismissed-suspended-after-wage-protests-1626906"
-      }
-     ],
-     "link": [
-      "Garment",
-      "Textile industry in Bangladesh",
-      "Bangladesh",
-      "Dismissal (employment)",
-      "Suspension (punishment)",
-      "Trade union",
-      "Minumum wage"
-     ],
-     "testo_it": "Circa 2.500 operai di abbigliamento in 25 fabbriche in Bangladesh vengono licenziati o sospesi e oltre 30 lavoratori e dirigenti sindacali vengono arrestati, dopo settimane di proteste salariali.",
-     "contesto_it": [
-      "Proteste dei lavoratori del Bangladesh (2026)"
-     ]
-    },
-    {
-     "testo": "Nine people, including five children, are killed as a boat overturns in a river in Bihar, India.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261209/82487595da214ae1a2b0b27e82f72ccc/c.html"
-      }
-     ],
-     "link": [
-      "Bihar",
-      "India"
-     ],
-     "testo_it": "Nove persone, tra cui cinque bambini, vengono uccise mentre una barca si rovescia in un fiume a Bihar, in India."
-    },
-    {
-     "testo": "A passenger bus plunges into a ravine in Lower Kohistan District, Khyber Pakhtunkhwa, Pakistan, killing nine people and injuring three others. The vehicle was carrying a wedding party on their way to a wedding ceremony in Kohat District.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261208/f16909463f9c40359b0460b3dfa07e30/c.html"
-      }
-     ],
-     "link": [
-      "Lower Kohistan District",
-      "Khyber Pakhtunkhwa",
-      "Pakistan",
-      "Kohat District"
-     ],
-     "testo_it": "Un autobus passeggeri si tuffa in un burrone nel distretto del Lower Kohistan, Khyber Pakhtunkhwa, Pakistan, uccidendo nove persone e ferendone altre tre. Il veicolo stava portando una festa di nozze mentre si recavano a una cerimonia di matrimonio nel distretto di Kohat."
-    },
-    {
-     "testo": "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching 2,230 mm (88 in) in 2026 and exceeding the previous record set in 1938.",
-     "contesto": [
-      "2026–2027 El Niño event"
-     ],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/central-tokyo-logs-record-annual-rainfall-japan-weather-agency"
-      }
-     ],
-     "link": [
-      "Japan Meteorological Agency",
-      "Tokyo",
-      "Climate of Japan"
-     ],
-     "testo_it": "La Japan Meteorological Agency riporta le precipitazioni annuali più alte del centro di Tokyo da quando le misurazioni sono iniziate nel 1875, raggiungendo 2.230 mm (88 in) nel 2026 e superando il record precedente stabilito nel 1938.",
-     "contesto_it": [
-      "Evento El Niño (2026-2027)"
-     ]
-    },
-    {
-     "testo": "Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack.",
-     "contesto": [
-      "2026 Australian cyberattacks"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
-      }
-     ],
-     "link": [
-      "Australia Post",
-      "Cyberattack"
-     ],
-     "testo_it": "Australia Post annuncia che cinque milioni di clienti e 335.000 dipendenti sono stati trapelati in un attacco informatico.",
-     "contesto_it": [
-      "Attacchi informatici australiani (2026)"
-     ]
-    },
-    {
-     "testo": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app.",
-     "contesto": [
-      "2026 Australian cyberattacks"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
-      }
-     ],
-     "link": [
-      "Australia",
-      "Woolworths (Australia)"
-     ],
-     "testo_it": "La catena di supermercati australiana Woolworths è colpita dal suo secondo attacco informatico in una settimana, abbattendo il suo sito web e la sua app.",
-     "contesto_it": [
-      "Attacchi informatici australiani (2026)"
-     ]
-    },
-    {
-     "testo": "Brazilian military police detain a man who threatened to blow up his car outside the Ministry of Foreign Affairs headquarters in Brasília, prompting the evacuation of the Itamaraty Palace and the temporary closure of the Monumental Axis.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via CNA",
-       "url": "https://www.channelnewsasia.com/world/man-threatens-blow-up-car-in-front-brazils-foreign-ministry-police-6641531"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/americas/brazil-police-shut-down-key-brasilia-avenue-after-man-threatens-blow-up-car-2026-12-08/"
-      }
-     ],
-     "link": [
-      "Brazil",
-      "Military Police (Brazil)",
-      "Ministry of Foreign Affairs (Brazil)",
-      "Brasília",
-      "Itamaraty Palace",
-      "Monumental Axis"
-     ],
-     "testo_it": "La polizia militare brasiliana ha arrestato un uomo che minacciava di far saltare in aria la sua auto davanti al quartier generale del Ministero degli Affari Esteri a Brasília, provocando l'evacuazione del Palazzo Itamaraty e la chiusura temporanea dell'Asse Monumentale."
-    },
-    {
-     "testo": "Philippine police arrests two suspects during a manhunt operation in Quezon City, in relation to an arson attack that killed seven people in Mabalacat the previous day.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Daily Tribune",
-       "url": "https://tribune.net.ph/2026/12/08/suspected-mabalacat-arsonist-arrested-in-quezon-city"
-      }
-     ],
-     "link": [
-      "Philippines",
-      "Philippine National Police",
-      "Manhunt (law enforcement)",
-      "Quezon City",
-      "Arson",
-      "Mabalacat"
-     ],
-     "testo_it": "La polizia filippina arresta due sospetti durante un'operazione di caccia all'uomo a Quezon City, in relazione a un incendio doloso che ha ucciso sette persone a Mabalacat il giorno precedente."
-    },
-    {
-     "testo": "Several municipality officials are arrested in Istanbul, Turkey, as part of an investigation into alleged illicit overseas transfers made via cryptocurrency platforms.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Hürriyet Daily News",
-       "url": "https://www.hurriyetdailynews.com/istanbul-officials-detained-in-money-laundering-probe-230296"
-      }
-     ],
-     "link": [
-      "Istanbul",
-      "Turkey",
-      "Cryptocurrency"
-     ],
-     "testo_it": "Diversi funzionari comunali vengono arrestati a Istanbul, in Turchia, come parte di un'indagine su presunti trasferimenti illeciti all'estero effettuati tramite piattaforme di criptovaluta."
-    },
-    {
-     "testo": "Students at Amirkabir University of Technology in Tehran, Iran, stage an anti-government demonstration during government spokesperson Fatemeh Mohajerani's visit.",
-     "contesto": [
-      "2025–2026 Iranian protests"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261208-rare-protest-at-tehran-university-over-government-official-s-visit-reports"
-      }
-     ],
-     "link": [
-      "Amirkabir University of Technology",
-      "Tehran",
-      "Iran",
-      "Iranian opposition",
-      "Government of Iran",
-      "Fatemeh Mohajerani"
-     ],
-     "testo_it": "Gli studenti della Amirkabir University of Technology di Teheran, in Iran, organizzano una manifestazione anti-governativa durante la visita del portavoce del governo Fatemeh Mohajerani.",
-     "contesto_it": [
-      "Proteste iraniane (2025-2026)"
-     ]
-    },
-    {
-     "testo": "Over 350 Nepali workers protest at an electrical appliances factory in Ankara, Turkey, accusing the factory owner of underpaying them, denying overtime wages, and failing to provide benefits in their contracts.",
-     "contesto": [
-      "Workers' rights in Turkey"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Kathmandu Post",
-       "url": "https://kathmandupost.com/national/2026/12/08/350-nepali-workers-protest-alleged-exploitation-at-turkish-factory"
-      }
-     ],
-     "link": [
-      "Labour migration from Nepal",
-      "Ankara",
-      "Wage theft",
-      "Overtime"
-     ],
-     "testo_it": "Oltre 350 lavoratori nepalesi protestano in una fabbrica di elettrodomestici ad Ankara, in Turchia, accusando il proprietario della fabbrica di averli sottopagati, di aver negato i salari straordinari e di non aver fornito benefici nei loro contratti.",
-     "contesto_it": [
-      "Diritti dei lavoratori in Turchia"
-     ]
-    },
-    {
-     "testo": "Thousands of people, led by Indigenous groups, demonstrate in Ottawa, Canada, against Prime Minister Mark Carney's bill that would accelerate major infrastructure project approvals, citing concerns over environmental assessments and Indigenous consultation rights.",
-     "contesto": [],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/thousands-protest-canada-pms-controversial-major-projects-bill"
-      },
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects"
-      }
-     ],
-     "link": [
-      "Indigenous peoples in Canada",
-      "Ottawa",
-      "Canada",
-      "Prime Minister of Canada",
-      "Mark Carney",
-      "Environmental issues in Canada",
-      "Duty to consult and accommodate"
-     ],
-     "testo_it": "Migliaia di persone, guidate da gruppi indigeni, manifestano a Ottawa, in Canada, contro il disegno di legge del primo ministro Mark Carney che accelererà le principali approvazioni dei progetti infrastrutturali, citando preoccupazioni per le valutazioni ambientali e i diritti di consultazione indigeni."
-    },
-    {
-     "testo": "Ulrich Siegmund of the Alternative for Germany party is elected Minister-President of Saxony-Anhalt, becoming the first far-right politician to lead a German state since World War II.",
-     "contesto": [],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "CNN",
-       "url": "https://edition.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl"
-      }
-     ],
-     "link": [
-      "Ulrich Siegmund",
-      "Alternative for Germany",
-      "Minister-President of Saxony-Anhalt",
-      "Saxony-Anhalt",
-      "Far-right politics in Germany",
-      "States of Germany",
-      "World War II"
-     ],
-     "testo_it": "Ulrich Siegmund del partito Alternativa per la Germania viene eletto ministro-presidente della Sassonia-Anhalt, diventando il primo politico di estrema destra a guidare uno stato tedesco dalla seconda guerra mondiale."
     }
    ]
   }
