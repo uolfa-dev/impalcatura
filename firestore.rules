@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /progressi/{uid} {
+      function proprietario() {
+        return request.auth != null && request.auth.uid == uid
+          && request.auth.token.firebase.sign_in_provider == 'google.com';
+      }
+      allow get: if proprietario();
+      allow create, update: if proprietario()
+        && request.resource.data.keys().hasOnly(['versione', 'progressi'])
+        && request.resource.data.versione == 1
+        && request.resource.data.progressi is string
+        && request.resource.data.progressi.size() <= 900000;
+    }
+  }
+}

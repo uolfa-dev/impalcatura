@@ -44,6 +44,8 @@
     window.scrollTo(0, 0);
     try {
       pulizia = IMP.viste[rotta.vista](el, params) || null;
+      if (rotta.vista === 'progressi') IMP.Account.prepara();
+      if (IMP.ui.account) IMP.ui.account();
     } catch (e) {
       console.error(e);
       el.innerHTML = '<p class="errore">Qualcosa è andato storto: ' + IMP.U.esc(e.message) + '</p>';
@@ -62,7 +64,7 @@
   });
 
   IMP.app = { ridisegna: render };
-  IMP.Store.carica();
+  IMP.Account.avvia();
   render();
 
   // Senza rete il sito lo serve sw.js, dalla copia che tiene da parte. Alla prima visita i file sono

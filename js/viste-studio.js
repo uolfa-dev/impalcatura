@@ -40,7 +40,7 @@
         '<ol><li><strong>Impari pochi mattoni al giorno</strong> (3, se non cambi le impostazioni), partendo da 7 punti fissi che dividono la storia.</li>' +
         '<li><strong>Ripassi 5–10 minuti al giorno.</strong> Il sito ti richiede ogni mattone poco prima che tu lo dimentichi: è la <em>ripetizione spaziata</em>. Ogni risposta giusta allunga l\'intervallo, ogni errore lo accorcia.</li>' +
         '<li><strong>Agganci l\'attualità:</strong> ogni notizia importante viene collegata al mattone che la spiega. Così le notizie diventano un ripasso gratuito.</li></ol>' +
-        '<p>Non serve una buona memoria: serve tornare qui un po\' ogni giorno. I tuoi progressi restano in questo browser.</p>' +
+        '<p>Non serve una buona memoria: serve tornare qui un po\' ogni giorno.</p>' +
         '<p><a class="btn grande" href="#/impara">Inizia: impara i primi mattoni →</a></p></div>';
     }
 

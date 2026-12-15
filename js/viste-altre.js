@@ -132,6 +132,62 @@
 
   /* ---------------- PROGRESSI ---------------- */
 
+  function riepilogo(dati) {
+    const numero = Object.keys(dati.appresi).length;
+    const risposte = Object.values(dati.giorni).reduce(function (somma, giorno) { return somma + giorno.risposte; }, 0);
+    return numero + ' ' + U.plurale(numero, 'mattone', 'mattoni') + ', ' + risposte + ' ' + U.plurale(risposte, 'risposta', 'risposte');
+  }
+
+  ui.account = function () {
+    const account = IMP.Account;
+    if (!account.disponibile) return;
+    const stato = account.stato();
+    const archivio = document.querySelector('[data-archivio]');
+    archivio.textContent = stato.connesso ? 'Profilo Google. ' : 'Ospite: i progressi restano in questo browser. ';
+    const link = document.createElement('a');
+    link.href = '#/progressi';
+    link.textContent = !stato.connesso ? 'Accedi con Google' : stato.conflitto ? 'Confronta i progressi' :
+      stato.offline ? 'Offline' : stato.errore || !stato.salvato ? 'Controlla la sincronizzazione' :
+      stato.inAttesa || stato.inCorso || !stato.pronto ? 'Sincronizzazione in corso' : 'Progressi sincronizzati';
+    archivio.appendChild(link);
+
+    const pannello = document.querySelector('[data-account]');
+    if (!pannello) return;
+    const bloccato = stato.occupato || stato.inCorso || stato.offline;
+    let testo = '';
+    function azione(nome, etichetta, disabilitato, principale) {
+      return '<button type="button" class="btn piccolo' + (principale ? '' : ' secondario') + '" data-account-azione="' + nome + '"' +
+        (disabilitato ? ' disabled' : '') + '>' + etichetta + '</button>';
+    }
+    if (!stato.connesso) {
+      testo = '<h2>Su tutti i tuoi dispositivi</h2>' +
+        '<p class="piccolo">Come ospite i progressi restano qui. Con Google sincronizzi anche i ripassi, i record e le notizie personali con le tue note su Firebase.</p>' +
+        '<div class="riga">' + azione('accedi', 'Accedi con Google', bloccato || !stato.pronto, true) +
+        (stato.offline ? '<span class="tenue piccolo">Sei offline</span>' : stato.occupato ? '<span class="tenue piccolo">Accesso in corso…</span>' : '') + '</div>';
+    } else {
+      const statoInvio = stato.offline ? 'Offline. Le modifiche restano qui fino al prossimo collegamento.' :
+        stato.conflitto ? 'Sincronizzazione sospesa' : stato.inCorso || !stato.pronto || stato.occupato ? 'Sincronizzazione in corso…' :
+        stato.inAttesa ? 'Modifiche da inviare' : 'Progressi sincronizzati';
+      testo = '<h2>Account Google</h2><p class="identita">' + U.esc(stato.email || 'Profilo su questo dispositivo') + '</p>' +
+        (stato.errore ? '' : '<p class="tenue piccolo">' + statoInvio + '</p>');
+      if (stato.copiaOspite) {
+        testo += '<p class="piccolo">Questo account è vuoto. Ospite su questo dispositivo: ' + riepilogo(IMP.Store.decodifica(stato.copiaOspite)) + '.</p>' +
+          '<p>' + azione('copiaOspite', 'Copia i progressi nell’account', bloccato, true) + '</p>';
+      }
+      if (stato.conflitto) {
+        testo += '<p>Entrambe le copie sono cambiate. Prima di scegliere puoi esportare i progressi locali.</p>' +
+          '<p class="piccolo">Qui: ' + riepilogo(IMP.Store.get()) + '<br>Online: ' + riepilogo(IMP.Store.decodifica(stato.conflitto)) + '</p>' +
+          '<p class="riga">' + azione('locale', 'Mantieni quelli locali', bloccato) + azione('online', 'Mantieni quelli online', bloccato) + '</p>';
+      }
+      testo += '<div class="riga">' + (stato.conflitto || !stato.pronto ? '' : azione('sincronizza', 'Sincronizza ora', bloccato)) +
+        azione('esci', 'Esci', stato.occupato || stato.inCorso || !stato.pronto) + '</div>';
+    }
+    if (!stato.salvato) testo += '<p class="errore piccolo">Salvataggio locale non riuscito. Esporta una copia dei progressi.</p>';
+    if (stato.errore) testo += '<p class="errore piccolo">' + U.esc(stato.errore) + '</p>' +
+      (!stato.pronto ? azione('prepara', 'Riprova', bloccato) : '');
+    pannello.innerHTML = testo;
+  };
+
   IMP.viste.progressi = function (el) {
     const s = IMP.Store.get();
     const tot = mappa.mattoni.length;
@@ -144,7 +200,10 @@
       if (g) { risposte += g.risposte; giuste += g.giuste; }
     }
 
-    let h = '<h1>Progressi</h1><div class="statistiche">' +
+    const account = IMP.Account;
+    const connesso = account.disponibile && account.stato().connesso;
+    let h = '<h1>Progressi</h1>' + (account.disponibile ? '<section class="profilo" data-account aria-live="polite"></section>' : '') +
+      '<div class="statistiche">' +
       '<div class="scheda"><div class="cifra">' + studiati + '<span class="tenue" style="font-size:1rem">/' + tot + '</span></div><div class="tenue piccolo">mattoni studiati</div></div>' +
       '<div class="scheda"><div class="cifra">' + conta.solido + '</div><div class="tenue piccolo">consolidati (3+ settimane)</div></div>' +
       '<div class="scheda"><div class="cifra">' + SRS.dovute().length + '</div><div class="tenue piccolo">domande da ripassare oggi</div></div>' +
@@ -184,7 +243,8 @@
       '<label for="imp-nuovi">Nuovi mattoni al giorno</label><select id="imp-nuovi" style="width:auto">' +
       [1, 2, 3, 4, 5, 7, 10].map(function (n) { return '<option' + (n === s.impostazioni.nuoviAlGiorno ? ' selected' : '') + '>' + n + '</option>'; }).join('') +
       '</select><p class="tenue piccolo">Con poca memoria conviene andare piano: 2 o 3 al giorno sono già 20 mattoni in una settimana e mezza, ripassati bene.</p>' +
-      '<h3>I tuoi dati</h3><p class="tenue piccolo">I progressi sono salvati solo in questo browser. Esportali per non perderli o per spostarli su un altro dispositivo.</p>' +
+      '<h3>I tuoi dati</h3><p class="tenue piccolo">' + (connesso ? 'Importazione e azzeramento si applicano all’account su tutti i dispositivi.' :
+        'I progressi sono salvati solo in questo browser. Esportali per non perderli o per spostarli su un altro dispositivo.') + '</p>' +
       '<p class="riga"><button class="btn secondario piccolo" data-esporta>Esporta i progressi</button>' +
       '<label class="btn secondario piccolo" style="margin:0">Importa…<input type="file" accept="application/json,.json" data-importa hidden></label>' +
       '<button class="btn secondario piccolo" data-azzera style="color:var(--ko)">Azzera tutto</button></p><p data-msg class="piccolo"></p></div>';
@@ -198,6 +258,14 @@
       '<p><strong>Attualità come ripasso.</strong> Quando una notizia si aggancia a un mattone, il mattone si rinforza. Le notizie che non si agganciano a nulla vengono messe da parte.</p></div>';
 
     el.innerHTML = h;
+
+    if (account.disponibile) {
+      el.querySelector('[data-account]').addEventListener('click', function (evento) {
+        const azione = evento.target.closest('[data-account-azione]')?.dataset.accountAzione;
+        if (azione === 'locale' || azione === 'online') account.scegli(azione === 'locale');
+        else if (['prepara', 'accedi', 'esci', 'sincronizza', 'copiaOspite'].includes(azione)) account[azione]();
+      });
+    }
 
     const msg = el.querySelector('[data-msg]');
     el.querySelector('#imp-nuovi').addEventListener('change', function (e) {
@@ -218,6 +286,7 @@
       const f = e.target.files[0];
       if (!f) return;
       f.text().then(function (t) {
+        if (!msg.isConnected || (connesso && !confirm('Sostituire i progressi dell’account su tutti i dispositivi con quelli del file?'))) return;
         IMP.Store.importa(t);
         IMP.app.ridisegna();
       }).catch(function (err) {
@@ -225,7 +294,7 @@
       });
     });
     el.querySelector('[data-azzera]').addEventListener('click', function () {
-      if (confirm('Vuoi davvero cancellare tutti i progressi? Non si può annullare.')) {
+      if (confirm(connesso ? 'Cancellare i progressi dell’account su tutti i dispositivi? Non si può annullare.' : 'Vuoi davvero cancellare tutti i progressi? Non si può annullare.')) {
         IMP.Store.azzera();
         IMP.app.ridisegna();
       }

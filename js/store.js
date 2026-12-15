@@ -1,4 +1,4 @@
-/* Salvataggio dei progressi nel browser (localStorage). Nessun dato lascia il computer. */
+/* Salvataggio locale dei progressi dell'ospite e dei singoli account. */
 (function (IMP) {
   'use strict';
 
@@ -20,6 +20,8 @@
   }
 
   let stato = null;
+  let chiave = CHIAVE;
+  let sincronizzato = null;
 
   function eData(x) { return typeof x === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x); }
   function oggetto(x) { return x && typeof x === 'object' && !Array.isArray(x) ? x : {}; }
@@ -66,11 +68,35 @@
     return s;
   }
 
+  function decodifica(testo) {
+    let dati = null;
+    try { dati = JSON.parse(testo); } catch (e) { /* non è nemmeno JSON */ }
+    if (!dati || !dati.carte || typeof dati.carte !== 'object' || Array.isArray(dati.carte)) {
+      throw new Error('Il file non sembra un salvataggio di Impalcatura.');
+    }
+    return normalizza(dati);
+  }
+
+  function scrivi() {
+    try {
+      const dati = chiave === CHIAVE ? stato : { ...stato, sincronizzato };
+      localStorage.setItem(chiave, JSON.stringify(dati));
+      return true;
+    } catch (errore) {
+      console.warn('Impossibile salvare i progressi.', errore);
+      return false;
+    }
+  }
+
   const Store = {
-    carica: function () {
+    carica: function (uid) {
+      chiave = uid ? CHIAVE + '.' + uid : CHIAVE;
+      sincronizzato = null;
       try {
-        const raw = localStorage.getItem(CHIAVE);
-        stato = raw ? normalizza(JSON.parse(raw)) : vuoto();
+        const raw = localStorage.getItem(chiave);
+        const dati = raw && JSON.parse(raw);
+        if (uid && dati && typeof dati.sincronizzato === 'string') sincronizzato = dati.sincronizzato;
+        stato = dati ? normalizza(dati) : vuoto();
       } catch (e) {
         console.warn('Impossibile leggere i progressi, riparto da zero.', e);
         stato = vuoto();
@@ -79,11 +105,24 @@
     },
     get: function () { return stato || Store.carica(); },
     salva: function () {
-      try {
-        localStorage.setItem(CHIAVE, JSON.stringify(stato));
-      } catch (e) {
-        console.warn('Impossibile salvare i progressi.', e);
-      }
+      const salvato = scrivi();
+      if (chiave !== CHIAVE && Store.alSalvataggio) Store.alSalvataggio(salvato);
+    },
+    decodifica: decodifica,
+    perAccount: function (dati = Store.get()) {
+      return JSON.stringify({ ...dati, impostazioni: { nuoviAlGiorno: dati.impostazioni.nuoviAlGiorno } });
+    },
+    vuoto: function () { return Store.perAccount(vuoto()); },
+    ultimaCopia: function () { return sincronizzato; },
+    allinea: function (contenuto, copia) {
+      const dati = decodifica(contenuto);
+      dati.impostazioni = { ...stato.impostazioni, ...dati.impostazioni };
+      Object.assign(stato, dati);
+      sincronizzato = copia;
+      return scrivi();
+    },
+    rimuoviProfilo: function () {
+      if (chiave !== CHIAVE) localStorage.removeItem(chiave);
     },
     giorno: function (data) {
       const s = Store.get();
@@ -94,10 +133,7 @@
       return JSON.stringify(Store.get(), null, 2);
     },
     importa: function (testo) {
-      let dati = null;
-      try { dati = JSON.parse(testo); } catch (e) { /* non è nemmeno JSON */ }
-      if (!dati || typeof dati !== 'object' || !dati.carte) throw new Error('Il file non sembra un salvataggio di Impalcatura.');
-      stato = normalizza(dati);
+      stato = decodifica(testo);
       Store.salva();
     },
     azzera: function () {

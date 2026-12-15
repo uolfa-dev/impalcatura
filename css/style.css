@@ -385,6 +385,10 @@ details > summary { cursor: pointer; font-weight: 600; }
 .l-confronto { border-color: #8a8f9c !important; border-top-style: dashed !important; }
 
 /* Progressi */
+.profilo { border-block: 1px solid var(--bordo); padding: 14px 0; margin: 12px 0 20px; }
+.profilo h2 { margin: 0; font-size: 1.22rem; }
+.profilo p { margin: 6px 0 10px; }
+.profilo .identita { overflow-wrap: anywhere; }
 .statistiche { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 16px; }
 .statistiche .scheda { text-align: center; margin: 0; padding: 14px; }
 .calendario { display: grid; grid-template-columns: repeat(14, 1fr); gap: 4px; }

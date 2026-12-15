@@ -22,7 +22,8 @@ const ctx = {
   console,
   localStorage: {
     getItem: (k) => (k in memoria ? memoria[k] : null),
-    setItem: (k, v) => { memoria[k] = String(v); }
+    setItem: (k, v) => { memoria[k] = String(v); },
+    removeItem: (chiave) => { delete memoria[chiave]; }
   }
 };
 ctx.window = ctx;
@@ -363,6 +364,74 @@ IMP.Store.azzera();
       Object.keys(IMP.Store.get().carte).length !== 2) errore('mattone mancante: solo il «perché» dovuto deve cambiare');
   if (giorno.risposte !== 5 || giorno.giuste !== 4) errore('mattone mancante: conteggio delle risposte errato');
   IMP.Store.azzera();
+}
+
+{
+  const { Store, SRS, Sincronizza } = IMP;
+  const archivio = new Map();
+  const firestore = {
+    doc: (db, raccolta, uid) => `${raccolta}/${uid}`,
+    runTransaction: (db, azione) => azione({
+      get: async (id) => ({ exists: () => db.has(id), data: () => db.get(id) }),
+      set: (id, dati) => db.set(id, dati)
+    })
+  };
+  async function sincronizza(scelta) {
+    const scambio = await Sincronizza.scambia(firestore, archivio, 'prova', scelta);
+    if (scambio.risultato !== null) Store.allinea(scambio.risultato, scambio.risultato);
+    return scambio;
+  }
+  SRS.impara('scrittura');
+  IMP.Notizie.aggiungiMia({ titolo: 'Prova', mattone: 'scrittura', nota: 'Personale' });
+  Store.get().impostazioni.consiglioHomeVisto = true;
+  Store.salva();
+  const ospite = Store.esporta();
+  const dati = Store.perAccount();
+  Store.carica('desktop');
+  await sincronizza();
+  if (archivio.size || Store.perAccount() !== Store.vuoto()) errore('account: i dati dell’ospite passano al profilo senza conferma');
+  Store.importa(dati);
+  await sincronizza();
+  Store.carica('telefono');
+  await sincronizza();
+  if (Store.perAccount() !== dati || Store.get().impostazioni.consiglioHomeVisto || Store.esporta().includes('sincronizzato')) {
+    errore('account: dati mancanti, preferenze locali trasferite o backup duplicato');
+  }
+  SRS.impara('augusto');
+  SRS.voto('scrittura', 'quando', 2);
+  Store.get().cantiere.record = 8;
+  Store.salva();
+  Store.carica('desktop');
+  SRS.impara('illuminismo');
+  SRS.voto('scrittura', 'perche', 0);
+  await sincronizza();
+  Store.carica('telefono');
+  if (Store.ultimaCopia() !== dati || !SRS.appreso('augusto')) errore('account: alla riapertura manca il lavoro offline');
+  await sincronizza();
+  const riuniti = Store.perAccount();
+  Store.carica('desktop');
+  await sincronizza();
+  await sincronizza();
+  const giorno = Store.giorno(IMP.U.oggi());
+  if (Store.perAccount() !== riuniti || !SRS.appreso('augusto') || !SRS.appreso('illuminismo') || Store.get().cantiere.record !== 8 ||
+      giorno.nuovi !== 3 || giorno.risposte !== 2 || giorno.giuste !== 1 || SRS.carta('scrittura', 'perche').err !== 1) {
+    errore('account: il lavoro dei due dispositivi viene perso o contato più volte');
+  }
+  SRS.voto('scrittura', 'quando', 0);
+  await sincronizza();
+  const sulServer = Store.perAccount();
+  Store.carica('telefono');
+  SRS.voto('scrittura', 'quando', 3);
+  const conflitto = await sincronizza();
+  if (conflitto.risultato !== null || archivio.get('progressi/prova')?.progressi !== sulServer) errore('account: conflitto sovrascritto');
+  await sincronizza({ ...conflitto, usaLocale: false });
+  if (Store.perAccount() !== sulServer) errore('account: la scelta della copia online non viene rispettata');
+  Store.rimuoviProfilo();
+  Store.carica('telefono');
+  if (Store.perAccount() !== Store.vuoto() || Store.ultimaCopia() !== null) errore('account: profilo ancora presente dopo l’uscita');
+  Store.carica();
+  if (Store.esporta() !== ospite) errore('account: l’ospite ha perso i progressi');
+  Store.azzera();
 }
 
 /* ---------- Wikipedia (facoltativo) ---------- */
