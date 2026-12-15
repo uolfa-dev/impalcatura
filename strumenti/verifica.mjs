@@ -434,6 +434,68 @@ IMP.Store.azzera();
   Store.azzera();
 }
 
+{
+  const eventi = {}, timer = new Map(), popup = [];
+  const ascolta = (nome, funzione) => { eventi[nome] = funzione; };
+  const browser = {
+    IMP: { ui: {}, firebaseConfig: { apiKey: 'demo', projectId: 'prova', authDomain: 'example.org', appId: 'demo' } },
+    location: { protocol: 'https:', hostname: 'example.org' }, navigator: { onLine: true },
+    document: { hidden: false, addEventListener: ascolta }, addEventListener: ascolta,
+    localStorage: ctx.localStorage,
+    setTimeout: (funzione, ms) => { timer.set(ms, funzione); return ms; },
+    clearTimeout: (id) => timer.delete(id)
+  };
+  browser.window = browser;
+  for (const file of ['js/store.js', 'js/account.js']) {
+    vm.runInNewContext(fs.readFileSync(path.join(radice, file), 'utf8'), browser, { filename: file });
+  }
+  let primaDiAccedere;
+  const sdk = {
+    initializeApp: () => ({}), getFirestore: () => ({}), getAuth: () => ({ currentUser: null }),
+    beforeAuthStateChanged: (auth, controlla) => { primaDiAccedere = controlla; },
+    onAuthStateChanged: (auth, avvisa) => avvisa(null),
+    GoogleAuthProvider: class { setCustomParameters() {} },
+    signInWithPopup: () => new Promise((risolvi, rifiuta) => popup.push({ risolvi, rifiuta }))
+  };
+  const { Account, Store } = browser.IMP;
+  Account.avvia();
+  Store.get().cantiere.record = 8;
+  const ospite = Store.esporta();
+  await Account.prepara(() => sdk);
+  const primo = Account.accedi();
+  if (!Account.stato().attendeGoogle) errore('accesso: manca la possibilità di annullare');
+  Account.annullaAccesso();
+  await primo;
+  if (Account.stato().occupato || timer.size) errore('accesso: annullamento bloccato');
+  try {
+    primaDiAccedere({ uid: 'annullato' });
+    errore('accesso: conferma tardiva accettata dopo Annulla');
+  } catch (problema) {
+    if (problema.message !== 'Accesso annullato.') throw problema;
+  }
+  const secondo = Account.accedi();
+  popup[0].rifiuta({ code: 'auth/popup-blocked' });
+  browser.document.hidden = true;
+  eventi.visibilitychange();
+  if (timer.has(5000)) errore('accesso: controllo di rientro anche in background');
+  browser.document.hidden = false;
+  eventi.visibilitychange();
+  if (!Account.stato().occupato) errore('accesso: attesa interrotta prima della conferma di Google');
+  timer.get(5000)();
+  await secondo;
+  if (Account.stato().occupato || Account.stato().errore || timer.size) errore('accesso: rientro senza risposta bloccato');
+  const terzo = Account.accedi();
+  timer.get(120000)();
+  await terzo;
+  if (Account.stato().occupato || timer.size || Store.esporta() !== ospite) errore('accesso: attesa infinita o ospite cambiato');
+  const ultimo = Account.accedi();
+  eventi.focus();
+  primaDiAccedere({ uid: 'scelto' });
+  popup[3].risolvi();
+  await ultimo;
+  if (Account.stato().attendeGoogle || timer.size || Account.stato().errore) errore('accesso: nuovo tentativo non completato');
+}
+
 /* ---------- Wikipedia (facoltativo) ---------- */
 async function controllaWiki() {
   async function interroga(lingua, titoli, conQ) {

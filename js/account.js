@@ -5,8 +5,11 @@
   const chiave = 'impalcatura.profilo.' + config.projectId;
   const cdn = 'https://www.gstatic.com/firebasejs/13.5.1/';
   const hostLocale = ['localhost', '127.0.0.1'].includes(window.location?.hostname);
+  const ATTESA_GOOGLE = 120000;
+  const ATTESA_RIENTRO = 5000;
   let profilo = null, firebase = null, timer = null;
   let occupato = false, errore = '';
+  let fineAttesa = null, timerRientro = null, annullato = false;
 
   function notifica() {
     if (IMP.ui.account) IMP.ui.account();
@@ -68,6 +71,7 @@
   }
 
   function sessione(utente) {
+    if (fineAttesa) fineAttesa();
     occupato = false;
     const uid = utente ? utente.uid : null;
     if (uid !== (profilo && profilo.uid)) {
@@ -84,15 +88,17 @@
     if (uid) sincronizza();
   }
 
-  async function prepara() {
+  function moduloFirebase(nome) {
+    return import(cdn + 'firebase-' + nome + '.js');
+  }
+
+  async function prepara(carica = moduloFirebase) {
     if (!Account.disponibile || firebase || occupato || !navigator.onLine) return;
     occupato = true;
     errore = '';
     notifica();
     try {
-      const [app, accesso, firestore] = await Promise.all([
-        import(cdn + 'firebase-app.js'), import(cdn + 'firebase-auth.js'), import(cdn + 'firebase-firestore-lite.js')
-      ]);
+      const [app, accesso, firestore] = await Promise.all(['app', 'auth', 'firestore-lite'].map(carica));
       const progetto = app.initializeApp(config, 'impalcatura');
       const auth = accesso.getAuth(progetto);
       const db = firestore.getFirestore(progetto);
@@ -102,6 +108,9 @@
       }
       auth.languageCode = 'it';
       firebase = { accesso, auth, firestore, db };
+      accesso.beforeAuthStateChanged(auth, function (utente) {
+        if (utente && annullato) throw new Error('Accesso annullato.');
+      });
       accesso.onAuthStateChanged(auth, sessione);
     } catch (problema) {
       occupato = false;
@@ -114,6 +123,18 @@
     if (!firebase && (profilo || location.hash === '#/progressi')) prepara();
     else if (profilo) sincronizza();
     notifica();
+  }
+
+  function annullaAccesso() {
+    if (!fineAttesa || firebase.auth.currentUser) return;
+    annullato = true;
+    fineAttesa();
+  }
+
+  function rientro() {
+    if (!fineAttesa) return;
+    clearTimeout(timerRientro);
+    if (!document.hidden) timerRientro = setTimeout(fineAttesa, ATTESA_RIENTRO);
   }
 
   const Account = {
@@ -130,14 +151,21 @@
       } catch (problema) { /* browser senza archivio persistente */ }
       window.addEventListener('online', riprendi);
       window.addEventListener('offline', notifica);
-      document.addEventListener('visibilitychange', function () { if (!document.hidden && profilo) riprendi(); });
+      window.addEventListener('focus', rientro);
+      window.addEventListener('pageshow', rientro);
+      document.addEventListener('visibilitychange', function () {
+        rientro();
+        if (!document.hidden && profilo) riprendi();
+      });
       if (profilo) prepara();
     },
     prepara: prepara,
+    annullaAccesso: annullaAccesso,
     stato: function () {
       return {
         connesso: !!profilo, email: firebase?.auth.currentUser?.email || '',
         pronto: !!firebase, occupato, errore, offline: !navigator.onLine,
+        attendeGoogle: !!fineAttesa,
         inCorso: !!profilo?.inCorso, inAttesa: !!inAttesa(), salvato: profilo?.salvato !== false,
         conflitto: profilo?.conflitto?.online,
         copiaOspite: profilo?.ospite && profilo.ospite !== Store.vuoto() &&
@@ -145,19 +173,25 @@
       };
     },
     accedi: async function () {
-      if (occupato || !firebase || profilo) return;
+      if (occupato || fineAttesa || !firebase || profilo || !navigator.onLine) return;
       occupato = true;
       errore = '';
+      annullato = false;
+      const interruzione = new Promise(function (risolvi) { fineAttesa = risolvi; });
+      const scadenza = setTimeout(fineAttesa, ATTESA_GOOGLE);
       notifica();
       try {
         const provider = new firebase.accesso.GoogleAuthProvider();
         provider.setCustomParameters({ prompt: 'select_account' });
-        await firebase.accesso.signInWithPopup(firebase.auth, provider);
+        await Promise.race([firebase.accesso.signInWithPopup(firebase.auth, provider), interruzione]);
       } catch (problema) {
         if (problema.code === 'auth/popup-blocked') errore = 'Il browser ha bloccato la finestra di Google. Consenti i popup per questo sito.';
         else if (problema.code === 'auth/unauthorized-domain') errore = 'Dominio non autorizzato in Firebase Authentication.';
-        else if (problema.code !== 'auth/popup-closed-by-user') errore = 'Accesso non riuscito. Riprova.';
+        else if (!['auth/popup-closed-by-user', 'auth/cancelled-popup-request', 'auth/user-cancelled'].includes(problema.code)) errore = 'Accesso non riuscito. Riprova.';
       } finally {
+        clearTimeout(scadenza);
+        clearTimeout(timerRientro);
+        fineAttesa = null;
         occupato = false;
         notifica();
       }

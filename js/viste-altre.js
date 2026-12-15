@@ -163,7 +163,8 @@
       testo = '<h2>Su tutti i tuoi dispositivi</h2>' +
         '<p class="piccolo">Come ospite i progressi restano qui. Con Google sincronizzi anche i ripassi, i record e le notizie personali con le tue note su Firebase.</p>' +
         '<div class="riga">' + azione('accedi', 'Accedi con Google', bloccato || !stato.pronto, true) +
-        (stato.offline ? '<span class="tenue piccolo">Sei offline</span>' : stato.occupato ? '<span class="tenue piccolo">Accesso in corso…</span>' : '') + '</div>';
+        (stato.attendeGoogle ? '<span class="tenue piccolo">Accesso in corso…</span>' + azione('annullaAccesso', 'Annulla', false) :
+          stato.offline ? '<span class="tenue piccolo">Sei offline</span>' : stato.occupato ? '<span class="tenue piccolo">Caricamento…</span>' : '') + '</div>';
     } else {
       const statoInvio = stato.offline ? 'Offline. Le modifiche restano qui fino al prossimo collegamento.' :
         stato.conflitto ? 'Sincronizzazione sospesa' : stato.inCorso || !stato.pronto || stato.occupato ? 'Sincronizzazione in corso…' :
@@ -263,7 +264,7 @@
       el.querySelector('[data-account]').addEventListener('click', function (evento) {
         const azione = evento.target.closest('[data-account-azione]')?.dataset.accountAzione;
         if (azione === 'locale' || azione === 'online') account.scegli(azione === 'locale');
-        else if (['prepara', 'accedi', 'esci', 'sincronizza', 'copiaOspite'].includes(azione)) account[azione]();
+        else if (['prepara', 'accedi', 'annullaAccesso', 'esci', 'sincronizza', 'copiaOspite'].includes(azione)) account[azione]();
       });
     }
 
