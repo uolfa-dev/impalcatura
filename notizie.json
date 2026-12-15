@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-15T02:01:15Z",
+ "generato": "2026-12-15T23:22:14Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -9,6 +9,22 @@
   "completa": true
  },
  "itn": [
+  {
+   "testo": "Indigenous Brazilian leader and environmentalist Raoni Metuktire dies.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Raoni_Metuktire"
+    }
+   ],
+   "link": [
+    "Indigenous peoples in Brazil",
+    "Raoni Metuktire"
+   ],
+   "testo_it": "Muore il leader e ambientalista brasiliano Raoni Metuktire."
+  },
   {
    "testo": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 14 people and injure more than 1,700 others.",
    "contesto": [],
@@ -59,83 +75,267 @@
     "World Chess Championship 2026"
    ],
    "testo_it": "Javokhir Sindarov sconfigge Gukesh Dommaraju per vincere il Campionato del Mondo di Scacchi."
-  },
-  {
-   "testo": "Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
-    }
-   ],
-   "link": [
-    "Grand Theft Auto VI",
-    "The Game Award for Game of the Year",
-    "The Game Awards 2026"
-   ],
-   "testo_it": "Grand Theft Auto VI vince otto premi, tra cui Game of the Year, ai Game Awards."
   }
  ],
  "giorni": [
   {
    "data": "2026-12-15",
-   "voci": []
+   "voci": [
+    {
+     "testo": "Russia and Ukraine conduct a prisoner exchange of 500 prisoners of war in Gomel, Belarus, as part of the first stage of the largest prisoner exchange in the war's history, involving 3,404 prisoners in total.",
+     "contesto": [
+      "Russo-Ukrainian war",
+      "Prisoners of war in the Russo-Ukrainian war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
+      }
+     ],
+     "link": [
+      "Russia",
+      "Ukraine",
+      "Prisoner exchange",
+      "Prisoners of war",
+      "Gomel",
+      "Belarus"
+     ],
+     "testo_it": "Russia e Ucraina conducono uno scambio di 500 prigionieri di guerra a Gomel, in Bielorussia, come parte della prima fase del più grande scambio di prigionieri nella storia della guerra, coinvolgendo 3.404 prigionieri in totale.",
+     "contesto_it": [
+      "Guerra russo-ucraina",
+      "Prigionieri di guerra nella guerra russo-ucraina"
+     ]
+    },
+    {
+     "testo": "Officials in Sudan report that military drone strikes hit a training camp of the Rapid Support Forces outside Nyala, South Darfur, on weekend, killing at least 160 people and injuring about 200 others.",
+     "contesto": [
+      "Sudanese civil war",
+      "Darfur campaign"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/sudan-military-drone-strikes-paramilitary-camp-darfur-c1a1013a6eb0f48e6e70d7c9fe85d3e2"
+      }
+     ],
+     "link": [
+      "Sudan",
+      "Drone strike",
+      "Rapid Support Forces",
+      "Nyala, Sudan",
+      "South Darfur"
+     ],
+     "testo_it": "I funzionari in Sudan riferiscono che gli attacchi di droni militari hanno colpito un campo di addestramento delle forze di supporto rapido fuori Nyala, nel Darfur meridionale, nel fine settimana, uccidendo almeno 160 persone e ferendone circa 200.",
+     "contesto_it": [
+      "Guerra civile sudanese",
+      "Campagna del Darfur"
+     ]
+    },
+    {
+     "testo": "The casualty toll for the Mw 5.4 earthquake in Ningxia and Gansu, China, increases to 62 people killed and over 150 others injured.",
+     "contesto": [
+      "2026 Huining earthquake"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AFP via Hong Kong Free Press",
+       "url": "https://hongkongfp.com/2026/12/15/earthquake-kills-62-injures-almost-150-in-chinas-freezing-northwest/"
+      }
+     ],
+     "link": [
+      "Ningxia",
+      "Gansu",
+      "China"
+     ],
+     "testo_it": "Il bilancio delle vittime per il terremoto di Mw 5,4 a Ningxia e Gansu, in Cina, aumenta a 62 persone uccise e oltre 150 feriti.",
+     "contesto_it": [
+      "Terremoto di Huining (2026)"
+     ]
+    },
+    {
+     "testo": "Seven suspected migrants, including six Ethiopians and a Zambian, are found drowned in the Zambezi River in Kazungula, Zambia, near the border with Botswana.",
+     "contesto": [
+      "Intra-African migration"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [],
+     "link": [
+      "Ethiopians",
+      "Zambians",
+      "Zambezi River",
+      "Kazungula, Zambia",
+      "Zambia",
+      "Botswana-Zambia border",
+      "Botswana"
+     ],
+     "testo_it": "Sette sospetti migranti, tra cui sei etiopi e uno zambiano, sono stati trovati annegati nel fiume Zambesi a Kazungula, in Zambia, vicino al confine con il Botswana.",
+     "contesto_it": [
+      "Migrazione intra-africana"
+     ]
+    },
+    {
+     "testo": "Twenty-eight people are injured, including two critically, in a fire at a highrise apartment building in Jerusalem, Israel.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/blaze-erupts-at-jerusalem-high-rise-trapping-dozens-inside-2-people-seriously-hurt/"
+      }
+     ],
+     "link": [
+      "Highrise",
+      "Jerusalem",
+      "Israel"
+     ],
+     "testo_it": "Ventotto persone sono rimaste ferite, tra cui due in modo critico, in un incendio in un grattacielo a Gerusalemme, Israele."
+    },
+    {
+     "testo": "Three people are injured when an El Al Airlines plane and an Endeavor Air plane lightly collide at John F. Kennedy International Airport in New York, United States.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/jfk-airport-planes-collide-new-york-d8b5a120990f054a3068c2cf3c04264b"
+      }
+     ],
+     "link": [
+      "El Al Airlines",
+      "Endeavor Air",
+      "John F. Kennedy International Airport",
+      "New York (state)",
+      "United States"
+     ],
+     "testo_it": "Tre persone sono ferite quando un aereo El Al Airlines e un aereo Endeavor Air si scontrano leggermente all'aeroporto internazionale John F. Kennedy di New York, Stati Uniti."
+    },
+    {
+     "testo": "The Philippine anti-graft court convicts detained businesswoman Janet Lim-Napoles, four of her employees, and four former officials of the Department of Agrarian Reform of 97 counts of malversation and 97 counts of graft, and sentences them to prison terms of up to 40 years in relation to the illegal disbursement of Malampaya funds in 2009.",
+     "contesto": [
+      "Corruption in the Philippines"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "GMA News",
+       "url": "https://www.gmanetwork.com/news/topstories/nation/1012725/napoles-8-others-found-guilty-in-p900-m-malampaya-fund-misuse/story/"
+      }
+     ],
+     "link": [
+      "Philippines",
+      "Sandiganbayan",
+      "Janet Lim-Napoles",
+      "Department of Agrarian Reform",
+      "Malversation",
+      "Graft (politics)",
+      "Reclusión perpetua",
+      "Malampaya gas field"
+     ],
+     "testo_it": "La corte anti-innesto filippina ha arrestato la donna d'affari Janet Lim-Napoles, quattro dei suoi dipendenti, e quattro ex funzionari del Dipartimento di Riforma Agraria di 97 capi d'accusa di malversazione e 97 capi d'accusa di innesto, e li condanna a pene detentive fino a 40 anni in relazione all'erogazione illegale di fondi Malampaya nel 2009.",
+     "contesto_it": [
+      "La corruzione nelle Filippine"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-14",
    "voci": [
     {
-     "testo": "A politician from the Norwegian Progress Party in Sveio, near Haugesund is found killed in his own garage, and a Romanian Muslim convert is apprehended and arrested on suspicion of murder. The Norwegian Police Security Service does not yet rule out an Islamic extremist motive; the suspect is wanted internationally and is not a Norwegian citizen.",
-     "contesto": [
-      "Islamic terrorism in Europe",
-      "Terrorism in Norway"
-     ],
-     "categoria": "Armed conflicts and attacks",
+     "testo": "Merriam-Webster declares the word \"agency\" their word of the year for 2026.",
+     "contesto": [],
+     "categoria": "Arts and culture",
      "fonti": [
       {
-       "nome": "informant",
-       "url": "https://informat.ro/en/diaspora/romanian-man-wanted-in-norway-suspected-of-killing-local-politician-152308"
-      },
-      {
-       "nome": "Uten Filter",
-       "url": "https://www.utenfilter.no/2026/12/14/muslimske-baciu-cosmin-pagrepet-etter-sveio-drapet/"
+       "nome": "AP",
+       "url": "https://apnews.com/article/merriam-webster-word-of-year-2026-agency-521f09e8a7aa486c13096bd8017b6b31"
       }
      ],
      "link": [
-      "Progress Party (Norway)",
-      "Sveio (village)",
-      "Haugesund",
-      "Romanian",
-      "Norwegian Police Security Service",
-      "Islamic extremist"
+      "Merriam-Webster",
+      "Agency (philosophy)",
+      "Lists of Merriam-Webster's Words of the Year"
      ],
-     "testo_it": "Un politico del Partito norvegese per il progresso a Sveio, nei pressi di Haugesund, viene trovato ucciso nel suo garage e un musulmano rumeno convertito viene arrestato e arrestato con il sospetto di omicidio. Il servizio di sicurezza della polizia norvegese non esclude ancora un motivo estremista islamico; il sospetto è ricercato a livello internazionale e non è un cittadino norvegese.",
-     "contesto_it": [
-      "Il terrorismo islamico in Europa",
-      "Terrorismo in Norvegia"
-     ]
+     "testo_it": "Merriam-Webster dichiara la parola \"agenzia\" la loro parola dell'anno per il 2026."
     },
     {
-     "testo": "The European Central Bank announced that design proposal H, based on the theme Rivers and birds: resilience in diversity, has been selected for the next series of euro banknotes.",
-     "contesto": [],
+     "testo": "Indian prime minister Narendra Modi and United States president Donald Trump announce the signing of a US$500 billion trade deal between India and the U.S. during the G20 summit in Doral, Florida.",
+     "contesto": [
+      "2026 G20 Miami summit, India–United States relations"
+     ],
      "categoria": "Business and economy",
      "fonti": [
       {
-       "nome": "Euronews",
-       "url": "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows"
-      },
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/euro-banknotes-redesign-ecb-lagarde-4239e5fa686910e1f6e0313aeb081837"
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/"
       }
      ],
      "link": [
-      "European Central Bank",
-      "Euro"
+      "India",
+      "Prime Minister of India",
+      "Narendra Modi",
+      "United States",
+      "United States president",
+      "Donald Trump",
+      "US$",
+      "Trade deal",
+      "G20",
+      "Doral, Florida",
+      "Florida"
      ],
-     "testo_it": "La Banca centrale europea ha annunciato che la proposta di design H, basata sul tema Fiumi e uccelli: resilienza nella diversità, è stata selezionata per la prossima serie di banconote in euro."
+     "testo_it": "Il primo ministro indiano Narendra Modi e il presidente degli Stati Uniti Donald Trump annunciano la firma di un accordo commerciale da 500 miliardi di dollari tra India e Stati Uniti durante il vertice del G20 a Doral, in Florida.",
+     "contesto_it": [
+      "G20 Miami summit (2026), India-Stati Uniti relazioni"
+     ]
+    },
+    {
+     "testo": "Australian company Lindian Resources opens the first rare earth mine in Malawi, the Kangankunde mine in Balaka District, with initial exports of monazite concentrate to Kazakhstan scheduled for January 2027.",
+     "contesto": [
+      "Mining industry of Malawi"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261215-malawi-s-first-rare-earth-mine-begins-production"
+      }
+     ],
+     "link": [
+      "Australia",
+      "Rare-earth mineral",
+      "Malawi",
+      "Balaka District",
+      "Monazite",
+      "Kazakhstan"
+     ],
+     "testo_it": "La società australiana Lindian Resources apre la prima miniera di terre rare in Malawi, la miniera di Kangankunde nel distretto di Balaka, con esportazioni iniziali di concentrato di monazite in Kazakistan previste per il gennaio 2027.",
+     "contesto_it": [
+      "Industria mineraria del Malawi"
+     ]
+    },
+    {
+     "testo": "A survey selects a new design for the Euro banknote that features birds and rivers. It is expected to enter circulation by 2030–2031.",
+     "contesto": [
+      "Third series euro redesign"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes"
+      }
+     ],
+     "link": [
+      "Euro banknote"
+     ],
+     "testo_it": "Un sondaggio seleziona un nuovo progetto per la banconota Euro che presenta uccelli e fiumi. Si prevede che entrerà in circolazione entro il 2030-2031.",
+     "contesto_it": [
+      "Terza serie euro riprogettazione"
+     ]
     },
     {
      "testo": "Six people are killed and two others are injured after a fire razes a residential area in Santa Rosa, Nueva Ecija, Philippines.",
@@ -199,6 +399,55 @@
      "testo_it": "Nelle Filippine, il governatore di Romblon Trina Firmalo-Fabic riferisce che almeno 85 tartarughe marine sono state trovate morte lungo la costa della provincia tra il 27 novembre e il 13 dicembre, segnando la più grande mortalità di massa registrata nel paese di tartarughe marine."
     },
     {
+     "testo": "King Mohammed VI of Morocco appoints career diplomat Zineb Bentahila as the country's first ambassador to Israel, six years after bilateral relations normalized.",
+     "contesto": [
+      "Israel–Morocco relations"
+     ],
+     "categoria": "International relations",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/moroccos-king-appoints-envoy-israel-2026-12-14/"
+      }
+     ],
+     "link": [
+      "King of Morocco",
+      "Mohammed VI of Morocco",
+      "Morocco",
+      "Israel",
+      "Israel–Morocco normalization agreement"
+     ],
+     "testo_it": "Il re Mohammed VI del Marocco nomina il diplomatico di carriera Zineb Bentahila come primo ambasciatore del paese in Israele, sei anni dopo che le relazioni bilaterali si sono normalizzate.",
+     "contesto_it": [
+      "Relazioni Israele-Marocco"
+     ]
+    },
+    {
+     "testo": "The Tokyo District Court in Japan convicts and sentences to death the ringleader of a syndicate who remotely orchestrated a series of robberies, one of which resulted in the death of a victim, while detained at an immigration facility in the Philippines. The ruling is reportedly the first time the death penalty has been given for a robbery with a single fatality.",
+     "contesto": [
+      "Luffy robberies"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cqx2xzx1lx9ro"
+      }
+     ],
+     "link": [
+      "Tokyo District Court",
+      "Japan",
+      "Capital punishment in Japan",
+      "Bureau of Immigration (Philippines)",
+      "Death penalty",
+      "Robbery"
+     ],
+     "testo_it": "Il tribunale distrettuale di Tokyo in Giappone condanna a morte e condanna a morte il capo di un sindacato che ha orchestrato da remoto una serie di rapine, una delle quali ha provocato la morte di una vittima, mentre era detenuto in una struttura di immigrazione nelle Filippine. La sentenza è la prima volta che la pena di morte è stata data per una rapina con un singolo decesso.",
+     "contesto_it": [
+      "Ruffi rapine"
+     ]
+    },
+    {
      "testo": "In preliminary results from yesterday's election in Moldova's unrecognized separatist region of Transnistria, deputy prime minister Vitali Neagu is elected as president.",
      "contesto": [
       "2026 Transnistrian presidential election"
@@ -222,6 +471,27 @@
      "contesto_it": [
       "Elezioni presidenziali in Transnistria (2026)"
      ]
+    },
+    {
+     "testo": "Dubai crown prince Hamdan bin Mohammed Al Maktoum announces that Dubai, United Arab Emirates, has completed its first test flight of its electric flying taxi from Dubai International Airport to Dubai Marina.",
+     "contesto": [],
+     "categoria": "Science and technology",
+     "fonti": [
+      {
+       "nome": "Khaleej Times",
+       "url": "https://www.khaleejtimes.com/uae/transport/dubai-air-taxi-flies-airport-to-dubai-marina-route-in-trial-flight-2"
+      }
+     ],
+     "link": [
+      "Crown Prince of Dubai",
+      "Hamdan bin Mohammed Al Maktoum",
+      "Dubai",
+      "United Arab Emirates",
+      "Flying taxi",
+      "Dubai International Airport",
+      "Dubai Marina"
+     ],
+     "testo_it": "Il principe ereditario di Dubai Hamdan bin Mohammed Al Maktoum annuncia che Dubai, Emirati Arabi Uniti, ha completato il suo primo volo di prova del suo taxi volante elettrico dall'aeroporto internazionale di Dubai a Dubai Marina."
     }
    ]
   },
@@ -306,7 +576,7 @@
      ]
     },
     {
-     "testo": "At least 61 people are killed, 121 others are injured, and 44 are reportedly trapped after a Mww 5.4 earthquake strikes Xiji County, Ningxia, China.",
+     "testo": "At least 61 people are killed, 121 others are injured, and 44 are reportedly trapped after a Mw 5.4 earthquake strikes Xiji County, Ningxia, China.",
      "contesto": [
       "2026 Huining earthquake"
      ],
@@ -323,7 +593,7 @@
       "Ningxia",
       "China"
      ],
-     "testo_it": "Almeno 61 persone sono morte, 121 sono rimaste ferite e 44 sono rimaste intrappolate dopo un terremoto di 5,4 Mww che ha colpito la contea di Xiji, Ningxia, in Cina.",
+     "testo_it": "Almeno 61 persone sono morte, 121 sono rimaste ferite e 44 sono rimaste intrappolate dopo un terremoto di 5,4 Mw che ha colpito la contea di Xiji, Ningxia, in Cina.",
      "contesto_it": [
       "Terremoto di Huining (2026)"
      ]
@@ -375,6 +645,66 @@
       "Bell-412"
      ],
      "testo_it": "Un elicottero militare indonesiano Bell-412EP si schianta durante un allenamento, uccidendo sei soldati e ferendo l'un l'altro."
+    },
+    {
+     "testo": "An explosion at an underground coal mine in Kulti in West Bengal, India, leaves either one or two workers dead. More than 50 others are believed trapped.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/india-coal-mine-blast-workers-trapped-bengal-304b8e98350fbb9a80dd95726b3e0b69"
+      },
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cm2klej1zw49o"
+      }
+     ],
+     "link": [
+      "Kulti",
+      "West Bengal",
+      "India"
+     ],
+     "testo_it": "Un'esplosione in una miniera di carbone sotterranea a Kulti, nel Bengala occidentale, in India, lascia uno o due lavoratori morti. Più di 50 altri sono creduti intrappolati."
+    },
+    {
+     "testo": "The government of Ecuador declares a 90-day nationwide state of emergency in relation to widespread flooding associated with El Niño. Meanwhile, education officials announce the moving of the 2027 end of the school year from February to January 8.",
+     "contesto": [
+      "2026–2027 El Niño event"
+     ],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "AFP via Euronews",
+       "url": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage"
+      }
+     ],
+     "link": [
+      "Government of Ecuador",
+      "Ecuador",
+      "State of emergency",
+      "El Niño"
+     ],
+     "testo_it": "Il governo dell'Ecuador dichiara uno stato di emergenza nazionale di 90 giorni in relazione alle inondazioni diffuse associate a El Niño. Nel frattempo, i funzionari dell'istruzione annunciano lo spostamento della fine dell'anno scolastico 2027 da febbraio a gennaio 8.",
+     "contesto_it": [
+      "Evento El Niño (2026-2027)"
+     ]
+    },
+    {
+     "testo": "Fourteen people are killed and eleven others are injured in an attack by gunmen at a residence in Padilla, Cauca Department, Colombia. No group has claimed responsibility for the massacre.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/surging-guerrilla-violence-leaves-20-dead-colombia"
+      }
+     ],
+     "link": [
+      "Padilla, Cauca",
+      "Cauca Department"
+     ],
+     "testo_it": "Quattordici persone vengono uccise e altre undici ferite in un attacco da parte di uomini armati in una residenza a Padilla, Dipartimento di Cauca, Colombia. Nessun gruppo ha rivendicato la responsabilità del massacro."
     },
     {
      "testo": "Moldova's unrecognized separatist region of Transnistria holds presidential elections. The only two approved candidates are deputy prime minister Vitali Neagu and parliament member Vadim Kravchuk.",
@@ -648,6 +978,24 @@
       "Heisman Trophy"
      ],
      "testo_it": "Nel college football, Ohio State Buckeyes wide receiver Jeremiah Smith vince il Trofeo Heisman 2026."
+    },
+    {
+     "testo": "In archery, Russia's Aldar Tsybikzhapov wins gold at the I Archery Singapore Stage of the 2027 Hyundai Indoor Archery World Series",
+     "contesto": [],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "World Archery",
+       "url": "https://www.worldarchery.sport/news/202747/tsybikzhapov-secures-maiden-title-holds-korean-challenge-singapore-indoor-world-series"
+      }
+     ],
+     "link": [
+      "Archery",
+      "Russia",
+      "Gold",
+      "Hyundai"
+     ],
+     "testo_it": "In tiro con l'arco, la russa Aldar Tsybikzhapov vince l'oro alla I Archery Singapore Stage della 2027 Hyundai Indoor Archery World Series"
     }
    ]
   },
@@ -1503,7 +1851,7 @@
      "testo_it": "Il Dipartimento dell'Istruzione degli Stati Uniti revoca lo status dell'American Bar Association come organizzazione accreditante riconosciuta a livello federale delle scuole di legge nel paese."
     },
     {
-     "testo": "The United Federal Assembly of Switzerland elects CoS member Marco Chiesa as a Federal Councillor, replacing president Guy Parmelin, who is retiring from his seat at the end of the year.",
+     "testo": "The United Federal Assembly of Switzerland elects Council of States member Marco Chiesa as a Federal Councillor, replacing president Guy Parmelin, who is retiring from his seat at the end of the year.",
      "contesto": [
       "2026 Swiss Federal Council election"
      ],
@@ -1527,7 +1875,7 @@
       "President of the Swiss Confederation",
       "Guy Parmelin"
      ],
-     "testo_it": "L'Assemblea federale unita della Svizzera elegge il membro del Cso Marco Chiesa come consigliere federale, in sostituzione del presidente Guy Parmelin, che si ritira dal suo seggio alla fine dell'anno.",
+     "testo_it": "L'Assemblea federale della Svizzera elegge il membro del Consiglio degli Stati Marco Chiesa come consigliere federale, in sostituzione del presidente Guy Parmelin, che si ritira dal suo seggio alla fine dell'anno.",
      "contesto_it": [
       "Elezioni del Consiglio federale (2026)"
      ]
