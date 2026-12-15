@@ -158,7 +158,7 @@ main.largo { max-width: none; }
 .avviso { background: var(--accento-chiaro); border-radius: 10px; padding: 10px 14px; }
 .errore { background: var(--ko-chiaro); color: var(--ko); border-radius: 10px; padding: 10px 14px; }
 
-input[type="text"], input[type="search"], input[type="url"], input[type="number"], textarea, select {
+input[type="text"], input[type="search"], input[type="url"], input[type="number"], input[type="email"], input[type="password"], textarea, select {
   font: inherit; color: inherit; background: var(--carta);
   border: 1px solid var(--bordo); border-radius: 10px; padding: 9px 12px; width: 100%;
 }
@@ -389,6 +389,18 @@ details > summary { cursor: pointer; font-weight: 600; }
 .profilo h2 { margin: 0; font-size: 1.22rem; }
 .profilo p { margin: 6px 0 10px; }
 .profilo .identita { overflow-wrap: anywhere; }
+.accesso-email {
+  color: var(--testo); background: var(--carta); border: 1px solid var(--bordo);
+  border-radius: 8px; box-shadow: var(--ombra); width: min(420px, 94%); padding: 20px;
+}
+.accesso-email::backdrop { background: rgb(15 18 24 / 55%); }
+.accesso-email h2 { margin-top: 0; }
+.accesso-email input:read-only { color: var(--tenue); background: var(--sfondo); }
+.accesso-email .riga { margin-top: 18px; }
+.accesso-email .testuale {
+  color: var(--accento); cursor: pointer; font: inherit; font-size: .92rem;
+  background: transparent; border: 0; padding: 10px 0; text-decoration: underline;
+}
 .statistiche { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 16px; }
 .statistiche .scheda { text-align: center; margin: 0; padding: 14px; }
 .calendario { display: grid; grid-template-columns: repeat(14, 1fr); gap: 4px; }

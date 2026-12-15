@@ -45,7 +45,7 @@ Lo scopo non è accumulare nozioni ma avere pochi **mattoni portanti** a cui agg
   - Le notizie che non si agganciano restano in fondo, chiuse.
   - Puoi anche incollare il titolo di un articolo italiano: il sito ti suggerisce il mattone e ti chiede di scrivere con parole tue perché si aggancia.
 
-Come **ospite**, i progressi restano solo nel tuo browser. Da *Progressi* puoi esportarli e importarli. Se il sito ha attivato [l'accesso con Google](#accesso-con-google), puoi anche sincronizzarli tra computer, tablet e telefono.
+Come **ospite**, i progressi restano solo nel tuo browser. Da *Progressi* puoi esportarli e importarli. Se il sito ha attivato [gli account](#accesso-e-sincronizzazione), puoi anche sincronizzarli tra computer, tablet e telefono.
 
 ## Usarlo
 
@@ -65,25 +65,31 @@ Dopo la prima visita il sito pubblicato si apre **anche senza rete**: mattoni, r
 
 I progressi dell'ospite sono legati al browser e all'indirizzo: quelli fatti aprendo il file non si ritrovano sul sito pubblicato, e viceversa. Per spostarli usa *Esporta* e *Importa*.
 
-## Accesso con Google
+## Accesso e sincronizzazione
 
 Il login è facoltativo. Se non è configurato, il sito funziona come prima, senza caricare Firebase. Aprendo il file con un doppio clic si usa sempre la modalità ospite.
 
-1. Sul dispositivo con i tuoi progressi apri il sito, vai in *Progressi* e scegli **Accedi con Google**. Se il profilo online è vuoto, scegli **Copia i progressi nell’account** e conferma. La copia dell'ospite resta sul dispositivo, separata dall'account.
+**Usi già Google?** Dal dispositivo su cui hai effettuato l'accesso apri *Progressi → Imposta password*. L'indirizzo è quello del profilo attuale. Scegli una password di almeno 10 caratteri, diversa da quella di Google. Se Firebase richiede un accesso recente, attendi la sincronizzazione, esci e rientra con Google prima di riprovare. Sugli altri dispositivi usa **Accedi con email** con lo stesso indirizzo e la nuova password di Impalcatura. I due accessi usano lo stesso profilo: non scegliere *Crea account* e non reimportare i progressi.
+
+**Primo accesso senza Google:** in *Progressi* scegli **Crea account**, inserisci email e password, apri il link ricevuto via email e torna nell'app per premere **Ho verificato**. Finché l'indirizzo non è confermato puoi continuare come ospite. Se il messaggio non arriva, controlla la posta indesiderata o scegli **Reinvia email**.
+
+**Password dimenticata:** da *Progressi → Accedi con email → Password dimenticata?* richiedi il link per reimpostare la password di Impalcatura. La password di Google non cambia.
+
+1. Sul dispositivo con i tuoi progressi, entra con **Accedi con Google** o **Accedi con email**. Se il profilo online è vuoto, scegli **Copia i progressi nell’account** e conferma. La copia dell'ospite resta sul dispositivo, separata dall'account.
 2. Attendi **Progressi sincronizzati**. Sugli altri dispositivi entra con lo stesso account. Se esiste già una copia online viene caricata senza inviare i dati dell'ospite.
 3. Puoi studiare anche offline dopo il primo accesso. La sincronizzazione avviene dopo i salvataggi, al ritorno della rete e quando riapri l'app. Puoi anche usare **Sincronizza ora**. Prima di cambiare dispositivo riapri l'app con la rete se hai studiato offline.
 
 Il sito combina le modifiche compatibili, per esempio i ripassi di carte diverse. Se non può farlo, sospende la sincronizzazione. In *Progressi* puoi esportare la copia locale e scegliere **Mantieni quelli locali** o **Mantieni quelli online**. La scelta sostituisce l'intero salvataggio, come *Importa* e *Azzera tutto* quando hai effettuato l'accesso.
 
-Google gestisce l'accesso tramite Firebase Authentication. Cloud Firestore conserva i progressi in un documento privato per utente: mattoni studiati, carte, statistiche, record, obiettivo giornaliero e notizie aggiunte a mano con note e link. La cache delle notizie e le preferenze di installazione restano locali. Usa **Esci** sui dispositivi condivisi: rimuove la copia dell'account dal browser e torna all'ospite. Attendi la sincronizzazione prima di uscire. L'uscita non cancella la copia online né i dati dell'ospite.
+Firebase Authentication gestisce accessi, password, verifica e recupero via email. La password non fa parte dei progressi né dei backup. Cloud Firestore conserva i progressi in un documento privato per utente: mattoni studiati, carte, statistiche, record, obiettivo giornaliero e notizie aggiunte a mano con note e link. La cache delle notizie e le preferenze di installazione restano locali. Usa **Esci** sui dispositivi condivisi: rimuove la copia dell'account dal browser e torna all'ospite. Attendi la sincronizzazione prima di uscire. L'uscita non cancella la copia online né i dati dell'ospite.
 
 ### Attivazione per chi pubblica il sito
 
 Il sito rimane su GitHub Pages. Per attivare l'accesso serve un progetto Firebase dedicato. Il piano [Spark](https://firebase.google.com/docs/projects/billing/firebase-pricing-plans) include l'accesso Google e quote gratuite di Firestore; non è necessario collegare un account di fatturazione.
 
 1. Nella [console Firebase](https://console.firebase.google.com/) crea un progetto, per esempio *Impalcatura*, senza Analytics. Aggiungi un'app **Web**. Non serve Firebase Hosting.
-2. In *Authentication → Metodo di accesso* abilita **Google**, scegli l'indirizzo di assistenza e salva. In *Impostazioni → Domini autorizzati* aggiungi `uolfa-dev.github.io` (oppure il dominio della tua copia), senza `https://` né `/impalcatura/`.
-3. In *Firestore Database* crea il database **(default)** in edizione Standard e modalità **produzione**. Scegli la regione prima di creare il database. In *Regole* pubblica il contenuto di [firestore.rules](firestore.rules). Le regole limitano l'accesso a `progressi/{uid}` al proprietario autenticato con Google. Non usare la modalità di test aperta a tutti.
+2. In *Authentication → Metodo di accesso* abilita **Google**, scegli l'indirizzo di assistenza e salva. Abilita anche **Email/password** (non serve l'accesso tramite link senza password). Mantieni un solo account per indirizzo email. In *Impostazioni → Domini autorizzati* aggiungi `uolfa-dev.github.io` (oppure il dominio della tua copia), senza `https://` né `/impalcatura/`.
+3. In *Firestore Database* crea il database **(default)** in edizione Standard e modalità **produzione**. Scegli la regione prima di creare il database. In *Regole* pubblica il contenuto di [firestore.rules](firestore.rules). Le regole limitano l'accesso a `progressi/{uid}` al proprietario autenticato con Google oppure con email verificata e password. Non usare la modalità di test aperta a tutti.
 4. In *Impostazioni progetto → Generali → Le tue app → App Web → Configurazione SDK* prendi i quattro valori **pubblici** `apiKey`, `authDomain`, `projectId` e `appId` e inseriscili in [js/firebase-config.js](js/firebase-config.js). Mantieni `authDomain` fornito da Firebase. Non inserire password, segreti OAuth o chiavi di un account di servizio nel repository.
 5. Pubblica il sito aggiornato su GitHub Pages. Prova *Progressi → Accedi con Google* in due browser diversi con lo stesso account. Consenti la finestra di accesso se il browser la blocca. La pubblicazione su Pages non aggiorna le regole di Firestore: quelle si pubblicano separatamente dal punto 3.
 
@@ -100,7 +106,7 @@ dati/percorso.js           ordine in cui si imparano
 js/util.js                 date storiche (niente anno zero), secoli, numeri romani
 js/store.js                salvataggi locali per ospite e account
 js/firebase-config.js      configurazione web pubblica di Firebase, facoltativa
-js/account.js              accesso Google e ripresa della sincronizzazione
+js/account.js              accesso Google o email, verifica e ripresa della sincronizzazione
 js/sincronizza.js          confronto delle copie e transazione su Firestore
 firebase.json              configurazione degli emulatori e percorso delle regole
 firestore.rules            accesso ai progressi limitato al proprietario

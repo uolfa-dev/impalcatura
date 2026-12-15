@@ -138,15 +138,74 @@
     return numero + ' ' + U.plurale(numero, 'mattone', 'mattoni') + ', ' + risposte + ' ' + U.plurale(risposte, 'risposta', 'risposte');
   }
 
+  const titoliEmail = {
+    accediEmail: 'Accedi con email', registra: 'Crea account',
+    impostaPassword: 'Imposta password', recuperaPassword: 'Recupera password'
+  };
+
+  function moduloEmail(pannello, azione, indirizzo) {
+    const account = IMP.Account;
+    const collega = azione === 'impostaPassword';
+    const nuova = collega || azione === 'registra';
+    const recupero = azione === 'recuperaPassword';
+    const titolo = titoliEmail[azione];
+    const finestra = U.html('<dialog class="accesso-email" aria-labelledby="titolo-accesso"><form method="dialog">' +
+      '<h2 id="titolo-accesso">' + titolo + '</h2>' +
+      (nuova ? '<p class="tenue piccolo">Scegli una password per Impalcatura diversa da quella di Google.</p>' : '') +
+      '<label for="email-utente">Email</label><input id="email-utente" name="email" type="email" autocomplete="username" autocapitalize="none" required' + (collega ? ' readonly' : '') + '>' +
+      (recupero ? '' : '<label for="password-utente">' + (nuova ? 'Nuova password (almeno 10 caratteri)' : 'Password di Impalcatura') + '</label>' +
+        '<input id="password-utente" type="password" name="password" required ' + (nuova ? 'minlength="10" autocomplete="new-password"' : 'autocomplete="current-password"') + '>') +
+      (nuova ? '<label for="conferma-utente">Conferma password</label><input id="conferma-utente" type="password" name="conferma" required autocomplete="new-password">' : '') +
+      (azione === 'accediEmail' ? '<button type="button" class="testuale" data-recupera>Password dimenticata?</button>' : '') +
+      '<p role="alert" class="errore piccolo" hidden></p>' +
+      '<div class="riga"><button type="submit" class="btn">' + (recupero ? 'Invia link' : titolo) + '</button>' +
+      '<button class="btn secondario" type="button" data-chiudi>Annulla</button></div></form></dialog>');
+    pannello.after(finestra);
+    const form = finestra.querySelector('form');
+    const campi = form.elements;
+    const messaggio = form.querySelector('[role=alert]');
+    campi.email.value = collega ? account.stato().email : indirizzo || '';
+    finestra.addEventListener('close', function () { finestra.remove(); });
+    form.querySelector('[data-chiudi]').addEventListener('click', function () { finestra.close(); });
+    form.querySelector('[data-recupera]')?.addEventListener('click', function () {
+      finestra.close();
+      moduloEmail(pannello, 'recuperaPassword', campi.email.value);
+    });
+    form.addEventListener('submit', async function (evento) {
+      evento.preventDefault();
+      messaggio.hidden = true;
+      if (nuova && campi.password.value !== campi.conferma.value) {
+        messaggio.textContent = 'Le password non coincidono.';
+        messaggio.hidden = false;
+        campi.conferma.focus();
+        return;
+      }
+      const invia = form.querySelector('[type=submit]');
+      if (invia.disabled) return;
+      invia.disabled = true;
+      try {
+        if (collega) await account.impostaPassword(campi.password.value);
+        else await account[azione](campi.email.value, campi.password?.value);
+        finestra.close();
+      } catch (problema) {
+        messaggio.textContent = problema.message;
+        messaggio.hidden = false;
+        invia.disabled = false;
+      }
+    });
+    finestra.showModal();
+    if (collega) campi.password.focus();
+  }
+
   ui.account = function () {
     const account = IMP.Account;
     if (!account.disponibile) return;
     const stato = account.stato();
     const archivio = document.querySelector('[data-archivio]');
-    archivio.textContent = stato.connesso ? 'Profilo Google. ' : 'Ospite: i progressi restano in questo browser. ';
+    archivio.textContent = stato.connesso ? 'Account Impalcatura. ' : 'Ospite: i progressi restano in questo browser. ';
     const link = document.createElement('a');
     link.href = '#/progressi';
-    link.textContent = !stato.connesso ? 'Accedi con Google' : stato.conflitto ? 'Confronta i progressi' :
+    link.textContent = stato.verificaEmail ? 'Verifica email' : !stato.connesso ? 'Accedi' : stato.conflitto ? 'Confronta i progressi' :
       stato.offline ? 'Offline' : stato.errore || !stato.salvato ? 'Controlla la sincronizzazione' :
       stato.inAttesa || stato.inCorso || !stato.pronto ? 'Sincronizzazione in corso' : 'Progressi sincronizzati';
     archivio.appendChild(link);
@@ -159,17 +218,26 @@
       return '<button type="button" class="btn piccolo' + (principale ? '' : ' secondario') + '" data-account-azione="' + nome + '"' +
         (disabilitato ? ' disabled' : '') + '>' + etichetta + '</button>';
     }
-    if (!stato.connesso) {
+    if (stato.verificaEmail) {
+      testo = '<h2>Verifica la tua email</h2><p class="identita">' + U.esc(stato.email) + '</p>' +
+        '<p class="piccolo">Apri il link ricevuto via email. Fino alla verifica i progressi restano sul dispositivo.</p>' +
+        '<div class="riga">' + azione('verificaEmail', 'Ho verificato', bloccato, true) +
+        azione('reinviaVerifica', 'Reinvia email', bloccato) + azione('esci', 'Esci', stato.occupato) + '</div>';
+    } else if (!stato.connesso) {
+      const disabilitato = bloccato || !stato.pronto;
       testo = '<h2>Su tutti i tuoi dispositivi</h2>' +
-        '<p class="piccolo">Come ospite i progressi restano qui. Con Google sincronizzi anche i ripassi, i record e le notizie personali con le tue note su Firebase.</p>' +
-        '<div class="riga">' + azione('accedi', 'Accedi con Google', bloccato || !stato.pronto, true) +
+        '<p class="piccolo">Come ospite i progressi restano qui. Con un account sincronizzi anche i ripassi, i record e le notizie personali con le tue note su Firebase.</p>' +
+        '<div class="riga">' + azione('accedi', 'Accedi con Google', disabilitato, true) +
+        azione('accediEmail', titoliEmail.accediEmail, disabilitato) + azione('registra', titoliEmail.registra, disabilitato) +
         (stato.attendeGoogle ? '<span class="tenue piccolo">Accesso in corso…</span>' + azione('annullaAccesso', 'Annulla', false) :
           stato.offline ? '<span class="tenue piccolo">Sei offline</span>' : stato.occupato ? '<span class="tenue piccolo">Caricamento…</span>' : '') + '</div>';
     } else {
       const statoInvio = stato.offline ? 'Offline. Le modifiche restano qui fino al prossimo collegamento.' :
         stato.conflitto ? 'Sincronizzazione sospesa' : stato.inCorso || !stato.pronto || stato.occupato ? 'Sincronizzazione in corso…' :
         stato.inAttesa ? 'Modifiche da inviare' : 'Progressi sincronizzati';
-      testo = '<h2>Account Google</h2><p class="identita">' + U.esc(stato.email || 'Profilo su questo dispositivo') + '</p>' +
+      const metodi = stato.googleCollegato && stato.passwordCollegata ? 'Google ed email' : stato.googleCollegato ? 'Google' : 'Email';
+      testo = '<h2>Account Impalcatura</h2><p class="identita">' + U.esc(stato.email || 'Profilo su questo dispositivo') +
+        (stato.email ? ' <span class="tenue piccolo">· ' + metodi + '</span>' : '') + '</p>' +
         (stato.errore ? '' : '<p class="tenue piccolo">' + statoInvio + '</p>');
       if (stato.copiaOspite) {
         testo += '<p class="piccolo">Questo account è vuoto. Ospite su questo dispositivo: ' + riepilogo(IMP.Store.decodifica(stato.copiaOspite)) + '.</p>' +
@@ -181,8 +249,10 @@
           '<p class="riga">' + azione('locale', 'Mantieni quelli locali', bloccato) + azione('online', 'Mantieni quelli online', bloccato) + '</p>';
       }
       testo += '<div class="riga">' + (stato.conflitto || !stato.pronto ? '' : azione('sincronizza', 'Sincronizza ora', bloccato)) +
+        (stato.puoImpostarePassword ? azione('impostaPassword', titoliEmail.impostaPassword, bloccato) : '') +
         azione('esci', 'Esci', stato.occupato || stato.inCorso || !stato.pronto) + '</div>';
     }
+    if (stato.avviso) testo += '<p class="avviso piccolo">' + U.esc(stato.avviso) + '</p>';
     if (!stato.salvato) testo += '<p class="errore piccolo">Salvataggio locale non riuscito. Esporta una copia dei progressi.</p>';
     if (stato.errore) testo += '<p class="errore piccolo">' + U.esc(stato.errore) + '</p>' +
       (!stato.pronto ? azione('prepara', 'Riprova', bloccato) : '');
@@ -261,10 +331,16 @@
     el.innerHTML = h;
 
     if (account.disponibile) {
-      el.querySelector('[data-account]').addEventListener('click', function (evento) {
+      const pannello = el.querySelector('[data-account]');
+      pannello.addEventListener('click', async function (evento) {
         const azione = evento.target.closest('[data-account-azione]')?.dataset.accountAzione;
-        if (azione === 'locale' || azione === 'online') account.scegli(azione === 'locale');
-        else if (['prepara', 'accedi', 'annullaAccesso', 'esci', 'sincronizza', 'copiaOspite'].includes(azione)) account[azione]();
+        if (Object.hasOwn(titoliEmail, azione)) moduloEmail(pannello, azione);
+        else if (azione === 'locale' || azione === 'online') account.scegli(azione === 'locale');
+        else if (['verificaEmail', 'reinviaVerifica'].includes(azione)) {
+          try { await account[azione](); } catch (problema) {
+            pannello.appendChild(U.html('<p class="errore piccolo">' + U.esc(problema.message) + '</p>'));
+          }
+        } else if (['prepara', 'accedi', 'annullaAccesso', 'esci', 'sincronizza', 'copiaOspite'].includes(azione)) account[azione]();
       });
     }
 

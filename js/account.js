@@ -10,6 +10,7 @@
   let profilo = null, firebase = null, timer = null;
   let occupato = false, errore = '';
   let fineAttesa = null, timerRientro = null, annullato = false;
+  let invioEmail = false, avviso = '';
 
   function notifica() {
     if (IMP.ui.account) IMP.ui.account();
@@ -73,7 +74,8 @@
   function sessione(utente) {
     if (fineAttesa) fineAttesa();
     occupato = false;
-    const uid = utente ? utente.uid : null;
+    avviso = '';
+    const uid = utente && !daVerificare(utente) ? utente.uid : null;
     if (uid !== (profilo && profilo.uid)) {
       cambiaProfilo(uid);
       try {
@@ -114,7 +116,7 @@
       accesso.onAuthStateChanged(auth, sessione);
     } catch (problema) {
       occupato = false;
-      errore = 'Accesso Google non disponibile. Puoi continuare su questo dispositivo.';
+      errore = 'Accesso non disponibile. Puoi continuare su questo dispositivo.';
       notifica();
     }
   }
@@ -135,6 +137,62 @@
     if (!fineAttesa) return;
     clearTimeout(timerRientro);
     if (!document.hidden) timerRientro = setTimeout(fineAttesa, ATTESA_RIENTRO);
+  }
+
+  function haMetodo(utente, metodo) {
+    return !!utente?.providerData?.some(function (dati) { return dati.providerId === metodo; });
+  }
+
+  function daVerificare(utente) {
+    return haMetodo(utente, 'password') && !utente.emailVerified;
+  }
+
+  function puoImpostarePassword(utente) {
+    return !!utente?.email && utente.emailVerified && utente.uid === profilo?.uid &&
+      haMetodo(utente, 'google.com') && !haMetodo(utente, 'password');
+  }
+
+  function erroreEmail(codice) {
+    switch (codice) {
+      case 'auth/requires-recent-login': return 'Esci e accedi di nuovo con Google prima di impostare la password.';
+      case 'auth/invalid-email': return 'Controlla l’indirizzo email.';
+      case 'auth/email-already-in-use': return 'Registrazione non riuscita. Se hai già un profilo, accedi o recupera la password.';
+      case 'auth/weak-password':
+      case 'auth/password-does-not-meet-requirements': return 'Scegli una password più sicura.';
+      case 'auth/invalid-credential':
+      case 'auth/user-not-found':
+      case 'auth/wrong-password': return 'Email o password non corretta.';
+      case 'auth/too-many-requests': return 'Troppi tentativi. Riprova più tardi.';
+      case 'auth/network-request-failed': return 'Connessione non disponibile. Riprova quando sei online.';
+      default: return 'Operazione non riuscita. Riprova.';
+    }
+  }
+
+  async function conEmail(operazione) {
+    if (!navigator.onLine) throw new Error('Sei offline. Riprova quando sei online.');
+    if (!firebase || occupato || fineAttesa || invioEmail) throw new Error('Attendi e riprova.');
+    invioEmail = true;
+    avviso = '';
+    if (!profilo) errore = '';
+    notifica();
+    try {
+      avviso = await operazione(firebase.accesso, firebase.auth) || '';
+    } catch (problema) {
+      throw new Error(erroreEmail(problema.code));
+    } finally {
+      invioEmail = false;
+      notifica();
+    }
+  }
+
+  async function inviaVerifica(accesso, utente) {
+    try {
+      await accesso.sendEmailVerification(utente);
+      return 'Email di verifica inviata. Controlla anche la posta indesiderata.';
+    } catch (problema) {
+      errore = problema.code === 'auth/too-many-requests' ? erroreEmail(problema.code) :
+        'Invio non riuscito. Richiedi una nuova email di verifica.';
+    }
   }
 
   const Account = {
@@ -162,9 +220,14 @@
     prepara: prepara,
     annullaAccesso: annullaAccesso,
     stato: function () {
+      const utente = firebase?.auth.currentUser;
       return {
-        connesso: !!profilo, email: firebase?.auth.currentUser?.email || '',
-        pronto: !!firebase, occupato, errore, offline: !navigator.onLine,
+        connesso: !!profilo, email: utente?.email || '',
+        puoImpostarePassword: puoImpostarePassword(utente),
+        passwordCollegata: haMetodo(utente, 'password'),
+        googleCollegato: haMetodo(utente, 'google.com'),
+        verificaEmail: !profilo && !!utente,
+        pronto: !!firebase, occupato: occupato || invioEmail, errore, avviso, offline: !navigator.onLine,
         attendeGoogle: !!fineAttesa,
         inCorso: !!profilo?.inCorso, inAttesa: !!inAttesa(), salvato: profilo?.salvato !== false,
         conflitto: profilo?.conflitto?.online,
@@ -173,9 +236,10 @@
       };
     },
     accedi: async function () {
-      if (occupato || fineAttesa || !firebase || profilo || !navigator.onLine) return;
+      if (occupato || invioEmail || fineAttesa || !firebase || firebase.auth.currentUser || profilo || !navigator.onLine) return;
       occupato = true;
       errore = '';
+      avviso = '';
       annullato = false;
       const interruzione = new Promise(function (risolvi) { fineAttesa = risolvi; });
       const scadenza = setTimeout(fineAttesa, ATTESA_GOOGLE);
@@ -196,11 +260,59 @@
         notifica();
       }
     },
+    impostaPassword: function (password) {
+      return conEmail(async function (accesso, auth) {
+        if (!puoImpostarePassword(auth.currentUser)) throw new Error();
+        await accesso.updatePassword(auth.currentUser, password);
+        return 'Password impostata. Puoi usare entrambi i metodi di accesso.';
+      });
+    },
+    accediEmail: function (email, password) {
+      return conEmail(async function (accesso, auth) {
+        if (auth.currentUser || profilo) throw new Error();
+        annullato = false;
+        await accesso.signInWithEmailAndPassword(auth, email.trim(), password);
+      });
+    },
+    registra: function (email, password) {
+      return conEmail(async function (accesso, auth) {
+        if (auth.currentUser || profilo) throw new Error();
+        annullato = false;
+        const { user } = await accesso.createUserWithEmailAndPassword(auth, email.trim(), password);
+        return inviaVerifica(accesso, user);
+      });
+    },
+    recuperaPassword: function (email) {
+      return conEmail(async function (accesso, auth) {
+        try {
+          await accesso.sendPasswordResetEmail(auth, email.trim());
+        } catch (problema) {
+          if (problema.code !== 'auth/user-not-found') throw problema;
+        }
+        return 'Se l’indirizzo è associato a un account, riceverai un link per reimpostare la password.';
+      });
+    },
+    reinviaVerifica: function () {
+      return conEmail(function (accesso, auth) {
+        if (daVerificare(auth.currentUser)) return inviaVerifica(accesso, auth.currentUser);
+      });
+    },
+    verificaEmail: function () {
+      return conEmail(async function (accesso, auth) {
+        const utente = auth.currentUser;
+        if (!utente || profilo) return;
+        await accesso.reload(utente);
+        if (!utente.emailVerified) return 'Indirizzo non ancora verificato. Apri il link ricevuto via email.';
+        await utente.getIdToken(true);
+        if (utente === auth.currentUser && !profilo) sessione(utente);
+      });
+    },
     esci: async function () {
-      if (!firebase || occupato || !profilo || profilo.inCorso) return;
-      if ((inAttesa() || profilo.conflitto) && !confirm('Ci sono modifiche non sincronizzate. Uscendo perderai la copia locale. Esci comunque?')) return;
+      if (!firebase || occupato || invioEmail || !firebase.auth.currentUser || profilo?.inCorso) return;
+      if ((inAttesa() || profilo?.conflitto) && !confirm('Ci sono modifiche non sincronizzate. Uscendo perderai la copia locale. Esci comunque?')) return;
       occupato = true;
-      profilo.uscita = true;
+      errore = '';
+      if (profilo) profilo.uscita = true;
       clearTimeout(timer);
       notifica();
       try {

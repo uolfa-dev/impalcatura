@@ -440,20 +440,22 @@ IMP.Store.azzera();
   const browser = {
     IMP: { ui: {}, firebaseConfig: { apiKey: 'demo', projectId: 'prova', authDomain: 'example.org', appId: 'demo' } },
     location: { protocol: 'https:', hostname: 'example.org' }, navigator: { onLine: true },
-    document: { hidden: false, addEventListener: ascolta }, addEventListener: ascolta,
+    document: { hidden: false, addEventListener: ascolta, querySelector: () => null }, addEventListener: ascolta,
     localStorage: ctx.localStorage,
     setTimeout: (funzione, ms) => { timer.set(ms, funzione); return ms; },
     clearTimeout: (id) => timer.delete(id)
   };
   browser.window = browser;
-  for (const file of ['js/store.js', 'js/account.js']) {
+  for (const file of ['js/store.js', 'js/sincronizza.js', 'js/account.js']) {
     vm.runInNewContext(fs.readFileSync(path.join(radice, file), 'utf8'), browser, { filename: file });
   }
-  let primaDiAccedere;
+  browser.IMP.app = { ridisegna() {} };
+  const auth = { currentUser: null };
+  let primaDiAccedere, sessione;
   const sdk = {
-    initializeApp: () => ({}), getFirestore: () => ({}), getAuth: () => ({ currentUser: null }),
+    initializeApp: () => ({}), getFirestore: () => ({}), getAuth: () => auth,
     beforeAuthStateChanged: (auth, controlla) => { primaDiAccedere = controlla; },
-    onAuthStateChanged: (auth, avvisa) => avvisa(null),
+    onAuthStateChanged: (auth, avvisa) => { sessione = avvisa; avvisa(null); },
     GoogleAuthProvider: class { setCustomParameters() {} },
     signInWithPopup: () => new Promise((risolvi, rifiuta) => popup.push({ risolvi, rifiuta }))
   };
@@ -494,6 +496,56 @@ IMP.Store.azzera();
   popup[3].risolvi();
   await ultimo;
   if (Account.stato().attendeGoogle || timer.size || Account.stato().errore) errore('accesso: nuovo tentativo non completato');
+
+  const profilo = { uid: 'stesso-profilo', email: 'prova@example.org', emailVerified: true, providerData: [{ providerId: 'google.com' }] };
+  const nuovo = { uid: 'altro-profilo', email: 'nuovo@example.org', emailVerified: false, providerData: [{ providerId: 'password' }] };
+  const letture = [];
+  let verifiche = 0, aggiornato = false;
+  const entra = async (utente) => {
+    primaDiAccedere(utente);
+    auth.currentUser = utente;
+    sessione(utente);
+    await new Promise(setImmediate);
+  };
+  Object.assign(sdk, {
+    doc: (db, raccolta, uid) => `${raccolta}/${uid}`,
+    runTransaction: (db, esegui) => esegui({ get: async (chiave) => {
+      letture.push(chiave);
+      return { exists: () => false };
+    } }),
+    updatePassword: async (utente, password) => {
+      if (utente !== profilo || !password) errore('account: password impostata sul profilo sbagliato');
+      utente.providerData.push({ providerId: 'password' });
+    },
+    signOut: () => entra(null),
+    signInWithEmailAndPassword: (auth, email) => entra(email === profilo.email ? profilo : nuovo),
+    createUserWithEmailAndPassword: async () => { await entra(nuovo); return { user: nuovo }; },
+    sendEmailVerification: async (utente) => { if (utente === nuovo) verifiche++; },
+    reload: async () => {},
+    sendPasswordResetEmail: async () => { throw { code: 'auth/user-not-found' }; }
+  });
+  await entra(profilo);
+  if (!Account.stato().puoImpostarePassword) errore('account: manca Imposta password per Google');
+  await Account.impostaPassword('solo-per-la-prova');
+  if (!Account.stato().passwordCollegata || Account.stato().puoImpostarePassword) errore('account: password non collegata');
+  await Account.esci();
+  await Account.accediEmail(profilo.email, 'solo-per-la-prova');
+  if (letture.join() !== 'progressi/stesso-profilo,progressi/stesso-profilo') errore('account: Google ed email non usano gli stessi progressi');
+  await Account.esci();
+  await Account.registra(nuovo.email, 'solo-per-la-prova');
+  await Account.reinviaVerifica();
+  await Account.verificaEmail();
+  if (verifiche !== 2 || !Account.stato().verificaEmail || Account.stato().connesso || letture.length !== 2) {
+    errore('account: la sincronizzazione deve attendere la verifica dell’email');
+  }
+  nuovo.getIdToken = async (forza) => { aggiornato = forza; };
+  nuovo.emailVerified = true;
+  await Account.verificaEmail();
+  await new Promise(setImmediate);
+  if (!aggiornato || !Account.stato().connesso || letture.at(-1) !== 'progressi/altro-profilo') errore('account: manca la sincronizzazione dopo la verifica');
+  await Account.esci();
+  await Account.recuperaPassword('assente@example.org');
+  if (!Account.stato().avviso || JSON.stringify(memoria).includes('solo-per-la-prova')) errore('account: recupero non neutro o password salvata');
 }
 
 /* ---------- Wikipedia (facoltativo) ---------- */
