@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-16T11:48:14Z",
+ "generato": "2026-12-16T21:12:13Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -101,13 +101,165 @@
    "data": "2026-12-16",
    "voci": [
     {
-     "testo": "Rescuers recover ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18.",
+     "testo": "Iran's Islamic Revolutionary Guard Corps Navy says that four tankers experienced explosions in the Strait of Hormuz after hitting naval mines.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Iran war",
+      "2026 Strait of Hormuz crisis"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/5xvref?update=5252207"
+      }
+     ],
+     "link": [
+      "Iran",
+      "Islamic Revolutionary Guard Corps Navy",
+      "Tanker (ship)",
+      "Strait of Hormuz",
+      "Naval mine"
+     ],
+     "testo_it": "La Marina del Corpo delle Guardie Rivoluzionarie Islamiche dell'Iran afferma che quattro petroliere hanno subito esplosioni nello Stretto di Hormuz dopo aver colpito mine navali.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran (2026)",
+      "Stretto di Hormuz (2026)"
+     ]
+    },
+    {
+     "testo": "Multiple seafarers are killed during an attack on a tanker off Djibouti, near the Strait of Bab al-Mandab, by unknown projectiles.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Red Sea crisis"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/5xvref?update=5252276"
+      }
+     ],
+     "link": [
+      "Djibouti",
+      "Strait of Bab al-Mandab"
+     ],
+     "testo_it": "Più marittimi vengono uccisi durante un attacco a una petroliera al largo di Gibuti, vicino allo Stretto di Bab al-Mandab, da proiettili sconosciuti.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Crisi del Mar Rosso"
+     ]
+    },
+    {
+     "testo": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon, with Israel claiming the shell inadvertently veered off course.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Israeli invasion of Syria"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Ynet News",
+       "url": "https://www.ynetnews.com/article/hyej11xez7g"
+      }
+     ],
+     "link": [
+      "Nepal",
+      "United Nations",
+      "United Nations peacekeeping",
+      "Israel",
+      "Artillery",
+      "Mount Hermon"
+     ],
+     "testo_it": "Quattro peacekeeper nepalesi delle Nazioni Unite (ONU) vengono uccisi e 15 sono feriti dopo che un proiettile di artiglieria israeliana colpisce un posto delle Nazioni Unite vicino al Monte Hermon, con Israele che afferma che il proiettile è andato inavvertitamente fuori rotta.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Invasione israeliana della Siria"
+     ]
+    },
+    {
+     "testo": "At least 15 workers are injured after an armed group attacks a road construction site in Lama Upazila, Bandarban District, Bangladesh.",
+     "contesto": [
+      "Chittagong Hill Tracts conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/least-15-workers-injured-armed-attack-bandarbans-lama-1634976"
+      }
+     ],
+     "link": [
+      "Construction",
+      "Lama Upazila",
+      "Bandarban District",
+      "Bangladesh"
+     ],
+     "testo_it": "Almeno 15 lavoratori sono rimasti feriti dopo che un gruppo armato ha attaccato un cantiere stradale a Lama Upazila, nel distretto di Bandarban, in Bangladesh.",
+     "contesto_it": [
+      "Chittagong Hill Tracts conflicts"
+     ]
+    },
+    {
+     "testo": "At least ten civilians and a soldier are killed, and three others are injured, when Balochistan Liberation Front militants attack security forces and open fire on vehicles along the Makran Coastal Highway near Pasni, Gwadar District, Balochistan, Pakistan, with six militants killed in subsequent clashes.",
+     "contesto": [
+      "Insurgency in Balochistan"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+      }
+     ],
+     "link": [
+      "Pakistan Armed Forces",
+      "Balochistan Liberation Front",
+      "Makran Coastal Highway",
+      "Pasni (city)",
+      "Gwadar District",
+      "Balochistan, Pakistan",
+      "Pakistan"
+     ],
+     "testo_it": "Almeno dieci civili e un soldato vengono uccisi, e altri tre sono feriti, quando i militanti del Fronte di Liberazione Balochistano attaccano le forze di sicurezza e aprono il fuoco sui veicoli lungo la Makran Coastal Highway vicino a Pasni, distretto di Gwadar, Balochistan, Pakistan, con sei militanti uccisi negli scontri successivi.",
+     "contesto_it": [
+      "Insurgency in Friuli Venezia Giulia"
+     ]
+    },
+    {
+     "testo": "The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not. The new fee, to be brought in from 2028, will be known as the \"National Media Licence\", according to culture secretary Lisa Nandy.",
+     "contesto": [
+      "Television licensing in the United Kingdom"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham?googsrc=ai-uk"
+      }
+     ],
+     "link": [
+      "Government of the United Kingdom",
+      "Pound sterling",
+      "Television licence",
+      "Television",
+      "Secretary of State for Digital, Culture, Media and Sport",
+      "Lisa Nandy"
+     ],
+     "testo_it": "Il governo britannico annuncia che la tassa di licenza televisiva di 180 sterline sarà sostituita con un prelievo universale di 150 sterline su tutte le famiglie, che siano proprietarie o meno di una televisione. La nuova tassa, che sarà introdotta dal 2028, sarà nota come \"Licenza nazionale dei media\", secondo la segretaria alla cultura Lisa Nandy.",
+     "contesto_it": [
+      "Licenze televisive nel Regno Unito"
+     ]
+    },
+    {
+     "testo": "Rescuers locate ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "The Hindu",
-       "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece"
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
       }
      ],
      "link": [
@@ -115,13 +267,111 @@
       "West Bengal",
       "India"
      ],
-     "testo_it": "I soccorritori recuperano dieci corpi all'interno della miniera di carbone Chinakuri ad Asansol, nel Bengala Occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 18."
+     "testo_it": "I soccorritori individuano dieci corpi all'interno della miniera di carbone Chinakuri ad Asansol, nel Bengala Occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 18."
+    },
+    {
+     "testo": "The death toll from a mine collapse in Penhalonga, Manicaland Province, Zimbabwe, last week increases to nine following a weeklong search.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/zimbabwe-mine-collapse-death-toll-rises-8d445854dc8bd03bdad37d6d7dcca7f1"
+      }
+     ],
+     "link": [
+      "Mining accident",
+      "Penhalonga",
+      "Manicaland Province",
+      "Zimbabwe"
+     ],
+     "testo_it": "Il bilancio delle vittime di un crollo di una miniera a Penhalonga, provincia di Manicaland, Zimbabwe, la scorsa settimana aumenta a nove dopo una ricerca di una settimana."
+    },
+    {
+     "testo": "Dominicans vote to elect 21 members of the House of Assembly. Incumbent prime minister Roosevelt Skerrit is running for a sixth consecutive term in office under Labour.",
+     "contesto": [
+      "2026 Dominican general election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/americas/dominica-heads-polls-skerrit-looks-extend-22-year-premiership-2026-12-16/"
+      }
+     ],
+     "link": [
+      "Dominica",
+      "House of Assembly of Dominica",
+      "Prime Minister of Dominica",
+      "Roosevelt Skerrit",
+      "Dominica Labour Party"
+     ],
+     "testo_it": "I domenicani votano per eleggere 21 membri della Camera dei Deputati e il primo ministro Roosevelt Skerrit è in carica per un sesto mandato consecutivo sotto il governo laburista.",
+     "contesto_it": [
+      "Elezioni generali domenicane (2026)"
+     ]
+    },
+    {
+     "testo": "The National Assembly of Republika Srpska, the Serb-majority region in Bosnia and Herzegovina, votes 56–13 with three abstensions to elect Igor Dodik as the new prime minister to succeed Savo Minić, who became President following the general election.",
+     "contesto": [
+      "2026 Republika Srpska general election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/bosnia-elect-prime-minister-dodik-serb-entity-487a6e6e78e87d1f121db618170d1aac"
+      }
+     ],
+     "link": [
+      "National Assembly (Republika Srpska)",
+      "Republika Srpska",
+      "Serbs of Bosnia and Herzegovina",
+      "Bosnia and Herzegovina",
+      "Igor Dodik",
+      "List of prime ministers of Republika Srpska",
+      "Savo Minić",
+      "President of Republika Srpska"
+     ],
+     "testo_it": "L'Assemblea nazionale della Republika Srpska, la regione a maggioranza serba in Bosnia-Erzegovina, vota 56-13 con tre astensioni per eleggere Igor Dodik come nuovo primo ministro per succedere a Savo Minić, che divenne presidente dopo le elezioni generali.",
+     "contesto_it": [
+      "Elezioni generali della Repubblica Srpska (2026)"
+     ]
     }
    ]
   },
   {
    "data": "2026-12-15",
    "voci": [
+    {
+     "testo": "A Russian ballistic missile strikes Kyiv, Ukraine, killing seven people and wounding 20 others.",
+     "contesto": [
+      "Russo-Ukrainian war",
+      "Kyiv strikes"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/"
+      },
+      {
+       "nome": "The Kyiv Independent",
+       "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+      }
+     ],
+     "link": [
+      "Russian Armed Forces",
+      "Ballistic missile",
+      "Kyiv",
+      "Ukraine"
+     ],
+     "testo_it": "Un missile balistico russo colpisce Kiev, in Ucraina, uccidendo sette persone e ferendone altre 20.",
+     "contesto_it": [
+      "Guerra russo-ucraina",
+      "Scioperi di Kiev"
+     ]
+    },
     {
      "testo": "Russia and Ukraine conduct a prisoner exchange of 500 prisoners of war in Gomel, Belarus, as part of the first stage of the largest prisoner exchange in the war's history, involving 3,404 prisoners in total.",
      "contesto": [
@@ -137,7 +387,6 @@
      ],
      "link": [
       "Russia",
-      "Ukraine",
       "Prisoner exchange",
       "Prisoners of war",
       "Gomel",
@@ -367,11 +616,13 @@
      "categoria": "Law and crime",
      "fonti": [
       {
-       "nome": "Aftenposten",
+       "nome": "Aftenposten in Norwegian",
        "url": "https://www.aftenposten.no/norge/i/QrxxW8/leif-tore-haukaas-62-ble-drept-i-sveio-bekrefter-politiet/"
       }
      ],
      "link": [
+      "Romanian diaspora",
+      "Norway",
       "Progress Party (Norway)"
      ],
      "testo_it": "Un immigrato rumeno residente in Norvegia viene arrestato in relazione all'uccisione del 62enne politico e consigliere locale norvegese Leif Tore Haukås, che era membro del Partito per il Progresso anti-immigrazione.",
@@ -553,6 +804,7 @@
       "King of Morocco",
       "Mohammed VI of Morocco",
       "Morocco",
+      "Zineb Bentahila",
       "Israel",
       "Israel–Morocco normalization agreement"
      ],
@@ -967,6 +1219,35 @@
      ]
     },
     {
+     "testo": "At least two people are killed and more than 50 others are injured in clashes between two rival groups over local dominance and control of a village mosque committee in Nabiganj Upazila, Habiganj District, Bangladesh, triggering further arson and vandalism.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/news/another-man-dies-after-mosque-committee-control-dispute-habiganj-4362371"
+      },
+      {
+       "nome": "The Daily Star 2",
+       "url": "https://www.thedailystar.net/news/crime-justice/news/man-killed-clash-habiganj-4359136"
+      }
+     ],
+     "link": [
+      "Mosque",
+      "Nabiganj Upazila",
+      "Habiganj District",
+      "Bangladesh",
+      "Arson",
+      "Vandalism"
+     ],
+     "testo_it": "Almeno due persone sono morte e più di 50 sono rimaste ferite negli scontri tra due gruppi rivali per il dominio locale e il controllo di un comitato della moschea del villaggio a Nabiganj Upazila, nel distretto di Habiganj, in Bangladesh, scatenando ulteriori incendi dolosi e atti vandalici.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
      "testo": "The Bangladesh Air Force shoots down an unidentified flying object at an altitude of 22,000 feet inside Bangladeshi airspace.",
      "contesto": [],
      "categoria": "Armed conflicts and attacks",
@@ -1142,10 +1423,10 @@
    "data": "2026-12-11",
    "voci": [
     {
-     "testo": "Russian strikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
+     "testo": "Russian airstrikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
      "contesto": [
       "Russo-Ukrainian war",
-      "Zaporizhzhia strikes"
+      "Zaporizhzhia strikes, Russian attacks on civilians in the Russo-Ukrainian war"
      ],
      "categoria": "Armed attacks and conflicts",
      "fonti": [
@@ -1155,14 +1436,15 @@
       }
      ],
      "link": [
-      "Russia",
+      "Russian Armed Forces",
+      "Airstrike",
       "Zaporizhzhia",
       "Ukraine"
      ],
-     "testo_it": "Gli attacchi russi su due autobus uccidono 25 persone a Zaporizhzhia, in Ucraina.",
+     "testo_it": "Attacchi aerei russi su due autobus uccidono 25 persone a Zaporizhzhia, in Ucraina.",
      "contesto_it": [
       "Guerra russo-ucraina",
-      "Zaporizhzhia scioperi"
+      "Attacchi di Zaporizhia, attacchi russi contro i civili nella guerra russo-ucraina"
      ]
     },
     {
@@ -1188,7 +1470,7 @@
      ]
     },
     {
-     "testo": "The United States military launches an airstrike on a small boat allegedly linked to drug smuggling in the Pacific Ocean, killing the two people on board.",
+     "testo": "The American military launches a missile strike on a small boat allegedly linked to drug smuggling in the Pacific Ocean, killing the two people on board.",
      "contesto": [
       "Operation Southern Spear",
       "United States strikes on alleged drug traffickers during Operation Southern Spear"
@@ -1202,19 +1484,18 @@
      ],
      "link": [
       "United States",
-      "U.S. military",
-      "Airstrike",
+      "United States Armed Forces",
       "Illegal drug trade in Latin America",
       "Pacific Ocean"
      ],
-     "testo_it": "L'esercito degli Stati Uniti lancia un attacco aereo su una piccola barca presumibilmente legata al traffico di droga nell'Oceano Pacifico, uccidendo le due persone a bordo.",
+     "testo_it": "L'esercito americano lancia un attacco missilistico su una piccola barca presumibilmente legata al traffico di droga nell'Oceano Pacifico, uccidendo le due persone a bordo.",
      "contesto_it": [
       "Operazione Southern Spear",
       "Gli Stati Uniti attaccano i presunti trafficanti di droga durante l'operazione Southern Spear"
      ]
     },
     {
-     "testo": "Israeli attacks kill eight people and injure 18 others in Gaza.",
+     "testo": "Israeli military attacks kill eight people and injure 18 others in Gaza.",
      "contesto": [
       "Gaza war"
      ],
@@ -1226,10 +1507,10 @@
       }
      ],
      "link": [
-      "Israel",
+      "Israel Defense Forces",
       "Gaza Strip"
      ],
-     "testo_it": "Gli attacchi israeliani uccidono otto persone e ne feriscono altre 18 a Gaza.",
+     "testo_it": "Gli attacchi militari israeliani uccidono otto persone e ne feriscono altre 18 a Gaza.",
      "contesto_it": [
       "Guerra di Gaza"
      ]
