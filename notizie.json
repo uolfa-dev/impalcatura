@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-17T17:58:01Z",
+ "generato": "2026-12-17T22:13:06Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -90,7 +90,7 @@
        "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
       },
       {
-       "nome": "Korean Air Newsroom",
+       "nome": "Korean Air Newsroom in Korean",
        "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
       },
       {
@@ -127,7 +127,53 @@
      "testo_it": "Il negozio di varietà britannico Poundland viene salvato dalla chiusura in un accordo dell'ultimo minuto che impedisce la chiusura di tutti i suoi negozi nel Regno Unito e in Irlanda e la perdita di circa 10.500 posti di lavoro. I Gordon Brothers confermano che Poundland è stato acquistato da loro dall'imprenditore con sede a Blackburn Mohmed Salim Ismail Patel, co-fondatore del gruppo immobiliare Adhan."
     },
     {
-     "testo": "Rescuers locate fifteen more bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
+     "testo": "A landslide caused by heavy rain kills at least thirteen people and injures twelve others in Huancavelica, Peru, according to the National Institute of Civil Defence.",
+     "contesto": [
+      "2026-2027 El Niño event"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Internazionale",
+       "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/at-least-13-dead-in-peru-landslide-triggered-by-heavy-rains-in-andean-region"
+      }
+     ],
+     "link": [
+      "Landslide",
+      "Huancavelica (Department of Peru)",
+      "Peru",
+      "National Institute of Civil Defence"
+     ],
+     "testo_it": "Una frana causata da forti piogge uccide almeno tredici persone e ne ferisce altre dodici a Huancavelica, in Perù, secondo l'Istituto Nazionale di Protezione Civile.",
+     "contesto_it": [
+      "Evento El Niño (2026-2027)"
+     ]
+    },
+    {
+     "testo": "At least 18 Palestinians and over 160,000 refugee tents are damaged are killed in flooding caused by winter storms in the Gaza Strip.",
+     "contesto": [
+      "Gaza humanitarian crisis"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AA",
+       "url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680"
+      }
+     ],
+     "link": [
+      "Palestinians",
+      "Refugee camp",
+      "Winter storm",
+      "Gaza Strip"
+     ],
+     "testo_it": "Almeno 18 palestinesi e oltre 160.000 tende di rifugiati sono danneggiati sono uccisi in inondazioni causate da tempeste invernali nella Striscia di Gaza.",
+     "contesto_it": [
+      "Crisi umanitaria di Gaza"
+     ]
+    },
+    {
+     "testo": "Rescuers locate fifteen more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -141,10 +187,10 @@
       "West Bengal",
       "India"
      ],
-     "testo_it": "I soccorritori individuano altri quindici corpi all'interno della miniera di carbone Chinakuri ad Asansol, nel Bengala Occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 33."
+     "testo_it": "I soccorritori individuano altri quindici corpi all'interno di una miniera di carbone ad Asansol, nel Bengala occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 33."
     },
     {
-     "testo": "The United States Congress votes to override the veto of Donald Trump on releasing more Epstein files.",
+     "testo": "The United States House of Representatives and the United States Senate both vote to override Donald Trump's veto of the Epstein Files Transparency Act II.",
      "contesto": [
       "Relationship of Donald Trump and Jeffrey Epstein"
      ],
@@ -153,16 +199,45 @@
       {
        "nome": "RTÉ",
        "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/"
+      },
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.co.uk/news/live/cmgqx40vkwwjt"
       }
      ],
      "link": [
-      "United States Congress",
+      "United States House of Representatives",
+      "United States Senate",
       "Donald Trump",
-      "Epstein files"
+      "Epstein Files Transparency Act II"
      ],
-     "testo_it": "Il Congresso degli Stati Uniti vota per ignorare il veto di Donald Trump sul rilascio di altri file di Epstein.",
+     "testo_it": "La Camera dei Rappresentanti degli Stati Uniti e il Senato degli Stati Uniti votano entrambi per ignorare il veto di Donald Trump sull'Epstein Files Transparency Act II.",
      "contesto_it": [
       "Il rapporto di Donald Trump e Jeffrey Epstein"
+     ]
+    },
+    {
+     "testo": "United Kingdom prime minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate.",
+     "contesto": [
+      "Electoral Reform in the United Kingdom"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "CNN",
+       "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
+      }
+     ],
+     "link": [
+      "United Kingdom",
+      "Prime Minister of the United Kingdom",
+      "Andy Burnham",
+      "House of Lords",
+      "Senate"
+     ],
+     "testo_it": "Il primo ministro britannico Andy Burnham annuncia la sua proposta di sostituire la Camera dei Lord non eletta con un Senato eletto.",
+     "contesto_it": [
+      "Riforma elettorale nel Regno Unito"
      ]
     },
     {
@@ -190,6 +265,23 @@
      "contesto_it": [
       "Processo di impeachment di Sara Duterte"
      ]
+    },
+    {
+     "testo": "Gemma Arias-Vasquez becomes the first woman Chief Minister of Gibraltar after the resignation of Fabian Picardo.",
+     "contesto": [],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Euronews",
+       "url": "https://www.euronews.com/2026/12/17/gemma-arias-vasquez-becomes-gibraltars-first-female-chief-minister"
+      }
+     ],
+     "link": [
+      "Gemma Arias-Vasquez",
+      "Chief Minister of Gibraltar",
+      "Fabian Picardo"
+     ],
+     "testo_it": "Gemma Arias-Vasquez diventa la prima donna a ricoprire il ruolo di primo ministro di Gibilterra dopo le dimissioni di Fabian Picardo."
     }
    ]
   },
@@ -461,6 +553,7 @@
      ],
      "link": [
       "Italy",
+      "Social media",
       "Age verification"
      ],
      "testo_it": "L'Italia vieta gli account dei social media ai minori di 13 anni e quelli di 13 e 14 anni devono utilizzare gli account legati ai loro genitori per accedere ai social media. Entro nove mesi, le società di social media devono implementare la verifica dell'età per continuare a operare in Italia."
