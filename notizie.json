@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-17T01:49:14Z",
+ "generato": "2026-12-17T09:59:45Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -24,6 +24,22 @@
     "Raoni Metuktire"
    ],
    "testo_it": "Muore il leader e ambientalista brasiliano Raoni Metuktire."
+  },
+  {
+   "testo": "At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
+    }
+   ],
+   "link": [
+    "2026 Huining earthquake",
+    "Gansu"
+   ],
+   "testo_it": "Almeno 64 persone sono morte in un terremoto di magnitudo 5,4 nella provincia di Gansu, in Cina."
   },
   {
    "testo": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 14 people and injure more than 1,700 others.",
@@ -58,42 +74,6 @@
     "2024 South Korean martial law crisis"
    ],
    "testo_it": "L'Assemblea Nazionale della Corea del Sud vota per mettere sotto accusa il Giudice Capo della Corte Suprema Cho Hee-dae per la sua condotta durante la crisi della legge marziale sudcoreana del 2024."
-  },
-  {
-   "testo": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
-    }
-   ],
-   "link": [
-    "Javokhir Sindarov",
-    "Gukesh Dommaraju",
-    "World Chess Championship 2026"
-   ],
-   "testo_it": "Javokhir Sindarov sconfigge Gukesh Dommaraju per vincere il Campionato del Mondo di Scacchi."
-  },
-  {
-   "testo": "Gadi Eisenkot becomes the prime minister of Israel following a general election and the formation of a coalition government.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Israeli_government_formation"
-    }
-   ],
-   "link": [
-    "Gadi Eisenkot",
-    "Prime Minister of Israel",
-    "2026 Israeli legislative election",
-    "2026 Israeli government formation",
-    "Thirty-eighth government of Israel"
-   ],
-   "testo_it": "Gadi Eisenkot diventa il primo ministro di Israele dopo le elezioni generali e la formazione di un governo di coalizione."
   }
  ],
  "giorni": [
@@ -108,6 +88,14 @@
       {
        "nome": "Yonhap",
        "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
+      },
+      {
+       "nome": "Korean Air Newsroom",
+       "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
+      },
+      {
+       "nome": "NHK",
+       "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
       }
      ],
      "link": [
@@ -115,6 +103,45 @@
       "Korean Air"
      ],
      "testo_it": "Asiana Airlines si fonde con Korean Air dopo aver preso il suo volo finale."
+    },
+    {
+     "testo": "Rescuers locate fifteen more bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+      }
+     ],
+     "link": [
+      "Asansol",
+      "West Bengal",
+      "India"
+     ],
+     "testo_it": "I soccorritori individuano altri quindici corpi all'interno della miniera di carbone Chinakuri ad Asansol, nel Bengala Occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 33."
+    },
+    {
+     "testo": "Vice President of the Philippines Sara Duterte is convicted for betrayal of public trust and culpable violation of the Constitution of the Philippines, removed from her position, and perpetually disqualified from holding public office.",
+     "contesto": [
+      "Impeachment trial of Sara Duterte"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Rappler",
+       "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+      }
+     ],
+     "link": [
+      "Vice President of the Philippines",
+      "Sara Duterte",
+      "Constitution of the Philippines"
+     ],
+     "testo_it": "La vicepresidente delle Filippine Sara Duterte è condannata per tradimento della fiducia pubblica e violazione colpevole della Costituzione delle Filippine, rimossa dalla sua posizione, e perennemente squalificata dallo svolgimento di cariche pubbliche.",
+     "contesto_it": [
+      "Processo di impeachment di Sara Duterte"
+     ]
     }
    ]
   },
@@ -359,6 +386,22 @@
      "testo_it": "I funzionari sanitari kenioti riferiscono che almeno cinque persone sono morte e altre 23 sono state ricoverate in ospedale dopo aver consumato carne di ippopotamo contaminata dall'antrace, con circa 1.456 persone esposte alla malattia."
     },
     {
+     "testo": "Italy bans social media accounts for those younger than 13, and those aged 13 and 14 must use accounts linked to their parents to access social media. Within nine months, social media companies must implement age verification to continue operating in Italy.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Reuters via The Straits Times",
+       "url": "https://www.straitstimes.com/world/europe/italy-joins-global-crackdown-on-childrens-social-media-use"
+      }
+     ],
+     "link": [
+      "Italy",
+      "Age verification"
+     ],
+     "testo_it": "L'Italia vieta gli account dei social media ai minori di 13 anni e quelli di 13 e 14 anni devono utilizzare gli account legati ai loro genitori per accedere ai social media. Entro nove mesi, le società di social media devono implementare la verifica dell'età per continuare a operare in Italia."
+    },
+    {
      "testo": "Dominicans vote to elect 21 members of the House of Assembly. Incumbent prime minister Roosevelt Skerrit wins a seventh term in office following a sixth consecutive Labour victory.",
      "contesto": [
       "2026 Dominican general election"
@@ -411,6 +454,33 @@
      "testo_it": "L'Assemblea nazionale della Republika Srpska, la regione a maggioranza serba in Bosnia-Erzegovina, vota 56-13 con tre astensioni per eleggere Igor Dodik come nuovo primo ministro per succedere a Savo Minić, che divenne presidente dopo le elezioni generali.",
      "contesto_it": [
       "Elezioni generali della Repubblica Srpska (2026)"
+     ]
+    },
+    {
+     "testo": "In association football, French club Paris Saint-Germain win their second consecutive FIFA Intercontinental Cup after defeating South African club Mamelodi Sundowns 2–0 in the final at the Ahmad bin Ali Stadium in Al Rayyan, Qatar.",
+     "contesto": [
+      "2026 FIFA Intercontinental Cup"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "BBC",
+       "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt"
+      }
+     ],
+     "link": [
+      "Association football",
+      "Paris Saint-Germain FC",
+      "FIFA Intercontinental Cup",
+      "Mamelodi Sundowns F.C.",
+      "2026 FIFA Intercontinental Cup final",
+      "Ahmad bin Ali Stadium",
+      "Al Rayyan (city)",
+      "Qatar"
+     ],
+     "testo_it": "Nel calcio associativo, il club francese Paris Saint-Germain ha vinto la sua seconda Coppa Intercontinentale FIFA consecutiva dopo aver sconfitto il club sudafricano Mamelodi Sundowns per 2-0 in finale all'Ahmad bin Ali Stadium di Al Rayyan, Qatar.",
+     "contesto_it": [
+      "Coppa Intercontinentale FIFA (2026)"
      ]
     }
    ]
