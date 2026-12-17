@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-17T09:59:45Z",
+ "generato": "2026-12-17T17:58:01Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -81,7 +81,7 @@
    "data": "2026-12-17",
    "voci": [
     {
-     "testo": "Asiana Airlines merges with Korean Air after taking its final flight.",
+     "testo": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
      "contesto": [],
      "categoria": "Business and economy",
      "fonti": [
@@ -99,10 +99,32 @@
       }
      ],
      "link": [
+      "South Korea",
       "Asiana Airlines",
       "Korean Air"
      ],
-     "testo_it": "Asiana Airlines si fonde con Korean Air dopo aver preso il suo volo finale."
+     "testo_it": "La compagnia aerea sudcoreana Asiana Airlines si fonde con Korean Air dopo aver preso il suo volo finale."
+    },
+    {
+     "testo": "British variety store Poundland is rescued from closure in a last-minute deal preventing the closure of all its stores in the United Kingdom and Ireland and the loss of around 10,500 jobs. The Gordon Brothers confirm that Poundland was bought from them by Blackburn-based businessman Mohmed Salim Ismail Patel, co-founder of the Adhan property group.",
+     "contesto": [],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo"
+      }
+     ],
+     "link": [
+      "United Kingdom",
+      "Variety store",
+      "Poundland",
+      "United Kingdom",
+      "Republic of Ireland",
+      "Gordon Brothers",
+      "Blackburn"
+     ],
+     "testo_it": "Il negozio di varietà britannico Poundland viene salvato dalla chiusura in un accordo dell'ultimo minuto che impedisce la chiusura di tutti i suoi negozi nel Regno Unito e in Irlanda e la perdita di circa 10.500 posti di lavoro. I Gordon Brothers confermano che Poundland è stato acquistato da loro dall'imprenditore con sede a Blackburn Mohmed Salim Ismail Patel, co-fondatore del gruppo immobiliare Adhan."
     },
     {
      "testo": "Rescuers locate fifteen more bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
@@ -122,12 +144,38 @@
      "testo_it": "I soccorritori individuano altri quindici corpi all'interno della miniera di carbone Chinakuri ad Asansol, nel Bengala Occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 33."
     },
     {
+     "testo": "The United States Congress votes to override the veto of Donald Trump on releasing more Epstein files.",
+     "contesto": [
+      "Relationship of Donald Trump and Jeffrey Epstein"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "RTÉ",
+       "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/"
+      }
+     ],
+     "link": [
+      "United States Congress",
+      "Donald Trump",
+      "Epstein files"
+     ],
+     "testo_it": "Il Congresso degli Stati Uniti vota per ignorare il veto di Donald Trump sul rilascio di altri file di Epstein.",
+     "contesto_it": [
+      "Il rapporto di Donald Trump e Jeffrey Epstein"
+     ]
+    },
+    {
      "testo": "Vice President of the Philippines Sara Duterte is convicted for betrayal of public trust and culpable violation of the Constitution of the Philippines, removed from her position, and perpetually disqualified from holding public office.",
      "contesto": [
       "Impeachment trial of Sara Duterte"
      ],
      "categoria": "Politics and elections",
      "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
+      },
       {
        "nome": "Rappler",
        "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
@@ -208,7 +256,7 @@
      ]
     },
     {
-     "testo": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon.",
+     "testo": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 others are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon.",
      "contesto": [
       "Middle Eastern crisis",
       "Israeli invasion of Syria"
@@ -224,11 +272,11 @@
       "Nepal",
       "United Nations",
       "United Nations peacekeeping",
-      "Israel",
+      "Israel Defense Forces",
       "Artillery",
       "Mount Hermon"
      ],
-     "testo_it": "Quattro peacekeeper nepalesi delle Nazioni Unite (ONU) vengono uccisi e 15 feriti dopo che un proiettile di artiglieria israeliana colpisce un posto delle Nazioni Unite vicino al Monte Hermon.",
+     "testo_it": "Quattro peacekeeper nepalesi delle Nazioni Unite (ONU) vengono uccisi e altri 15 feriti dopo che un proiettile di artiglieria israeliana colpisce un posto delle Nazioni Unite vicino al Monte Hermon.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Invasione israeliana della Siria"
@@ -282,6 +330,22 @@
      "contesto_it": [
       "Insurgency in Friuli Venezia Giulia"
      ]
+    },
+    {
+     "testo": "Shadow library Anna's Archive announces the end of its operations following an enforcement action.",
+     "contesto": [],
+     "categoria": "Arts and culture",
+     "fonti": [
+      {
+       "nome": "TorrentFreak",
+       "url": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/"
+      }
+     ],
+     "link": [
+      "Shadow library",
+      "Anna's Archive"
+     ],
+     "testo_it": "La biblioteca ombra Anna's Archive annuncia la fine delle sue operazioni a seguito di un'azione di esecuzione."
     },
     {
      "testo": "India and the European Union sign a free trade agreement in Brussels, Belgium, following nearly two decades of negotiations.",
@@ -470,8 +534,10 @@
      ],
      "link": [
       "Association football",
+      "Football in France",
       "Paris Saint-Germain FC",
       "FIFA Intercontinental Cup",
+      "Soccer in South Africa",
       "Mamelodi Sundowns F.C.",
       "2026 FIFA Intercontinental Cup final",
       "Ahmad bin Ali Stadium",
