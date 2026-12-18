@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-17T22:13:06Z",
+ "generato": "2026-12-18T05:32:03Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -58,7 +58,7 @@
    "testo_it": "Esplosioni in un impianto di produzione di esplosivi a Barič, in Serbia, uccidono almeno 14 persone e ne feriscono più di 1.700."
   },
   {
-   "testo": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 South Korean martial law crisis.",
+   "testo": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 martial law crisis.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
@@ -73,29 +73,158 @@
     "Cho Hee-dae",
     "2024 South Korean martial law crisis"
    ],
-   "testo_it": "L'Assemblea Nazionale della Corea del Sud vota per mettere sotto accusa il Giudice Capo della Corte Suprema Cho Hee-dae per la sua condotta durante la crisi della legge marziale sudcoreana del 2024."
+   "testo_it": "L'Assemblea Nazionale della Corea del Sud vota per mettere sotto accusa il Giudice Capo della Corte Suprema Cho Hee-dae per la sua condotta durante la crisi della legge marziale del 2024."
   }
  ],
  "giorni": [
   {
+   "data": "2026-12-18",
+   "voci": []
+  },
+  {
    "data": "2026-12-17",
    "voci": [
+    {
+     "testo": "Iran attacks at least eight tankers in 24 hours, the most in a single day since the start of the war.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Iran war",
+      "2026 Strait of Hormuz crisis"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera and AFP",
+       "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+      }
+     ],
+     "link": [
+      "Iran",
+      "Tanker (ship)"
+     ],
+     "testo_it": "L'Iran attacca almeno otto petroliere in 24 ore, il massimo in un solo giorno dall'inizio della guerra.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran (2026)",
+      "Stretto di Hormuz (2026)"
+     ]
+    },
+    {
+     "testo": "Protests are held by residents in Taiz, Yemen, against the government's failure to break the siege of the city by the Houthis.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "2026 Yemen offensives"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The National",
+       "url": "https://www.thenationalnews.com/news/mena/2026/12/17/protests-in-yemens-taiz-as-un-warns-of-humanitarian-catastrophe/"
+      }
+     ],
+     "link": [
+      "Taiz",
+      "Yemen",
+      "Presidential Leadership Council",
+      "Siege of Taiz",
+      "Houthis"
+     ],
+     "testo_it": "Le proteste sono tenute dai residenti a Taiz, Yemen, contro il fallimento del governo di rompere l'assedio della città da parte degli Houthi.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Yemen offensive (2026)"
+     ]
+    },
+    {
+     "testo": "Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that Djibouti's navy and coast guard are conducting a search and rescue operation with the assistance of French forces in the country.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Red Sea crisis, Djibouti–France relations"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
+      }
+     ],
+     "link": [
+      "President of Djibouti",
+      "Ismaïl Omar Guelleh",
+      "Djibouti",
+      "Djiboutian Navy",
+      "Djiboutian Coast Guard",
+      "Search and rescue",
+      "French forces in Djibouti"
+     ],
+     "testo_it": "Il presidente di Gibuti Ismaïl Omar Guelleh annuncia che sette persone sono scomparse dopo l'attacco del giorno precedente sulla petroliera Lilac e che la marina e la guardia costiera di Gibuti stanno conducendo un'operazione di ricerca e soccorso con l'assistenza delle forze francesi nel paese.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Crisi del Mar Rosso, relazioni Gibuti-Francia"
+     ]
+    },
+    {
+     "testo": "The Malian military announces it rescued 18 Chinese mining workers after they were abducted by an unidentified armed group from two Chinese-owned mining sites in the Bougouni Region.",
+     "contesto": [
+      "War in the Sahel, China–Mali relations"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
+      }
+     ],
+     "link": [
+      "Mali",
+      "Malian Armed Forces",
+      "China",
+      "Mining industry of China",
+      "Mining industry of Mali",
+      "Bougouni Region"
+     ],
+     "testo_it": "L'esercito malese annuncia di aver salvato 18 minatori cinesi dopo essere stati rapiti da un gruppo armato non identificato da due siti minerari di proprietà cinese nella regione di Bougouni.",
+     "contesto_it": [
+      "Guerra nel Sahel, relazioni Cina-Mali"
+     ]
+    },
+    {
+     "testo": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, left one soldier killed and three more wounded.",
+     "contesto": [
+      "Colombian conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Revista Semana",
+       "url": "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/"
+      }
+     ],
+     "link": [
+      "Drone warfare",
+      "Military Forces of Colombia",
+      "Yumbo",
+      "Valle del Cauca Department"
+     ],
+     "testo_it": "Un attacco con un drone contro un avamposto militare a Yumbo, nel dipartimento della Valle del Cauca, ha causato la morte di un soldato e altri tre feriti.",
+     "contesto_it": [
+      "Conflitto colombiano"
+     ]
+    },
     {
      "testo": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
      "contesto": [],
      "categoria": "Business and economy",
      "fonti": [
       {
-       "nome": "Yonhap",
-       "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
-      },
-      {
-       "nome": "Korean Air Newsroom in Korean",
-       "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
-      },
-      {
        "nome": "NHK",
        "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
+      },
+      {
+       "nome": "Yonhap",
+       "url": "https://en.yna.co.kr/view/AEN20261216002551320"
       }
      ],
      "link": [
@@ -127,30 +256,46 @@
      "testo_it": "Il negozio di varietà britannico Poundland viene salvato dalla chiusura in un accordo dell'ultimo minuto che impedisce la chiusura di tutti i suoi negozi nel Regno Unito e in Irlanda e la perdita di circa 10.500 posti di lavoro. I Gordon Brothers confermano che Poundland è stato acquistato da loro dall'imprenditore con sede a Blackburn Mohmed Salim Ismail Patel, co-fondatore del gruppo immobiliare Adhan."
     },
     {
-     "testo": "A landslide caused by heavy rain kills at least thirteen people and injures twelve others in Huancavelica, Peru, according to the National Institute of Civil Defence.",
+     "testo": "Nigeria experiences a major widespread power outage across the country following the failure of the national power grid.",
+     "contesto": [],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/nigeria-electricity-power-grid-collapse-blackout-622ef37ceca68c456f36c0c2e4c375ec"
+      }
+     ],
+     "link": [
+      "Nigeria",
+      "Power outage",
+      "Electricity sector in Nigeria"
+     ],
+     "testo_it": "La Nigeria subisce una grave interruzione di corrente diffusa in tutto il paese a seguito del fallimento della rete elettrica nazionale."
+    },
+    {
+     "testo": "Nineteen people are killed, including eight children, and 12 more injured during a landslide caused by heavy rain in Huancavelica, Peru.",
      "contesto": [
-      "2026-2027 El Niño event"
+      "2026–2027 El Niño event"
      ],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "Internazionale",
-       "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/at-least-13-dead-in-peru-landslide-triggered-by-heavy-rains-in-andean-region"
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/business/environment/least-13-dead-peru-landslide-triggered-by-heavy-rains-andean-region-2026-12-17/"
       }
      ],
      "link": [
       "Landslide",
       "Huancavelica (Department of Peru)",
-      "Peru",
-      "National Institute of Civil Defence"
+      "Peru"
      ],
-     "testo_it": "Una frana causata da forti piogge uccide almeno tredici persone e ne ferisce altre dodici a Huancavelica, in Perù, secondo l'Istituto Nazionale di Protezione Civile.",
+     "testo_it": "Diciannove persone sono morte, tra cui otto bambini, e altri 12 feriti durante una frana causata da forti piogge a Huancavelica, in Perù.",
      "contesto_it": [
       "Evento El Niño (2026-2027)"
      ]
     },
     {
-     "testo": "At least 18 Palestinians and over 160,000 refugee tents are damaged are killed in flooding caused by winter storms in the Gaza Strip.",
+     "testo": "At least 18 Palestinians are killed and over 160,000 refugee tents are damaged in flooding caused by winter storms in the Gaza Strip.",
      "contesto": [
       "Gaza humanitarian crisis"
      ],
@@ -167,7 +312,7 @@
       "Winter storm",
       "Gaza Strip"
      ],
-     "testo_it": "Almeno 18 palestinesi e oltre 160.000 tende di rifugiati sono danneggiati sono uccisi in inondazioni causate da tempeste invernali nella Striscia di Gaza.",
+     "testo_it": "Almeno 18 palestinesi vengono uccisi e oltre 160.000 tende di rifugiati sono danneggiate dalle inondazioni causate dalle tempeste invernali nella Striscia di Gaza.",
      "contesto_it": [
       "Crisi umanitaria di Gaza"
      ]
@@ -190,39 +335,92 @@
      "testo_it": "I soccorritori individuano altri quindici corpi all'interno di una miniera di carbone ad Asansol, nel Bengala occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 33."
     },
     {
-     "testo": "The United States House of Representatives and the United States Senate both vote to override Donald Trump's veto of the Epstein Files Transparency Act II.",
+     "testo": "The Woolwich Crown Court in the United Kingdom sentences two Iranian men to four and nine years in prison respectively after convicting them of spying on Iran International journalists in London to assist the Islamic Revolutionary Guard Corps.",
+     "contesto": [
+      "Iran–United Kingdom relations"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-50ed14bae827a5213a9731840204b694"
+      }
+     ],
+     "link": [
+      "Woolwich Crown Court",
+      "United Kingdom",
+      "Iran",
+      "Espionage",
+      "Iran International",
+      "London",
+      "Islamic Revolutionary Guard Corps"
+     ],
+     "testo_it": "La Corte della Corona di Woolwich nel Regno Unito condanna due uomini iraniani a quattro e nove anni di carcere, rispettivamente, dopo averli condannati a spiare i giornalisti iraniani internazionali a Londra per assistere il Corpo delle Guardie Rivoluzionarie Islamiche.",
+     "contesto_it": [
+      "Relazioni Iran-Regno Unito"
+     ]
+    },
+    {
+     "testo": "The United States Congress votes to override president Donald Trump's veto of the Epstein Files Transparency Act II.",
      "contesto": [
       "Relationship of Donald Trump and Jeffrey Epstein"
      ],
      "categoria": "Law and crime",
      "fonti": [
       {
-       "nome": "RTÉ",
-       "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/"
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
       },
       {
-       "nome": "BBC News",
-       "url": "https://www.bbc.co.uk/news/live/cmgqx40vkwwjt"
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
       }
      ],
      "link": [
-      "United States House of Representatives",
-      "United States Senate",
+      "United States",
+      "United States Congress",
+      "President of the United States",
       "Donald Trump",
+      "Veto power in the United States",
       "Epstein Files Transparency Act II"
      ],
-     "testo_it": "La Camera dei Rappresentanti degli Stati Uniti e il Senato degli Stati Uniti votano entrambi per ignorare il veto di Donald Trump sull'Epstein Files Transparency Act II.",
+     "testo_it": "Il Congresso degli Stati Uniti vota per ignorare il veto del presidente Donald Trump sull'Epstein Files Transparency Act II.",
      "contesto_it": [
       "Il rapporto di Donald Trump e Jeffrey Epstein"
      ]
     },
     {
-     "testo": "United Kingdom prime minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate.",
+     "testo": "The Iraqi Counter Terrorism Service seizes 181 drones and other military equipment at a warehouse in Baghdad, Iraq, amid a crackdown on Kata'ib Hezbollah and other Iran-backed Iraqi militias.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via Iran International",
+       "url": "https://www.iranintl.com/en/202612178860"
+      }
+     ],
+     "link": [
+      "Iraqi Counter Terrorism Service",
+      "Baghdad",
+      "Iraq",
+      "Kata'ib Hezbollah",
+      "Iran",
+      "Iraqi militias"
+     ],
+     "testo_it": "Il servizio antiterrorismo iracheno sequestra 181 droni e altre attrezzature militari in un magazzino a Baghdad, in Iraq, in mezzo a una repressione su Kata'ib Hezbollah e altre milizie irachene sostenute dall'Iran."
+    },
+    {
+     "testo": "British prime minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate.",
      "contesto": [
-      "Electoral Reform in the United Kingdom"
+      "Electoral reform in the United Kingdom",
+      "Proposed replacement of the House of Lords"
      ],
      "categoria": "Politics and elections",
      "fonti": [
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/c50mddrpy3j4o"
+      },
       {
        "nome": "CNN",
        "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
@@ -237,11 +435,12 @@
      ],
      "testo_it": "Il primo ministro britannico Andy Burnham annuncia la sua proposta di sostituire la Camera dei Lord non eletta con un Senato eletto.",
      "contesto_it": [
-      "Riforma elettorale nel Regno Unito"
+      "Riforma elettorale nel Regno Unito",
+      "Proposta di sostituzione della Camera dei Lord"
      ]
     },
     {
-     "testo": "Vice President of the Philippines Sara Duterte is convicted for betrayal of public trust and culpable violation of the Constitution of the Philippines, removed from her position, and perpetually disqualified from holding public office.",
+     "testo": "The Philippine Senate votes 15–4–1 to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually disqualifying her from holding public office.",
      "contesto": [
       "Impeachment trial of Sara Duterte"
      ],
@@ -257,17 +456,20 @@
       }
      ],
      "link": [
+      "Philippines",
+      "Senate of the Philippines",
       "Vice President of the Philippines",
       "Sara Duterte",
+      "Corruption in the Philippines",
       "Constitution of the Philippines"
      ],
-     "testo_it": "La vicepresidente delle Filippine Sara Duterte è condannata per tradimento della fiducia pubblica e violazione colpevole della Costituzione delle Filippine, rimossa dalla sua posizione, e perennemente squalificata dallo svolgimento di cariche pubbliche.",
+     "testo_it": "Il Senato filippino vota 15-4-1 per condannare la vicepresidente Sara Duterte per tradimento della fiducia pubblica e violazione colpevole della costituzione, rimuovendola dalla posizione, e squalificandola perpetuamente dallo svolgimento di cariche pubbliche.",
      "contesto_it": [
       "Processo di impeachment di Sara Duterte"
      ]
     },
     {
-     "testo": "Gemma Arias-Vasquez becomes the first woman Chief Minister of Gibraltar after the resignation of Fabian Picardo.",
+     "testo": "Gemma Arias-Vasquez becomes the first woman chief minister of Gibraltar after the resignation of Fabian Picardo.",
      "contesto": [],
      "categoria": "Politics and elections",
      "fonti": [
@@ -279,9 +481,10 @@
      "link": [
       "Gemma Arias-Vasquez",
       "Chief Minister of Gibraltar",
+      "Gibraltar",
       "Fabian Picardo"
      ],
-     "testo_it": "Gemma Arias-Vasquez diventa la prima donna a ricoprire il ruolo di primo ministro di Gibilterra dopo le dimissioni di Fabian Picardo."
+     "testo_it": "Gemma Arias-Vasquez diventa la prima donna capo ministro di Gibilterra dopo le dimissioni di Fabian Picardo."
     }
    ]
   },
@@ -317,7 +520,7 @@
      ]
     },
     {
-     "testo": "Four seafarers go missing when a Dominica-flagged tanker sinks off Djibouti, near the Strait of Bab al-Mandab, due to an attack attributed to the Houthis. A search and rescue operation is being coordinated by the Djiboutian Coast Guard.",
+     "testo": "Seven seafarers go missing when a Dominica-flagged tanker sinks off Djibouti, near the Strait of Bab al-Mandab, due to an attack attributed to the Houthis. A search and rescue operation is being coordinated by the Djiboutian Coast Guard.",
      "contesto": [
       "Middle Eastern crisis",
       "Red Sea crisis"
@@ -331,6 +534,10 @@
       {
        "nome": "Arab News",
        "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
+      },
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
       }
      ],
      "link": [
@@ -341,7 +548,7 @@
       "Search and rescue",
       "Djiboutian Coast Guard"
      ],
-     "testo_it": "Quattro marittimi scompaiono quando una petroliera battente bandiera dominicana affonda al largo di Gibuti, vicino allo Stretto di Bab al-Mandab, a causa di un attacco attribuito agli Houthi. Un'operazione di ricerca e soccorso è coordinata dalla Guardia Costiera di Gibuti.",
+     "testo_it": "Sette marittimi scompaiono quando una petroliera battente bandiera dominicana affonda al largo di Gibuti, vicino allo Stretto di Bab al-Mandab, a causa di un attacco attribuito agli Houthi. Un'operazione di ricerca e soccorso è coordinata dalla Guardia Costiera di Gibuti.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Crisi del Mar Rosso"
@@ -781,32 +988,6 @@
      ]
     },
     {
-     "testo": "The casualty toll for the Mw 5.4 earthquake in Ningxia and Gansu, China, increases to 62 people killed and over 150 others injured.",
-     "contesto": [
-      "2026 Huining earthquake"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AFP via Hong Kong Free Press",
-       "url": "https://hongkongfp.com/2026/12/15/earthquake-kills-62-injures-almost-150-in-chinas-freezing-northwest/"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
-      }
-     ],
-     "link": [
-      "Ningxia",
-      "Gansu",
-      "China"
-     ],
-     "testo_it": "Il bilancio delle vittime per il terremoto di Mw 5,4 a Ningxia e Gansu, in Cina, aumenta a 62 persone uccise e oltre 150 feriti.",
-     "contesto_it": [
-      "Terremoto di Huining (2026)"
-     ]
-    },
-    {
      "testo": "Seven suspected migrants, including six Ethiopians and a Zambian, are found drowned in the Zambezi River in Kazungula, Zambia, near the border with Botswana.",
      "contesto": [
       "Intra-African migration"
@@ -885,6 +1066,26 @@
       "Masbate"
      ],
      "testo_it": "Il numero di tartarughe marine morte recuperate attraverso Romblon, nelle Filippine, sale a 143. Inoltre, altre sei sono state trovate a Oriental Mindoro e tre a Masbate."
+    },
+    {
+     "testo": "President Abelardo de la Espriella formally severs diplomatic relations with Cuba and Nicaragua, ordering both countries' diplomatic personnel to leave within 24 hours.",
+     "contesto": [
+      "Colombia–Cuba relations, Colombia–Nicaragua relations"
+     ],
+     "categoria": "International relations",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
+      }
+     ],
+     "link": [
+      "Abelardo de la Espriella"
+     ],
+     "testo_it": "Il presidente Abelardo de la Espriella ha formalmente separato le relazioni diplomatiche con Cuba e il Nicaragua, ordinando al personale diplomatico di entrambi i paesi di andarsene entro 24 ore.",
+     "contesto_it": [
+      "Relazioni Colombia-Cuba, relazioni Colombia-Nicaragua"
+     ]
     },
     {
      "testo": "The Philippine anti-graft court convicts detained businesswoman Janet Lim-Napoles, four of her employees, and four former officials of the Department of Agrarian Reform of 97 counts of malversation and 97 counts of graft, and sentences them to prison terms of up to 40 years in relation to the illegal disbursement of Malampaya funds in 2009.",
@@ -982,6 +1183,24 @@
      "contesto_it": [
       "L'uccisione di Leif Tore Haukås"
      ]
+    },
+    {
+     "testo": "Baltasar Ebang Engonga, former director of Equatorial Guinea's National Financial Investigation Agency, leaves a prison in Malabo after serving approximately 16 months of an eight-year sentence for embezzlement. His lawyer does not disclose the circumstances of his release.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261217-corruption-convicted-eq-guinea-official-in-cheating-sex-tapes-scandal-freed"
+      }
+     ],
+     "link": [
+      "Baltasar Ebang Engonga",
+      "Equatorial Guinea",
+      "Malabo",
+      "Embezzlement"
+     ],
+     "testo_it": "Baltasar Ebang Engonga, ex direttore della National Financial Investigation Agency della Guinea Equatoriale, lascia una prigione a Malabo dopo aver scontato circa 16 mesi di una condanna a otto anni per appropriazione indebita."
     }
    ]
   },
@@ -1769,262 +1988,6 @@
       "Hyundai"
      ],
      "testo_it": "In tiro con l'arco, la russa Aldar Tsybikzhapov vince l'oro alla I Archery Singapore Stage della 2027 Hyundai Indoor Archery World Series"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-11",
-   "voci": [
-    {
-     "testo": "Russian airstrikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Zaporizhzhia strikes, Russian attacks on civilians in the Russo-Ukrainian war"
-     ],
-     "categoria": "Armed attacks and conflicts",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/cm782y0v445do"
-      }
-     ],
-     "link": [
-      "Russian Armed Forces",
-      "Airstrike",
-      "Zaporizhzhia",
-      "Ukraine"
-     ],
-     "testo_it": "Attacchi aerei russi su due autobus uccidono 25 persone a Zaporizhzhia, in Ucraina.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Attacchi di Zaporizhia, attacchi russi contro i civili nella guerra russo-ucraina"
-     ]
-    },
-    {
-     "testo": "A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian Army.",
-     "contesto": [
-      "Russo-Ukrainian war"
-     ],
-     "categoria": "Armed attacks and conflicts",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/videos/cqp86rd69d7ko"
-      }
-     ],
-     "link": [
-      "Car bomb",
-      "Kyiv",
-      "Ukrainian Ground Forces"
-     ],
-     "testo_it": "Un'autobomba a Kiev, in Ucraina, esplode e uccide quattro persone, tra cui tre alti ufficiali dell'esercito ucraino.",
-     "contesto_it": [
-      "Guerra russo-ucraina"
-     ]
-    },
-    {
-     "testo": "The American military launches a missile strike on a small boat allegedly linked to drug smuggling in the Pacific Ocean, killing the two people on board.",
-     "contesto": [
-      "Operation Southern Spear",
-      "United States strikes on alleged drug traffickers during Operation Southern Spear"
-     ],
-     "categoria": "Armed attacks and conflicts",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/drug-traffickers-trump-military-strikes-boat-smuggling-171e6c11ec4aa4860a022bc265879d5f"
-      }
-     ],
-     "link": [
-      "United States",
-      "United States Armed Forces",
-      "Illegal drug trade in Latin America",
-      "Pacific Ocean"
-     ],
-     "testo_it": "L'esercito americano lancia un attacco missilistico su una piccola barca presumibilmente legata al traffico di droga nell'Oceano Pacifico, uccidendo le due persone a bordo.",
-     "contesto_it": [
-      "Operazione Southern Spear",
-      "Gli Stati Uniti attaccano i presunti trafficanti di droga durante l'operazione Southern Spear"
-     ]
-    },
-    {
-     "testo": "Israeli military attacks kill eight people and injure 18 others in Gaza.",
-     "contesto": [
-      "Gaza war"
-     ],
-     "categoria": "Armed attacks and conflicts",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/vryjwf?update=5235178"
-      }
-     ],
-     "link": [
-      "Israel Defense Forces",
-      "Gaza Strip"
-     ],
-     "testo_it": "Gli attacchi militari israeliani uccidono otto persone e ne feriscono altre 18 a Gaza.",
-     "contesto_it": [
-      "Guerra di Gaza"
-     ]
-    },
-    {
-     "testo": "A Somali Armed Forces helicopter crashes near Baidoa, South West State, Somalia, killing thirteen people.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/thirteen-people-die-somalia-after-helicopter-crash-defence-ministry-says-2026-12-11/"
-      }
-     ],
-     "link": [
-      "Somali Armed Forces",
-      "Baidoa",
-      "South West State of Somalia",
-      "Somalia"
-     ],
-     "testo_it": "Un elicottero delle forze armate somale si schianta vicino a Baidoa, nello stato sud-occidentale della Somalia, uccidendo tredici persone."
-    },
-    {
-     "testo": "The Peruvian health ministry reports 154,415 dengue cases and 193 deaths in 2026, more than triple the 2025 figures. The government plans to declare a public health emergency.",
-     "contesto": [],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/peru-dengue-deaths-surge-amid-el-nino-fueled-heat-and-rain"
-      }
-     ],
-     "link": [
-      "Peru",
-      "Ministry of Health (Peru)",
-      "Dengue",
-      "Government of Peru"
-     ],
-     "testo_it": "Il ministero della Salute peruviano riporta 154.415 casi di dengue e 193 morti nel 2026, più del triplo dei dati del 2025. Il governo prevede di dichiarare un'emergenza sanitaria pubblica."
-    },
-    {
-     "testo": "Australian hardware chain Bunnings announces 70,000 customers' records have been hacked.",
-     "contesto": [
-      "2026 Australian cyberattacks"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
-      }
-     ],
-     "link": [
-      "Australia",
-      "Bunnings"
-     ],
-     "testo_it": "La catena di hardware australiana Bunnings annuncia che i record di 70.000 clienti sono stati violati.",
-     "contesto_it": [
-      "Attacchi informatici australiani (2026)"
-     ]
-    },
-    {
-     "testo": "A neo-Nazi opens fire at an Islamic center in Milwaukee, Wisconsin, United States, killing a 21-year-old man and injuring another person. The perpetrator, a 19-year-old man, is shot dead by an armed civilian.",
-     "contesto": [
-      "2026 Milwaukee mosque shooting"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
-      }
-     ],
-     "link": [
-      "Neo-Nazism",
-      "Mosque",
-      "Milwaukee",
-      "Wisconsin",
-      "United States"
-     ],
-     "testo_it": "Un neonazista apre il fuoco in un centro islamico a Milwaukee, Wisconsin, Stati Uniti, uccidendo un uomo di 21 anni e ferendo un'altra persona. L'autore, un uomo di 19 anni, viene ucciso da un civile armato.",
-     "contesto_it": [
-      "sparatoria alla moschea di Milwaukee (2026)"
-     ]
-    },
-    {
-     "testo": "Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly.",
-     "contesto": [
-      "2026 Indonesian vice-presidential election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/indonesia-prabowo-widodo-parliament-raka-943d5190d8b067e78798542813d91e45"
-      }
-     ],
-     "link": [
-      "Indonesia",
-      "Ministry of Agriculture (Indonesia)",
-      "Andi Amran Sulaiman",
-      "Vice President of Indonesia",
-      "People's Consultative Assembly"
-     ],
-     "testo_it": "Il ministro dell'agricoltura indonesiano Andi Amran Sulaiman viene eletto vicepresidente dall'Assemblea consultiva del popolo.",
-     "contesto_it": [
-      "Elezioni vicepresidentiali indonesiane (2026)"
-     ]
-    },
-    {
-     "testo": "In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's record of ten consecutive Grand Prix victories.",
-     "contesto": [
-      "2026–27 ISU Grand Prix of Figure Skating",
-      "2026–27 Grand Prix of Figure Skating Final"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/malinin-reprises-signature-quad-axel-win-isu-grand-prix-final"
-      }
-     ],
-     "link": [
-      "Figure skating",
-      "Figure skating in the United States",
-      "Ilia Malinin",
-      "ISU Grand Prix Final",
-      "Chongqing",
-      "China",
-      "Nathan Chen",
-      "ISU Grand Prix of Figure Skating"
-     ],
-     "testo_it": "Nel pattinaggio di figura, la pattinatrice americana Ilia Malinin vince il suo quarto titolo maschile consecutivo ISU Grand Prix Final a Chongqing, in Cina, con 298,23 punti, eguagliando il record di dieci vittorie consecutive del connazionale Nathan Chen.",
-     "contesto_it": [
-      "ISU Gran Premio di pattinaggio di figura (2026-27)",
-      "Gran Premio della finale di pattinaggio di figura (2026-27)"
-     ]
-    },
-    {
-     "testo": "The Wrestling Federation of India suspends wrestler Vinesh Phogat, who led protests against its leadership in 2023, for six months over disciplinary matters, including her failure to meet weight requirements at the 2024 Summer Olympics.",
-     "contesto": [
-      "2023 Indian wrestlers' protest"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261211-indian-wrestler-who-spearheaded-protests-banned-for-six-months"
-      }
-     ],
-     "link": [
-      "Wrestling Federation of India",
-      "India",
-      "Wrestling in India",
-      "Vinesh Phogat",
-      "2024 Summer Olympics"
-     ],
-     "testo_it": "La Wrestling Federation of India sospende il wrestler Vinesh Phogat, che ha guidato le proteste contro la sua leadership nel 2023, per sei mesi per questioni disciplinari, tra cui la sua incapacità di soddisfare i requisiti di peso alle Olimpiadi estive del 2024.",
-     "contesto_it": [
-      "Protesta dei lottatori indiani (2023)"
-     ]
     }
    ]
   }
