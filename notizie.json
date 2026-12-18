@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-18T05:32:03Z",
+ "generato": "2026-12-18T12:57:15Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -79,13 +79,37 @@
  "giorni": [
   {
    "data": "2026-12-18",
-   "voci": []
+   "voci": [
+    {
+     "testo": "Rescuers locate six more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 42.",
+     "contesto": [
+      "2026 Kulti coal mine disaster"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
+      }
+     ],
+     "link": [
+      "Coal mining",
+      "Asansol",
+      "West Bengal",
+      "India"
+     ],
+     "testo_it": "I soccorritori individuano altri sei corpi all'interno di una miniera di carbone ad Asansol, nel Bengala occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 42.",
+     "contesto_it": [
+      "Disastro delle miniere di carbone di Kulti (2026)"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-17",
    "voci": [
     {
-     "testo": "Iran attacks at least eight tankers in 24 hours, the most in a single day since the start of the war.",
+     "testo": "Iran attacks at least eight tankers transiting the Strait of Hormuz in the past 24 hours, the most in a single day since the start of the war.",
      "contesto": [
       "Middle Eastern crisis",
       "2026 Iran war",
@@ -100,9 +124,10 @@
      ],
      "link": [
       "Iran",
-      "Tanker (ship)"
+      "Tanker (ship)",
+      "Strait of Hormuz"
      ],
-     "testo_it": "L'Iran attacca almeno otto petroliere in 24 ore, il massimo in un solo giorno dall'inizio della guerra.",
+     "testo_it": "L'Iran attacca almeno otto petroliere che transitano nello Stretto di Hormuz nelle ultime 24 ore, il massimo in un solo giorno dall'inizio della guerra.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra in Iran (2026)",
@@ -191,7 +216,7 @@
      ]
     },
     {
-     "testo": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, left one soldier killed and three more wounded.",
+     "testo": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, leaves one soldier dead and three more wounded.",
      "contesto": [
       "Colombian conflict"
      ],
@@ -206,16 +231,45 @@
       "Drone warfare",
       "Military Forces of Colombia",
       "Yumbo",
-      "Valle del Cauca Department"
+      "Valle del Cauca Department",
+      "Colombia"
      ],
-     "testo_it": "Un attacco con un drone contro un avamposto militare a Yumbo, nel dipartimento della Valle del Cauca, ha causato la morte di un soldato e altri tre feriti.",
+     "testo_it": "Un attacco di droni contro un avamposto militare a Yumbo, Dipartimento della Valle del Cauca, Colombia, lascia un soldato morto e altri tre feriti.",
      "contesto_it": [
       "Conflitto colombiano"
      ]
     },
     {
+     "testo": "At least 30 people, including seven with gunshot wounds, are injured when Awami League supporters clash with security forces while marching toward a police station in Zajira Upazila, Shariatpur District, Bangladesh, amid exchanges of gunfire and more than 100 crude bomb explosions.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "National Herald",
+       "url": "https://www.nationalheraldindia.com/international/bangladesh-30-injured-in-clashes-between-awami-league-security-forces"
+      }
+     ],
+     "link": [
+      "Gunshot wound",
+      "Awami League",
+      "Bangladesh Police",
+      "Zajira Upazila",
+      "Shariatpur District",
+      "Bangladesh",
+      "Improvised explosive device"
+     ],
+     "testo_it": "Almeno 30 persone, di cui sette con ferite da arma da fuoco, sono ferite quando i sostenitori dell'Awami League si scontrano con le forze di sicurezza mentre marciano verso una stazione di polizia a Zajira Upazila, nel distretto di Shariatpur, in Bangladesh, tra scambi di colpi di arma da fuoco e più di 100 esplosioni di bombe crude.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
      "testo": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
-     "contesto": [],
+     "contesto": [
+      "Merger of Korean Air and Asiana Airlines"
+     ],
      "categoria": "Business and economy",
      "fonti": [
       {
@@ -232,7 +286,10 @@
       "Asiana Airlines",
       "Korean Air"
      ],
-     "testo_it": "La compagnia aerea sudcoreana Asiana Airlines si fonde con Korean Air dopo aver preso il suo volo finale."
+     "testo_it": "La compagnia aerea sudcoreana Asiana Airlines si fonde con Korean Air dopo aver preso il suo volo finale.",
+     "contesto_it": [
+      "Fusione di Korean Air e Asiana Airlines"
+     ]
     },
     {
      "testo": "British variety store Poundland is rescued from closure in a last-minute deal preventing the closure of all its stores in the United Kingdom and Ireland and the loss of around 10,500 jobs. The Gordon Brothers confirm that Poundland was bought from them by Blackburn-based businessman Mohmed Salim Ismail Patel, co-founder of the Adhan property group.",
@@ -256,7 +313,7 @@
      "testo_it": "Il negozio di varietà britannico Poundland viene salvato dalla chiusura in un accordo dell'ultimo minuto che impedisce la chiusura di tutti i suoi negozi nel Regno Unito e in Irlanda e la perdita di circa 10.500 posti di lavoro. I Gordon Brothers confermano che Poundland è stato acquistato da loro dall'imprenditore con sede a Blackburn Mohmed Salim Ismail Patel, co-fondatore del gruppo immobiliare Adhan."
     },
     {
-     "testo": "Nigeria experiences a major widespread power outage across the country following the failure of the national power grid.",
+     "testo": "Nigeria experiences a major widespread power outage across the country following the failure of its national power grid.",
      "contesto": [],
      "categoria": "Business and economy",
      "fonti": [
@@ -270,7 +327,7 @@
       "Power outage",
       "Electricity sector in Nigeria"
      ],
-     "testo_it": "La Nigeria subisce una grave interruzione di corrente diffusa in tutto il paese a seguito del fallimento della rete elettrica nazionale."
+     "testo_it": "La Nigeria subisce una grave interruzione di corrente diffusa in tutto il paese a seguito del fallimento della sua rete elettrica nazionale."
     },
     {
      "testo": "Nineteen people are killed, including eight children, and 12 more injured during a landslide caused by heavy rain in Huancavelica, Peru.",
@@ -319,7 +376,9 @@
     },
     {
      "testo": "Rescuers locate fifteen more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
-     "contesto": [],
+     "contesto": [
+      "2026 Kulti coal mine disaster"
+     ],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
@@ -328,11 +387,44 @@
       }
      ],
      "link": [
+      "Coal mining",
       "Asansol",
       "West Bengal",
       "India"
      ],
-     "testo_it": "I soccorritori individuano altri quindici corpi all'interno di una miniera di carbone ad Asansol, nel Bengala occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 33."
+     "testo_it": "I soccorritori individuano altri quindici corpi all'interno di una miniera di carbone ad Asansol, nel Bengala occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 33.",
+     "contesto_it": [
+      "Disastro delle miniere di carbone di Kulti (2026)"
+     ]
+    },
+    {
+     "testo": "A U.S. official says some Cuban leaders have asked the United States for help to leave the country amid an ongoing blockade, deepening economic crisis in the country, nationwide blackouts and the threat by the U.S. government of a military invasion.",
+     "contesto": [
+      "Cuba–United States relations",
+      "2026 United States fuel blockade on Cuba"
+     ],
+     "categoria": "International relations",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261217-some-cuba-leaders-have-asked-us-for-help-to-leave-country-us-official"
+      }
+     ],
+     "link": [
+      "Federal government of the United States",
+      "Cuba",
+      "United States",
+      "Blockade",
+      "Financial crisis",
+      "2024–2026 Cuba blackouts",
+      "Second presidency of Donald Trump",
+      "United States Armed Forces"
+     ],
+     "testo_it": "Un funzionario degli Stati Uniti dice che alcuni leader cubani hanno chiesto aiuto agli Stati Uniti per lasciare il paese in mezzo a un blocco in corso, aggravando la crisi economica nel paese, blackout a livello nazionale e la minaccia da parte del governo degli Stati Uniti di un'invasione militare.",
+     "contesto_it": [
+      "Relazioni Cuba-Stati Uniti",
+      "Blocco del carburante degli Stati Uniti su Cuba (2026)"
+     ]
     },
     {
      "testo": "The Woolwich Crown Court in the United Kingdom sentences two Iranian men to four and nine years in prison respectively after convicting them of spying on Iran International journalists in London to assist the Islamic Revolutionary Guard Corps.",
@@ -605,6 +697,76 @@
      ]
     },
     {
+     "testo": "At least five police personnel are injured and four vehicles are vandalized in clashes between Awami League supporters and security forces in Shibganj Upazila, Chapainawabganj District, Bangladesh, with police firing tear gas to disperse them.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "UNB",
+       "url": "https://unb.com.bd/category/Bangladesh/five-joint-force-members-injured-in-attack-by-al-activists-in-chapainawabganj/202967"
+      }
+     ],
+     "link": [
+      "Bangladesh Police",
+      "Awami League",
+      "Shibganj Upazila, Chapai Nawabganj",
+      "Chapainawabganj District",
+      "Bangladesh",
+      "Tear gas"
+     ],
+     "testo_it": "Almeno cinque membri del personale di polizia sono rimasti feriti e quattro veicoli sono stati vandalizzati negli scontri tra i sostenitori dell'Awami League e le forze di sicurezza a Shibganj Upazila, nel distretto di Chapainawabganj, in Bangladesh, con la polizia che ha sparato gas lacrimogeni per disperderli.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "At least 10 people are injured in a clash between two rival factions of the Bangladesh Nationalist Party in Feni Sadar Upazila, Feni District.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Jago News 24",
+       "url": "https://www.jagonews24.com/en/politics/news/99641"
+      }
+     ],
+     "link": [
+      "Bangladesh Nationalist Party",
+      "Feni Sadar Upazila",
+      "Feni District"
+     ],
+     "testo_it": "Almeno 10 persone sono rimaste ferite in uno scontro tra due fazioni rivali del Partito Nazionalista del Bangladesh a Feni Sadar Upazila, nel distretto di Feni.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "At least three people are injured in clashes between two rival factions of the Bangladesh Jatiotabadi Mohila Dal during Victory Day observances in Gournadi Upazila, Barishal District.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/three-women-injured-two-mohila-dal-factions-clash-victory-day-event-barishal-1635371"
+      }
+     ],
+     "link": [
+      "Bangladesh Jatiotabadi Mohila Dal",
+      "Victory Day (Bangladesh)",
+      "Gournadi Upazila",
+      "Barishal District"
+     ],
+     "testo_it": "Almeno tre persone sono ferite negli scontri tra due fazioni rivali del Bangladesh Jatiotabadi Mohila Dal durante le osservanze del Giorno della Vittoria a Gournadi Upazila, distretto di Barishal.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
      "testo": "At least ten civilians and a soldier are killed, and three others are injured, when Balochistan Liberation Front militants attack security forces and open fire on vehicles along the Makran Coastal Highway near Pasni, Gwadar District, Balochistan, Pakistan, with six militants killed in subsequent clashes.",
      "contesto": [
       "Insurgency in Balochistan"
@@ -697,7 +859,9 @@
     },
     {
      "testo": "Rescuers locate ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18.",
-     "contesto": [],
+     "contesto": [
+      "2026 Kulti coal mine disaster"
+     ],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
@@ -710,7 +874,10 @@
       "West Bengal",
       "India"
      ],
-     "testo_it": "I soccorritori individuano dieci corpi all'interno della miniera di carbone Chinakuri ad Asansol, nel Bengala Occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 18."
+     "testo_it": "I soccorritori individuano dieci corpi all'interno della miniera di carbone Chinakuri ad Asansol, nel Bengala Occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 18.",
+     "contesto_it": [
+      "Disastro delle miniere di carbone di Kulti (2026)"
+     ]
     },
     {
      "testo": "The death toll from a mine collapse in Penhalonga, Manicaland Province, Zimbabwe, last week increases to nine following a weeklong search.",
@@ -1015,7 +1182,9 @@
     },
     {
      "testo": "Seven bodies are recovered from a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to eight. Rescue operation is ongoing for more than 50 miners remained trapped.",
-     "contesto": [],
+     "contesto": [
+      "2026 Kulti coal mine disaster"
+     ],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
@@ -1029,7 +1198,10 @@
       "India",
       "Search and rescue"
      ],
-     "testo_it": "Sette corpi vengono recuperati da una miniera di carbone ad Asansol, nel Bengala occidentale, in India, portando il bilancio delle vittime dell'esplosione di domenica a otto. L'operazione di salvataggio è in corso per più di 50 minatori rimasti intrappolati."
+     "testo_it": "Sette corpi vengono recuperati da una miniera di carbone ad Asansol, nel Bengala occidentale, in India, portando il bilancio delle vittime dell'esplosione di domenica a otto. L'operazione di salvataggio è in corso per più di 50 minatori rimasti intrappolati.",
+     "contesto_it": [
+      "Disastro delle miniere di carbone di Kulti (2026)"
+     ]
     },
     {
      "testo": "Twenty-eight people are injured, including two critically, in a fire at a high-rise apartment building in Jerusalem, Israel.",
@@ -1611,7 +1783,9 @@
     },
     {
      "testo": "An explosion at an underground coal mine in Kulti in West Bengal, India, leaves either one or two workers dead. More than 50 others are believed trapped.",
-     "contesto": [],
+     "contesto": [
+      "2026 Kulti coal mine disaster"
+     ],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
@@ -1628,7 +1802,10 @@
       "West Bengal",
       "India"
      ],
-     "testo_it": "Un'esplosione in una miniera di carbone sotterranea a Kulti, nel Bengala occidentale, in India, lascia uno o due lavoratori morti. Più di 50 altri sono creduti intrappolati."
+     "testo_it": "Un'esplosione in una miniera di carbone sotterranea a Kulti, nel Bengala occidentale, in India, lascia uno o due lavoratori morti. Più di 50 altri sono creduti intrappolati.",
+     "contesto_it": [
+      "Disastro delle miniere di carbone di Kulti (2026)"
+     ]
     },
     {
      "testo": "The government of Ecuador declares a 90-day nationwide state of emergency in relation to widespread flooding associated with El Niño. Meanwhile, education officials announce the moving of the 2027 end of the school year from February to January 8.",
