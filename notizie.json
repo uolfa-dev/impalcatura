@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-18T12:57:15Z",
+ "generato": "2026-12-18T19:49:30Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -102,6 +102,58 @@
      "contesto_it": [
       "Disastro delle miniere di carbone di Kulti (2026)"
      ]
+    },
+    {
+     "testo": "A boat carrying 49 African migrants from Libya strikes rocks off Lampedusa, Italy, killing 15 people, including seven children. Thirty-two people survive, four of whom require hospitalization, while two remain missing.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/"
+      }
+     ],
+     "link": [
+      "Emigration from Africa",
+      "Libya",
+      "Lampedusa",
+      "Italy"
+     ],
+     "testo_it": "Una barca che trasporta 49 migranti africani dalla Libia colpisce le rocce al largo di Lampedusa, in Italia, uccidendo 15 persone, tra cui sette bambini. Trentadue persone sopravvivono, quattro delle quali richiedono l'ospedalizzazione, mentre due rimangono disperse."
+    },
+    {
+     "testo": "Two people are killed and ten more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Asharq Al-Awsat",
+       "url": "https://english.aawsat.com/world/5354145-gunman-kills-2-attack-near-mosque-iran"
+      }
+     ],
+     "link": [
+      "Mass shooting",
+      "Mosque",
+      "Zirkuh County",
+      "Iran"
+     ],
+     "testo_it": "Due persone vengono uccise e altre dieci ferite in una sparatoria di massa vicino a una moschea nella contea di Zirkuh, in Iran."
+    },
+    {
+     "testo": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the United States Department of State.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/legal/government/us-designates-maniac-murder-cult-terrorist-organization-2026-12-18/"
+      }
+     ],
+     "link": [
+      "Maniac Murder Cult",
+      "United States Department of State"
+     ],
+     "testo_it": "Il neonazista Maniac Murder Cult è designato come organizzazione terroristica straniera dal Dipartimento di Stato degli Stati Uniti."
     }
    ]
   },
@@ -502,7 +554,7 @@
      "testo_it": "Il servizio antiterrorismo iracheno sequestra 181 droni e altre attrezzature militari in un magazzino a Baghdad, in Iraq, in mezzo a una repressione su Kata'ib Hezbollah e altre milizie irachene sostenute dall'Iran."
     },
     {
-     "testo": "British prime minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate.",
+     "testo": "British prime minister Andy Burnham announces his proposal to replace the 700-year-old unelected House of Lords with an elected senate.",
      "contesto": [
       "Electoral reform in the United Kingdom",
       "Proposed replacement of the House of Lords"
@@ -647,7 +699,7 @@
      ]
     },
     {
-     "testo": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 others are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon.",
+     "testo": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 others are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon, with Israel claiming the shell inadvertently veered off course.",
      "contesto": [
       "Middle Eastern crisis",
       "Israeli invasion of Syria"
@@ -667,7 +719,7 @@
       "Artillery",
       "Mount Hermon"
      ],
-     "testo_it": "Quattro peacekeeper nepalesi delle Nazioni Unite (ONU) vengono uccisi e altri 15 feriti dopo che un proiettile di artiglieria israeliana colpisce un posto delle Nazioni Unite vicino al Monte Hermon.",
+     "testo_it": "Quattro peacekeeper nepalesi delle Nazioni Unite (ONU) vengono uccisi e altri 15 sono feriti dopo che un proiettile di artiglieria israeliana colpisce un posto delle Nazioni Unite vicino al Monte Hermon, con Israele che afferma che il proiettile ha inavvertitamente deviato dalla rotta.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Invasione israeliana della Siria"
