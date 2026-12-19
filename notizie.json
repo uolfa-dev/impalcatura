@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-19T00:37:58Z",
+ "generato": "2026-12-19T09:22:12Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -182,6 +182,22 @@
      ]
     },
     {
+     "testo": "China reports its first cases of MERS in 11 years including one death.",
+     "contesto": [],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "CNA",
+       "url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646"
+      }
+     ],
+     "link": [
+      "China",
+      "MERS"
+     ],
+     "testo_it": "La Cina riporta i suoi primi casi di MERS in 11 anni, tra cui un decesso."
+    },
+    {
      "testo": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.",
      "contesto": [
       "Killing of Brian Thompson"
@@ -248,6 +264,30 @@
       "Iran"
      ],
      "testo_it": "Quattro persone vengono uccise e altre nove ferite in una sparatoria di massa vicino a una moschea nella contea di Zirkuh, in Iran."
+    },
+    {
+     "testo": "Vancouver Whitecaps FC win their first Major League Soccer championship by defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+     "contesto": [
+      "MLS Cup 2026"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
+      }
+     ],
+     "link": [
+      "Vancouver Whitecaps FC",
+      "Major League Soccer",
+      "New England Revolution",
+      "BC Place",
+      "Vancouver"
+     ],
+     "testo_it": "Vancouver Whitecaps FC vince il suo primo campionato di calcio della Major League sconfiggendo la New England Revolution 1-0 al BC Place di Vancouver, Canada.",
+     "contesto_it": [
+      "Coppa MLS 2026"
+     ]
     }
    ]
   },
@@ -542,6 +582,22 @@
      "contesto_it": [
       "Crisi umanitaria di Gaza"
      ]
+    },
+    {
+     "testo": "Around 150 people are hospitalized after a cholera outbreak is reported in Mozambique.",
+     "contesto": [],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/mozambique-cholera-outbreak-water-food-2ae0262826374c7fb162fb4352fda1e0"
+      }
+     ],
+     "link": [
+      "Cholera",
+      "Mozambique"
+     ],
+     "testo_it": "Circa 150 persone sono ricoverate in ospedale dopo un'epidemia di colera in Mozambico."
     },
     {
      "testo": "A U.S. official says some Cuban leaders have asked the United States for help to leave the country amid an ongoing blockade, deepening economic crisis in the country, nationwide blackouts and the threat by the U.S. government of a military invasion.",
