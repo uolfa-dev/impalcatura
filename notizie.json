@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-18T19:49:30Z",
+ "generato": "2026-12-19T00:37:58Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -78,8 +78,63 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-19",
+   "voci": []
+  },
+  {
    "data": "2026-12-18",
    "voci": [
+    {
+     "testo": "The Houthis attack a power station in Jazan Province, Saudi Arabia.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Arabiya",
+       "url": "https://english.alarabiya.net/News/middle-east/2026/12/18/houthis-attacked-power-distribution-station-in-jazan-saudiled-coalition-says"
+      }
+     ],
+     "link": [
+      "Houthis",
+      "Jazan Province",
+      "Saudi Arabia"
+     ],
+     "testo_it": "Gli Houthi attaccano una centrale elettrica nella provincia di Jazan, in Arabia Saudita.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "The United Nations Security Council approves a plan for the gradual withdrawal of the United Nations Interim Force in Lebanon during 2027, which allows the peacekeepers to continue to assist Lebanon's military in the meantime.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Lebanon war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a"
+      }
+     ],
+     "link": [
+      "United Nations Security Council",
+      "United Nations Interim Force in Lebanon",
+      "Lebanon",
+      "Lebanese Armed Forces"
+     ],
+     "testo_it": "Il Consiglio di sicurezza delle Nazioni Unite approva un piano per il ritiro graduale della Forza ad interim delle Nazioni Unite in Libano nel 2027, che consente alle forze di pace di continuare ad assistere i militari libanesi nel frattempo.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra del Libano (2026)"
+     ]
+    },
     {
      "testo": "Rescuers locate six more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 42.",
      "contesto": [
@@ -105,7 +160,9 @@
     },
     {
      "testo": "A boat carrying 49 African migrants from Libya strikes rocks off Lampedusa, Italy, killing 15 people, including seven children. Thirty-two people survive, four of whom require hospitalization, while two remain missing.",
-     "contesto": [],
+     "contesto": [
+      "Mediterranean Sea migrant smuggling"
+     ],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
@@ -119,29 +176,43 @@
       "Lampedusa",
       "Italy"
      ],
-     "testo_it": "Una barca che trasporta 49 migranti africani dalla Libia colpisce le rocce al largo di Lampedusa, in Italia, uccidendo 15 persone, tra cui sette bambini. Trentadue persone sopravvivono, quattro delle quali richiedono l'ospedalizzazione, mentre due rimangono disperse."
+     "testo_it": "Una barca che trasporta 49 migranti africani dalla Libia colpisce le rocce al largo di Lampedusa, in Italia, uccidendo 15 persone, tra cui sette bambini. Trentadue persone sopravvivono, quattro delle quali richiedono l'ospedalizzazione, mentre due rimangono disperse.",
+     "contesto_it": [
+      "Traffico di migranti nel Mar Mediterraneo"
+     ]
     },
     {
-     "testo": "Two people are killed and ten more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.",
-     "contesto": [],
+     "testo": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.",
+     "contesto": [
+      "Killing of Brian Thompson"
+     ],
      "categoria": "Law and crime",
      "fonti": [
       {
-       "nome": "Asharq Al-Awsat",
-       "url": "https://english.aawsat.com/world/5354145-gunman-kills-2-attack-near-mosque-iran"
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
       }
      ],
      "link": [
-      "Mass shooting",
-      "Mosque",
-      "Zirkuh County",
-      "Iran"
+      "Luigi Mangione",
+      "United States",
+      "List of United States federal prisons",
+      "Stalking",
+      "Murder in United States law",
+      "UnitedHealthcare",
+      "U.S. state",
+      "New York (state)"
      ],
-     "testo_it": "Due persone vengono uccise e altre dieci ferite in una sparatoria di massa vicino a una moschea nella contea di Zirkuh, in Iran."
+     "testo_it": "Luigi Mangione viene condannato a oltre 35 anni di carcere federale degli Stati Uniti per lo stalking e l'omicidio del CEO di UnitedHealthcare Brian Thompson nel 2024. Mangione rimane soggetto a ulteriori oneri relativi alla sparatoria portata dallo stato di New York.",
+     "contesto_it": [
+      "L'uccisione di Brian Thompson"
+     ]
     },
     {
-     "testo": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the United States Department of State.",
-     "contesto": [],
+     "testo": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State.",
+     "contesto": [
+      "Neo-Nazism in Ukraine"
+     ],
      "categoria": "Law and crime",
      "fonti": [
       {
@@ -150,10 +221,33 @@
       }
      ],
      "link": [
+      "Neo-Nazism",
       "Maniac Murder Cult",
-      "United States Department of State"
+      "United States Department of State list of Foreign Terrorist Organizations",
+      "Department of State"
      ],
-     "testo_it": "Il neonazista Maniac Murder Cult è designato come organizzazione terroristica straniera dal Dipartimento di Stato degli Stati Uniti."
+     "testo_it": "Il neonazista Maniac Murder Cult è designato come organizzazione terroristica straniera dal Dipartimento di Stato degli Stati Uniti.",
+     "contesto_it": [
+      "Il neonazismo in Ucraina"
+     ]
+    },
+    {
+     "testo": "Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/"
+      }
+     ],
+     "link": [
+      "Mass shooting",
+      "Mosque",
+      "Zirkuh County",
+      "Iran"
+     ],
+     "testo_it": "Quattro persone vengono uccise e altre nove ferite in una sparatoria di massa vicino a una moschea nella contea di Zirkuh, in Iran."
     }
    ]
   },
@@ -215,7 +309,7 @@
      ]
     },
     {
-     "testo": "Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that Djibouti's navy and coast guard are conducting a search and rescue operation with the assistance of French forces in the country.",
+     "testo": "Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that the navy and coast guard are conducting a search and rescue operation with the assistance of French forces in the country.",
      "contesto": [
       "Middle Eastern crisis",
       "Red Sea crisis, Djibouti–France relations"
@@ -228,67 +322,18 @@
       }
      ],
      "link": [
+      "Djibouti",
       "President of Djibouti",
       "Ismaïl Omar Guelleh",
-      "Djibouti",
       "Djiboutian Navy",
       "Djiboutian Coast Guard",
       "Search and rescue",
       "French forces in Djibouti"
      ],
-     "testo_it": "Il presidente di Gibuti Ismaïl Omar Guelleh annuncia che sette persone sono scomparse dopo l'attacco del giorno precedente sulla petroliera Lilac e che la marina e la guardia costiera di Gibuti stanno conducendo un'operazione di ricerca e soccorso con l'assistenza delle forze francesi nel paese.",
+     "testo_it": "Il presidente di Gibuti Ismaïl Omar Guelleh annuncia che sette persone sono scomparse dopo l'attacco del giorno precedente sulla petroliera Lilac e che la marina e la guardia costiera stanno conducendo un'operazione di ricerca e soccorso con l'assistenza delle forze francesi nel paese.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Crisi del Mar Rosso, relazioni Gibuti-Francia"
-     ]
-    },
-    {
-     "testo": "The Malian military announces it rescued 18 Chinese mining workers after they were abducted by an unidentified armed group from two Chinese-owned mining sites in the Bougouni Region.",
-     "contesto": [
-      "War in the Sahel, China–Mali relations"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
-      }
-     ],
-     "link": [
-      "Mali",
-      "Malian Armed Forces",
-      "China",
-      "Mining industry of China",
-      "Mining industry of Mali",
-      "Bougouni Region"
-     ],
-     "testo_it": "L'esercito malese annuncia di aver salvato 18 minatori cinesi dopo essere stati rapiti da un gruppo armato non identificato da due siti minerari di proprietà cinese nella regione di Bougouni.",
-     "contesto_it": [
-      "Guerra nel Sahel, relazioni Cina-Mali"
-     ]
-    },
-    {
-     "testo": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, leaves one soldier dead and three more wounded.",
-     "contesto": [
-      "Colombian conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Revista Semana",
-       "url": "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/"
-      }
-     ],
-     "link": [
-      "Drone warfare",
-      "Military Forces of Colombia",
-      "Yumbo",
-      "Valle del Cauca Department",
-      "Colombia"
-     ],
-     "testo_it": "Un attacco di droni contro un avamposto militare a Yumbo, Dipartimento della Valle del Cauca, Colombia, lascia un soldato morto e altri tre feriti.",
-     "contesto_it": [
-      "Conflitto colombiano"
      ]
     },
     {
@@ -315,6 +360,55 @@
      "testo_it": "Almeno 30 persone, di cui sette con ferite da arma da fuoco, sono ferite quando i sostenitori dell'Awami League si scontrano con le forze di sicurezza mentre marciano verso una stazione di polizia a Zajira Upazila, nel distretto di Shariatpur, in Bangladesh, tra scambi di colpi di arma da fuoco e più di 100 esplosioni di bombe crude.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, kills one soldier and wounds three.",
+     "contesto": [
+      "Colombian conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Semana in Spanish",
+       "url": "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/"
+      }
+     ],
+     "link": [
+      "Drone warfare",
+      "Military Forces of Colombia",
+      "Yumbo",
+      "Valle del Cauca Department",
+      "Colombia"
+     ],
+     "testo_it": "Un attacco drone contro un avamposto militare a Yumbo, Dipartimento della Valle del Cauca, Colombia, uccide un soldato e ne ferisce tre.",
+     "contesto_it": [
+      "Conflitto colombiano"
+     ]
+    },
+    {
+     "testo": "The Malian military announces it rescued 18 Chinese mining workers after they were abducted by an unidentified armed group from two Chinese-owned mining sites in the Bougouni Region.",
+     "contesto": [
+      "War in the Sahel, China–Mali relations"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
+      }
+     ],
+     "link": [
+      "Mali",
+      "Malian Armed Forces",
+      "China",
+      "Mining industry of China",
+      "Mining industry of Mali",
+      "Bougouni Region"
+     ],
+     "testo_it": "L'esercito malese annuncia di aver salvato 18 minatori cinesi dopo essere stati rapiti da un gruppo armato non identificato da due siti minerari di proprietà cinese nella regione di Bougouni.",
+     "contesto_it": [
+      "Guerra nel Sahel, relazioni Cina-Mali"
      ]
     },
     {
@@ -404,29 +498,6 @@
      ]
     },
     {
-     "testo": "At least 18 Palestinians are killed and over 160,000 refugee tents are damaged in flooding caused by winter storms in the Gaza Strip.",
-     "contesto": [
-      "Gaza humanitarian crisis"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AA",
-       "url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680"
-      }
-     ],
-     "link": [
-      "Palestinians",
-      "Refugee camp",
-      "Winter storm",
-      "Gaza Strip"
-     ],
-     "testo_it": "Almeno 18 palestinesi vengono uccisi e oltre 160.000 tende di rifugiati sono danneggiate dalle inondazioni causate dalle tempeste invernali nella Striscia di Gaza.",
-     "contesto_it": [
-      "Crisi umanitaria di Gaza"
-     ]
-    },
-    {
      "testo": "Rescuers locate fifteen more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
      "contesto": [
       "2026 Kulti coal mine disaster"
@@ -447,6 +518,29 @@
      "testo_it": "I soccorritori individuano altri quindici corpi all'interno di una miniera di carbone ad Asansol, nel Bengala occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 33.",
      "contesto_it": [
       "Disastro delle miniere di carbone di Kulti (2026)"
+     ]
+    },
+    {
+     "testo": "At least 18 Palestinians are killed and over 160,000 refugee tents are damaged in flooding caused by winter storms in the Gaza Strip.",
+     "contesto": [
+      "Gaza humanitarian crisis"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AA",
+       "url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680"
+      }
+     ],
+     "link": [
+      "Palestinians",
+      "Refugee camp",
+      "Winter storm",
+      "Gaza Strip"
+     ],
+     "testo_it": "Almeno 18 palestinesi vengono uccisi e oltre 160.000 tende di rifugiati sono danneggiate dalle inondazioni causate dalle tempeste invernali nella Striscia di Gaza.",
+     "contesto_it": [
+      "Crisi umanitaria di Gaza"
      ]
     },
     {
@@ -584,7 +678,7 @@
      ]
     },
     {
-     "testo": "The Philippine Senate votes 15–4–1 to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually disqualifying her from holding public office.",
+     "testo": "The Philippine Senate votes 15–4 with one abstention to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually disqualifying her from holding public office.",
      "contesto": [
       "Impeachment trial of Sara Duterte"
      ],
@@ -607,7 +701,7 @@
       "Corruption in the Philippines",
       "Constitution of the Philippines"
      ],
-     "testo_it": "Il Senato filippino vota 15-4-1 per condannare la vicepresidente Sara Duterte per tradimento della fiducia pubblica e violazione colpevole della costituzione, rimuovendola dalla posizione, e squalificandola perpetuamente dallo svolgimento di cariche pubbliche.",
+     "testo_it": "Il Senato filippino vota 15-4 con un'astensione alla vice presidente condannata Sara Duterte per tradimento della fiducia pubblica e violazione colpevole della costituzione, rimuovendola dalla posizione e squalificandola perpetuamente dallo svolgimento di cariche pubbliche.",
      "contesto_it": [
       "Processo di impeachment di Sara Duterte"
      ]
@@ -1952,271 +2046,6 @@
      "contesto_it": [
       "BWF World Tour Finals (2026)"
      ]
-    }
-   ]
-  },
-  {
-   "data": "2026-12-12",
-   "voci": [
-    {
-     "testo": "The Iranian Islamic Revolutionary Guard Corps says that a supertanker carrying more than two million barrels of crude oil struck a naval mine and caught fire in the southern Strait of Hormuz after taking an unauthorized route, leaving the vessel abandoned with heavy engine room damage.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "2026 Strait of Hormuz crisis"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Dawn",
-       "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz"
-      },
-      {
-       "nome": "Middle East Monitor",
-       "url": "https://www.middleeastmonitor.com/20261212-supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc"
-      }
-     ],
-     "link": [
-      "Iran",
-      "Islamic Revolutionary Guard Corps",
-      "Supertanker",
-      "Barrel (unit)",
-      "Crude oil",
-      "Naval mine",
-      "Strait of Hormuz"
-     ],
-     "testo_it": "Il Corpo delle Guardie Rivoluzionarie Islamiche Iraniane dice che una supercisterna che trasportava più di due milioni di barili di greggio ha colpito una miniera navale e ha preso fuoco nello Stretto meridionale di Hormuz dopo aver intrapreso un percorso non autorizzato, lasciando la nave abbandonata con pesanti danni alla sala macchine.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "Stretto di Hormuz (2026)"
-     ]
-    },
-    {
-     "testo": "Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Gaza war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
-      }
-     ],
-     "link": [
-      "Israel",
-      "Gaza Strip",
-      "Palestinians",
-      "Al-Mawasi, Rafah",
-      "Khan Younis",
-      "Jabalia"
-     ],
-     "testo_it": "Gli attacchi israeliani in tutta la Striscia di Gaza uccidono almeno sei palestinesi, tra cui una donna incinta e suo marito a al-Mawasi, Khan Younis e diversi a Jabalia.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra di Gaza"
-     ]
-    },
-    {
-     "testo": "At least two people are killed and more than 50 others are injured in clashes between two rival groups over local dominance and control of a village mosque committee in Nabiganj Upazila, Habiganj District, Bangladesh, triggering further arson and vandalism.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/news/another-man-dies-after-mosque-committee-control-dispute-habiganj-4362371"
-      },
-      {
-       "nome": "The Daily Star 2",
-       "url": "https://www.thedailystar.net/news/crime-justice/news/man-killed-clash-habiganj-4359136"
-      }
-     ],
-     "link": [
-      "Mosque",
-      "Nabiganj Upazila",
-      "Habiganj District",
-      "Bangladesh",
-      "Arson",
-      "Vandalism"
-     ],
-     "testo_it": "Almeno due persone sono morte e più di 50 sono rimaste ferite negli scontri tra due gruppi rivali per il dominio locale e il controllo di un comitato della moschea del villaggio a Nabiganj Upazila, nel distretto di Habiganj, in Bangladesh, scatenando ulteriori incendi dolosi e atti vandalici.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "The Bangladesh Air Force shoots down an unidentified flying object at an altitude of 22,000 feet inside Bangladeshi airspace.",
-     "contesto": [],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Daily Sun",
-       "url": "https://www.daily-sun.com/bangladesh/914449/air-force-downs-unidentified-flying-object-ispr"
-      }
-     ],
-     "link": [
-      "Bangladesh Air Force",
-      "Bangladesh"
-     ],
-     "testo_it": "L'aviazione del Bangladesh abbatte un oggetto volante non identificato a un'altitudine di 22.000 piedi all'interno dello spazio aereo del Bangladesh."
-    },
-    {
-     "testo": "A series of explosions at the Prva Iskra munitions factory in Barič, Belgrade, Serbia, kills at least 11 people, wounds over 1,600 others, and causes damage to several nearby buildings.",
-     "contesto": [
-      "2026 Barič explosions"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
-      }
-     ],
-     "link": [
-      "Munitions factory",
-      "Barič",
-      "Belgrade",
-      "Serbia"
-     ],
-     "testo_it": "Una serie di esplosioni nella fabbrica di munizioni Prva Iskra a Barič, Belgrado, Serbia, uccide almeno 11 persone, ne ferisce oltre 1.600 e provoca danni a diversi edifici vicini.",
-     "contesto_it": [
-      "Esplosioni bariche (2026)"
-     ]
-    },
-    {
-     "testo": "One child is killed and two civilians are injured after bomb-like objects explode at five locations in Faridpur District, Bangladesh, with locals alleging that a low-flying helicopter dropped unidentified objects in the area.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Dhaka Tribune",
-       "url": "https://www.dhakatribune.com/bangladesh/nation/427370/child-killed-two-injured-in-faridpur-explosions?hl=en-US"
-      }
-     ],
-     "link": [
-      "Faridpur District",
-      "Helicopter"
-     ],
-     "testo_it": "Un bambino viene ucciso e due civili sono feriti dopo che oggetti simili a bombe esplodono in cinque località nel distretto di Faridpur, in Bangladesh, con la gente del posto che sostiene che un elicottero a bassa quota abbia sganciato oggetti non identificati nella zona."
-    },
-    {
-     "testo": "At least nine people are injured when a 14-vehicle collision causes a fire in the Carlin Tunnel in Elko County, Nevada, United States. State governor Joe Lombardo subsequently declares a state of emergency due to the blockage of the I-80 and US 93 highways.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "KVTN",
-       "url": "https://www.2news.com/news/local/gov-lombardo-declares-state-of-emergency-after-carlin-tunnel-crash-westbound-80-reopens/article_1699c5fa-df15-427d-ac59-b6c267f8473b.html"
-      },
-      {
-       "nome": "Elko Daily Free Press",
-       "url": "https://elkodaily.com/news/local/article_e5a3f018-3f85-401e-a1d2-10425bffbcb1.html"
-      }
-     ],
-     "link": [
-      "Multiple-vehicle collision",
-      "Carlin Tunnel",
-      "Elko County, Nevada",
-      "Nevada",
-      "United States",
-      "Governor of Nevada",
-      "Joe Lombardo",
-      "State of emergency",
-      "Interstate 80 in Nevada",
-      "U.S. Route 93 in Nevada"
-     ],
-     "testo_it": "Almeno nove persone sono ferite quando una collisione di 14 veicoli provoca un incendio nel tunnel Carlin nella contea di Elko, Nevada, Stati Uniti. Il governatore dello stato Joe Lombardo dichiara successivamente lo stato di emergenza a causa del blocco delle autostrade I-80 e US 93."
-    },
-    {
-     "testo": "King Philippe accepts the resignation of Belgian prime minister Bart De Wever following budget negotiations failure. De Wever assumes a caretaker position until a new prime minister is appointed.",
-     "contesto": [],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684"
-      }
-     ],
-     "link": [
-      "Monarchy of Belgium",
-      "Philippe of Belgium",
-      "Resignation",
-      "Belgium",
-      "Prime Minister of Belgium",
-      "Bart De Wever",
-      "Caretaker government"
-     ],
-     "testo_it": "Re Filippo accetta le dimissioni del primo ministro belga Bart De Wever dopo il fallimento dei negoziati di bilancio. De Wever assume una posizione di custode fino a quando non viene nominato un nuovo primo ministro."
-    },
-    {
-     "testo": "In figure skating, Japanese skater Mao Shimada wins her first senior ISU Grand Prix Final women's singles title in Chongqing, China, with a personal best of 247.42 points, ahead of compatriots Ami Nakai and Mone Chiba.",
-     "contesto": [
-      "2026–27 ISU Grand Prix of Figure Skating",
-      "2026–27 Grand Prix of Figure Skating Final"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/teenager-shimada-shines-win-isu-grand-prix-final-gold"
-      }
-     ],
-     "link": [
-      "Figure skating",
-      "Japan",
-      "Mao Shimada",
-      "ISU Grand Prix Final",
-      "Chongqing",
-      "China",
-      "Ami Nakai",
-      "Mone Chiba"
-     ],
-     "testo_it": "Nel pattinaggio artistico, lo skater giapponese Mao Shimada vince il suo primo titolo femminile senior ISU Grand Prix Final a Chongqing, in Cina, con un record personale di 247,42 punti, davanti ai compatrioti Ami Nakai e Mone Chiba.",
-     "contesto_it": [
-      "ISU Gran Premio di pattinaggio di figura (2026-27)",
-      "Gran Premio della finale di pattinaggio di figura (2026-27)"
-     ]
-    },
-    {
-     "testo": "In college football, Ohio State Buckeyes wide receiver Jeremiah Smith wins the 2026 Heisman Trophy.",
-     "contesto": [],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "ESPN",
-       "url": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume"
-      }
-     ],
-     "link": [
-      "College football",
-      "Ohio State Buckeyes football",
-      "Wide receiver",
-      "Jeremiah Smith (American football)",
-      "Heisman Trophy"
-     ],
-     "testo_it": "Nel college football, Ohio State Buckeyes wide receiver Jeremiah Smith vince il Trofeo Heisman 2026."
-    },
-    {
-     "testo": "In archery, Russia's Aldar Tsybikzhapov wins gold at the I Archery Singapore Stage of the 2027 Hyundai Indoor Archery World Series",
-     "contesto": [],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "World Archery",
-       "url": "https://www.worldarchery.sport/news/202747/tsybikzhapov-secures-maiden-title-holds-korean-challenge-singapore-indoor-world-series"
-      }
-     ],
-     "link": [
-      "Archery",
-      "Russia",
-      "Gold",
-      "Hyundai"
-     ],
-     "testo_it": "In tiro con l'arco, la russa Aldar Tsybikzhapov vince l'oro alla I Archery Singapore Stage della 2027 Hyundai Indoor Archery World Series"
     }
    ]
   }
