@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-19T19:09:43Z",
+ "generato": "2026-12-19T23:55:12Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -81,9 +81,36 @@
    "data": "2026-12-19",
    "voci": [
     {
+     "testo": "Israeli attacks result in the deaths of eight Palestinians, including a girl and a man who died from wounds sustained the previous night, and three killed in an Israeli strike on a police station in Khan Younis.",
+     "contesto": [
+      "Gaza war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Anadolu Agency",
+       "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
+      },
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+      }
+     ],
+     "link": [
+      "Israel",
+      "Palestinians",
+      "Khan Younis"
+     ],
+     "testo_it": "Gli attacchi israeliani hanno provocato la morte di otto palestinesi, tra cui una ragazza e un uomo morto per ferite riportate la notte precedente, e tre uccisi in un attacco israeliano contro una stazione di polizia a Khan Younis.",
+     "contesto_it": [
+      "Guerra di Gaza"
+     ]
+    },
+    {
      "testo": "Ukrainian drones attack the Rostvertol military helicopter manufacturing plant in Rostov-on-Don, Russia.",
      "contesto": [
-      "Russo-Ukrainian war"
+      "Russo-Ukrainian war",
+      "Ukrainian drone strikes against Russia during the Russian invasion of Ukraine"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -93,13 +120,65 @@
       }
      ],
      "link": [
+      "Armed Forces of Ukraine",
+      "Drone warfare",
+      "Rostvertol",
+      "Military helicopter",
       "Rostov-on-Don",
       "Russia"
      ],
      "testo_it": "I droni ucraini attaccano lo stabilimento di produzione di elicotteri militari Rostvertol a Rostov-on-Don, in Russia.",
      "contesto_it": [
-      "Guerra russo-ucraina"
+      "Guerra russo-ucraina",
+      "Ucraino drone attacchi contro la Russia durante l'invasione russa dell'Ucraina"
      ]
+    },
+    {
+     "testo": "At least seven people are killed and at least 62 others are injured in clashes between Awami League supporters and security forces in Muksudpur Upazila, Gopalganj District, and Rajoir Upazila, Madaripur District, Bangladesh.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
+      }
+     ],
+     "link": [
+      "Awami League",
+      "Muksudpur Upazila",
+      "Gopalganj District, Bangladesh",
+      "Rajoir Upazila",
+      "Madaripur District",
+      "Bangladesh"
+     ],
+     "testo_it": "Almeno sette persone sono morte e altre 62 sono rimaste ferite negli scontri tra i sostenitori dell'Awami League e le forze di sicurezza a Muksudpur Upazila, nel distretto di Gopalganj, e Rajoir Upazila, nel distretto di Madaripur, in Bangladesh.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "French Interior Minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
+      }
+     ],
+     "link": [
+      "Laurent Nuñez",
+      "Paris",
+      "Lyon",
+      "Marseille"
+     ],
+     "testo_it": "Il ministro dell'Interno francese Laurent Nuñez annuncia l'arresto di 662 persone e autorizza l'uso di gas lacrimogeni per contenere le proteste che coinvolgono circa 73.000 manifestanti a Parigi e in altre città come Lione e Marsiglia, tra lo spiegamento di 70.000 personale di sicurezza."
     }
    ]
   },
@@ -224,7 +303,23 @@
      ]
     },
     {
-     "testo": "China reports its first cases of MERS in 11 years including one death.",
+     "testo": "The death toll from a mudslide in Huancavelica, Peru, two days ago increases to 21, with eleven people still missing.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+      }
+     ],
+     "link": [
+      "Huancavelica (Department of Peru)",
+      "Peru"
+     ],
+     "testo_it": "Il bilancio delle vittime di una frana a Huancavelica, in Perù, due giorni fa è salito a 21, con undici persone ancora disperse."
+    },
+    {
+     "testo": "China reports its first cases of MERS in 11 years, including one death.",
      "contesto": [],
      "categoria": "Health and environment",
      "fonti": [
@@ -238,6 +333,59 @@
       "MERS"
      ],
      "testo_it": "La Cina riporta i suoi primi casi di MERS in 11 anni, tra cui un decesso."
+    },
+    {
+     "testo": "A Chilean court sentences seven firefighters and forestry workers to between 21 to 38 years in prison for deadly arson and criminal conspiracy after they started wildfires that killed 138 people near Viña del Mar in 2024.",
+     "contesto": [
+      "2024 Chilean wildfires"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson"
+      }
+     ],
+     "link": [
+      "Chile",
+      "Judiciary of Chile",
+      "Arson",
+      "Criminal conspiracy",
+      "Viña del Mar"
+     ],
+     "testo_it": "Un tribunale cileno condanna sette vigili del fuoco e lavoratori forestali tra i 21 e i 38 anni di carcere per incendio doloso mortale e cospirazione criminale dopo aver iniziato incendi che hanno ucciso 138 persone vicino a Viña del Mar nel 2024.",
+     "contesto_it": [
+      "Incendi boschivi cileni (2024)"
+     ]
+    },
+    {
+     "testo": "A jury in the Manhattan federal court convicts U.S. soldier Gannon Ken Van Dyke of wire fraud for using insider knowledge to bet on the ousting of former Venezuelan president Nicolás Maduro and win over $400,000 on Polymarket. Van Dyke was acquitted of charges of four other charges related to fraud.",
+     "contesto": [
+      "2026 United States intervention in Venezuela"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/legal/government/us-soldier-convicted-trial-over-polymarket-bets-maduros-ouster-2026-12-18/"
+      }
+     ],
+     "link": [
+      "United States District Court for the Southern District of New York",
+      "United States Armed Forces",
+      "Wire fraud",
+      "Operational security",
+      "Venezuela",
+      "President of Venezuela",
+      "Nicolás Maduro",
+      "Polymarket",
+      "Acquittal",
+      "Fraud"
+     ],
+     "testo_it": "Una giuria del tribunale federale di Manhattan condanna il soldato statunitense Gannon Ken Van Dyke per frode informatica per aver utilizzato la conoscenza interna per scommettere sulla cacciata dell'ex presidente venezuelano Nicolás Maduro e vincere oltre 400.000 dollari su Polymarket. Van Dyke è stato assolto dalle accuse di altre quattro accuse relative alla frode.",
+     "contesto_it": [
+      "Intervento degli Stati Uniti in Venezuela (2026)"
+     ]
     },
     {
      "testo": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.",
@@ -308,7 +456,7 @@
      "testo_it": "Quattro persone vengono uccise e altre nove ferite in una sparatoria di massa vicino a una moschea nella contea di Zirkuh, in Iran."
     },
     {
-     "testo": "Vancouver Whitecaps FC win their first Major League Soccer championship by defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+     "testo": "In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
      "contesto": [
       "MLS Cup 2026"
      ],
@@ -320,13 +468,15 @@
       }
      ],
      "link": [
+      "Association football",
       "Vancouver Whitecaps FC",
       "Major League Soccer",
       "New England Revolution",
       "BC Place",
-      "Vancouver"
+      "Vancouver",
+      "Canada"
      ],
-     "testo_it": "Vancouver Whitecaps FC vince il suo primo campionato di calcio della Major League sconfiggendo la New England Revolution 1-0 al BC Place di Vancouver, Canada.",
+     "testo_it": "In associazione di calcio, Vancouver Whitecaps FC vince il suo primo campionato di calcio della Major League dopo aver sconfitto la rivoluzione del New England 1-0 al BC Place di Vancouver, in Canada.",
      "contesto_it": [
       "Coppa MLS 2026"
      ]
@@ -1124,6 +1274,22 @@
      ]
     },
     {
+     "testo": "At least eighteen people are killed and more than ten others are injured after a truck plunged into a valley in the Eastern Region, Ghana.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261218/a04744a70dad4462b8a4c9bb96398468/c.html"
+      }
+     ],
+     "link": [
+      "Eastern Region",
+      "Ghana"
+     ],
+     "testo_it": "Almeno diciotto persone sono morte e più di dieci sono rimaste ferite dopo che un camion è precipitato in una valle nella regione orientale del Ghana."
+    },
+    {
      "testo": "The death toll from a mine collapse in Penhalonga, Manicaland Province, Zimbabwe, last week increases to nine following a weeklong search.",
      "contesto": [],
      "categoria": "Disasters and accidents",
@@ -1175,6 +1341,29 @@
       "Age verification"
      ],
      "testo_it": "L'Italia vieta gli account dei social media ai minori di 13 anni e quelli di 13 e 14 anni devono utilizzare gli account legati ai loro genitori per accedere ai social media. Entro nove mesi, le società di social media devono implementare la verifica dell'età per continuare a operare in Italia."
+    },
+    {
+     "testo": "The Ugandan military arrests former commander and Alliance for National Transformation leader Mugisha Muntu over alleged activities threatening national security. He is expected to face trial before a military court.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261219-uganda-ex-army-chief-s-arrest-exposes-succession-tensions"
+      },
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/c6zxvj0npl0go"
+      }
+     ],
+     "link": [
+      "Uganda",
+      "Uganda People's Defence Force",
+      "Alliance for National Transformation",
+      "Mugisha Muntu",
+      "Military court"
+     ],
+     "testo_it": "L'esercito ugandese arresta l'ex comandante e leader dell'Alleanza per la Trasformazione Nazionale Mugisha Muntu per presunte attività che minacciano la sicurezza nazionale."
     },
     {
      "testo": "Dominicans vote to elect 21 members of the House of Assembly. Incumbent prime minister Roosevelt Skerrit wins a seventh term in office following a sixth consecutive Labour victory.",
