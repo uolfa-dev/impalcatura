@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-19T15:04:37Z",
+ "generato": "2026-12-19T19:09:43Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -81,19 +81,22 @@
    "data": "2026-12-19",
    "voci": [
     {
-     "testo": "Ukrainian drones attack the Rostvertol military helicopter manufacturing plant.",
+     "testo": "Ukrainian drones attack the Rostvertol military helicopter manufacturing plant in Rostov-on-Don, Russia.",
      "contesto": [
       "Russo-Ukrainian war"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Kyiv post",
+       "nome": "Kyiv Post",
        "url": "https://www.kyivpost.com/post/93429"
       }
      ],
-     "link": [],
-     "testo_it": "I droni ucraini attaccano l'impianto di produzione di elicotteri militari Rostvertol.",
+     "link": [
+      "Rostov-on-Don",
+      "Russia"
+     ],
+     "testo_it": "I droni ucraini attaccano lo stabilimento di produzione di elicotteri militari Rostvertol a Rostov-on-Don, in Russia.",
      "contesto_it": [
       "Guerra russo-ucraina"
      ]
@@ -153,6 +156,26 @@
       "Crisi del Medio Oriente",
       "Guerra del Libano (2026)"
      ]
+    },
+    {
+     "testo": "Unidentified drones attack three merchant ships in the Black Sea off the coast of Sulina, Romania, leaving one ship on fire and its captain still missing. The ships departed from Turkey and were headed to ports on the Danube river.",
+     "contesto": [],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+      }
+     ],
+     "link": [
+      "Drone warfare",
+      "Black Sea",
+      "Sulina",
+      "Romania",
+      "Turkey",
+      "Danube river"
+     ],
+     "testo_it": "I droni non identificati attaccano tre navi mercantili nel Mar Nero al largo della costa di Sulina, in Romania, lasciando una nave in fiamme e il suo capitano ancora disperso. Le navi partirono dalla Turchia e si dirigevano verso i porti sul fiume Danubio."
     },
     {
      "testo": "Rescuers locate six more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 42.",
@@ -1533,7 +1556,7 @@
      ]
     },
     {
-     "testo": "Prosecutors in the U.S. state of Minnesota charge the U.S. Customs and Border Protection officer accused of killing Alex Pretti in Minneapolis.",
+     "testo": "Prosecutors in the U.S. state of Minnesota charge U.S. Customs and Border Protection officer Jesus Ochoa with 2nd degree murder for the killing Alex Pretti in Minneapolis.",
      "contesto": [
       "Killing of Alex Pretti"
      ],
@@ -1550,7 +1573,7 @@
       "United States Customs and Border Protection",
       "Minneapolis"
      ],
-     "testo_it": "I procuratori nello stato americano del Minnesota accusano l'ufficiale delle dogane e della protezione delle frontiere degli Stati Uniti accusato di aver ucciso Alex Pretti a Minneapolis.",
+     "testo_it": "I procuratori nello stato del Minnesota accusano l'ufficiale delle dogane e della protezione delle frontiere degli Stati Uniti Jesus Ochoa con omicidio di 2 ° grado per l'omicidio di Alex Pretti a Minneapolis.",
      "contesto_it": [
       "L'uccisione di Alex Pretti"
      ]
