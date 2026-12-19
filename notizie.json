@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-19T09:22:12Z",
+ "generato": "2026-12-19T15:04:37Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -79,7 +79,26 @@
  "giorni": [
   {
    "data": "2026-12-19",
-   "voci": []
+   "voci": [
+    {
+     "testo": "Ukrainian drones attack the Rostvertol military helicopter manufacturing plant.",
+     "contesto": [
+      "Russo-Ukrainian war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Kyiv post",
+       "url": "https://www.kyivpost.com/post/93429"
+      }
+     ],
+     "link": [],
+     "testo_it": "I droni ucraini attaccano l'impianto di produzione di elicotteri militari Rostvertol.",
+     "contesto_it": [
+      "Guerra russo-ucraina"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-18",
