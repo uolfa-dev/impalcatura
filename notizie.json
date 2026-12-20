@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-19T23:55:12Z",
+ "generato": "2026-12-20T05:13:46Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -78,11 +78,16 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-20",
+   "voci": []
+  },
+  {
    "data": "2026-12-19",
    "voci": [
     {
      "testo": "Israeli attacks result in the deaths of eight Palestinians, including a girl and a man who died from wounds sustained the previous night, and three killed in an Israeli strike on a police station in Khan Younis.",
      "contesto": [
+      "Middle Eastern crisis",
       "Gaza war"
      ],
      "categoria": "Armed conflicts and attacks",
@@ -103,7 +108,86 @@
      ],
      "testo_it": "Gli attacchi israeliani hanno provocato la morte di otto palestinesi, tra cui una ragazza e un uomo morto per ferite riportate la notte precedente, e tre uccisi in un attacco israeliano contro una stazione di polizia a Khan Younis.",
      "contesto_it": [
+      "Crisi del Medio Oriente",
       "Guerra di Gaza"
+     ]
+    },
+    {
+     "testo": "The Houthis attack three power stations in the Jazan Province, Saudi Arabia, including at Al Madaya.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+      }
+     ],
+     "link": [
+      "Houthis",
+      "Jazan Province",
+      "Saudi Arabia",
+      "Al Madaya"
+     ],
+     "testo_it": "Gli Houthi attaccano tre centrali elettriche nella provincia di Jazan, in Arabia Saudita, anche ad Al Madaya.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "Seven people are killed and 20 are wounded by Saudi airstrikes in Sanaa, Houthi-controlled Yemen.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+      }
+     ],
+     "link": [
+      "Saudi-led intervention in the Yemeni civil war",
+      "Sanaa",
+      "Houthi-controlled territory of Yemen"
+     ],
+     "testo_it": "Sette persone vengono uccise e 20 sono ferite da attacchi aerei sauditi a Sanaa, Yemen controllato dagli Houthi.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling arms to the Houthis.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
+      }
+     ],
+     "link": [
+      "Saudi Arabia",
+      "Yemen"
+     ],
+     "testo_it": "L'Arabia Saudita “agisce” contro tre navi nelle acque yemenite accusate di contrabbando di armi agli Houthi.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
      ]
     },
     {
@@ -160,6 +244,35 @@
      "testo_it": "Almeno sette persone sono morte e altre 62 sono rimaste ferite negli scontri tra i sostenitori dell'Awami League e le forze di sicurezza a Muksudpur Upazila, nel distretto di Gopalganj, e Rajoir Upazila, nel distretto di Madaripur, in Bangladesh.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of Prime Minister Gadi Eisenkot.",
+     "contesto": [
+      "Protests against Gadi Eisenkot"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Ynet",
+       "url": "https://www.ynetnews.com/article/r1m3z2ezql"
+      }
+     ],
+     "link": [
+      "Israel Police",
+      "Benjamin Netanyahu",
+      "Tel Aviv",
+      "Israel",
+      "Ayalon Highway",
+      "Arson",
+      "Stone throwing",
+      "Pyrotechnics",
+      "Thirty-eighth government of Israel",
+      "Gadi Eisenkot"
+     ],
+     "testo_it": "Almeno 43 agenti di polizia e 24 manifestanti sono feriti mentre migliaia di sostenitori dell'ex primo ministro Benjamin Netanyahu si scontrano con la polizia di Tel Aviv, Israele, bloccando l'autostrada Ayalon, incendiando un veicolo della polizia e lanciando pietre e pirotecnici durante le proteste contro il nuovo governo del primo ministro Gadi Eisenkot.",
+     "contesto_it": [
+      "Proteste contro Gadi Eisenkot"
      ]
     },
     {
@@ -439,7 +552,9 @@
     },
     {
      "testo": "Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.",
-     "contesto": [],
+     "contesto": [
+      "2026 Hajiabad mosque shooting"
+     ],
      "categoria": "Law and crime",
      "fonti": [
       {
@@ -453,7 +568,36 @@
       "Zirkuh County",
       "Iran"
      ],
-     "testo_it": "Quattro persone vengono uccise e altre nove ferite in una sparatoria di massa vicino a una moschea nella contea di Zirkuh, in Iran."
+     "testo_it": "Quattro persone vengono uccise e altre nove ferite in una sparatoria di massa vicino a una moschea nella contea di Zirkuh, in Iran.",
+     "contesto_it": [
+      "Sparatoria alla moschea di Hajiabad (2026)"
+     ]
+    },
+    {
+     "testo": "The United Nations Security Council agrees to begin a process to select a caretaker secretary general following continued deadlock.",
+     "contesto": [
+      "2026 United Nations Secretary-General selection"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/china/un-pick-caretaker-chief-after-no-deal-secretary-general-diplomat-says-2026-12-18/"
+      }
+     ],
+     "link": [
+      "United Nations",
+      "United Nations Security Council",
+      "Secretary-General of the United Nations"
+     ],
+     "testo_it": "Il Consiglio di sicurezza delle Nazioni Unite accetta di avviare un processo per selezionare un segretario generale del custode a seguito di una continua situazione di stallo.",
+     "contesto_it": [
+      "Selezione del Segretario generale delle Nazioni Unite (2026)"
+     ]
     },
     {
      "testo": "In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
@@ -1284,7 +1428,7 @@
       }
      ],
      "link": [
-      "Eastern Region",
+      "Eastern Region, Ghana",
       "Ghana"
      ],
      "testo_it": "Almeno diciotto persone sono morte e più di dieci sono rimaste ferite dopo che un camion è precipitato in una valle nella regione orientale del Ghana."
@@ -2060,279 +2204,6 @@
       "Dubai Marina"
      ],
      "testo_it": "Il principe ereditario di Dubai Hamdan bin Mohammed Al Maktoum annuncia che Dubai, Emirati Arabi Uniti, ha completato il suo primo volo di prova del suo taxi volante elettrico dall'aeroporto internazionale di Dubai a Dubai Marina."
-    }
-   ]
-  },
-  {
-   "data": "2026-12-13",
-   "voci": [
-    {
-     "testo": "At least 12 people, including an Ansar member, are injured after over 200 crude bombs explode during clashes between Bangladesh Nationalist Party and Awami League supporters in Madaripur and Shariatpur District, Bangladesh.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Prothom Alo",
-       "url": "https://en.prothomalo.com/bangladesh/politics/a416ucnb6d"
-      }
-     ],
-     "link": [
-      "Bangladesh Ansar",
-      "Improvised explosive device",
-      "Bangladesh Nationalist Party",
-      "Awami League",
-      "Madaripur District",
-      "Shariatpur District",
-      "Bangladesh"
-     ],
-     "testo_it": "Almeno 12 persone, tra cui un membro dell'Ansar, sono rimaste ferite dopo l'esplosione di oltre 200 bombe grezze durante gli scontri tra i sostenitori del Partito nazionalista del Bangladesh e dell'Awami League a Madaripur e nel distretto di Shariatpur, in Bangladesh.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "A drone attack kills six soldiers and injures four others in Ábrego, Norte de Santander Department, Colombia. Separate attacks in Bolívar and Nariño departments injure eleven additional people, including five civilians.",
-     "contesto": [
-      "Colombian conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/six-soldiers-killed-drone-attack-colombia-army"
-      }
-     ],
-     "link": [
-      "Drone warfare",
-      "National Army of Colombia",
-      "Ábrego",
-      "Norte de Santander Department",
-      "Colombia",
-      "Bolívar Department",
-      "Nariño Department",
-      "Departments of Colombia"
-     ],
-     "testo_it": "Un attacco con droni uccide sei soldati e ne ferisce altri quattro ad Ábrego, nel dipartimento di Norte de Santander, in Colombia. Attacchi separati nei dipartimenti di Bolívar e Nariño feriscono altre undici persone, tra cui cinque civili.",
-     "contesto_it": [
-      "Conflitto colombiano"
-     ]
-    },
-    {
-     "testo": "Serbia begins three days of national mourning for the victims of the explosions at the Prva Iskra munitions factory in Barič, Belgrade.",
-     "contesto": [
-      "2026 Barič explosions"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AFP via Channels TV",
-       "url": "https://www.channelstv.com/2026/12/13/serbia-holds-national-mourning-after-factory-blasts-kill-11-injure-nearly-1800/"
-      }
-     ],
-     "link": [
-      "Serbia",
-      "National mourning",
-      "Munitions factory",
-      "Barič",
-      "Belgrade"
-     ],
-     "testo_it": "La Serbia inizia tre giorni di lutto nazionale per le vittime delle esplosioni nella fabbrica di munizioni Prva Iskra a Barič, Belgrado.",
-     "contesto_it": [
-      "Esplosioni bariche (2026)"
-     ]
-    },
-    {
-     "testo": "At least 61 people are killed, 121 others are injured, and 44 are reportedly trapped after a Mw 5.4 earthquake strikes Xiji County, Ningxia, China.",
-     "contesto": [
-      "2026 Huining earthquake"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
-      }
-     ],
-     "link": [
-      "Earthquake",
-      "Xiji County",
-      "Ningxia",
-      "China"
-     ],
-     "testo_it": "Almeno 61 persone sono morte, 121 sono rimaste ferite e 44 sono rimaste intrappolate dopo un terremoto di 5,4 Mw che ha colpito la contea di Xiji, Ningxia, in Cina.",
-     "contesto_it": [
-      "Terremoto di Huining (2026)"
-     ]
-    },
-    {
-     "testo": "At least nineteen people are killed after an under construction building collapsed in Bukavu, Democratic Republic of the Congo.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261214/afcb2c4020cb4db9b3998cdb9ea9c917/c.html"
-      }
-     ],
-     "link": [
-      "Bukavu",
-      "Democratic Republic of the Congo"
-     ],
-     "testo_it": "Almeno diciannove persone vengono uccise dopo che un edificio in costruzione è crollato a Bukavu, nella Repubblica Democratica del Congo."
-    },
-    {
-     "testo": "Twelve people are killed and two others are seriously injured after a minibus collides head-on with a bus on the Mombasa–Nairobi Expressway, Kenya.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261213/ba6c7b5bd0bb49dea4454b6b8ce28adb/c.html"
-      }
-     ],
-     "link": [
-      "Mombasa–Nairobi Expressway",
-      "Kenya"
-     ],
-     "testo_it": "Dodici persone vengono uccise e altre due gravemente ferite dopo che un minibus si scontra a testa alta con un autobus sulla Mombasa-Nairobi Expressway, in Kenya."
-    },
-    {
-     "testo": "An Indonesian Bell-412EP military helicopter crashes during a training exercise, killing six soldiers and injuring one other.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AFP via CNA",
-       "url": "https://www.channelnewsasia.com/asia/indonesia-helicopter-crash-military-kills-six-6713311"
-      }
-     ],
-     "link": [
-      "Indonesian National Armed Forces",
-      "Bell-412"
-     ],
-     "testo_it": "Un elicottero militare indonesiano Bell-412EP si schianta durante un allenamento, uccidendo sei soldati e ferendo l'un l'altro."
-    },
-    {
-     "testo": "An explosion at an underground coal mine in Kulti in West Bengal, India, leaves either one or two workers dead. More than 50 others are believed trapped.",
-     "contesto": [
-      "2026 Kulti coal mine disaster"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/india-coal-mine-blast-workers-trapped-bengal-304b8e98350fbb9a80dd95726b3e0b69"
-      },
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/cm2klej1zw49o"
-      }
-     ],
-     "link": [
-      "Kulti",
-      "West Bengal",
-      "India"
-     ],
-     "testo_it": "Un'esplosione in una miniera di carbone sotterranea a Kulti, nel Bengala occidentale, in India, lascia uno o due lavoratori morti. Più di 50 altri sono creduti intrappolati.",
-     "contesto_it": [
-      "Disastro delle miniere di carbone di Kulti (2026)"
-     ]
-    },
-    {
-     "testo": "The government of Ecuador declares a 90-day nationwide state of emergency in relation to widespread flooding associated with El Niño. Meanwhile, education officials announce the moving of the 2027 end of the school year from February to January 8.",
-     "contesto": [
-      "2026–2027 El Niño event"
-     ],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "AFP via Euronews",
-       "url": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage"
-      }
-     ],
-     "link": [
-      "Government of Ecuador",
-      "Ecuador",
-      "State of emergency",
-      "El Niño"
-     ],
-     "testo_it": "Il governo dell'Ecuador dichiara uno stato di emergenza nazionale di 90 giorni in relazione alle inondazioni diffuse associate a El Niño. Nel frattempo, i funzionari dell'istruzione annunciano lo spostamento della fine dell'anno scolastico 2027 da febbraio a gennaio 8.",
-     "contesto_it": [
-      "Evento El Niño (2026-2027)"
-     ]
-    },
-    {
-     "testo": "Fourteen people are killed and eleven others are injured in an attack by gunmen at a residence in Padilla, Cauca Department, Colombia. No group has claimed responsibility for the massacre.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/surging-guerrilla-violence-leaves-20-dead-colombia"
-      }
-     ],
-     "link": [
-      "Padilla, Cauca",
-      "Cauca Department"
-     ],
-     "testo_it": "Quattordici persone vengono uccise e altre undici ferite in un attacco da parte di uomini armati in una residenza a Padilla, Dipartimento di Cauca, Colombia. Nessun gruppo ha rivendicato la responsabilità del massacro."
-    },
-    {
-     "testo": "Moldova's unrecognized separatist region of Transnistria holds presidential elections. The only two approved candidates are deputy prime minister Vitali Neagu and parliament member Vadim Kravchuk.",
-     "contesto": [
-      "2026 Transnistrian presidential election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/separatist-moldovan-region-voting-new-leader-2026-12-13/"
-      }
-     ],
-     "link": [
-      "Moldova",
-      "List of states with limited recognition",
-      "Transnistria",
-      "President of Transnistria",
-      "Prime Minister of Transnistria",
-      "Vitali Neagu",
-      "Supreme Council (Transnistria)"
-     ],
-     "testo_it": "La regione separatista della Transnistria, non riconosciuta dalla Moldavia, ha indetto le elezioni presidenziali. Gli unici due candidati approvati sono il vice primo ministro Vitali Neagu e il parlamentare Vadim Kravchuk.",
-     "contesto_it": [
-      "Elezioni presidenziali in Transnistria (2026)"
-     ]
-    },
-    {
-     "testo": "In badminton, Danish player Anders Antonsen and Chinese player Wang Zhiyi win their second BWF World Tour Finals men's and women's singles titles, respectively, in Hangzhou, China, defeating Indonesian player Alwi Farhan and Chinese player Chen Yufei.",
-     "contesto": [
-      "2026 BWF World Tour Finals"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/denmarks-antonsen-chinas-wang-win-season-ending-badminton-titles"
-      }
-     ],
-     "link": [
-      "Badminton",
-      "Denmark",
-      "Anders Antonsen",
-      "China",
-      "Wang Zhiyi",
-      "BWF World Tour Finals",
-      "Hangzhou",
-      "Indonesia",
-      "Alwi Farhan",
-      "Chen Yufei"
-     ],
-     "testo_it": "In badminton, il giocatore danese Anders Antonsen e il giocatore cinese Wang Zhiyi vincono il loro secondo titolo maschile e femminile delle BWF World Tour Finals, rispettivamente ad Hangzhou, in Cina, sconfiggendo il giocatore indonesiano Alwi Farhan e il giocatore cinese Chen Yufei.",
-     "contesto_it": [
-      "BWF World Tour Finals (2026)"
-     ]
     }
    ]
   }
