@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-20T12:31:05Z",
+ "generato": "2026-12-20T19:23:08Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -81,21 +81,6 @@
    "data": "2026-12-20",
    "voci": [
     {
-     "testo": "US intelligence believes Russia's military intelligence service, the [[GRU] was behind the deadly explosions the Serbian explosives factory, according to a New York Times report.",
-     "contesto": [
-      "Terrorism in Serbia",
-      "2026 Barič explosions"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [],
-     "link": [],
-     "testo_it": "I servizi segreti degli Stati Uniti credono che il servizio di intelligence militare russo, il Gru, fosse dietro le esplosioni mortali della fabbrica di esplosivi serba, secondo un rapporto del New York Times.",
-     "contesto_it": [
-      "Terrorismo in Serbia",
-      "Esplosioni bariche (2026)"
-     ]
-    },
-    {
      "testo": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
      "contesto": [
       "2026 Bangladesh political violence"
@@ -119,6 +104,123 @@
      "testo_it": "La Guardia di frontiera del Bangladesh schiera 132 plotoni in nove distretti in mezzo a proteste mortali a sostegno del previsto ritorno dell'ex primo ministro Sheikh Hasina dall'India.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "Two people are killed and several other are injured in a shooting shortly after an Hezbollah-organized anti-government protest in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Lebanon war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut"
+      }
+     ],
+     "link": [
+      "Hezbollah",
+      "Beirut",
+      "Lebanon",
+      "Lebanese Armed Forces"
+     ],
+     "testo_it": "Due persone vengono uccise e molte altre ferite in una sparatoria poco dopo una protesta anti-governativa organizzata da Hezbollah a Beirut, in Libano. Un sospetto viene arrestato dalle forze armate libanesi.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra del Libano (2026)"
+     ]
+    },
+    {
+     "testo": "Two people are killed in a car bombing in Safadasht, Tehran province, Iran. Iranian and Israeli media have described the bombing as a targeted assassination of researchers related to the nuclear program of Iran.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Iran war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AFP via L'Orient Today",
+       "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
+      },
+      {
+       "nome": "The Jerusalem Post",
+       "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
+      }
+     ],
+     "link": [
+      "Car bombing",
+      "Safadasht",
+      "Tehran province",
+      "Iran",
+      "Nuclear program of Iran"
+     ],
+     "testo_it": "Due persone vengono uccise in un autobomba a Safadasht, nella provincia di Teheran, in Iran. I media iraniani e israeliani hanno descritto il bombardamento come un assassinio mirato di ricercatori legati al programma nucleare iraniano.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran (2026)"
+     ]
+    },
+    {
+     "testo": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "The Tribune",
+       "url": "https://www.tribuneindia.com/news/india/9-dead-after-fire-breaks-out-at-furniture-warehouse-in-gujarats-surat/"
+      }
+     ],
+     "link": [
+      "Surat",
+      "Gujarat",
+      "India"
+     ],
+     "testo_it": "Nove persone vengono uccise e un vigile del fuoco viene ferito in un incendio in un magazzino a Surat, Gujarat, India."
+    },
+    {
+     "testo": "Three people are killed and nine others are injured in a three car collision on Autostrada A4 near Brescia, Lombardy, Italy.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "La Reppublica",
+       "url": "https://milano.repubblica.it/en/news/2026/12/20/news/brescia_van_crashes_into_stationary_lorry_on_the_a4_three_dead_and_nine_injured-425812360/"
+      }
+     ],
+     "link": [
+      "Autostrada A4 (Italy)",
+      "Brescia",
+      "Lombardy",
+      "Italy"
+     ],
+     "testo_it": "Tre persone sono morte e altre nove sono rimaste ferite in un incidente stradale su Autostrada A4 vicino a Brescia, Lombardia, Italia."
+    },
+    {
+     "testo": "Jordan executes nine prisoners convicted of terrorism offenses. They include the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed ten.",
+     "contesto": [
+      "Capital punishment in Jordan"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Asharq Al-Awsat",
+       "url": "https://english.aawsat.com/arab-world/5354754-jordan-hangs-nine-convicted-terrorism-offenses"
+      }
+     ],
+     "link": [
+      "Jordan",
+      "2026 Amman stabbing",
+      "Sri Lankan embassy",
+      "Amman",
+      "2026 Karak church shooting",
+      "Hamoud, Karak",
+      "2016 Karak attack",
+      "Al-Karak"
+     ],
+     "testo_it": "La Giordania giustizia nove prigionieri condannati per reati di terrorismo, tra cui l'autore di un accoltellamento all'ambasciata dello Sri Lanka ad Amman che ha ucciso un ufficiale di sicurezza a novembre, i tre autori di una sparatoria in una chiesa ad Hamoud che ha ucciso dieci persone in ottobre e due autori in un attacco del 2016 ad Al-Karak che ha ucciso dieci.",
+     "contesto_it": [
+      "La pena di morte in Giordania"
      ]
     }
    ]
@@ -319,6 +421,59 @@
      "testo_it": "Almeno 43 agenti di polizia e 24 manifestanti sono feriti mentre migliaia di sostenitori dell'ex primo ministro Benjamin Netanyahu si scontrano con la polizia di Tel Aviv, Israele, bloccando l'autostrada Ayalon, incendiando un veicolo della polizia e lanciando pietre e pirotecnici durante le proteste contro il nuovo governo del primo ministro Gadi Eisenkot.",
      "contesto_it": [
       "Proteste contro Gadi Eisenkot"
+     ]
+    },
+    {
+     "testo": "US intelligence believes Russia's military intelligence service, the GRU, was behind the deadly explosions at the Serbian explosives factory in Barič according to a New York Times report.",
+     "contesto": [
+      "Terrorism in Serbia",
+      "2026 Barič explosions"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false"
+      }
+     ],
+     "link": [
+      "GRU (Russian Federation)",
+      "Serbia",
+      "Barič",
+      "New York Times"
+     ],
+     "testo_it": "I servizi segreti statunitensi ritengono che il servizio di intelligence militare russo, il GRU, fosse dietro le esplosioni mortali nella fabbrica di esplosivi serba a Barič, secondo un rapporto del New York Times.",
+     "contesto_it": [
+      "Terrorismo in Serbia",
+      "Esplosioni bariche (2026)"
+     ]
+    },
+    {
+     "testo": "The death toll from the explosion in a coal mine in Asansol, West Bengal, India, rises to 50, while around eight others are ‌missing. State chief minister Suvendu Adhikari announces that six of ten individuals accused, including the managing director of the private company operating the mine, have been arrested.",
+     "contesto": [
+      "2026 Kulti coal mine disaster"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/"
+      },
+      {
+       "nome": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/missing-cctv-registers-found-cm-suvendu-adhikari-gives-update-as-6-held-in-chinakuri-blast-34-of-42-bodies-out/amp_articleshow/136879282.cms"
+      }
+     ],
+     "link": [
+      "Asansol",
+      "West Bengal",
+      "India",
+      "Chief Minister of West Bengal",
+      "Suvendu Adhikari"
+     ],
+     "testo_it": "Il bilancio delle vittime dell'esplosione in una miniera di carbone ad Asansol, nel Bengala Occidentale, in India, sale a 50, mentre circa altri otto sono dispersi. Il ministro Suvendu Adhikari annuncia che sei dei dieci individui accusati, tra cui l'amministratore delegato della società privata che gestisce la miniera, sono stati arrestati.",
+     "contesto_it": [
+      "Disastro delle miniere di carbone di Kulti (2026)"
      ]
     },
     {
