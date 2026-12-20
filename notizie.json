@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-20T05:13:46Z",
+ "generato": "2026-12-20T12:31:05Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -79,7 +79,49 @@
  "giorni": [
   {
    "data": "2026-12-20",
-   "voci": []
+   "voci": [
+    {
+     "testo": "US intelligence believes Russia's military intelligence service, the [[GRU] was behind the deadly explosions the Serbian explosives factory, according to a New York Times report.",
+     "contesto": [
+      "Terrorism in Serbia",
+      "2026 Barič explosions"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [],
+     "link": [],
+     "testo_it": "I servizi segreti degli Stati Uniti credono che il servizio di intelligence militare russo, il Gru, fosse dietro le esplosioni mortali della fabbrica di esplosivi serba, secondo un rapporto del New York Times.",
+     "contesto_it": [
+      "Terrorismo in Serbia",
+      "Esplosioni bariche (2026)"
+     ]
+    },
+    {
+     "testo": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
+      }
+     ],
+     "link": [
+      "Border Guard Bangladesh",
+      "Bangladesh",
+      "Platoon",
+      "Districts of Bangladesh",
+      "Prime Minister of Bangladesh",
+      "Sheikh Hasina",
+      "India"
+     ],
+     "testo_it": "La Guardia di frontiera del Bangladesh schiera 132 plotoni in nove distretti in mezzo a proteste mortali a sostegno del previsto ritorno dell'ex primo ministro Sheikh Hasina dall'India.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-19",
@@ -93,7 +135,7 @@
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Anadolu Agency",
+       "nome": "AFP via Anadolu Agency",
        "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
       },
       {
@@ -254,6 +296,10 @@
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
+       "nome": "AP",
+       "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
+      },
+      {
        "nome": "Ynet",
        "url": "https://www.ynetnews.com/article/r1m3z2ezql"
       }
@@ -276,22 +322,35 @@
      ]
     },
     {
-     "testo": "French Interior Minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
-     "contesto": [],
+     "testo": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris, and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+     "contesto": [
+      "2026 French civil unrest"
+     ],
      "categoria": "Law and crime",
      "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
+      },
       {
        "nome": "Reuters",
        "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
       }
      ],
      "link": [
+      "France",
+      "Minister of the Interior (France)",
       "Laurent Nuñez",
+      "Tear gas",
+      "Cost-of-living crisis",
       "Paris",
       "Lyon",
       "Marseille"
      ],
-     "testo_it": "Il ministro dell'Interno francese Laurent Nuñez annuncia l'arresto di 662 persone e autorizza l'uso di gas lacrimogeni per contenere le proteste che coinvolgono circa 73.000 manifestanti a Parigi e in altre città come Lione e Marsiglia, tra lo spiegamento di 70.000 personale di sicurezza."
+     "testo_it": "Il ministro dell'Interno francese Laurent Nuñez annuncia l'arresto di 662 persone e autorizza l'uso di gas lacrimogeni per contenere il costo della vita proteste e rivolte che coinvolgono circa 73.000 manifestanti a Parigi, e in altre città come Lione e Marsiglia, tra lo spiegamento di 70.000 personale di sicurezza.",
+     "contesto_it": [
+      "Insurrezioni civili francesi (2026)"
+     ]
     }
    ]
   },
