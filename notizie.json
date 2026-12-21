@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-20T19:23:08Z",
+ "generato": "2026-12-21T00:28:40Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -78,8 +78,35 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-21",
+   "voci": []
+  },
+  {
    "data": "2026-12-20",
    "voci": [
+    {
+     "testo": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
+     "contesto": [
+      "Gaza war",
+      "Israeli bombing of the Gaza Strip, Israeli war crimes"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+      }
+     ],
+     "link": [
+      "Palestinians",
+      "Gaza Strip"
+     ],
+     "testo_it": "Cinque palestinesi vengono uccisi nei bombardamenti israeliani su aree della Striscia di Gaza, in violazione dell'accordo di cessate il fuoco firmato nell'ottobre 2025.",
+     "contesto_it": [
+      "Guerra di Gaza",
+      "Bombardamento israeliano della Striscia di Gaza, crimini di guerra israeliani"
+     ]
+    },
     {
      "testo": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
      "contesto": [
@@ -107,7 +134,7 @@
      ]
     },
     {
-     "testo": "Two people are killed and several other are injured in a shooting shortly after an Hezbollah-organized anti-government protest in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
+     "testo": "One person is killed and 23 others are injured in a shooting shortly after an Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
      "contesto": [
       "Middle Eastern crisis",
       "2026 Lebanon war"
@@ -115,17 +142,18 @@
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut"
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
       }
      ],
      "link": [
       "Hezbollah",
+      "Disarmament of Hezbollah",
       "Beirut",
       "Lebanon",
       "Lebanese Armed Forces"
      ],
-     "testo_it": "Due persone vengono uccise e molte altre ferite in una sparatoria poco dopo una protesta anti-governativa organizzata da Hezbollah a Beirut, in Libano. Un sospetto viene arrestato dalle forze armate libanesi.",
+     "testo_it": "Una persona viene uccisa e altre 23 sono ferite in una sparatoria poco dopo una protesta anti-governativa organizzata da Hezbollah contro i piani per il disarmo di Hezbollah a Beirut, in Libano.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra del Libano (2026)"
@@ -162,6 +190,31 @@
      ]
     },
     {
+     "testo": "Five people are killed and twelve others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
+     "contesto": [
+      "Russo-Ukrainian war",
+      "Zaporizhzhia strikes"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Ukrainska Pravda",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
+      }
+     ],
+     "link": [
+      "Unmanned Systems Forces of Russia",
+      "Drone attacks",
+      "Zaporizhzhia",
+      "Ukraine"
+     ],
+     "testo_it": "Cinque persone vengono uccise e altre dodici ferite in diversi attacchi di droni russi a Zaporizhzhia, in Ucraina.",
+     "contesto_it": [
+      "Guerra russo-ucraina",
+      "Zaporizhzhia scioperi"
+     ]
+    },
+    {
      "testo": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India.",
      "contesto": [],
      "categoria": "Disasters and accidents",
@@ -184,7 +237,7 @@
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "La Reppublica",
+       "nome": "La Repubblica",
        "url": "https://milano.repubblica.it/en/news/2026/12/20/news/brescia_van_crashes_into_stationary_lorry_on_the_a4_three_dead_and_nine_injured-425812360/"
       }
      ],
@@ -222,6 +275,30 @@
      "contesto_it": [
       "La pena di morte in Giordania"
      ]
+    },
+    {
+     "testo": "Nine Bangladeshi commercial banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million. BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Financial Express",
+       "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
+      },
+      {
+       "nome": "Times of Bangladesh",
+       "url": "https://tob.news/cyberattack-fears-grip-banking-sector-as-major-banks-suspend-digital-services/"
+      }
+     ],
+     "link": [
+      "Commercial bank",
+      "Digital banking",
+      "Cyberattack",
+      "Bangladeshi taka",
+      "BGD e-Gov CIRT",
+      "AI agent"
+     ],
+     "testo_it": "Nove banche commerciali del Bangladesh sospendono i servizi bancari digitali tra i timori di attacchi informatici, a seguito di attacchi segnalati su tre banche, una delle quali ha perso 1,3 milioni di Tk. BGD e-Gov CIRT ha riferito che gli agenti di IA erano stati utilizzati negli attacchi al National Data Center e ad altri sistemi."
     }
    ]
   },
@@ -332,6 +409,30 @@
       "Crisi del Medio Oriente",
       "Guerra civile yemenita",
       "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "Four Pakistani nationals are killed and two others are injured in an attack in Darkas, Sistan and Baluchestan province, Iran.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Insurgency in Sistan and Balochistan"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Dawn",
+       "url": "https://www.dawn.com/news/2052591"
+      }
+     ],
+     "link": [
+      "Pakistanis in Iran",
+      "Darkas",
+      "Sistan and Baluchestan province"
+     ],
+     "testo_it": "Quattro cittadini pakistani vengono uccisi e altri due feriti in un attacco a Darkas, nella provincia di Sistan e Baluchestan, in Iran.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Insurrezione in Sistan e Balochistan"
      ]
     },
     {
@@ -2164,260 +2265,6 @@
       "Embezzlement"
      ],
      "testo_it": "Baltasar Ebang Engonga, ex direttore della National Financial Investigation Agency della Guinea Equatoriale, lascia una prigione a Malabo dopo aver scontato circa 16 mesi di una condanna a otto anni per appropriazione indebita."
-    }
-   ]
-  },
-  {
-   "data": "2026-12-14",
-   "voci": [
-    {
-     "testo": "Merriam-Webster declares the word \"agency\" their word of the year for 2026.",
-     "contesto": [],
-     "categoria": "Arts and culture",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/merriam-webster-word-of-year-2026-agency-521f09e8a7aa486c13096bd8017b6b31"
-      }
-     ],
-     "link": [
-      "Merriam-Webster",
-      "Agency (philosophy)",
-      "Lists of Merriam-Webster's Words of the Year"
-     ],
-     "testo_it": "Merriam-Webster dichiara la parola \"agenzia\" la loro parola dell'anno per il 2026."
-    },
-    {
-     "testo": "Indian prime minister Narendra Modi and United States president Donald Trump announce the signing of a US$500 billion trade deal between India and the U.S. during the G20 summit in Doral, Florida.",
-     "contesto": [
-      "2026 G20 Miami summit, India–United States relations"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/"
-      }
-     ],
-     "link": [
-      "India",
-      "Prime Minister of India",
-      "Narendra Modi",
-      "United States",
-      "United States president",
-      "Donald Trump",
-      "US$",
-      "Trade deal",
-      "G20",
-      "Doral, Florida",
-      "Florida"
-     ],
-     "testo_it": "Il primo ministro indiano Narendra Modi e il presidente degli Stati Uniti Donald Trump annunciano la firma di un accordo commerciale da 500 miliardi di dollari tra India e Stati Uniti durante il vertice del G20 a Doral, in Florida.",
-     "contesto_it": [
-      "G20 Miami summit (2026), India-Stati Uniti relazioni"
-     ]
-    },
-    {
-     "testo": "Australian company Lindian Resources opens the first rare earth mine in Malawi, the Kangankunde mine in Balaka District, with initial exports of monazite concentrate to Kazakhstan scheduled for January 2027.",
-     "contesto": [
-      "Mining industry of Malawi"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261215-malawi-s-first-rare-earth-mine-begins-production"
-      }
-     ],
-     "link": [
-      "Australia",
-      "Rare-earth mineral",
-      "Malawi",
-      "Balaka District",
-      "Monazite",
-      "Kazakhstan"
-     ],
-     "testo_it": "La società australiana Lindian Resources apre la prima miniera di terre rare in Malawi, la miniera di Kangankunde nel distretto di Balaka, con esportazioni iniziali di concentrato di monazite in Kazakistan previste per il gennaio 2027.",
-     "contesto_it": [
-      "Industria mineraria del Malawi"
-     ]
-    },
-    {
-     "testo": "A survey selects a new design for the Euro banknote that features birds and rivers. It is expected to enter circulation by 2030–2031.",
-     "contesto": [
-      "Third series euro redesign"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes"
-      }
-     ],
-     "link": [
-      "Euro banknote"
-     ],
-     "testo_it": "Un sondaggio seleziona un nuovo progetto per la banconota Euro che presenta uccelli e fiumi. Si prevede che entrerà in circolazione entro il 2030-2031.",
-     "contesto_it": [
-      "Terza serie euro riprogettazione"
-     ]
-    },
-    {
-     "testo": "Six people are killed and two others are injured after a fire razes a residential area in Santa Rosa, Nueva Ecija, Philippines.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Philippine Daily Inquirer",
-       "url": "https://newsinfo.inquirer.net/2357632/6-including-7-year-old-boy-dead-in-nueva-ecija-fire/"
-      }
-     ],
-     "link": [
-      "Structure fire",
-      "Residential area",
-      "Santa Rosa, Nueva Ecija",
-      "Philippines"
-     ],
-     "testo_it": "Sei persone vengono uccise e altre due ferite dopo un incendio rade al suolo una zona residenziale a Santa Rosa, Nueva Ecija, Filippine."
-    },
-    {
-     "testo": "The Peruvian health ministry declares a 90-day nationwide public health emergency following an increase in dengue infections associated with El Niño, having recorded 154,415 cases and 193 deaths in 2026 as of December 10.",
-     "contesto": [
-      "2026–2027 El Niño event"
-     ],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/peru-declares-90-day-health-emergency-over-dengue"
-      }
-     ],
-     "link": [
-      "Peru",
-      "Ministry of Health (Peru)",
-      "Dengue",
-      "El Niño–Southern Oscillation"
-     ],
-     "testo_it": "Il ministero della salute peruviano dichiara un'emergenza sanitaria nazionale di 90 giorni a seguito di un aumento delle infezioni da dengue associate a El Niño, dopo aver registrato 154.415 casi e 193 morti nel 2026 al 10 dicembre.",
-     "contesto_it": [
-      "Evento El Niño (2026-2027)"
-     ]
-    },
-    {
-     "testo": "In the Philippines, Romblon governor Trina Firmalo-Fabic reports that at least 85 sea turtles were found dead along the province's coastline between November 27 and December 13, marking the country's largest recorded mass mortality of sea turtles.",
-     "contesto": [],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261214-dozens-of-sea-turtles-wash-up-dead-on-philippine-shores"
-      }
-     ],
-     "link": [
-      "Romblon",
-      "Governor of Romblon",
-      "Trina Firmalo-Fabic",
-      "Sea turtle",
-      "Provinces of the Philippines",
-      "Mass mortality event"
-     ],
-     "testo_it": "Nelle Filippine, il governatore di Romblon Trina Firmalo-Fabic riferisce che almeno 85 tartarughe marine sono state trovate morte lungo la costa della provincia tra il 27 novembre e il 13 dicembre, segnando la più grande mortalità di massa registrata nel paese di tartarughe marine."
-    },
-    {
-     "testo": "King Mohammed VI of Morocco appoints career diplomat Zineb Bentahila as the country's first ambassador to Israel, six years after bilateral relations normalized.",
-     "contesto": [
-      "Israel–Morocco relations"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/moroccos-king-appoints-envoy-israel-2026-12-14/"
-      }
-     ],
-     "link": [
-      "King of Morocco",
-      "Mohammed VI of Morocco",
-      "Morocco",
-      "Zineb Bentahila",
-      "Israel",
-      "Israel–Morocco normalization agreement"
-     ],
-     "testo_it": "Il re Mohammed VI del Marocco nomina il diplomatico di carriera Zineb Bentahila come primo ambasciatore del paese in Israele, sei anni dopo che le relazioni bilaterali si sono normalizzate.",
-     "contesto_it": [
-      "Relazioni Israele-Marocco"
-     ]
-    },
-    {
-     "testo": "The Tokyo District Court in Japan convicts and sentences to death the ringleader of a syndicate who remotely orchestrated a series of robberies, one of which resulted in the death of a victim, while detained at an immigration facility in the Philippines. The ruling is reportedly the first time the death penalty has been given for a robbery with a single fatality.",
-     "contesto": [
-      "Luffy robberies"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/cqx2xzx1lx9ro"
-      }
-     ],
-     "link": [
-      "Tokyo District Court",
-      "Japan",
-      "Capital punishment in Japan",
-      "Bureau of Immigration (Philippines)",
-      "Death penalty",
-      "Robbery"
-     ],
-     "testo_it": "Il tribunale distrettuale di Tokyo in Giappone condanna a morte e condanna a morte il capo di un sindacato che ha orchestrato da remoto una serie di rapine, una delle quali ha provocato la morte di una vittima, mentre era detenuto in una struttura di immigrazione nelle Filippine. La sentenza è la prima volta che la pena di morte è stata data per una rapina con un singolo decesso.",
-     "contesto_it": [
-      "Ruffi rapine"
-     ]
-    },
-    {
-     "testo": "In preliminary results from yesterday's election in Moldova's unrecognized separatist region of Transnistria, deputy prime minister Vitali Neagu is elected as president.",
-     "contesto": [
-      "2026 Transnistrian presidential election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/"
-      }
-     ],
-     "link": [
-      "Moldova",
-      "List of states with limited recognition",
-      "Transnistria",
-      "Prime Minister of Transnistria",
-      "Vitali Neagu",
-      "President of Transnistria"
-     ],
-     "testo_it": "Nei risultati preliminari delle elezioni di ieri nella regione separatista non riconosciuta della Transnistria, il vice primo ministro Vitali Neagu è eletto presidente.",
-     "contesto_it": [
-      "Elezioni presidenziali in Transnistria (2026)"
-     ]
-    },
-    {
-     "testo": "Dubai crown prince Hamdan bin Mohammed Al Maktoum announces that Dubai, United Arab Emirates, has completed its first test flight of its electric flying taxi from Dubai International Airport to Dubai Marina.",
-     "contesto": [],
-     "categoria": "Science and technology",
-     "fonti": [
-      {
-       "nome": "Khaleej Times",
-       "url": "https://www.khaleejtimes.com/uae/transport/dubai-air-taxi-flies-airport-to-dubai-marina-route-in-trial-flight-2"
-      }
-     ],
-     "link": [
-      "Crown Prince of Dubai",
-      "Hamdan bin Mohammed Al Maktoum",
-      "Dubai",
-      "United Arab Emirates",
-      "Flying taxi",
-      "Dubai International Airport",
-      "Dubai Marina"
-     ],
-     "testo_it": "Il principe ereditario di Dubai Hamdan bin Mohammed Al Maktoum annuncia che Dubai, Emirati Arabi Uniti, ha completato il suo primo volo di prova del suo taxi volante elettrico dall'aeroporto internazionale di Dubai a Dubai Marina."
     }
    ]
   }
