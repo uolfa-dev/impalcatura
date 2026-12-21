@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-21T10:47:34Z",
+ "generato": "2026-12-21T21:10:07Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -79,23 +79,105 @@
    "data": "2026-12-21",
    "voci": [
     {
-     "testo": "Samsung Electronics announced that Samsung News app on Galaxy devices was shut down at midnight.",
-     "contesto": [],
-     "categoria": "Business and economy",
+     "testo": "Four people, including two Iranians, are killed and one was injured in an alleged United States drone strike on a car on Highway 6 in Iraq.",
+     "contesto": [
+      "2026 Iran war",
+      "Iraq in the 2026 Iran war"
+     ],
+     "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "SamMobile",
-       "url": "https://www.sammobile.com/news/samsung-news-shut-down-galaxy-phones-tablets/"
+       "nome": "Ynet News",
+       "url": "https://www.ynetnews.com/article/r2r2w170d"
       }
      ],
      "link": [
-      "Samsung Electronics",
-      "Samsung Galaxy"
+      "Iranians in Iraq",
+      "United States Armed Forces",
+      "Drone warfare",
+      "Highway 6 (Iraq)",
+      "Iraq"
      ],
-     "testo_it": "Samsung Electronics ha annunciato che l'app Samsung News sui dispositivi Galaxy è stata chiusa a mezzanotte."
+     "testo_it": "Quattro persone, tra cui due iraniani, vengono uccise e una è rimasta ferita in un presunto attacco drone degli Stati Uniti su un'auto sulla Highway 6 in Iraq.",
+     "contesto_it": [
+      "Guerra in Iran (2026)",
+      "L'Iraq nella guerra del 2026 in Iran"
+     ]
     },
     {
-     "testo": "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as the vice president of the Philippines to replace Sara Duterte, who was removed from office after being convicted by impeachment over unexplained wealth.",
+     "testo": "Front for the Refoundation of the Nation rebels renew their advance toward Uvira, South Kivu, Democratic Republic of the Congo, with local sources saying they are less than 30 km (19 mi) from the city.",
+     "contesto": [
+      "Kivu conflict",
+      "M23 campaign"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/"
+      }
+     ],
+     "link": [
+      "Front for the Refoundation of the Nation",
+      "Uvira",
+      "South Kivu",
+      "Democratic Republic of the Congo"
+     ],
+     "testo_it": "Il Fronte per la Rifondazione dei ribelli della Nazione rinnova la loro avanzata verso Uvira, Sud Kivu, Repubblica Democratica del Congo, con fonti locali che affermano di essere a meno di 30 km (19 miglia) dalla città.",
+     "contesto_it": [
+      "Conflitto Kivu",
+      "Campagna M23"
+     ]
+    },
+    {
+     "testo": "The Médecins Sans Frontières condemns a deadly drone attack in Nyala, South Darfur, Sudan, on a crowded market and football pitch that has killed over 43 people, including 10 children.",
+     "contesto": [
+      "Sudanese civil war",
+      "Darfur campaign"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/"
+      },
+      {
+       "nome": "MEO",
+       "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
+      }
+     ],
+     "link": [
+      "Médecins Sans Frontières",
+      "Nyala, Sudan",
+      "South Darfur",
+      "Sudan"
+     ],
+     "testo_it": "I Medici Senza Frontiere condannano un attacco mortale di droni a Nyala, Sud Darfur, Sudan, su un mercato affollato e un campo da calcio che ha ucciso oltre 43 persone, tra cui 10 bambini.",
+     "contesto_it": [
+      "Guerra civile sudanese",
+      "Campagna del Darfur"
+     ]
+    },
+    {
+     "testo": "A gold mine collapses in Sudan, killing more than 30 people, according to government officials.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/"
+      }
+     ],
+     "link": [
+      "Gold mining",
+      "Mining accident",
+      "Sudan",
+      "Government of Sudan"
+     ],
+     "testo_it": "Una miniera d'oro crolla in Sudan, uccidendo più di 30 persone, secondo i funzionari del governo."
+    },
+    {
+     "testo": "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as vice president to replace Sara Duterte, who was removed from office after being convicted by impeachment over unexplained wealth.",
      "contesto": [
       "2026 Philippine vice presidential confirmation"
      ],
@@ -111,17 +193,41 @@
       }
      ],
      "link": [
+      "Philippines",
       "Philippine president",
       "Bongbong Marcos",
+      "Senate of the Philippines",
       "President pro tempore of the Senate of the Philippines",
       "Tito Sotto",
       "Vice president of the Philippines",
       "Sara Duterte",
       "Impeachment trial of Sara Duterte"
      ],
-     "testo_it": "Il presidente filippino Bongbong Marcos nomina il presidente del Senato pro tempore Tito Sotto come vice presidente delle Filippine in sostituzione di Sara Duterte, che è stata rimossa dall'incarico dopo essere stata condannata per impeachment su ricchezza inspiegabile.",
+     "testo_it": "Il presidente filippino Bongbong Marcos nomina il presidente del Senato pro tempore Tito Sotto come vice presidente in sostituzione di Sara Duterte, che è stata rimossa dall'incarico dopo essere stata condannata per impeachment su ricchezza inspiegabile.",
      "contesto_it": [
       "Conferma presidenziale vice filippina (2026)"
+     ]
+    },
+    {
+     "testo": "Libyan National Army commander Khalifa Haftar transfers leadership powers to his son, Saddam Haftar.",
+     "contesto": [
+      "Libyan crisis"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/"
+      }
+     ],
+     "link": [
+      "Libyan Arab Armed Forces",
+      "Khalifa Haftar",
+      "Saddam Haftar"
+     ],
+     "testo_it": "Il comandante dell'esercito nazionale libico Khalifa Haftar trasferisce i poteri di comando a suo figlio, Saddam Haftar.",
+     "contesto_it": [
+      "Crisi libica"
      ]
     }
    ]
@@ -130,59 +236,29 @@
    "data": "2026-12-20",
    "voci": [
     {
-     "testo": "One person is killed and 23 others are injured in a shooting shortly after a Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
+     "testo": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
      "contesto": [
       "Middle Eastern crisis",
-      "2026 Lebanon war"
+      "Gaza war",
+      "Israeli bombing of the Gaza Strip"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
        "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+       "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
       }
      ],
      "link": [
-      "Hezbollah",
-      "Disarmament of Hezbollah",
-      "Beirut",
-      "Lebanon",
-      "Lebanese Armed Forces"
+      "Palestinians",
+      "Israel",
+      "Gaza Strip"
      ],
-     "testo_it": "Una persona viene uccisa e altre 23 sono ferite in una sparatoria poco dopo una protesta anti-governativa organizzata da Hezbollah contro i piani per il disarmo di Hezbollah a Beirut, in Libano.",
+     "testo_it": "Cinque palestinesi vengono uccisi nei bombardamenti israeliani su aree della Striscia di Gaza, in violazione dell'accordo di cessate il fuoco firmato nell'ottobre 2025.",
      "contesto_it": [
       "Crisi del Medio Oriente",
-      "Guerra del Libano (2026)"
-     ]
-    },
-    {
-     "testo": "Two people are killed in a car bombing in Safadasht, Tehran province, Iran. Iranian and Israeli media have described the bombing as a targeted assassination of researchers related to the nuclear program of Iran.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via L'Orient Today",
-       "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
-      },
-      {
-       "nome": "The Jerusalem Post",
-       "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
-      }
-     ],
-     "link": [
-      "Car bombing",
-      "Safadasht",
-      "Tehran province",
-      "Iran",
-      "Nuclear program of Iran"
-     ],
-     "testo_it": "Due persone vengono uccise in un autobomba a Safadasht, nella provincia di Teheran, in Iran. I media iraniani e israeliani hanno descritto il bombardamento come un assassinio mirato di ricercatori legati al programma nucleare iraniano.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)"
+      "Guerra di Gaza",
+      "Bombardamento israeliano della Striscia di Gaza"
      ]
     },
     {
@@ -241,28 +317,87 @@
      ]
     },
     {
-     "testo": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
+     "testo": "Two people are killed in a car bombing in Safadasht, Tehran province, Iran. Iranian and Israeli media describe the bombing as a targeted assassination of researchers related to the Iranian nuclear program.",
      "contesto": [
       "Middle Eastern crisis",
-      "Gaza war",
-      "Israeli bombing of the Gaza Strip"
+      "2026 Iran war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AFP via L'Orient Today",
+       "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
+      },
+      {
+       "nome": "The Jerusalem Post",
+       "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
+      }
+     ],
+     "link": [
+      "Car bombing",
+      "Safadasht",
+      "Tehran province",
+      "Iran",
+      "Mass media in Iran",
+      "Mass media in Israel",
+      "Assassination",
+      "Nuclear program of Iran"
+     ],
+     "testo_it": "Due persone vengono uccise in un autobomba a Safadasht, nella provincia di Teheran, in Iran. I media iraniani e israeliani descrivono il bombardamento come un assassinio mirato di ricercatori legati al programma nucleare iraniano.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran (2026)"
+     ]
+    },
+    {
+     "testo": "One person is killed and 23 others are injured in a shooting shortly after a Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Lebanon war"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
        "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
       }
      ],
      "link": [
-      "Palestinians",
-      "Gaza Strip"
+      "Hezbollah",
+      "Disarmament of Hezbollah",
+      "Beirut",
+      "Lebanon",
+      "Lebanese Armed Forces"
      ],
-     "testo_it": "Cinque palestinesi vengono uccisi nei bombardamenti israeliani su aree della Striscia di Gaza, in violazione dell'accordo di cessate il fuoco firmato nell'ottobre 2025.",
+     "testo_it": "Una persona viene uccisa e altre 23 sono ferite in una sparatoria poco dopo una protesta anti-governativa organizzata da Hezbollah contro i piani per il disarmo di Hezbollah a Beirut, in Libano.",
      "contesto_it": [
       "Crisi del Medio Oriente",
-      "Guerra di Gaza",
-      "Bombardamento israeliano della Striscia di Gaza"
+      "Guerra del Libano (2026)"
+     ]
+    },
+    {
+     "testo": "Five people are killed and twelve others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
+     "contesto": [
+      "Russo-Ukrainian war",
+      "Zaporizhzhia strikes"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Ukrainska Pravda",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
+      }
+     ],
+     "link": [
+      "Unmanned Systems Forces of Russia",
+      "Drone attacks",
+      "Zaporizhzhia",
+      "Ukraine"
+     ],
+     "testo_it": "Cinque persone vengono uccise e altre dodici ferite in diversi attacchi di droni russi a Zaporizhzhia, in Ucraina.",
+     "contesto_it": [
+      "Guerra russo-ucraina",
+      "Zaporizhzhia scioperi"
      ]
     },
     {
@@ -292,29 +427,46 @@
      ]
     },
     {
-     "testo": "Five people are killed and twelve others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
+     "testo": "Rebel forces allied with former president Joseph Kabila seize the town of Sange in South Kivu, Democratic Republic of the Congo, following heavy clashes with government forces and pro-government militia groups.",
      "contesto": [
-      "Russo-Ukrainian war",
-      "Zaporizhzhia strikes"
+      "Kivu conflict"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Ukrainska Pravda",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
+       "nome": "AP",
+       "url": "https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8"
       }
      ],
      "link": [
-      "Unmanned Systems Forces of Russia",
-      "Drone attacks",
-      "Zaporizhzhia",
-      "Ukraine"
+      "President of the Democratic Republic of the Congo",
+      "Joseph Kabila",
+      "South Kivu",
+      "Democratic Republic of the Congo",
+      "Armed Forces of the Democratic Republic of the Congo"
      ],
-     "testo_it": "Cinque persone vengono uccise e altre dodici ferite in diversi attacchi di droni russi a Zaporizhzhia, in Ucraina.",
+     "testo_it": "Le forze ribelli alleate con l'ex presidente Joseph Kabila sequestrano la città di Sange nel Sud Kivu, nella Repubblica Democratica del Congo, a seguito di pesanti scontri con le forze governative e gruppi di miliziani filo-governativi.",
      "contesto_it": [
-      "Guerra russo-ucraina",
-      "Zaporizhzhia scioperi"
+      "Conflitto Kivu"
      ]
+    },
+    {
+     "testo": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of Grand Theft Auto VI in the country, joining Iraq in doing so.",
+     "contesto": [],
+     "categoria": "Arts and culture",
+     "fonti": [
+      {
+       "nome": "CNN",
+       "url": "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl"
+      }
+     ],
+     "link": [
+      "Iran Computer and Video Games Foundation",
+      "Iran",
+      "Grand Theft Auto VI",
+      "Iraq"
+     ],
+     "testo_it": "La Iranian Computer and Video Games Foundation annuncia che l'Iran ha vietato la vendita di Grand Theft Auto VI nel paese, unendosi così all'Iraq."
     },
     {
      "testo": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India.",
@@ -352,7 +504,7 @@
      "testo_it": "Tre persone sono morte e altre nove sono rimaste ferite in un incidente stradale su Autostrada A4 vicino a Brescia, Lombardia, Italia."
     },
     {
-     "testo": "Jordan executes nine prisoners convicted of terrorism offenses. They include the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed ten.",
+     "testo": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed ten.",
      "contesto": [
       "Capital punishment in Jordan"
      ],
@@ -365,6 +517,7 @@
      ],
      "link": [
       "Jordan",
+      "Capital punishment",
       "2026 Amman stabbing",
       "Sri Lankan embassy",
       "Amman",
@@ -373,13 +526,13 @@
       "2016 Karak attack",
       "Al-Karak"
      ],
-     "testo_it": "La Giordania giustizia nove prigionieri condannati per reati di terrorismo, tra cui l'autore di un accoltellamento all'ambasciata dello Sri Lanka ad Amman che ha ucciso un ufficiale di sicurezza a novembre, i tre autori di una sparatoria in una chiesa ad Hamoud che ha ucciso dieci persone in ottobre e due autori in un attacco del 2016 ad Al-Karak che ha ucciso dieci.",
+     "testo_it": "La Giordania giustizia nove prigionieri condannati per reati di terrorismo, tra cui l'autore di un accoltellamento all'ambasciata dello Sri Lanka ad Amman che ha ucciso un ufficiale di sicurezza a novembre, i tre autori di una sparatoria in una chiesa ad Hamoud che ha ucciso dieci persone a ottobre e due autori in un attacco del 2016 ad Al-Karak che ha ucciso dieci.",
      "contesto_it": [
       "La pena di morte in Giordania"
      ]
     },
     {
-     "testo": "At least 17 Bangladeshi banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million. BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
+     "testo": "At least 17 Bangladeshi banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million (US$10,400). BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
      "contesto": [],
      "categoria": "Law and crime",
      "fonti": [
@@ -393,13 +546,14 @@
       }
      ],
      "link": [
+      "Banking in Bangladesh",
       "Digital banking",
       "Cyberattack",
       "Bangladeshi taka",
       "BGD e-Gov CIRT",
       "AI agent"
      ],
-     "testo_it": "Almeno 17 banche del Bangladesh hanno sospeso i servizi bancari digitali tra i timori di attacchi informatici, a seguito di attacchi segnalati su tre banche, una delle quali ha perso 1,3 milioni di Tk. BGD e-Gov CIRT ha riferito che gli agenti di IA erano stati utilizzati negli attacchi al National Data Center e ad altri sistemi."
+     "testo_it": "Almeno 17 banche del Bangladesh sospendono i servizi bancari digitali tra i timori di attacchi informatici, a seguito di attacchi segnalati su tre banche, una delle quali ha perso 1,3 milioni di Tk (10.400 USD). BGD e-Gov CIRT ha riferito che gli agenti di IA erano stati utilizzati negli attacchi contro il National Data Center e altri sistemi."
     }
    ]
   },
@@ -407,7 +561,87 @@
    "data": "2026-12-19",
    "voci": [
     {
-     "testo": "Israeli attacks result in the deaths of eight Palestinians, including a girl and a man who died from wounds sustained the previous night, and three killed in an Israeli strike on a police station in Khan Younis.",
+     "testo": "The Houthis attack three power stations in the Jazan Province, Saudi Arabia, including at Al Madaya.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+      }
+     ],
+     "link": [
+      "Houthis",
+      "Power station",
+      "Jazan Province",
+      "Saudi Arabia",
+      "Al Madaya"
+     ],
+     "testo_it": "Gli Houthi attaccano tre centrali elettriche nella provincia di Jazan, in Arabia Saudita, anche ad Al Madaya.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "Seven people are killed and 20 others are wounded by Saudi airstrikes in Sanaa, Houthi-controlled Yemen.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+      }
+     ],
+     "link": [
+      "Saudi-led intervention in the Yemeni civil war",
+      "Sanaa",
+      "Houthi-controlled territory of Yemen"
+     ],
+     "testo_it": "Sette persone vengono uccise e altre 20 sono ferite da attacchi aerei sauditi a Sanaa, Yemen controllato dagli Houthi.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling weapons to the Houthis.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
+      }
+     ],
+     "link": [
+      "Saudi Arabia",
+      "Yemen",
+      "Arms trafficking"
+     ],
+     "testo_it": "L'Arabia Saudita “agisce” contro tre navi nelle acque yemenite accusate di contrabbando di armi agli Houthi.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "Israeli attacks kill eight Palestinians in the Gaza Strip, including a girl and a man who died from wounds sustained the previous night. Three other people are killed in an Israeli strike on a police station in Khan Younis.",
      "contesto": [
       "Middle Eastern crisis",
       "Gaza war"
@@ -426,90 +660,14 @@
      "link": [
       "Israel",
       "Palestinians",
+      "Gaza Strip",
+      "Palestinian Civil Police Force (Hamas)",
       "Khan Younis"
      ],
-     "testo_it": "Gli attacchi israeliani hanno provocato la morte di otto palestinesi, tra cui una ragazza e un uomo morto per ferite riportate la notte precedente, e tre uccisi in un attacco israeliano contro una stazione di polizia a Khan Younis.",
+     "testo_it": "Gli attacchi israeliani uccidono otto palestinesi nella Striscia di Gaza, tra cui una ragazza e un uomo morto per ferite riportate la notte precedente. Altre tre persone vengono uccise in un attacco israeliano contro una stazione di polizia a Khan Younis.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra di Gaza"
-     ]
-    },
-    {
-     "testo": "The Houthis attack three power stations in the Jazan Province, Saudi Arabia, including at Al Madaya.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
-      }
-     ],
-     "link": [
-      "Houthis",
-      "Jazan Province",
-      "Saudi Arabia",
-      "Al Madaya"
-     ],
-     "testo_it": "Gli Houthi attaccano tre centrali elettriche nella provincia di Jazan, in Arabia Saudita, anche ad Al Madaya.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "Seven people are killed and 20 are wounded by Saudi airstrikes in Sanaa, Houthi-controlled Yemen.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
-      }
-     ],
-     "link": [
-      "Saudi-led intervention in the Yemeni civil war",
-      "Sanaa",
-      "Houthi-controlled territory of Yemen"
-     ],
-     "testo_it": "Sette persone vengono uccise e 20 sono ferite da attacchi aerei sauditi a Sanaa, Yemen controllato dagli Houthi.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling arms to the Houthis.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
-      }
-     ],
-     "link": [
-      "Saudi Arabia",
-      "Yemen"
-     ],
-     "testo_it": "L'Arabia Saudita “agisce” contro tre navi nelle acque yemenite accusate di contrabbando di armi agli Houthi.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
      ]
     },
     {
@@ -528,7 +686,8 @@
      "link": [
       "Pakistanis in Iran",
       "Darkas",
-      "Sistan and Baluchestan province"
+      "Sistan and Baluchestan province",
+      "Iran"
      ],
      "testo_it": "Quattro cittadini pakistani vengono uccisi e altri due feriti in un attacco a Darkas, nella provincia di Sistan e Baluchestan, in Iran.",
      "contesto_it": [
@@ -593,42 +752,31 @@
      ]
     },
     {
-     "testo": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of Prime Minister Gadi Eisenkot.",
+     "testo": "At least 15 people are injured in clashes between members of the Bangladesh Nationalist Party and its student wing, Chhatra Dal, in Satkhira District, Bangladesh.",
      "contesto": [
-      "Protests against Gadi Eisenkot"
+      "2026 Bangladesh political violence"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "AP",
-       "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
-      },
-      {
-       "nome": "Ynet",
-       "url": "https://www.ynetnews.com/article/r1m3z2ezql"
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/15-injured-clashes-between-two-groups-over-local-dominance-satkhira-1637786"
       }
      ],
      "link": [
-      "Israel Police",
-      "Benjamin Netanyahu",
-      "Tel Aviv",
-      "Israel",
-      "Ayalon Highway",
-      "Arson",
-      "Stone throwing",
-      "Pyrotechnics",
-      "Thirty-eighth government of Israel",
-      "Gadi Eisenkot"
+      "Bangladesh Nationalist Party",
+      "Bangladesh Jatiotabadi Chatra Dal",
+      "Satkhira District",
+      "Bangladesh"
      ],
-     "testo_it": "Almeno 43 agenti di polizia e 24 manifestanti sono feriti mentre migliaia di sostenitori dell'ex primo ministro Benjamin Netanyahu si scontrano con la polizia di Tel Aviv, Israele, bloccando l'autostrada Ayalon, incendiando un veicolo della polizia e lanciando pietre e pirotecnici durante le proteste contro il nuovo governo del primo ministro Gadi Eisenkot.",
+     "testo_it": "Almeno 15 persone sono rimaste ferite negli scontri tra i membri del Partito nazionalista del Bangladesh e la sua ala studentesca, Chhatra Dal, nel distretto di Satkhira, in Bangladesh.",
      "contesto_it": [
-      "Proteste contro Gadi Eisenkot"
+      "Bangladesh violenza politica (2026)"
      ]
     },
     {
      "testo": "US intelligence believes Russia's military intelligence service, the GRU, was behind the deadly explosions at the Serbian explosives factory in Barič according to a New York Times report.",
      "contesto": [
-      "Terrorism in Serbia",
       "2026 Barič explosions"
      ],
      "categoria": "Armed conflicts and attacks",
@@ -646,8 +794,41 @@
      ],
      "testo_it": "I servizi segreti statunitensi ritengono che il servizio di intelligence militare russo, il GRU, fosse dietro le esplosioni mortali nella fabbrica di esplosivi serba a Barič, secondo un rapporto del New York Times.",
      "contesto_it": [
-      "Terrorismo in Serbia",
       "Esplosioni bariche (2026)"
+     ]
+    },
+    {
+     "testo": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+     "contesto": [
+      "Protests against Gadi Eisenkot"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
+      },
+      {
+       "nome": "Ynet News",
+       "url": "https://www.ynetnews.com/article/r1m3z2ezql"
+      }
+     ],
+     "link": [
+      "Israel Police",
+      "Prime Minister of Israel",
+      "Benjamin Netanyahu",
+      "Tel Aviv",
+      "Israel",
+      "Ayalon Highway",
+      "Arson",
+      "Stone throwing",
+      "Pyrotechnics",
+      "Thirty-eighth government of Israel",
+      "Gadi Eisenkot"
+     ],
+     "testo_it": "Almeno 43 agenti di polizia e 24 manifestanti sono feriti mentre migliaia di sostenitori dell'ex primo ministro Benjamin Netanyahu si scontrano con la polizia di Tel Aviv, Israele, bloccando l'autostrada Ayalon, incendiando un veicolo della polizia e lanciando pietre e pirotecnici durante le proteste contro il nuovo governo dell'attuale primo ministro Gadi Eisenkot.",
+     "contesto_it": [
+      "Proteste contro Gadi Eisenkot"
      ]
     },
     {
@@ -697,7 +878,7 @@
      "testo_it": "Cinque persone vengono uccise dopo che un camioncino si schianta contro un albero a San Lorenzo, Guimaras, nelle Filippine, mentre si dirige in Giordania."
     },
     {
-     "testo": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris, and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+     "testo": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
      "contesto": [
       "2026 French civil unrest"
      ],
@@ -722,7 +903,7 @@
       "Lyon",
       "Marseille"
      ],
-     "testo_it": "Il ministro dell'Interno francese Laurent Nuñez annuncia l'arresto di 662 persone e autorizza l'uso di gas lacrimogeni per contenere il costo della vita proteste e rivolte che coinvolgono circa 73.000 manifestanti a Parigi, e in altre città come Lione e Marsiglia, tra lo spiegamento di 70.000 personale di sicurezza.",
+     "testo_it": "Il ministro dell'Interno francese Laurent Nuñez annuncia l'arresto di 662 persone e autorizza l'uso di gas lacrimogeni per contenere il costo della vita proteste e rivolte che coinvolgono circa 73.000 manifestanti a Parigi e in altre città come Lione e Marsiglia, tra lo spiegamento di 70.000 personale di sicurezza.",
      "contesto_it": [
       "Insurrezioni civili francesi (2026)"
      ]
@@ -1091,7 +1272,7 @@
      ]
     },
     {
-     "testo": "Protests are held by residents in Taiz, Yemen, against the government's failure to break the siege of the city by the Houthis.",
+     "testo": "Protests are held by residents in Taiz, Yemen, against the Aden government's failure to break the siege of the city by the Houthis.",
      "contesto": [
       "Middle Eastern crisis",
       "Yemeni civil war",
@@ -1111,7 +1292,7 @@
       "Siege of Taiz",
       "Houthis"
      ],
-     "testo_it": "Le proteste sono tenute dai residenti a Taiz, Yemen, contro il fallimento del governo di rompere l'assedio della città da parte degli Houthi.",
+     "testo_it": "Le proteste sono tenute dai residenti a Taiz, Yemen, contro il fallimento del governo di Aden nel rompere l'assedio della città da parte degli Houthi.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra civile yemenita",
