@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-21T00:28:40Z",
+ "generato": "2026-12-21T10:47:34Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -9,6 +9,22 @@
   "completa": true
  },
  "itn": [
+  {
+   "testo": "A coal mine explosion in West Bengal, India, leaves at least 50 people dead.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+    }
+   ],
+   "link": [
+    "2026 Kulti coal mine disaster",
+    "West Bengal"
+   ],
+   "testo_it": "Un'esplosione di una miniera di carbone nel Bengala occidentale, in India, ha causato la morte di almeno 50 persone."
+  },
   {
    "testo": "Indigenous Brazilian leader and environmentalist Raoni Metuktire dies.",
    "contesto": [],
@@ -42,7 +58,7 @@
    "testo_it": "Almeno 64 persone sono morte in un terremoto di magnitudo 5,4 nella provincia di Gansu, in Cina."
   },
   {
-   "testo": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 14 people and injure more than 1,700 others.",
+   "testo": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 16 people and injure more than 1,700 others.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
@@ -55,86 +71,66 @@
     "2026 Barič explosions",
     "Barič"
    ],
-   "testo_it": "Esplosioni in un impianto di produzione di esplosivi a Barič, in Serbia, uccidono almeno 14 persone e ne feriscono più di 1.700."
-  },
-  {
-   "testo": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 martial law crisis.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Cho_Hee-dae"
-    }
-   ],
-   "link": [
-    "National Assembly (South Korea)",
-    "Impeachment in South Korea",
-    "Cho Hee-dae",
-    "2024 South Korean martial law crisis"
-   ],
-   "testo_it": "L'Assemblea Nazionale della Corea del Sud vota per mettere sotto accusa il Giudice Capo della Corte Suprema Cho Hee-dae per la sua condotta durante la crisi della legge marziale del 2024."
+   "testo_it": "Esplosioni in un impianto di produzione di esplosivi a Barič, in Serbia, uccidono almeno 16 persone e ne feriscono più di 1.700."
   }
  ],
  "giorni": [
   {
    "data": "2026-12-21",
-   "voci": []
+   "voci": [
+    {
+     "testo": "Samsung Electronics announced that Samsung News app on Galaxy devices was shut down at midnight.",
+     "contesto": [],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "SamMobile",
+       "url": "https://www.sammobile.com/news/samsung-news-shut-down-galaxy-phones-tablets/"
+      }
+     ],
+     "link": [
+      "Samsung Electronics",
+      "Samsung Galaxy"
+     ],
+     "testo_it": "Samsung Electronics ha annunciato che l'app Samsung News sui dispositivi Galaxy è stata chiusa a mezzanotte."
+    },
+    {
+     "testo": "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as the vice president of the Philippines to replace Sara Duterte, who was removed from office after being convicted by impeachment over unexplained wealth.",
+     "contesto": [
+      "2026 Philippine vice presidential confirmation"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Rappler",
+       "url": "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/"
+      }
+     ],
+     "link": [
+      "Philippine president",
+      "Bongbong Marcos",
+      "President pro tempore of the Senate of the Philippines",
+      "Tito Sotto",
+      "Vice president of the Philippines",
+      "Sara Duterte",
+      "Impeachment trial of Sara Duterte"
+     ],
+     "testo_it": "Il presidente filippino Bongbong Marcos nomina il presidente del Senato pro tempore Tito Sotto come vice presidente delle Filippine in sostituzione di Sara Duterte, che è stata rimossa dall'incarico dopo essere stata condannata per impeachment su ricchezza inspiegabile.",
+     "contesto_it": [
+      "Conferma presidenziale vice filippina (2026)"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-20",
    "voci": [
     {
-     "testo": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
-     "contesto": [
-      "Gaza war",
-      "Israeli bombing of the Gaza Strip, Israeli war crimes"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
-      }
-     ],
-     "link": [
-      "Palestinians",
-      "Gaza Strip"
-     ],
-     "testo_it": "Cinque palestinesi vengono uccisi nei bombardamenti israeliani su aree della Striscia di Gaza, in violazione dell'accordo di cessate il fuoco firmato nell'ottobre 2025.",
-     "contesto_it": [
-      "Guerra di Gaza",
-      "Bombardamento israeliano della Striscia di Gaza, crimini di guerra israeliani"
-     ]
-    },
-    {
-     "testo": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
-      }
-     ],
-     "link": [
-      "Border Guard Bangladesh",
-      "Bangladesh",
-      "Platoon",
-      "Districts of Bangladesh",
-      "Prime Minister of Bangladesh",
-      "Sheikh Hasina",
-      "India"
-     ],
-     "testo_it": "La Guardia di frontiera del Bangladesh schiera 132 plotoni in nove distretti in mezzo a proteste mortali a sostegno del previsto ritorno dell'ex primo ministro Sheikh Hasina dall'India.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "One person is killed and 23 others are injured in a shooting shortly after an Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
+     "testo": "One person is killed and 23 others are injured in a shooting shortly after a Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
      "contesto": [
       "Middle Eastern crisis",
       "2026 Lebanon war"
@@ -187,6 +183,112 @@
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra in Iran (2026)"
+     ]
+    },
+    {
+     "testo": "The Houthis attack a liquefied petroleum gas company in Jeddah, Saudi Arabia.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The New Arab",
+       "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah"
+      }
+     ],
+     "link": [
+      "Houthis",
+      "Liquefied petroleum gas",
+      "Jeddah",
+      "Saudi Arabia"
+     ],
+     "testo_it": "Gli Houthi attaccano una compagnia di gas di petrolio liquefatto a Jeddah, in Arabia Saudita.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "Saudi airstrikes kill four people in Hodeidah Governorate and one person in Sanaa, Houthi-controlled Yemen.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The New Arab",
+       "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah"
+      }
+     ],
+     "link": [
+      "Saudi-led intervention in the Yemeni civil war",
+      "Hodeidah Governorate",
+      "Sanaa",
+      "Houthi-controlled territory of Yemen",
+      "Yemen"
+     ],
+     "testo_it": "Gli attacchi aerei sauditi uccidono quattro persone nel Governatorato di Hodeidah e una persona a Sanaa, Yemen controllato dagli Houthi.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Gaza war",
+      "Israeli bombing of the Gaza Strip"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+      }
+     ],
+     "link": [
+      "Palestinians",
+      "Gaza Strip"
+     ],
+     "testo_it": "Cinque palestinesi vengono uccisi nei bombardamenti israeliani su aree della Striscia di Gaza, in violazione dell'accordo di cessate il fuoco firmato nell'ottobre 2025.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra di Gaza",
+      "Bombardamento israeliano della Striscia di Gaza"
+     ]
+    },
+    {
+     "testo": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
+      }
+     ],
+     "link": [
+      "Border Guard Bangladesh",
+      "Bangladesh",
+      "Platoon",
+      "Districts of Bangladesh",
+      "Prime Minister of Bangladesh",
+      "Sheikh Hasina",
+      "India"
+     ],
+     "testo_it": "La Guardia di frontiera del Bangladesh schiera 132 plotoni in nove distretti in mezzo a proteste mortali a sostegno del previsto ritorno dell'ex primo ministro Sheikh Hasina dall'India.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
      ]
     },
     {
@@ -277,7 +379,7 @@
      ]
     },
     {
-     "testo": "Nine Bangladeshi commercial banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million. BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
+     "testo": "At least 17 Bangladeshi banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million. BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
      "contesto": [],
      "categoria": "Law and crime",
      "fonti": [
@@ -286,19 +388,18 @@
        "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
       },
       {
-       "nome": "Times of Bangladesh",
-       "url": "https://tob.news/cyberattack-fears-grip-banking-sector-as-major-banks-suspend-digital-services/"
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/technology/news/cyber-threats-put-banks-alert-4365536"
       }
      ],
      "link": [
-      "Commercial bank",
       "Digital banking",
       "Cyberattack",
       "Bangladeshi taka",
       "BGD e-Gov CIRT",
       "AI agent"
      ],
-     "testo_it": "Nove banche commerciali del Bangladesh sospendono i servizi bancari digitali tra i timori di attacchi informatici, a seguito di attacchi segnalati su tre banche, una delle quali ha perso 1,3 milioni di Tk. BGD e-Gov CIRT ha riferito che gli agenti di IA erano stati utilizzati negli attacchi al National Data Center e ad altri sistemi."
+     "testo_it": "Almeno 17 banche del Bangladesh hanno sospeso i servizi bancari digitali tra i timori di attacchi informatici, a seguito di attacchi segnalati su tre banche, una delle quali ha perso 1,3 milioni di Tk. BGD e-Gov CIRT ha riferito che gli agenti di IA erano stati utilizzati negli attacchi al National Data Center e ad altri sistemi."
     }
    ]
   },
@@ -576,6 +677,24 @@
      "contesto_it": [
       "Disastro delle miniere di carbone di Kulti (2026)"
      ]
+    },
+    {
+     "testo": "Five people are killed after a pickup truck crashes into a tree in San Lorenzo, Guimaras, Philippines, while heading to Jordan.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Manila Bulletin",
+       "url": "https://mb.com.ph/2026/12/19/5-killed-in-guimaras-road-crash"
+      }
+     ],
+     "link": [
+      "Pickup truck",
+      "San Lorenzo, Guimaras",
+      "Philippines",
+      "Jordan, Guimaras"
+     ],
+     "testo_it": "Cinque persone vengono uccise dopo che un camioncino si schianta contro un albero a San Lorenzo, Guimaras, nelle Filippine, mentre si dirige in Giordania."
     },
     {
      "testo": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris, and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
@@ -1355,6 +1474,39 @@
      "testo_it": "Il servizio antiterrorismo iracheno sequestra 181 droni e altre attrezzature militari in un magazzino a Baghdad, in Iraq, in mezzo a una repressione su Kata'ib Hezbollah e altre milizie irachene sostenute dall'Iran."
     },
     {
+     "testo": "A Sessions Court in Lahad Datu, Sabah, Malaysia, sentences seven Filipinos, including two policemen, to 15 years in prison each after pleading guilty to firearms, ammunition, and immigration offenses. They have been detained since their boat was intercepted off a village in the Lahad Datu District on December 8 while reportedly travelling from Sitangkai to Panglima Sugala in Tawi-Tawi, Philippines.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Manila Times",
+       "url": "https://www.manilatimes.net/2026/12/19/regions/7-filipinos-sentenced-to-15-years-in-sabah/2494445/"
+      },
+      {
+       "nome": "New Straits Times",
+       "url": "https://www.nst.com.my/amp/news/regional/2026/12/1601131/updated-seven-filipinos-jailed-illegal-entry-sabah-five-given-rotan"
+      }
+     ],
+     "link": [
+      "Sessions Court",
+      "Lahad Datu",
+      "Sabah",
+      "Malaysia",
+      "Filipinos",
+      "Philippine National Police",
+      "Firearms (Increased Penalties) Act 1971",
+      "Arms Act 1960",
+      "Immigration Act 1959/63",
+      "Boat",
+      "Lahad Datu District",
+      "Sitangkai",
+      "Panglima Sugala",
+      "Tawi-Tawi",
+      "Philippines"
+     ],
+     "testo_it": "Un tribunale per le sessioni a Lahad Datu, Sabah, Malesia, condanna sette filippini, tra cui due poliziotti, a 15 anni di carcere ciascuno dopo essersi dichiarati colpevoli di armi da fuoco, munizioni e reati di immigrazione. Sono stati arrestati da quando la loro barca è stata intercettata da un villaggio nel distretto di Lahad Datu l'8 dicembre mentre viaggiava da Sitangkai a Panglima Sugala a Tawi-Tawi, Filippine."
+    },
+    {
      "testo": "British prime minister Andy Burnham announces his proposal to replace the 700-year-old unelected House of Lords with an elected senate.",
      "contesto": [
       "Electoral reform in the United Kingdom",
@@ -1401,7 +1553,6 @@
       }
      ],
      "link": [
-      "Philippines",
       "Senate of the Philippines",
       "Vice President of the Philippines",
       "Sara Duterte",
