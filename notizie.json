@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-22T10:24:43Z",
+ "generato": "2026-12-22T19:25:35Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -79,7 +79,63 @@
    "data": "2026-12-22",
    "voci": [
     {
-     "testo": "Petrol bombs are hurled at the residences of Food Minister Afroza Khanam Rita in Harirampur Upazila, Manikganj District, and former interim government adviser Rizwana Hasan in Dhaka, Bangladesh.",
+     "testo": "The Gaza Health Ministry announced the killing of nine more Palestinians and the injury of 32 others in the In Israeli attacks in Gaza Strip over the past 24 hours, raising the total number of victims of the Israeli genocide to 74,956, while three Palestinians, including a woman, were killed in a missile strike launched by a drone on a car in Gaza City.",
+     "contesto": [
+      "Gaza war",
+      "Israeli bombing of the Gaza Strip, Israeli war crimes"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Anatolia Agency",
+       "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"
+      },
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza"
+      }
+     ],
+     "link": [
+      "Gaza Health Ministry",
+      "Palestinians",
+      "Gaza City"
+     ],
+     "testo_it": "Il Ministero della Salute di Gaza ha annunciato l'uccisione di altri nove palestinesi e il ferimento di altri 32 negli attacchi israeliani nella Striscia di Gaza nelle ultime 24 ore, portando il numero totale delle vittime del genocidio israeliano a 74.956, mentre tre palestinesi, tra cui una donna, sono stati uccisi in un attacco missilistico lanciato da un drone su un'auto a Gaza City.",
+     "contesto_it": [
+      "Guerra di Gaza",
+      "Bombardamento israeliano della Striscia di Gaza, crimini di guerra israeliani"
+     ]
+    },
+    {
+     "testo": "Two people are killed and at least 30 others are injured in clashes between Bangladesh Nationalist Party and Awami League supporters in Gopalganj Sadar Upazila, Gopalganj District, Bangladesh.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/crime-justice/news/2-killed-30-injured-gopalganj-factional-clash-4366961"
+      },
+      {
+       "nome": "Dhaka Tribune in Bengali",
+       "url": "https://bangla.dhakatribune.com/bangladesh/115381/"
+      }
+     ],
+     "link": [
+      "Bangladesh Nationalist Party",
+      "Awami League",
+      "Gopalganj Sadar Upazila",
+      "Gopalganj District, Bangladesh",
+      "Bangladesh"
+     ],
+     "testo_it": "Due persone vengono uccise e almeno altre 30 sono ferite negli scontri tra i sostenitori del Partito nazionalista del Bangladesh e della Lega Awami a Gopalganj Sadar Upazila, nel distretto di Gopalganj, in Bangladesh.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "Protesters hurl Petrol bombs at the residences of food minister Afroza Khanam Rita in Harirampur Upazila, Manikganj District, and former interim government adviser Rizwana Hasan in Dhaka.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -102,13 +158,111 @@
       "Manikganj District",
       "Adviser (Bangladesh)",
       "Rizwana Hasan",
-      "Dhaka",
-      "Bangladesh"
+      "Dhaka"
      ],
-     "testo_it": "Le bombe a benzina vengono lanciate nelle residenze del ministro dell'alimentazione Afroza Khanam Rita a Harirampur Upazila, nel distretto di Manikganj, e dell'ex consigliere governativo ad interim Rizwana Hasan a Dhaka, in Bangladesh.",
+     "testo_it": "I manifestanti lanciano bombe a benzina nelle residenze del ministro del cibo Afroza Khanam Rita a Harirampur Upazila, nel distretto di Manikganj, ed ex consigliere governativo ad interim Rizwana Hasan a Dhaka.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
      ]
+    },
+    {
+     "testo": "The International Monetary Fund approves a US$2 billion, three-year loan programme for Senegal to address its economic and financial difficulties, authorizing an initial disbursement of $365.6 million.",
+     "contesto": [
+      "Senegal hidden debt scandal"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261222-senegal-president-welcomes-2-billion-imf-bailout-loan"
+      }
+     ],
+     "link": [
+      "International Monetary Fund",
+      "US$",
+      "Senegal",
+      "Economy of Senegal"
+     ],
+     "testo_it": "Il Fondo Monetario Internazionale approva un programma di prestito triennale di 2 miliardi di dollari per il Senegal per affrontare le sue difficoltà economiche e finanziarie, autorizzando un esborso iniziale di 365,6 milioni di dollari.",
+     "contesto_it": [
+      "Senegal, scandalo del debito nascosto"
+     ]
+    },
+    {
+     "testo": "The Australian Signals Directorate reports that most cyberattacks affecting Australian organizations in December 2026 were done by overseas criminal groups seeking \"financial gain\" rather than foreign governments.",
+     "contesto": [
+      "2026 Australian cyberattacks"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/australia-says-hacks-carried-out-opportunistic-criminals"
+      }
+     ],
+     "link": [
+      "Australian Signals Directorate",
+      "Cyberattack",
+      "Australia",
+      "Transnational organized crime"
+     ],
+     "testo_it": "L'Australian Signals Directorate riferisce che la maggior parte degli attacchi informatici che hanno colpito le organizzazioni australiane nel dicembre 2026 sono stati fatti da gruppi criminali stranieri che cercano \"guadagno finanziario\" piuttosto che governi stranieri.",
+     "contesto_it": [
+      "Attacchi informatici australiani (2026)"
+     ]
+    },
+    {
+     "testo": "Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor Lieberman of cancelling the strike. Liberman says the order was \"manifestly illegal\" and would have \"resulted in the deaths of thousands of civilians and IDF soldiers\" if it had gone ahead.",
+     "contesto": [
+      "2026 Israeli legislative election, Protests against Gadi Eisenkot"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "International Business Times",
+       "url": "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333"
+      },
+      {
+       "nome": "The Jerusalem Post",
+       "url": "https://www.jpost.com/israel-news/defense-news/article-918885"
+      }
+     ],
+     "link": [
+      "Israel",
+      "Prime Minister of Israel",
+      "Benjamin Netanyahu",
+      "Iran",
+      "Thirty-seventh government of Israel",
+      "Gadi Eisenkot",
+      "Ministry of Defense (Israel)",
+      "Avigdor Lieberman",
+      "Israel Defense Forces"
+     ],
+     "testo_it": "L'ex primo ministro israeliano Benjamin Netanyahu conferma di aver ordinato un nuovo attacco contro l'Iran negli ultimi giorni del suo governo e accusa il suo successore Gadi Eisenkot e il ministro della difesa Avigdor Lieberman di annullare lo sciopero. Liberman dice che l'ordine era \"manifestamente illegale\" e avrebbe \"risultato nella morte di migliaia di civili e soldati dell'IDF\" se fosse andato avanti.",
+     "contesto_it": [
+      "Elezioni legislative israeliane (2026), Proteste contro Gadi Eisenkot"
+     ]
+    },
+    {
+     "testo": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least K Sh5 million (US$38,300), imprisonment of at least five years, or both.",
+     "contesto": [],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "AFP via RFI",
+       "url": "https://www.rfi.fr/en/sports/20261222-kenya-toughens-anti-doping-sanctions"
+      }
+     ],
+     "link": [
+      "Kenya",
+      "President of Kenya",
+      "William Ruto",
+      "Doping in sport",
+      "Sport in Kenya",
+      "Kenyan shilling",
+      "US$"
+     ],
+     "testo_it": "Il presidente keniano William Ruto firma emendamenti alla legge antidoping del paese per aumentare le sanzioni per la fornitura di sostanze proibite agli atleti a multe di almeno K Sh5 milioni (US $ 38.300), la reclusione di almeno cinque anni, o entrambi."
     }
    ]
   },
@@ -148,7 +302,7 @@
      ]
     },
     {
-     "testo": "Israeli authorities have ordered Palestinians in the occupied West Bank town of 'Anata to demolish 11 homes, including seven where families have lived for years.",
+     "testo": "Israeli authorities order Palestinians in the occupied town of 'Anata in the West Bank to demolish eleven homes, including seven where families have lived for years.",
      "contesto": [
       "Middle Eastern crisis",
       "Israeli occupation of the West Bank"
@@ -163,10 +317,10 @@
      "link": [
       "Israel",
       "Palestinian",
-      "West Bank",
-      "'Anata"
+      "'Anata",
+      "West Bank"
      ],
-     "testo_it": "Le autorità israeliane hanno ordinato ai palestinesi nella città occupata di Anata, in Cisgiordania, di demolire 11 case, tra cui sette in cui le famiglie hanno vissuto per anni.",
+     "testo_it": "Le autorità israeliane ordinano ai palestinesi nella città occupata di 'Anata in Cisgiordania di demolire undici case, tra cui sette in cui le famiglie hanno vissuto per anni.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "L'occupazione israeliana della Cisgiordania"
@@ -195,6 +349,31 @@
      "contesto_it": [
       "Conflitto Kivu",
       "Campagna M23"
+     ]
+    },
+    {
+     "testo": "Two people are killed and fourteen others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
+     "contesto": [
+      "Russo-Ukrainian war",
+      "Zaporizhzhia strikes"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Ukrainska Pravda",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/"
+      }
+     ],
+     "link": [
+      "Unmanned Systems Forces of Russia",
+      "Drone attacks",
+      "Zaporizhzhia",
+      "Ukraine"
+     ],
+     "testo_it": "Due persone sono morte e altre quattordici sono rimaste ferite in diversi attacchi di droni russi a Zaporizhzhia, in Ucraina.",
+     "contesto_it": [
+      "Guerra russo-ucraina",
+      "Zaporizhzhia scioperi"
      ]
     },
     {
@@ -227,45 +406,166 @@
      ]
     },
     {
-     "testo": "The Samsung News app on Galaxy devices is shut down as announced by Samsung Electronics.",
-     "contesto": [],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "SamMobile",
-       "url": "https://www.sammobile.com/news/samsung-news-shut-down-galaxy-phones-tablets/"
-      }
-     ],
-     "link": [
-      "Samsung Galaxy",
-      "Samsung Electronics"
-     ],
-     "testo_it": "L'app Samsung News sui dispositivi Galaxy è stata chiusa come annunciato da Samsung Electronics."
-    },
-    {
-     "testo": "A gold mine collapses in Sudan, killing more than 30 people, according to government officials.",
+     "testo": "Forty-three people are killed and 47 others are injured in a gold mine collapse in Nahr Atbara District, Kassala State, Sudan.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/"
+       "nome": "Middle East Monitor",
+       "url": "https://www.middleeastmonitor.com/20261222-gold-mine-collapse-kills-43-injures-47-in-eastern-sudan/"
       }
      ],
      "link": [
       "Gold mining",
       "Mining accident",
-      "Sudan",
-      "Government of Sudan"
+      "Nahr Atbara District",
+      "Kassala State",
+      "Sudan"
      ],
-     "testo_it": "Una miniera d'oro crolla in Sudan, uccidendo più di 30 persone, secondo i funzionari del governo."
+     "testo_it": "Quarantatré persone vengono uccise e altre 47 sono ferite in un crollo della miniera d'oro nel distretto di Nahr Atbara, nello stato di Kassala, in Sudan."
     },
     {
-     "testo": "Far-right white supremacist Payton Gendron, the perpetrator of the 2022 shooting in Buffalo, New York, United States, is convicted of federal hate crimes.",
+     "testo": "Twenty people, including eight children, are killed in landslides after torrential rains across several neighborhoods in western Kinshasa, Democratic Republic of the Congo.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Radio Okapi",
+       "url": "https://www.radiookapi.net/2026/12/22/actualite/societe/kinshasa-20-morts-dont-8-enfants-apres-des-eboulements-de-terre-mont"
+      }
+     ],
+     "link": [
+      "Kinshasa",
+      "Democratic Republic of the Congo"
+     ],
+     "testo_it": "Venti persone, tra cui otto bambini, vengono uccise in frane dopo piogge torrenziali in diversi quartieri nella parte occidentale di Kinshasa, nella Repubblica Democratica del Congo."
+    },
+    {
+     "testo": "Nineteen people, including five children, are killed in weekend floods in San Vicente, Manabí Province, Ecuador.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/c8y5542lpp35o"
+      }
+     ],
+     "link": [
+      "San Vicente, Ecuador",
+      "Manabí Province",
+      "Ecuador"
+     ],
+     "testo_it": "Diciannove persone, tra cui cinque bambini, vengono uccise nelle inondazioni del fine settimana a San Vicente, nella provincia di Manabí, in Ecuador."
+    },
+    {
+     "testo": "Sixteen people are killed and nineteen others are injured when a bus collides with a truck on the R36 provincial route in Tzaneen, Limpopo, South Africa.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "SABC News",
+       "url": "https://www.sabcnews.com/sabcnews/ten-of-16-people-killed-in-r36-crash-near-tzaneen-identified/"
+      }
+     ],
+     "link": [
+      "R36 (South Africa)",
+      "Tzaneen",
+      "Limpopo",
+      "South Africa"
+     ],
+     "testo_it": "Sedici persone vengono uccise e diciannove altre rimangono ferite quando un autobus si scontra con un camion sulla rotta provinciale R36 a Tzaneen, Limpopo, Sud Africa."
+    },
+    {
+     "testo": "Twelve people are killed and 31 others are injured when a bus collides with a truck on E 611 road in Sharjah, United Arab Emirates.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12"
+      }
+     ],
+     "link": [
+      "E 611 road (United Arab Emirates)",
+      "Sharjah",
+      "United Arab Emirates"
+     ],
+     "testo_it": "Dodici persone vengono uccise e altre 31 sono ferite quando un autobus si scontra con un camion sulla strada E 611 a Sharjah, negli Emirati Arabi Uniti."
+    },
+    {
+     "testo": "Eight people are killed and 35 others are injured when a bus crashes into several other vehicles and pedestrians in Delhi, India.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "The Hindu",
+       "url": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece"
+      }
+     ],
+     "link": [
+      "Delhi",
+      "India"
+     ],
+     "testo_it": "Otto persone sono rimaste uccise e altre 35 sono rimaste ferite quando un autobus si è schiantato contro diversi altri veicoli e pedoni a Delhi, in India."
+    },
+    {
+     "testo": "Five people are killed and 22 others are injured when a bus overturns on the N1 in Kroonstad, Free State, South Africa.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "SABC News",
+       "url": "https://www.sabcnews.com/sabcnews/free-state-govt-saddened-by-bus-crash-that-claimed-five-lives/"
+      }
+     ],
+     "link": [
+      "N1 (South Africa)",
+      "Kroonstad",
+      "Free State (province)"
+     ],
+     "testo_it": "Cinque persone sono morte e altre 22 sono rimaste ferite quando un autobus si è rovesciato sulla N1 a Kroonstad, nello Stato Libero del Sud Africa."
+    },
+    {
+     "testo": "Five people are killed in floods in Lima Puluh Kota Regency, West Sumatra, Indonesia.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Anadolu Agency",
+       "url": "https://aa.com.tr/en/pg/photo-gallery/flooding-kills-5-in-indonesia-s-west-sumatra/171469"
+      }
+     ],
+     "link": [
+      "Lima Puluh Kota Regency",
+      "West Sumatra",
+      "Indonesia"
+     ],
+     "testo_it": "Cinque persone sono morte in inondazioni a Lima Puluh Kota Regency, West Sumatra, Indonesia."
+    },
+    {
+     "testo": "Two polar bears are shot dead in Iceland following an hours-long search by police and the coast guard. The bears, which are not native to Iceland, were first spotted on the Skagi peninsula and are believed to have reached the country on an ice floe that broke off from Greenland.",
+     "contesto": [],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no"
+      }
+     ],
+     "link": [
+      "Polar bear",
+      "Iceland",
+      "Icelandic Police",
+      "Icelandic Coast Guard",
+      "Skagi",
+      "Peninsula",
+      "Ice floe",
+      "Greenland"
+     ],
+     "testo_it": "Due orsi polari vengono uccisi in Islanda a seguito di una ricerca di ore da parte della polizia e della guardia costiera. Gli orsi, che non sono nativi dell'Islanda, sono stati avvistati per la prima volta sulla penisola di Skagi e si ritiene che abbiano raggiunto il paese su una banchisa di ghiaccio che si è staccata dalla Groenlandia."
+    },
+    {
+     "testo": "Far-right white supremacist and neo-Nazi Payton Gendron, the perpetrator of the 2022 shooting in Buffalo, New York, United States, is convicted of federal hate crimes.",
      "contesto": [
       "2022 Buffalo shooting"
      ],
@@ -279,6 +579,7 @@
      "link": [
       "Far-right politics in the United States",
       "White supremacy in the United States",
+      "Neo-Nazism in the United States",
       "Payton Gendron",
       "2022 Buffalo shooting",
       "Buffalo, New York",
@@ -286,7 +587,7 @@
       "United States",
       "Hate crime laws in the United States"
      ],
-     "testo_it": "Il suprematista bianco di estrema destra Payton Gendron, l'autore della sparatoria del 2022 a Buffalo, New York, Stati Uniti, è condannato per crimini d'odio federali.",
+     "testo_it": "Il suprematista bianco di estrema destra e neonazista Payton Gendron, l'autore della sparatoria del 2022 a Buffalo, New York, Stati Uniti, è condannato per crimini di odio federali.",
      "contesto_it": [
       "Tiro al bufalo (2022)"
      ]
@@ -324,6 +625,32 @@
      ]
     },
     {
+     "testo": "The Malaysian political coalition Barisan Nasional (BN) withdraws support for the unity government led by Anwar Ibrahim, and announces that all BN ministers and deputy ministers in the Cabinet of Malaysia will resign. BN says that its withdrawal of support is due to an alleged plan by Anwar to remove BN leader Ahmad Zahid Hamidi from the post of Deputy Prime Minister.",
+     "contesto": [
+      "Anwar Ibrahim cabinet"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "The Jakarta Post",
+       "url": "https://www.thejakartapost.com/world/2026/12/21/barisan-nasional-coalition-withdraws-support-for-pm-anwar-ministers-to-resign"
+      }
+     ],
+     "link": [
+      "Malaysia",
+      "Barisan Nasional",
+      "Unity government",
+      "Anwar Ibrahim",
+      "Cabinet of Malaysia",
+      "Ahmad Zahid Hamidi",
+      "Deputy Prime Minister of Malaysia"
+     ],
+     "testo_it": "La coalizione politica malese Barisan Nasional (BN) ritira il sostegno al governo di unità guidato da Anwar Ibrahim e annuncia che tutti i ministri BN e vice ministri del Gabinetto della Malesia si dimetteranno. BN dice che il suo ritiro del sostegno è dovuto a un presunto piano di Anwar per rimuovere il leader BN Ahmad Zahid Hamidi dalla carica di vice primo ministro.",
+     "contesto_it": [
+      "Gabinetto di Anwar Ibrahim"
+     ]
+    },
+    {
      "testo": "Libyan National Army commander Khalifa Haftar transfers leadership powers to his son, Saddam Haftar.",
      "contesto": [
       "Libyan crisis"
@@ -344,6 +671,26 @@
      "contesto_it": [
       "Crisi libica"
      ]
+    },
+    {
+     "testo": "SpaceX Starship launches Flight 16 from the Boca Chica spaceport in Texas, United States, and successfully recovers the booster by propulsive landing tower catch, with a planned Starship catch the following day.",
+     "contesto": [],
+     "categoria": "Science and technology",
+     "fonti": [
+      {
+       "nome": "Space.com",
+       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+      }
+     ],
+     "link": [
+      "SpaceX Starship",
+      "Starship flight 16",
+      "Boca Chica, Texas",
+      "Spaceport",
+      "Texas",
+      "Booster (rocketry)"
+     ],
+     "testo_it": "SpaceX Starship lancia il volo 16 dal porto spaziale di Boca Chica in Texas, negli Stati Uniti, e recupera con successo il booster con la cattura della torre di atterraggio propulsiva, con una cattura prevista il giorno successivo."
     }
    ]
   },
@@ -516,6 +863,34 @@
      ]
     },
     {
+     "testo": "Rebel forces allied with former president Joseph Kabila seize the town of Sange in South Kivu, Democratic Republic of the Congo, following heavy clashes with government forces and pro-government militia groups.",
+     "contesto": [
+      "Kivu conflict",
+      "M23 campaign"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8"
+      }
+     ],
+     "link": [
+      "Front for the Refoundation of the Nation",
+      "President of the Democratic Republic of the Congo",
+      "Joseph Kabila",
+      "South Kivu",
+      "Democratic Republic of the Congo",
+      "Armed Forces of the Democratic Republic of the Congo",
+      "Wazalendo"
+     ],
+     "testo_it": "Le forze ribelli alleate con l'ex presidente Joseph Kabila sequestrano la città di Sange nel Sud Kivu, nella Repubblica Democratica del Congo, a seguito di pesanti scontri con le forze governative e gruppi di miliziani filo-governativi.",
+     "contesto_it": [
+      "Conflitto Kivu",
+      "Campagna M23"
+     ]
+    },
+    {
      "testo": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
      "contesto": [
       "2026 Bangladesh political violence"
@@ -539,30 +914,6 @@
      "testo_it": "La Guardia di frontiera del Bangladesh schiera 132 plotoni in nove distretti in mezzo a proteste mortali a sostegno del previsto ritorno dell'ex primo ministro Sheikh Hasina dall'India.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Rebel forces allied with former president Joseph Kabila seize the town of Sange in South Kivu, Democratic Republic of the Congo, following heavy clashes with government forces and pro-government militia groups.",
-     "contesto": [
-      "Kivu conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8"
-      }
-     ],
-     "link": [
-      "President of the Democratic Republic of the Congo",
-      "Joseph Kabila",
-      "South Kivu",
-      "Democratic Republic of the Congo",
-      "Armed Forces of the Democratic Republic of the Congo"
-     ],
-     "testo_it": "Le forze ribelli alleate con l'ex presidente Joseph Kabila sequestrano la città di Sange nel Sud Kivu, nella Repubblica Democratica del Congo, a seguito di pesanti scontri con le forze governative e gruppi di miliziani filo-governativi.",
-     "contesto_it": [
-      "Conflitto Kivu"
      ]
     },
     {
@@ -605,6 +956,24 @@
       "India"
      ],
      "testo_it": "Nove persone vengono uccise e un vigile del fuoco viene ferito in un incendio in un magazzino a Surat, Gujarat, India."
+    },
+    {
+     "testo": "Nine people are killed when a SUV collides with a truck on N2 in uPhongolo Local Municipality, KwaZulu-Natal, South Africa.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "SA News",
+       "url": "https://www.sanews.gov.za/south-africa/nine-family-members-killed-horrific-n2-crash"
+      }
+     ],
+     "link": [
+      "N2 (South Africa)",
+      "UPhongolo Local Municipality",
+      "KwaZulu-Natal",
+      "South Africa"
+     ],
+     "testo_it": "Nove persone vengono uccise quando un SUV si scontra con un camion sulla N2 nella municipalità locale di uPhongolo, KwaZulu-Natal, in Sudafrica."
     },
     {
      "testo": "Three people are killed and nine others are injured in a three car collision on Autostrada A4 near Brescia, Lombardy, Italy.",
@@ -954,6 +1323,32 @@
      "testo_it": "Almeno 43 agenti di polizia e 24 manifestanti sono feriti mentre migliaia di sostenitori dell'ex primo ministro Benjamin Netanyahu si scontrano con la polizia di Tel Aviv, Israele, bloccando l'autostrada Ayalon, incendiando un veicolo della polizia e lanciando pietre e pirotecnici durante le proteste contro il nuovo governo dell'attuale primo ministro Gadi Eisenkot.",
      "contesto_it": [
       "Proteste contro Gadi Eisenkot"
+     ]
+    },
+    {
+     "testo": "Four people are killed and four others are abducted in two bandit attacks in Lokoja, Kogi State, Nigeria.",
+     "contesto": [
+      "Nigerian bandit conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Punch",
+       "url": "https://punchng.com/gunmen-kill-four-rustle-cattle-in-kogi-community/"
+      },
+      {
+       "nome": "Daily Trust",
+       "url": "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/"
+      }
+     ],
+     "link": [
+      "Lokoja",
+      "Kogi State",
+      "Nigeria"
+     ],
+     "testo_it": "Quattro persone sono state uccise e altre quattro sono state rapite in due attacchi di banditi a Lokoja, nello stato di Kogi, in Nigeria.",
+     "contesto_it": [
+      "Conflitto bandito nigeriano"
      ]
     },
     {
