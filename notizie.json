@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-22T02:43:22Z",
+ "generato": "2026-12-22T10:24:43Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -77,13 +77,46 @@
  "giorni": [
   {
    "data": "2026-12-22",
-   "voci": []
+   "voci": [
+    {
+     "testo": "Petrol bombs are hurled at the residences of Food Minister Afroza Khanam Rita in Harirampur Upazila, Manikganj District, and former interim government adviser Rizwana Hasan in Dhaka, Bangladesh.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/petrol-bombs-hurled-food-ministers-ancestral-home-manikganj-1639931"
+      },
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/crime-justice/news/petrol-bomb-hurled-rizwana-hasans-residence-4366776"
+      }
+     ],
+     "link": [
+      "Molotov cocktail",
+      "Ministry of Food (Bangladesh)",
+      "Afroza Khanam Rita",
+      "Harirampur Upazila",
+      "Manikganj District",
+      "Adviser (Bangladesh)",
+      "Rizwana Hasan",
+      "Dhaka",
+      "Bangladesh"
+     ],
+     "testo_it": "Le bombe a benzina vengono lanciate nelle residenze del ministro dell'alimentazione Afroza Khanam Rita a Harirampur Upazila, nel distretto di Manikganj, e dell'ex consigliere governativo ad interim Rizwana Hasan a Dhaka, in Bangladesh.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-21",
    "voci": [
     {
-     "testo": "Four people, including two Iranians, are killed and one was injured in an alleged United States drone strike on a car on Highway 6 in Iraq.",
+     "testo": "Four people, including three Iranians, are killed and one was injured in an alleged United States drone strike on a car on Highway 6 in Iraq.",
      "contesto": [
       "Middle Eastern crisis",
       "2026 Iran war",
@@ -91,6 +124,10 @@
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261222-drone-strike-in-iraq-kills-kataeb-hezbollah-commander-3-iranians"
+      },
       {
        "nome": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
@@ -103,7 +140,7 @@
       "Highway 6 (Iraq)",
       "Iraq"
      ],
-     "testo_it": "Quattro persone, tra cui due iraniani, vengono uccise e una è rimasta ferita in un presunto attacco drone degli Stati Uniti su un'auto sulla Highway 6 in Iraq.",
+     "testo_it": "Quattro persone, tra cui tre iraniani, vengono uccise e uno è rimasto ferito in un presunto attacco drone degli Stati Uniti su un'auto sulla Highway 6 in Iraq.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra in Iran (2026)",
@@ -190,6 +227,22 @@
      ]
     },
     {
+     "testo": "The Samsung News app on Galaxy devices is shut down as announced by Samsung Electronics.",
+     "contesto": [],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "SamMobile",
+       "url": "https://www.sammobile.com/news/samsung-news-shut-down-galaxy-phones-tablets/"
+      }
+     ],
+     "link": [
+      "Samsung Galaxy",
+      "Samsung Electronics"
+     ],
+     "testo_it": "L'app Samsung News sui dispositivi Galaxy è stata chiusa come annunciato da Samsung Electronics."
+    },
+    {
      "testo": "A gold mine collapses in Sudan, killing more than 30 people, according to government officials.",
      "contesto": [],
      "categoria": "Disasters and accidents",
@@ -212,7 +265,7 @@
      "testo_it": "Una miniera d'oro crolla in Sudan, uccidendo più di 30 persone, secondo i funzionari del governo."
     },
     {
-     "testo": "Far-right white supremacist Payton Gendron, the perpetrator of the 2022 Buffalo shooting, is convicted of federal hate crimes.",
+     "testo": "Far-right white supremacist Payton Gendron, the perpetrator of the 2022 shooting in Buffalo, New York, United States, is convicted of federal hate crimes.",
      "contesto": [
       "2022 Buffalo shooting"
      ],
@@ -228,9 +281,12 @@
       "White supremacy in the United States",
       "Payton Gendron",
       "2022 Buffalo shooting",
-      "Hate crime"
+      "Buffalo, New York",
+      "New York (state)",
+      "United States",
+      "Hate crime laws in the United States"
      ],
-     "testo_it": "Il suprematista bianco di estrema destra Payton Gendron, l'autore della sparatoria di Buffalo del 2022, è condannato per crimini di odio federali.",
+     "testo_it": "Il suprematista bianco di estrema destra Payton Gendron, l'autore della sparatoria del 2022 a Buffalo, New York, Stati Uniti, è condannato per crimini d'odio federali.",
      "contesto_it": [
       "Tiro al bufalo (2022)"
      ]
@@ -510,8 +566,10 @@
      ]
     },
     {
-     "testo": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of Grand Theft Auto VI in the country, joining Iraq in doing so.",
-     "contesto": [],
+     "testo": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of the American video game Grand Theft Auto VI in the country, joining Iraq in doing so.",
+     "contesto": [
+      "Censorship in Iran"
+     ],
      "categoria": "Arts and culture",
      "fonti": [
       {
@@ -522,10 +580,14 @@
      "link": [
       "Iran Computer and Video Games Foundation",
       "Iran",
+      "Video games in the United States",
       "Grand Theft Auto VI",
       "Iraq"
      ],
-     "testo_it": "La Iranian Computer and Video Games Foundation annuncia che l'Iran ha vietato la vendita di Grand Theft Auto VI nel paese, unendosi così all'Iraq."
+     "testo_it": "La Iranian Computer and Video Games Foundation annuncia che l'Iran ha vietato la vendita del videogioco americano Grand Theft Auto VI nel paese, unendosi così all'Iraq.",
+     "contesto_it": [
+      "La censura in Iran"
+     ]
     },
     {
      "testo": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India.",
@@ -782,7 +844,7 @@
      ]
     },
     {
-     "testo": "At least seven people are killed and at least 62 others are injured in clashes between Awami League supporters and security forces in Muksudpur Upazila, Gopalganj District, and Rajoir Upazila, Madaripur District, Bangladesh.",
+     "testo": "At least nine people are killed and over 100 others are injured in clashes between Awami League supporters and security forces in Muksudpur Upazila, Gopalganj District, and Rajoir Upazila, Madaripur District, Bangladesh.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -795,6 +857,10 @@
       {
        "nome": "Reuters",
        "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
+      },
+      {
+       "nome": "The Hindu",
+       "url": "https://www.thehindu.com/news/international/former-bangladesh-sheikh-hasina-return-updates/article71843878.ece"
       }
      ],
      "link": [
@@ -805,7 +871,7 @@
       "Madaripur District",
       "Bangladesh"
      ],
-     "testo_it": "Almeno sette persone sono morte e altre 62 sono rimaste ferite negli scontri tra i sostenitori dell'Awami League e le forze di sicurezza a Muksudpur Upazila, nel distretto di Gopalganj, e Rajoir Upazila, nel distretto di Madaripur, in Bangladesh.",
+     "testo_it": "Almeno nove persone sono morte e oltre 100 sono rimaste ferite negli scontri tra i sostenitori dell'Awami League e le forze di sicurezza a Muksudpur Upazila, nel distretto di Gopalganj, e Rajoir Upazila, nel distretto di Madaripur, in Bangladesh.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
      ]
@@ -2214,6 +2280,28 @@
       "Military court"
      ],
      "testo_it": "L'esercito ugandese arresta l'ex comandante e leader dell'Alleanza per la Trasformazione Nazionale Mugisha Muntu per presunte attività che minacciano la sicurezza nazionale."
+    },
+    {
+     "testo": "The Council of Ministers nominates justice minister Arthur Dowers [nl] to be the next prime minister of Aruba. Dowers, who will replace retiring Prime Minister Mike Eman, is scheduled to take office on 1 January 2027.",
+     "contesto": [
+      "Politics of Aruba"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "The People's Tribune",
+       "url": "https://www.thepeoplestribunesxm.com/articles/arthur-dowers-nominated-to-succeed-mike-eman-as-arubas-prime-minister?fbclid=IwY2xjawWWsohleHRuA2FlbQIxMABwZG9mBWJyaWQRMUY4eFRtOTVBV0dmVmZaV3RzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfolwJHG2ZIUSAS4n1VuNtP5DFG3itpavMysDin-Jp_OgT2ZM9_zfZSRVGwgk_aem_eOKXTCSSMKoo7JS-tbH93A"
+      }
+     ],
+     "link": [
+      "Prime Minister of Aruba",
+      "Aruba",
+      "Mike Eman"
+     ],
+     "testo_it": "Il Consiglio dei ministri nomina il ministro della giustizia Arthur Dowers [nl] come prossimo primo ministro di Aruba. Dowers, che sostituirà il primo ministro in pensione Mike Eman, è programmato per entrare in carica il 1 ° gennaio 2027.",
+     "contesto_it": [
+      "Politica di Aruba"
+     ]
     },
     {
      "testo": "Dominicans vote to elect 21 members of the House of Assembly. Incumbent prime minister Roosevelt Skerrit wins a seventh term in office following a sixth consecutive Labour victory.",
