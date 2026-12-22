@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-21T21:10:07Z",
+ "generato": "2026-12-22T02:43:22Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -76,19 +76,24 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-22",
+   "voci": []
+  },
+  {
    "data": "2026-12-21",
    "voci": [
     {
      "testo": "Four people, including two Iranians, are killed and one was injured in an alleged United States drone strike on a car on Highway 6 in Iraq.",
      "contesto": [
+      "Middle Eastern crisis",
       "2026 Iran war",
       "Iraq in the 2026 Iran war"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Ynet News",
-       "url": "https://www.ynetnews.com/article/r2r2w170d"
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
       }
      ],
      "link": [
@@ -100,8 +105,34 @@
      ],
      "testo_it": "Quattro persone, tra cui due iraniani, vengono uccise e una è rimasta ferita in un presunto attacco drone degli Stati Uniti su un'auto sulla Highway 6 in Iraq.",
      "contesto_it": [
+      "Crisi del Medio Oriente",
       "Guerra in Iran (2026)",
       "L'Iraq nella guerra del 2026 in Iran"
+     ]
+    },
+    {
+     "testo": "Israeli authorities have ordered Palestinians in the occupied West Bank town of 'Anata to demolish 11 homes, including seven where families have lived for years.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Israeli occupation of the West Bank"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes"
+      }
+     ],
+     "link": [
+      "Israel",
+      "Palestinian",
+      "West Bank",
+      "'Anata"
+     ],
+     "testo_it": "Le autorità israeliane hanno ordinato ai palestinesi nella città occupata di Anata, in Cisgiordania, di demolire 11 case, tra cui sette in cui le famiglie hanno vissuto per anni.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "L'occupazione israeliana della Cisgiordania"
      ]
     },
     {
@@ -164,6 +195,10 @@
      "categoria": "Disasters and accidents",
      "fonti": [
       {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people"
+      },
+      {
        "nome": "Reuters",
        "url": "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/"
       }
@@ -175,6 +210,30 @@
       "Government of Sudan"
      ],
      "testo_it": "Una miniera d'oro crolla in Sudan, uccidendo più di 30 persone, secondo i funzionari del governo."
+    },
+    {
+     "testo": "Far-right white supremacist Payton Gendron, the perpetrator of the 2022 Buffalo shooting, is convicted of federal hate crimes.",
+     "contesto": [
+      "2022 Buffalo shooting"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting/"
+      }
+     ],
+     "link": [
+      "Far-right politics in the United States",
+      "White supremacy in the United States",
+      "Payton Gendron",
+      "2022 Buffalo shooting",
+      "Hate crime"
+     ],
+     "testo_it": "Il suprematista bianco di estrema destra Payton Gendron, l'autore della sparatoria di Buffalo del 2022, è condannato per crimini di odio federali.",
+     "contesto_it": [
+      "Tiro al bufalo (2022)"
+     ]
     },
     {
      "testo": "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as vice president to replace Sara Duterte, who was removed from office after being convicted by impeachment over unexplained wealth.",
@@ -2239,364 +2298,6 @@
      "contesto_it": [
       "Coppa Intercontinentale FIFA (2026)"
      ]
-    }
-   ]
-  },
-  {
-   "data": "2026-12-15",
-   "voci": [
-    {
-     "testo": "A Russian ballistic missile strikes Kyiv, Ukraine, killing seven people and wounding 20 others.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Kyiv strikes"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/"
-      },
-      {
-       "nome": "The Kyiv Independent",
-       "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
-      }
-     ],
-     "link": [
-      "Russian Armed Forces",
-      "Ballistic missile",
-      "Kyiv",
-      "Ukraine"
-     ],
-     "testo_it": "Un missile balistico russo colpisce Kiev, in Ucraina, uccidendo sette persone e ferendone altre 20.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Scioperi di Kiev"
-     ]
-    },
-    {
-     "testo": "Russia and Ukraine conduct a prisoner exchange of 500 prisoners of war in Gomel, Belarus, as part of the first stage of the largest prisoner exchange in the war's history, involving 3,404 prisoners in total.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Prisoners of war in the Russo-Ukrainian war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
-      }
-     ],
-     "link": [
-      "Russia",
-      "Prisoner exchange",
-      "Prisoners of war",
-      "Gomel",
-      "Belarus"
-     ],
-     "testo_it": "Russia e Ucraina conducono uno scambio di 500 prigionieri di guerra a Gomel, in Bielorussia, come parte della prima fase del più grande scambio di prigionieri nella storia della guerra, coinvolgendo 3.404 prigionieri in totale.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Prigionieri di guerra nella guerra russo-ucraina"
-     ]
-    },
-    {
-     "testo": "Officials in Sudan report that military drone strikes hit a training camp of the Rapid Support Forces outside Nyala, South Darfur, on weekend, killing at least 160 people and injuring about 200 others.",
-     "contesto": [
-      "Sudanese civil war",
-      "Darfur campaign"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/sudan-military-drone-strikes-paramilitary-camp-darfur-c1a1013a6eb0f48e6e70d7c9fe85d3e2"
-      }
-     ],
-     "link": [
-      "Sudan",
-      "Drone strike",
-      "Rapid Support Forces",
-      "Nyala, Sudan",
-      "South Darfur"
-     ],
-     "testo_it": "I funzionari in Sudan riferiscono che gli attacchi di droni militari hanno colpito un campo di addestramento delle forze di supporto rapido fuori Nyala, nel Darfur meridionale, nel fine settimana, uccidendo almeno 160 persone e ferendone circa 200.",
-     "contesto_it": [
-      "Guerra civile sudanese",
-      "Campagna del Darfur"
-     ]
-    },
-    {
-     "testo": "Three petrol bombs are hurled at the ancestral home of Bangladesh Nationalist Party MP S. M. Rafiqul Islam in Sreepur Upazila, Gazipur District, Bangladesh.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/petrol-bombs-hurled-gazipur-3-mps-ancestral-home-1633966"
-      }
-     ],
-     "link": [
-      "Molotov cocktail",
-      "Bangladesh Nationalist Party",
-      "Member of Parliament (Bangladesh)",
-      "S. M. Rafiqul Islam",
-      "Sreepur Upazila, Gazipur",
-      "Gazipur District",
-      "Bangladesh"
-     ],
-     "testo_it": "Tre bombe a benzina sono lanciate nella casa ancestrale del deputato del Partito nazionalista del Bangladesh S. M. Rafiqul Islam a Sreepur Upazila, nel distretto di Gazipur, in Bangladesh.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "The ancestral home of National Citizen Party leader Sarjis Alam is set on fire using petrol and gunpowder in Atwari Upazila, Panchagarh District.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/arson-attack-targets-ncp-leader-sarjis-alams-family-home-panchagarh-1633716"
-      }
-     ],
-     "link": [
-      "National Citizen Party",
-      "Sarjis Alam",
-      "Arson",
-      "Gasoline",
-      "Gunpowder",
-      "Atwari Upazila",
-      "Panchagarh District"
-     ],
-     "testo_it": "La casa ancestrale del leader del National Citizen Party Sarjis Alam viene incendiata con benzina e polvere da sparo ad Atwari Upazila, nel distretto di Panchagarh.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Seven suspected migrants, including six Ethiopians and a Zambian, are found drowned in the Zambezi River in Kazungula, Zambia, near the border with Botswana.",
-     "contesto": [
-      "Intra-African migration"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "The Independent",
-       "url": "https://www.independent.co.uk/news/world/africa/zambia-border-botswana-migrants-deaths-b3103203.html"
-      }
-     ],
-     "link": [
-      "Ethiopians",
-      "Zambians",
-      "Zambezi River",
-      "Kazungula, Zambia",
-      "Zambia",
-      "Botswana-Zambia border",
-      "Botswana"
-     ],
-     "testo_it": "Sette sospetti migranti, tra cui sei etiopi e uno zambiano, sono stati trovati annegati nel fiume Zambesi a Kazungula, in Zambia, vicino al confine con il Botswana.",
-     "contesto_it": [
-      "Migrazione intra-africana"
-     ]
-    },
-    {
-     "testo": "Seven bodies are recovered from a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to eight. Rescue operation is ongoing for more than 50 miners remained trapped.",
-     "contesto": [
-      "2026 Kulti coal mine disaster"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/"
-      }
-     ],
-     "link": [
-      "Asansol",
-      "West Bengal",
-      "India",
-      "Search and rescue"
-     ],
-     "testo_it": "Sette corpi vengono recuperati da una miniera di carbone ad Asansol, nel Bengala occidentale, in India, portando il bilancio delle vittime dell'esplosione di domenica a otto. L'operazione di salvataggio è in corso per più di 50 minatori rimasti intrappolati.",
-     "contesto_it": [
-      "Disastro delle miniere di carbone di Kulti (2026)"
-     ]
-    },
-    {
-     "testo": "Twenty-eight people are injured, including two critically, in a fire at a high-rise apartment building in Jerusalem, Israel.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "The Times of Israel",
-       "url": "https://www.timesofisrael.com/blaze-erupts-at-jerusalem-high-rise-trapping-dozens-inside-2-people-seriously-hurt/"
-      }
-     ],
-     "link": [
-      "High-rise",
-      "Jerusalem",
-      "Israel"
-     ],
-     "testo_it": "Ventotto persone sono rimaste ferite, tra cui due in modo critico, in un incendio in un grattacielo a Gerusalemme, in Israele."
-    },
-    {
-     "testo": "The number of dead sea turtles recovered across Romblon, Philippines, rises to 143. Moreover, six others are reported found in Oriental Mindoro and three in Masbate.",
-     "contesto": [],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "ABS-CBN News",
-       "url": "https://www.abs-cbn.com/news/regions/2026/12/15/sea-turtle-death-toll-in-romblon-rises-to-143-congress-moves-to-probe-mass-mortality-2144"
-      }
-     ],
-     "link": [
-      "Sea turtle",
-      "Romblon",
-      "Philippines",
-      "Oriental Mindoro",
-      "Masbate"
-     ],
-     "testo_it": "Il numero di tartarughe marine morte recuperate attraverso Romblon, nelle Filippine, sale a 143. Inoltre, altre sei sono state trovate a Oriental Mindoro e tre a Masbate."
-    },
-    {
-     "testo": "President Abelardo de la Espriella formally severs diplomatic relations with Cuba and Nicaragua, ordering both countries' diplomatic personnel to leave within 24 hours.",
-     "contesto": [
-      "Colombia–Cuba relations, Colombia–Nicaragua relations"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
-      }
-     ],
-     "link": [
-      "Abelardo de la Espriella"
-     ],
-     "testo_it": "Il presidente Abelardo de la Espriella ha formalmente separato le relazioni diplomatiche con Cuba e il Nicaragua, ordinando al personale diplomatico di entrambi i paesi di andarsene entro 24 ore.",
-     "contesto_it": [
-      "Relazioni Colombia-Cuba, relazioni Colombia-Nicaragua"
-     ]
-    },
-    {
-     "testo": "The Philippine anti-graft court convicts detained businesswoman Janet Lim-Napoles, four of her employees, and four former officials of the Department of Agrarian Reform of 97 counts of malversation and 97 counts of graft, and sentences them to prison terms of up to 40 years in relation to the illegal disbursement of Malampaya funds in 2009.",
-     "contesto": [
-      "Corruption in the Philippines"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "GMA News",
-       "url": "https://www.gmanetwork.com/news/topstories/nation/1012725/napoles-8-others-found-guilty-in-p900-m-malampaya-fund-misuse/story/"
-      }
-     ],
-     "link": [
-      "Sandiganbayan",
-      "Janet Lim-Napoles",
-      "Department of Agrarian Reform",
-      "Malversation",
-      "Graft (politics)",
-      "Reclusión perpetua",
-      "Malampaya gas field"
-     ],
-     "testo_it": "La corte anti-innesto filippina ha arrestato la donna d'affari Janet Lim-Napoles, quattro dei suoi dipendenti, e quattro ex funzionari del Dipartimento di Riforma Agraria di 97 capi d'accusa di malversazione e 97 capi d'accusa di innesto, e li condanna a pene detentive fino a 40 anni in relazione all'erogazione illegale di fondi Malampaya nel 2009.",
-     "contesto_it": [
-      "La corruzione nelle Filippine"
-     ]
-    },
-    {
-     "testo": "The Cuban government announces presidential pardons for 709 prisoners under an agreement with Vatican City. Human rights organization Cubalex confirms the release of 14 people imprisoned for political reasons or participation in anti-government demonstrations.",
-     "contesto": [
-      "Human rights in Cuba, Cuba–Holy See relations"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/cuba-pardons-over-700-prisoners-including-political-detainees"
-      }
-     ],
-     "link": [
-      "Cuba",
-      "Politics of Cuba",
-      "President of Cuba",
-      "Pardon",
-      "Vatican City",
-      "Cuban dissident movement",
-      "2024–2026 Cuban protests"
-     ],
-     "testo_it": "Il governo cubano annuncia il perdono presidenziale per 709 prigionieri in base a un accordo con la Città del Vaticano. L'organizzazione per i diritti umani Cubalex conferma il rilascio di 14 persone imprigionate per motivi politici o la partecipazione a manifestazioni anti-governative.",
-     "contesto_it": [
-      "Diritti umani a Cuba, Cuba-Santa Sede relazioni"
-     ]
-    },
-    {
-     "testo": "Prosecutors in the U.S. state of Minnesota charge U.S. Customs and Border Protection officer Jesus Ochoa with 2nd degree murder for the killing Alex Pretti in Minneapolis.",
-     "contesto": [
-      "Killing of Alex Pretti"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
-      }
-     ],
-     "link": [
-      "U.S. state",
-      "Minnesota",
-      "United States Customs and Border Protection",
-      "Minneapolis"
-     ],
-     "testo_it": "I procuratori nello stato del Minnesota accusano l'ufficiale delle dogane e della protezione delle frontiere degli Stati Uniti Jesus Ochoa con omicidio di 2 ° grado per l'omicidio di Alex Pretti a Minneapolis.",
-     "contesto_it": [
-      "L'uccisione di Alex Pretti"
-     ]
-    },
-    {
-     "testo": "A Romanian immigrant residing in Norway is arrested in connection to the killing of 62-year-old Norwegian politician and local councillor Leif Tore Haukås, who was a member of the anti-immigration Progress Party.",
-     "contesto": [
-      "Killing of Leif Tore Haukås"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Aftenposten in Norwegian",
-       "url": "https://www.aftenposten.no/norge/i/QrxxW8/leif-tore-haukaas-62-ble-drept-i-sveio-bekrefter-politiet/"
-      }
-     ],
-     "link": [
-      "Romanian diaspora",
-      "Norway",
-      "Progress Party (Norway)"
-     ],
-     "testo_it": "Un immigrato rumeno residente in Norvegia viene arrestato in relazione all'uccisione del 62enne politico e consigliere locale norvegese Leif Tore Haukås, che era membro del Partito per il Progresso anti-immigrazione.",
-     "contesto_it": [
-      "L'uccisione di Leif Tore Haukås"
-     ]
-    },
-    {
-     "testo": "Baltasar Ebang Engonga, former director of Equatorial Guinea's National Financial Investigation Agency, leaves a prison in Malabo after serving approximately 16 months of an eight-year sentence for embezzlement. His lawyer does not disclose the circumstances of his release.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261217-corruption-convicted-eq-guinea-official-in-cheating-sex-tapes-scandal-freed"
-      }
-     ],
-     "link": [
-      "Baltasar Ebang Engonga",
-      "Equatorial Guinea",
-      "Malabo",
-      "Embezzlement"
-     ],
-     "testo_it": "Baltasar Ebang Engonga, ex direttore della National Financial Investigation Agency della Guinea Equatoriale, lascia una prigione a Malabo dopo aver scontato circa 16 mesi di una condanna a otto anni per appropriazione indebita."
     }
    ]
   }
