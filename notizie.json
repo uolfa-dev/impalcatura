@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-23T01:29:08Z",
+ "generato": "2026-12-23T10:18:54Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -9,6 +9,21 @@
   "completa": true
  },
  "itn": [
+  {
+   "testo": "American actor and filmmaker Clint Eastwood dies at the age of 96.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+    }
+   ],
+   "link": [
+    "Clint Eastwood"
+   ],
+   "testo_it": "L'attore e regista americano Clint Eastwood muore all'età di 96 anni."
+  },
   {
    "testo": "A coal mine explosion in West Bengal, India, leaves at least 50 people dead.",
    "contesto": [],
@@ -56,28 +71,39 @@
     "Gansu"
    ],
    "testo_it": "Almeno 64 persone sono morte in un terremoto di magnitudo 5,4 nella provincia di Gansu, in Cina."
-  },
-  {
-   "testo": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 16 people and injure more than 1,700 others.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
-    }
-   ],
-   "link": [
-    "2026 Barič explosions",
-    "Barič"
-   ],
-   "testo_it": "Esplosioni in un impianto di produzione di esplosivi a Barič, in Serbia, uccidono almeno 16 persone e ne feriscono più di 1.700."
   }
  ],
  "giorni": [
   {
    "data": "2026-12-23",
-   "voci": []
+   "voci": [
+    {
+     "testo": "The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office.",
+     "contesto": [
+      "2026 Philippine vice presidential confirmation"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
+      }
+     ],
+     "link": [
+      "Philippines",
+      "Congress of the Philippines",
+      "Senate of the Philippines",
+      "Tito Sotto",
+      "Vice President of the Philippines",
+      "Sara Duterte",
+      "Impeachment trial of Sara Duterte"
+     ],
+     "testo_it": "Il Congresso filippino conferma il senatore Tito Sotto come vicepresidente, succedendo a Sara Duterte che è stata condannata per impeachment e rimossa dall'incarico.",
+     "contesto_it": [
+      "Conferma presidenziale vice filippina (2026)"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-22",
@@ -113,7 +139,7 @@
      ]
     },
     {
-     "testo": "The Gaza Health Ministry announced that Israeli attacks killed nine Palestinians and injured 32 others in the Gaza Strip over the past 24 hours, while three Palestinians are killed in a missile strike launched by a drone on a car in Gaza City.",
+     "testo": "The Gaza Health Ministry announces that Israeli attacks killed nine Palestinians and injured 32 others in the Gaza Strip over the past 24 hours, while three Palestinians are killed in a missile strike launched by a drone on a car in Gaza City.",
      "contesto": [
       "Middle Eastern crisis",
       "Gaza war",
@@ -138,7 +164,7 @@
       "Drone warfare",
       "Gaza City"
      ],
-     "testo_it": "Il Ministero della Salute di Gaza ha annunciato che gli attacchi israeliani hanno ucciso nove palestinesi e ferito altri 32 nella Striscia di Gaza nelle ultime 24 ore, mentre tre palestinesi sono stati uccisi in un attacco missilistico lanciato da un drone su un'auto a Gaza City.",
+     "testo_it": "Il Ministero della Salute di Gaza annuncia che gli attacchi israeliani hanno ucciso nove palestinesi e ferito altri 32 nella Striscia di Gaza nelle ultime 24 ore, mentre tre palestinesi sono stati uccisi in un attacco missilistico lanciato da un drone su un'auto a Gaza City.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra di Gaza",
@@ -233,26 +259,71 @@
      ]
     },
     {
-     "testo": "Unidentified armed men attack a Nigerien National Guard outpost in Sanam, Tillabéri, killing 13 members and wounding 20 others.",
+     "testo": "At least six people are injured and multiple shops, houses, and a clinic are set on fire during clashes between Awami League and Bangladesh Nationalist Party supporters in Uzirpur Upazila, Barishal District, Bangladesh.",
      "contesto": [
-      "Islamist insurgency in Niger"
+      "2026 Bangladesh political violence"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "AP",
-       "url": "https://apnews.com/article/niger-soldiers-killed-attack-fab7f1520d4fab4ec10b2575ddfdab03"
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/news/crowd-gopalganjs-kotalipara-attacks-shops-barishals-uzirpur-4367296"
       }
      ],
      "link": [
-      "Niger",
-      "National Guard of Niger",
-      "Sanam, Niger",
-      "Tillabéri"
+      "Arson",
+      "Awami League",
+      "Bangladesh Nationalist Party",
+      "Wazirpur Upazila",
+      "Barishal District",
+      "Bangladesh"
      ],
-     "testo_it": "Uomini armati non identificati attaccano un avamposto della Guardia nazionale nigerina a Sanam, Tillabéri, uccidendo 13 membri e ferendone altri 20.",
+     "testo_it": "Almeno sei persone sono ferite e più negozi, case e una clinica sono incendiati durante gli scontri tra la Lega Awami e i sostenitori del Partito nazionalista del Bangladesh a Uzirpur Upazila, distretto di Barishal, Bangladesh.",
      "contesto_it": [
-      "Insurrezione islamista in Niger"
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "Fourteen insurgents are killed in an airstrike in Adamawa State, Nigeria conducted by state forces as part of the Hadin Kai counterterrorism operation.",
+     "contesto": [
+      "Boko Haram insurgency"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "PunchNG",
+       "url": "https://punchng.com/troops-repel-terrorist-attack-kill-14-in-adamawa/"
+      }
+     ],
+     "link": [
+      "Adamawa State",
+      "Nigeria"
+     ],
+     "testo_it": "Quattordici insorti vengono uccisi in un attacco aereo nello Stato di Adamawa, in Nigeria, condotto dalle forze statali come parte dell'operazione antiterrorismo Hadin Kai.",
+     "contesto_it": [
+      "Insurrezione di Boko Haram"
+     ]
+    },
+    {
+     "testo": "Around 20 people are killed in clashes in South Sudan's Warrap state.",
+     "contesto": [
+      "Ethnic violence in South Sudan"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The New Arab",
+       "url": "https://www.newarab.com/news/south-sudan-clashes-kill-least-20-warrap-state"
+      }
+     ],
+     "link": [
+      "South Sudan",
+      "Warrap (state)",
+      "States of South Sudan"
+     ],
+     "testo_it": "Circa 20 persone sono morte negli scontri nello stato di Warrap in Sud Sudan.",
+     "contesto_it": [
+      "Violenza etnica in Sud Sudan"
      ]
     },
     {
@@ -279,7 +350,7 @@
      ]
     },
     {
-     "testo": "The death toll from the explosions at an explsoives manufacturing plant in Barič, Belgrade, Serbia, earlier this month increases to 20 after more people die from their injuries in the hospital.",
+     "testo": "The death toll from the explosions at an explosives manufacturing plant in Barič, Belgrade, Serbia, earlier this month increases to 20 after more people die from their injuries in the hospital.",
      "contesto": [
       "2026 Barič explosions"
      ],
@@ -295,13 +366,13 @@
       "Belgrade",
       "Serbia"
      ],
-     "testo_it": "Il bilancio delle vittime delle esplosioni in uno stabilimento di produzione di explsoives a Barič, Belgrado, Serbia, all'inizio di questo mese aumenta a 20 dopo che più persone muoiono per le ferite riportate in ospedale.",
+     "testo_it": "Il bilancio delle vittime delle esplosioni in un impianto di produzione di esplosivi a Barič, Belgrado, Serbia, all'inizio di questo mese aumenta a 20 dopo che più persone muoiono per le ferite riportate in ospedale.",
      "contesto_it": [
       "Esplosioni bariche (2026)"
      ]
     },
     {
-     "testo": "At least 23 people are killed and several others are still missing following a landslide in Puno Department of Peru. This comes five days after another mudslide killed at least 25 people in Huancavelica Department.",
+     "testo": "At least 23 people are killed and several others are still missing following a landslide in Puno Department, Peru. This comes five days after another mudslide killed at least 25 people in Huancavelica Department.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -320,7 +391,23 @@
       "Peru",
       "Huancavelica (Department of Peru)"
      ],
-     "testo_it": "Almeno 23 persone vengono uccise e molte altre sono ancora disperse a seguito di una frana nel Dipartimento di Puno del Perù. Questo arriva cinque giorni dopo che un'altra frana ha ucciso almeno 25 persone nel Dipartimento di Huancavelica."
+     "testo_it": "Almeno 23 persone vengono uccise e molte altre sono ancora disperse a seguito di una frana nel Dipartimento di Puno, in Perù. Questo arriva cinque giorni dopo che un'altra frana ha ucciso almeno 25 persone nel Dipartimento di Huancavelica."
+    },
+    {
+     "testo": "Eighteen people are killed meanwhile 22 others are injured after a passenger bus catches fire along National Route 6, near Fana, Mali.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AMAP",
+       "url": "https://amap.ml/2026/12/22/dioila-18-morts-et-22-blesses-dans-un-accident-de-la-circulation-a-fana/"
+      }
+     ],
+     "link": [
+      "Fana, Mali",
+      "Mali"
+     ],
+     "testo_it": "Diciotto persone sono state uccise, mentre altre 22 sono rimaste ferite dopo che un autobus passeggeri ha preso fuoco lungo la National Route 6, vicino a Fana, in Mali."
     },
     {
      "testo": "The Nigerian government closes some border crossings with Niger after nearly 13,000 Mahamid Arab nomads fled into Yobe State, Nigeria, last month to escape religious extremism.",
@@ -449,7 +536,7 @@
      ]
     },
     {
-     "testo": "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch, marking the first ever fully recovered superheavy rocket mission.",
+     "testo": "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch, marking the first fully recovered superheavy rocket mission.",
      "contesto": [],
      "categoria": "Science and technology",
      "fonti": [
@@ -463,9 +550,34 @@
       "Starship flight 16",
       "Boca Chica, Texas",
       "Spaceport",
-      "Texas"
+      "Texas",
+      "United States"
      ],
-     "testo_it": "SpaceX Starship atterra il volo 16 presso il porto spaziale di Boca Chica in Texas, Stati Uniti, con successo con la cattura della torre di atterraggio propulsiva, segnando la prima missione di razzi superpesanti mai completamente recuperata."
+     "testo_it": "SpaceX Starship atterra il volo 16 presso il porto spaziale di Boca Chica in Texas, Stati Uniti, con successo con la cattura della torre di atterraggio propulsiva, segnando la prima missione di razzi superpesanti completamente recuperata."
+    },
+    {
+     "testo": "The National Basketball Association approves an expansion team in Las Vegas, Nevada, U.S., to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
+     "contesto": [
+      "Expansion of the NBA"
+     ],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/nba-approves-las-vegas-expansion-franchise-tip-2029"
+      }
+     ],
+     "link": [
+      "National Basketball Association",
+      "Las Vegas",
+      "Nevada",
+      "Nancy Walton Laurie",
+      "Bill Laurie"
+     ],
+     "testo_it": "La National Basketball Association approva una squadra di espansione a Las Vegas, Nevada, Stati Uniti, ad un gruppo di proprietà guidato da Nancy Walton Laurie e suo marito Bill, per iniziare a giocare nella stagione 2029-30.",
+     "contesto_it": [
+      "Espansione della NBA"
+     ]
     },
     {
      "testo": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both.",
@@ -487,24 +599,6 @@
       "US$"
      ],
      "testo_it": "Il presidente keniano William Ruto firma emendamenti alla legge antidoping del paese per aumentare le sanzioni per la fornitura di sostanze proibite agli atleti a multe di almeno 5 milioni di KSh (US $ 38.300), la reclusione di almeno cinque anni, o entrambi."
-    },
-    {
-     "testo": "The National Basketball Association announces that its Board of Governors approved an expansion team in Las Vegas to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
-     "contesto": [],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "NBA.com",
-       "url": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie"
-      }
-     ],
-     "link": [
-      "National Basketball Association",
-      "Las Vegas",
-      "Nancy Walton Laurie",
-      "Bill Laurie"
-     ],
-     "testo_it": "La National Basketball Association annuncia che il suo Board of Governors ha approvato una squadra di espansione a Las Vegas per un gruppo di proprietà guidato da Nancy Walton Laurie e suo marito Bill, per iniziare a giocare nella stagione 2029-30."
     }
    ]
   },
@@ -591,6 +685,29 @@
      "contesto_it": [
       "Conflitto Kivu",
       "Campagna M23"
+     ]
+    },
+    {
+     "testo": "Ukraine announces the recapture of three villages and 100 square kilometers of territory from Russian-occupied areas of the Donetsk and Luhansk oblasts, as part of the fifth stage of \"Operation Vivaldi\". Ukraine also claims that the operation eliminated more than 5,000 Russian troops.",
+     "contesto": [
+      "Russo-Ukrainian war",
+      "2026 Ukrainian counteroffensives § Operation Vivaldi"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Kyiv Independent",
+       "url": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/"
+      }
+     ],
+     "link": [
+      "Donetsk People's Republic",
+      "Luhansk People's Republic"
+     ],
+     "testo_it": "L'Ucraina annuncia la riconquista di tre villaggi e 100 chilometri quadrati di territorio dalle aree occupate dalla Russia delle oblast' di Donetsk e Luhansk, come parte della quinta fase dell'operazione Vivaldi.",
+     "contesto_it": [
+      "Guerra russo-ucraina",
+      "Controffensiva ucraina  Operazione Vivaldi (2026)"
      ]
     },
     {
@@ -1236,7 +1353,7 @@
      "testo_it": "Tre persone sono morte e altre nove sono rimaste ferite in un incidente stradale su Autostrada A4 vicino a Brescia, Lombardia, Italia."
     },
     {
-     "testo": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed ten.",
+     "testo": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed fourteen.",
      "contesto": [
       "Capital punishment in Jordan"
      ],
@@ -1258,7 +1375,7 @@
       "2016 Karak attack",
       "Al-Karak"
      ],
-     "testo_it": "La Giordania giustizia nove prigionieri condannati per reati di terrorismo, tra cui l'autore di un accoltellamento all'ambasciata dello Sri Lanka ad Amman che ha ucciso un ufficiale di sicurezza a novembre, i tre autori di una sparatoria in una chiesa ad Hamoud che ha ucciso dieci persone a ottobre e due autori in un attacco del 2016 ad Al-Karak che ha ucciso dieci.",
+     "testo_it": "La Giordania giustizia nove prigionieri condannati per reati di terrorismo, tra cui l'autore di un accoltellamento all'ambasciata dello Sri Lanka ad Amman che ha ucciso un ufficiale di sicurezza a novembre, i tre autori di una sparatoria in una chiesa ad Hamoud che ha ucciso dieci persone in ottobre e due autori in un attacco del 2016 ad Al-Karak che ha ucciso quattordici.",
      "contesto_it": [
       "La pena di morte in Giordania"
      ]
