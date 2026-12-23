@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-23T10:18:54Z",
+ "generato": "2026-12-23T19:05:43Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -77,6 +77,47 @@
   {
    "data": "2026-12-23",
    "voci": [
+    {
+     "testo": "A Finnish Air Force F/A-18 Hornet jet shoots down an unmanned aerial vehicle near the town of Pihtipudas in Central Finland.",
+     "contesto": [
+      "2026 drone incursions into the Baltic states and Finland"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Yle",
+       "url": "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp"
+      }
+     ],
+     "link": [
+      "Finnish Air Force",
+      "McDonnell Douglas F/A-18 Hornet",
+      "Unmanned aerial vehicle",
+      "Pihtipudas",
+      "Central Finland"
+     ],
+     "testo_it": "Un jet F/A-18 Hornet dell'aeronautica finlandese abbatte un veicolo aereo senza pilota vicino alla città di Pihtipudas nella Finlandia centrale.",
+     "contesto_it": [
+      "2026 incursioni di droni nei paesi baltici e in Finlandia"
+     ]
+    },
+    {
+     "testo": "At least two people are killed in an explosion at a chemical plant in Xinjiang County, Shanxi, China.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua in Chinese",
+       "url": "https://www.news.cn/local/20261224/2cebaab87ea14daa8edc88ce2e0954e7/c.html"
+      }
+     ],
+     "link": [
+      "Xinjiang County",
+      "Shanxi",
+      "China"
+     ],
+     "testo_it": "Almeno due persone vengono uccise in un'esplosione in un impianto chimico nella contea di Xinjiang, nello Shanxi, in Cina."
+    },
     {
      "testo": "The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office.",
      "contesto": [
@@ -296,6 +337,7 @@
       }
      ],
      "link": [
+      "Airstrike",
       "Adamawa State",
       "Nigeria"
      ],
@@ -324,6 +366,28 @@
      "testo_it": "Circa 20 persone sono morte negli scontri nello stato di Warrap in Sud Sudan.",
      "contesto_it": [
       "Violenza etnica in Sud Sudan"
+     ]
+    },
+    {
+     "testo": "Rentrak reports that the North American box office will surpass $10 billion revenue mark for the first time since 2019, a year before the COVID-19 pandemic.",
+     "contesto": [
+      "Impact of the COVID-19 pandemic on cinema"
+     ],
+     "categoria": "Arts and culture",
+     "fonti": [
+      {
+       "nome": "Axios",
+       "url": "https://www.axios.com/2026/12/22/hollywood-domestic-box-office-10-billion"
+      }
+     ],
+     "link": [
+      "Rentrak",
+      "List of highest-grossing films in the United States and Canada",
+      "COVID-19 pandemic"
+     ],
+     "testo_it": "Rentrak riferisce che il botteghino nordamericano supererà i 10 miliardi di dollari di fatturato per la prima volta dal 2019, un anno prima della pandemia di COVID-19.",
+     "contesto_it": [
+      "Impatto della pandemia di COVID-19 sul cinema"
      ]
     },
     {
@@ -372,7 +436,7 @@
      ]
     },
     {
-     "testo": "At least 23 people are killed and several others are still missing following a landslide in Puno Department, Peru. This comes five days after another mudslide killed at least 25 people in Huancavelica Department.",
+     "testo": "At least 23 people are killed and several others are missing following a landslide in Puno Department, Peru. This comes five days after another mudslide killed at least 25 people in Huancavelica Department.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -391,10 +455,10 @@
       "Peru",
       "Huancavelica (Department of Peru)"
      ],
-     "testo_it": "Almeno 23 persone vengono uccise e molte altre sono ancora disperse a seguito di una frana nel Dipartimento di Puno, in Perù. Questo arriva cinque giorni dopo che un'altra frana ha ucciso almeno 25 persone nel Dipartimento di Huancavelica."
+     "testo_it": "Almeno 23 persone sono morte e molte altre sono scomparse a seguito di una frana nel Dipartimento di Puno, in Perù. Questo arriva cinque giorni dopo che un'altra frana ha ucciso almeno 25 persone nel Dipartimento di Huancavelica."
     },
     {
-     "testo": "Eighteen people are killed meanwhile 22 others are injured after a passenger bus catches fire along National Route 6, near Fana, Mali.",
+     "testo": "Eighteen people are killed and 22 others are injured after a passenger bus catches fire along National Route 6, near Fana, Mali.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -407,7 +471,7 @@
       "Fana, Mali",
       "Mali"
      ],
-     "testo_it": "Diciotto persone sono state uccise, mentre altre 22 sono rimaste ferite dopo che un autobus passeggeri ha preso fuoco lungo la National Route 6, vicino a Fana, in Mali."
+     "testo_it": "Diciotto persone sono morte e altre 22 sono rimaste ferite dopo che un autobus passeggeri ha preso fuoco lungo la National Route 6, vicino a Fana, in Mali."
     },
     {
      "testo": "The Nigerian government closes some border crossings with Niger after nearly 13,000 Mahamid Arab nomads fled into Yobe State, Nigeria, last month to escape religious extremism.",
@@ -688,7 +752,7 @@
      ]
     },
     {
-     "testo": "Ukraine announces the recapture of three villages and 100 square kilometers of territory from Russian-occupied areas of the Donetsk and Luhansk oblasts, as part of the fifth stage of \"Operation Vivaldi\". Ukraine also claims that the operation eliminated more than 5,000 Russian troops.",
+     "testo": "Ukrainian forces recapture three villages and 100 square kilometers of territory from Russian-occupied areas of the Donetsk and Luhansk oblasts, as part of the fifth stage of \"Operation Vivaldi\". Ukraine also claims that the operation eliminated more than 5,000 Russian troops.",
      "contesto": [
       "Russo-Ukrainian war",
       "2026 Ukrainian counteroffensives § Operation Vivaldi"
@@ -701,10 +765,13 @@
       }
      ],
      "link": [
+      "Armed Forces of Ukraine",
+      "Russian occupation of Ukraine",
       "Donetsk People's Republic",
-      "Luhansk People's Republic"
+      "Luhansk People's Republic",
+      "Russian Ground Forces"
      ],
-     "testo_it": "L'Ucraina annuncia la riconquista di tre villaggi e 100 chilometri quadrati di territorio dalle aree occupate dalla Russia delle oblast' di Donetsk e Luhansk, come parte della quinta fase dell'operazione Vivaldi.",
+     "testo_it": "Le forze ucraine riconquistano tre villaggi e 100 chilometri quadrati di territorio dalle aree occupate dalla Russia delle oblast' di Donetsk e Luhansk, come parte della quinta fase dell'operazione Vivaldi.",
      "contesto_it": [
       "Guerra russo-ucraina",
       "Controffensiva ucraina  Operazione Vivaldi (2026)"
