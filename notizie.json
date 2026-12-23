@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-22T19:25:35Z",
+ "generato": "2026-12-23T01:29:08Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -76,18 +76,53 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-23",
+   "voci": []
+  },
+  {
    "data": "2026-12-22",
    "voci": [
     {
-     "testo": "The Gaza Health Ministry announced the killing of nine more Palestinians and the injury of 32 others in the In Israeli attacks in Gaza Strip over the past 24 hours, raising the total number of victims of the Israeli genocide to 74,956, while three Palestinians, including a woman, were killed in a missile strike launched by a drone on a car in Gaza City.",
+     "testo": "At least 17 people are killed and 30 are wounded by an attack in the Bani Al Harith district of Sanaa, in the Houthi-controlled territory of Yemen. The Houthis accuse Saudi Arabia of the attack; Yemen's internationally-recognized government accuses the Houthis.",
      "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/"
+      }
+     ],
+     "link": [
+      "Bani Al Harith district",
+      "Sanaa",
+      "Houthi-controlled territory of Yemen",
+      "Houthis",
+      "Saudi Arabia",
+      "Yemen",
+      "Presidential Leadership Council"
+     ],
+     "testo_it": "Almeno 17 persone vengono uccise e 30 ferite da un attacco nel distretto Bani Al Harith di Sanaa, nel territorio controllato dagli Houthi dello Yemen. Gli Houthi accusano l'Arabia Saudita dell'attacco; il governo dello Yemen, riconosciuto a livello internazionale, accusa gli Houthi.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "The Gaza Health Ministry announced that Israeli attacks killed nine Palestinians and injured 32 others in the Gaza Strip over the past 24 hours, while three Palestinians are killed in a missile strike launched by a drone on a car in Gaza City.",
+     "contesto": [
+      "Middle Eastern crisis",
       "Gaza war",
       "Israeli bombing of the Gaza Strip, Israeli war crimes"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Anatolia Agency",
+       "nome": "AA",
        "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"
       },
       {
@@ -97,13 +132,45 @@
      ],
      "link": [
       "Gaza Health Ministry",
+      "Israel",
       "Palestinians",
+      "Gaza Strip",
+      "Drone warfare",
       "Gaza City"
      ],
-     "testo_it": "Il Ministero della Salute di Gaza ha annunciato l'uccisione di altri nove palestinesi e il ferimento di altri 32 negli attacchi israeliani nella Striscia di Gaza nelle ultime 24 ore, portando il numero totale delle vittime del genocidio israeliano a 74.956, mentre tre palestinesi, tra cui una donna, sono stati uccisi in un attacco missilistico lanciato da un drone su un'auto a Gaza City.",
+     "testo_it": "Il Ministero della Salute di Gaza ha annunciato che gli attacchi israeliani hanno ucciso nove palestinesi e ferito altri 32 nella Striscia di Gaza nelle ultime 24 ore, mentre tre palestinesi sono stati uccisi in un attacco missilistico lanciato da un drone su un'auto a Gaza City.",
      "contesto_it": [
+      "Crisi del Medio Oriente",
       "Guerra di Gaza",
       "Bombardamento israeliano della Striscia di Gaza, crimini di guerra israeliani"
+     ]
+    },
+    {
+     "testo": "Israeli forces detain dozens of Palestinians at the Balata refugee camp near Nablus, West Bank, and separately dismantle an unauthorized settler outpost, arresting eight people.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Gaza war",
+      "Mass detentions in the Gaza war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AFP via Dawn",
+       "url": "https://www.dawn.com/news/2053047"
+      }
+     ],
+     "link": [
+      "Israeli forces",
+      "Balata refugee camp",
+      "Nablus",
+      "West Bank",
+      "Israeli outpost"
+     ],
+     "testo_it": "Le forze israeliane detengono decine di palestinesi nel campo profughi di Balata vicino a Nablus, in Cisgiordania, e smantellano separatamente un avamposto di coloni non autorizzati, arrestando otto persone.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra di Gaza",
+      "Detenzioni di massa nella guerra di Gaza"
      ]
     },
     {
@@ -135,7 +202,7 @@
      ]
     },
     {
-     "testo": "Protesters hurl Petrol bombs at the residences of food minister Afroza Khanam Rita in Harirampur Upazila, Manikganj District, and former interim government adviser Rizwana Hasan in Dhaka.",
+     "testo": "Protesters hurl petrol bombs at the residences of food minister Afroza Khanam Rita in Harirampur Upazila, Manikganj District, and former interim government adviser Rizwana Hasan in Dhaka.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -166,6 +233,29 @@
      ]
     },
     {
+     "testo": "Unidentified armed men attack a Nigerien National Guard outpost in Sanam, Tillabéri, killing 13 members and wounding 20 others.",
+     "contesto": [
+      "Islamist insurgency in Niger"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/niger-soldiers-killed-attack-fab7f1520d4fab4ec10b2575ddfdab03"
+      }
+     ],
+     "link": [
+      "Niger",
+      "National Guard of Niger",
+      "Sanam, Niger",
+      "Tillabéri"
+     ],
+     "testo_it": "Uomini armati non identificati attaccano un avamposto della Guardia nazionale nigerina a Sanam, Tillabéri, uccidendo 13 membri e ferendone altri 20.",
+     "contesto_it": [
+      "Insurrezione islamista in Niger"
+     ]
+    },
+    {
      "testo": "The International Monetary Fund approves a US$2 billion, three-year loan programme for Senegal to address its economic and financial difficulties, authorizing an initial disbursement of $365.6 million.",
      "contesto": [
       "Senegal hidden debt scandal"
@@ -186,6 +276,75 @@
      "testo_it": "Il Fondo Monetario Internazionale approva un programma di prestito triennale di 2 miliardi di dollari per il Senegal per affrontare le sue difficoltà economiche e finanziarie, autorizzando un esborso iniziale di 365,6 milioni di dollari.",
      "contesto_it": [
       "Senegal, scandalo del debito nascosto"
+     ]
+    },
+    {
+     "testo": "The death toll from the explosions at an explsoives manufacturing plant in Barič, Belgrade, Serbia, earlier this month increases to 20 after more people die from their injuries in the hospital.",
+     "contesto": [
+      "2026 Barič explosions"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AA",
+       "url": "https://www.aa.com.tr/en/europe/death-toll-from-factory-explosions-in-serbia-rises-to-20/4167210"
+      }
+     ],
+     "link": [
+      "Barič",
+      "Belgrade",
+      "Serbia"
+     ],
+     "testo_it": "Il bilancio delle vittime delle esplosioni in uno stabilimento di produzione di explsoives a Barič, Belgrado, Serbia, all'inizio di questo mese aumenta a 20 dopo che più persone muoiono per le ferite riportate in ospedale.",
+     "contesto_it": [
+      "Esplosioni bariche (2026)"
+     ]
+    },
+    {
+     "testo": "At least 23 people are killed and several others are still missing following a landslide in Puno Department of Peru. This comes five days after another mudslide killed at least 25 people in Huancavelica Department.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/c8755641ylxeo"
+      },
+      {
+       "nome": "UPI",
+       "url": "https://www.upi.com/Top_News/World-News/2026/12/22/1341797967657/"
+      }
+     ],
+     "link": [
+      "Landslide",
+      "Puno (Department of Peru)",
+      "Peru",
+      "Huancavelica (Department of Peru)"
+     ],
+     "testo_it": "Almeno 23 persone vengono uccise e molte altre sono ancora disperse a seguito di una frana nel Dipartimento di Puno del Perù. Questo arriva cinque giorni dopo che un'altra frana ha ucciso almeno 25 persone nel Dipartimento di Huancavelica."
+    },
+    {
+     "testo": "The Nigerian government closes some border crossings with Niger after nearly 13,000 Mahamid Arab nomads fled into Yobe State, Nigeria, last month to escape religious extremism.",
+     "contesto": [
+      "Niger–Nigeria relations, Islamist insurgency in Niger, Islamic extremism in Northern Nigeria"
+     ],
+     "categoria": "International relations",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/nigeria-niger-border-closure-nomads-sahel-security-ff8f023560b1520124050f85604036a1"
+      }
+     ],
+     "link": [
+      "Nigeria",
+      "Government of Nigeria",
+      "Niger–Nigeria border",
+      "Niger",
+      "Mahamid Arabs",
+      "Yobe State"
+     ],
+     "testo_it": "Il governo nigeriano chiude alcuni valichi di frontiera con il Niger dopo che quasi 13.000 nomadi arabi Mahamid sono fuggiti nello Stato di Yobe, in Nigeria, il mese scorso per sfuggire all'estremismo religioso.",
+     "contesto_it": [
+      "Relazioni Niger-Nigeria, insurrezione islamista in Niger, estremismo islamico nel nord della Nigeria"
      ]
     },
     {
@@ -212,7 +371,53 @@
      ]
     },
     {
-     "testo": "Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor Lieberman of cancelling the strike. Liberman says the order was \"manifestly illegal\" and would have \"resulted in the deaths of thousands of civilians and IDF soldiers\" if it had gone ahead.",
+     "testo": "The provincial court in Pattaya, Thailand, sentences two Thai men to life in prison for killing three members of a Thai family and two Russian siblings in Chonburi province in July.",
+     "contesto": [
+      "Killings of Diana and Roman Nazimova"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/crime-murder-russian-pattaya-thailand-79dc8f90e0014a5e4296b08aae693e6d"
+      }
+     ],
+     "link": [
+      "Judiciary of Thailand",
+      "Pattaya",
+      "Thailand",
+      "Thai people",
+      "Life imprisonment",
+      "Russians in Thailand",
+      "Chonburi province"
+     ],
+     "testo_it": "Il tribunale provinciale di Pattaya, in Thailandia, condanna due uomini thailandesi all'ergastolo per aver ucciso tre membri di una famiglia thailandese e due fratelli russi nella provincia di Chonburi a luglio.",
+     "contesto_it": [
+      "Uccisioni di Diana e Nazimova romana"
+     ]
+    },
+    {
+     "testo": "Serbian authorities detain Belgrade mayor Aleksandar Šapić on allegations of corruption and abuse of office after he failed to fully disclose his property and provided false information after becoming mayor.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/serbia-corruption-arrests-belgrade-mayor-811ab89e1beb3c33eec36cf8ef1bbb23"
+      }
+     ],
+     "link": [
+      "Serbia",
+      "Government of Serbia",
+      "Mayor of Belgrade",
+      "Aleksandar Šapić",
+      "Corruption in Serbia",
+      "Abuse of power"
+     ],
+     "testo_it": "Le autorità serbe arrestano il sindaco di Belgrado Aleksandar Šapić per le accuse di corruzione e abuso di ufficio dopo che non è riuscito a rivelare completamente la sua proprietà e ha fornito false informazioni dopo essere diventato sindaco."
+    },
+    {
+     "testo": "Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor Lieberman of cancelling the strike. Lieberman says the order was \"manifestly illegal\" and would have \"resulted in the deaths of thousands of civilians and IDF soldiers\" if it had gone ahead.",
      "contesto": [
       "2026 Israeli legislative election, Protests against Gadi Eisenkot"
      ],
@@ -238,13 +443,32 @@
       "Avigdor Lieberman",
       "Israel Defense Forces"
      ],
-     "testo_it": "L'ex primo ministro israeliano Benjamin Netanyahu conferma di aver ordinato un nuovo attacco contro l'Iran negli ultimi giorni del suo governo e accusa il suo successore Gadi Eisenkot e il ministro della difesa Avigdor Lieberman di annullare lo sciopero. Liberman dice che l'ordine era \"manifestamente illegale\" e avrebbe \"risultato nella morte di migliaia di civili e soldati dell'IDF\" se fosse andato avanti.",
+     "testo_it": "L'ex primo ministro israeliano Benjamin Netanyahu conferma di aver ordinato un nuovo attacco contro l'Iran negli ultimi giorni del suo governo e accusa il suo successore Gadi Eisenkot e il ministro della difesa Avigdor Lieberman di annullare lo sciopero. Lieberman dice che l'ordine era \"manifestamente illegale\" e avrebbe \"risultato nella morte di migliaia di civili e soldati dell'IDF\" se fosse andato avanti.",
      "contesto_it": [
       "Elezioni legislative israeliane (2026), Proteste contro Gadi Eisenkot"
      ]
     },
     {
-     "testo": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least K Sh5 million (US$38,300), imprisonment of at least five years, or both.",
+     "testo": "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch, marking the first ever fully recovered superheavy rocket mission.",
+     "contesto": [],
+     "categoria": "Science and technology",
+     "fonti": [
+      {
+       "nome": "Space.com",
+       "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+      }
+     ],
+     "link": [
+      "SpaceX Starship",
+      "Starship flight 16",
+      "Boca Chica, Texas",
+      "Spaceport",
+      "Texas"
+     ],
+     "testo_it": "SpaceX Starship atterra il volo 16 presso il porto spaziale di Boca Chica in Texas, Stati Uniti, con successo con la cattura della torre di atterraggio propulsiva, segnando la prima missione di razzi superpesanti mai completamente recuperata."
+    },
+    {
+     "testo": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both.",
      "contesto": [],
      "categoria": "Sports",
      "fonti": [
@@ -262,7 +486,25 @@
       "Kenyan shilling",
       "US$"
      ],
-     "testo_it": "Il presidente keniano William Ruto firma emendamenti alla legge antidoping del paese per aumentare le sanzioni per la fornitura di sostanze proibite agli atleti a multe di almeno K Sh5 milioni (US $ 38.300), la reclusione di almeno cinque anni, o entrambi."
+     "testo_it": "Il presidente keniano William Ruto firma emendamenti alla legge antidoping del paese per aumentare le sanzioni per la fornitura di sostanze proibite agli atleti a multe di almeno 5 milioni di KSh (US $ 38.300), la reclusione di almeno cinque anni, o entrambi."
+    },
+    {
+     "testo": "The National Basketball Association announces that its Board of Governors approved an expansion team in Las Vegas to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
+     "contesto": [],
+     "categoria": "Sports",
+     "fonti": [
+      {
+       "nome": "NBA.com",
+       "url": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie"
+      }
+     ],
+     "link": [
+      "National Basketball Association",
+      "Las Vegas",
+      "Nancy Walton Laurie",
+      "Bill Laurie"
+     ],
+     "testo_it": "La National Basketball Association annuncia che il suo Board of Governors ha approvato una squadra di espansione a Las Vegas per un gruppo di proprietà guidato da Nancy Walton Laurie e suo marito Bill, per iniziare a giocare nella stagione 2029-30."
     }
    ]
   },
@@ -430,7 +672,7 @@
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "Radio Okapi",
+       "nome": "Radio Okapi in French",
        "url": "https://www.radiookapi.net/2026/12/22/actualite/societe/kinshasa-20-morts-dont-8-enfants-apres-des-eboulements-de-terre-mont"
       }
      ],
@@ -2282,505 +2524,6 @@
       "Fabian Picardo"
      ],
      "testo_it": "Gemma Arias-Vasquez diventa la prima donna capo ministro di Gibilterra dopo le dimissioni di Fabian Picardo."
-    }
-   ]
-  },
-  {
-   "data": "2026-12-16",
-   "voci": [
-    {
-     "testo": "Iran's Islamic Revolutionary Guard Corps Navy says that four tankers experienced explosions in the Strait of Hormuz after hitting naval mines.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "2026 Strait of Hormuz crisis"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/5xvref?update=5252207"
-      }
-     ],
-     "link": [
-      "Iran",
-      "Islamic Revolutionary Guard Corps Navy",
-      "Tanker (ship)",
-      "Strait of Hormuz",
-      "Naval mine"
-     ],
-     "testo_it": "La Marina del Corpo delle Guardie Rivoluzionarie Islamiche dell'Iran afferma che quattro petroliere hanno subito esplosioni nello Stretto di Hormuz dopo aver colpito mine navali.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "Stretto di Hormuz (2026)"
-     ]
-    },
-    {
-     "testo": "Seven seafarers go missing when a Dominica-flagged tanker sinks off Djibouti, near the Strait of Bab al-Mandab, due to an attack attributed to the Houthis. A search and rescue operation is being coordinated by the Djiboutian Coast Guard.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Red Sea crisis"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/5xvref?update=5252276"
-      },
-      {
-       "nome": "Arab News",
-       "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
-      },
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
-      }
-     ],
-     "link": [
-      "Dominica",
-      "Djibouti",
-      "Strait of Bab al-Mandab",
-      "Houthis",
-      "Search and rescue",
-      "Djiboutian Coast Guard"
-     ],
-     "testo_it": "Sette marittimi scompaiono quando una petroliera battente bandiera dominicana affonda al largo di Gibuti, vicino allo Stretto di Bab al-Mandab, a causa di un attacco attribuito agli Houthi. Un'operazione di ricerca e soccorso è coordinata dalla Guardia Costiera di Gibuti.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Crisi del Mar Rosso"
-     ]
-    },
-    {
-     "testo": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 others are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon, with Israel claiming the shell inadvertently veered off course.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Israeli invasion of Syria"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Ynet News",
-       "url": "https://www.ynetnews.com/article/hyej11xez7g"
-      }
-     ],
-     "link": [
-      "Nepal",
-      "United Nations",
-      "United Nations peacekeeping",
-      "Israel Defense Forces",
-      "Artillery",
-      "Mount Hermon"
-     ],
-     "testo_it": "Quattro peacekeeper nepalesi delle Nazioni Unite (ONU) vengono uccisi e altri 15 sono feriti dopo che un proiettile di artiglieria israeliana colpisce un posto delle Nazioni Unite vicino al Monte Hermon, con Israele che afferma che il proiettile ha inavvertitamente deviato dalla rotta.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Invasione israeliana della Siria"
-     ]
-    },
-    {
-     "testo": "At least 15 workers are injured after an armed group attacks a road construction site in Lama Upazila, Bandarban District, Bangladesh.",
-     "contesto": [
-      "Chittagong Hill Tracts conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/least-15-workers-injured-armed-attack-bandarbans-lama-1634976"
-      }
-     ],
-     "link": [
-      "Construction",
-      "Lama Upazila",
-      "Bandarban District",
-      "Bangladesh"
-     ],
-     "testo_it": "Almeno 15 lavoratori sono rimasti feriti dopo che un gruppo armato ha attaccato un cantiere stradale a Lama Upazila, nel distretto di Bandarban, in Bangladesh.",
-     "contesto_it": [
-      "Chittagong Hill Tracts conflicts"
-     ]
-    },
-    {
-     "testo": "At least five police personnel are injured and four vehicles are vandalized in clashes between Awami League supporters and security forces in Shibganj Upazila, Chapainawabganj District, Bangladesh, with police firing tear gas to disperse them.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "UNB",
-       "url": "https://unb.com.bd/category/Bangladesh/five-joint-force-members-injured-in-attack-by-al-activists-in-chapainawabganj/202967"
-      }
-     ],
-     "link": [
-      "Bangladesh Police",
-      "Awami League",
-      "Shibganj Upazila, Chapai Nawabganj",
-      "Chapainawabganj District",
-      "Bangladesh",
-      "Tear gas"
-     ],
-     "testo_it": "Almeno cinque membri del personale di polizia sono rimasti feriti e quattro veicoli sono stati vandalizzati negli scontri tra i sostenitori dell'Awami League e le forze di sicurezza a Shibganj Upazila, nel distretto di Chapainawabganj, in Bangladesh, con la polizia che ha sparato gas lacrimogeni per disperderli.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "At least 10 people are injured in a clash between two rival factions of the Bangladesh Nationalist Party in Feni Sadar Upazila, Feni District.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Jago News 24",
-       "url": "https://www.jagonews24.com/en/politics/news/99641"
-      }
-     ],
-     "link": [
-      "Bangladesh Nationalist Party",
-      "Feni Sadar Upazila",
-      "Feni District"
-     ],
-     "testo_it": "Almeno 10 persone sono rimaste ferite in uno scontro tra due fazioni rivali del Partito Nazionalista del Bangladesh a Feni Sadar Upazila, nel distretto di Feni.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "At least three people are injured in clashes between two rival factions of the Bangladesh Jatiotabadi Mohila Dal during Victory Day observances in Gournadi Upazila, Barishal District.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/three-women-injured-two-mohila-dal-factions-clash-victory-day-event-barishal-1635371"
-      }
-     ],
-     "link": [
-      "Bangladesh Jatiotabadi Mohila Dal",
-      "Victory Day (Bangladesh)",
-      "Gournadi Upazila",
-      "Barishal District"
-     ],
-     "testo_it": "Almeno tre persone sono ferite negli scontri tra due fazioni rivali del Bangladesh Jatiotabadi Mohila Dal durante le osservanze del Giorno della Vittoria a Gournadi Upazila, distretto di Barishal.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "At least ten civilians and a soldier are killed, and three others are injured, when Balochistan Liberation Front militants attack security forces and open fire on vehicles along the Makran Coastal Highway near Pasni, Gwadar District, Balochistan, Pakistan, with six militants killed in subsequent clashes.",
-     "contesto": [
-      "Insurgency in Balochistan"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
-      }
-     ],
-     "link": [
-      "Pakistan Armed Forces",
-      "Balochistan Liberation Front",
-      "Makran Coastal Highway",
-      "Pasni (city)",
-      "Gwadar District",
-      "Balochistan, Pakistan",
-      "Pakistan"
-     ],
-     "testo_it": "Almeno dieci civili e un soldato vengono uccisi, e altri tre sono feriti, quando i militanti del Fronte di Liberazione Balochistano attaccano le forze di sicurezza e aprono il fuoco sui veicoli lungo la Makran Coastal Highway vicino a Pasni, distretto di Gwadar, Balochistan, Pakistan, con sei militanti uccisi negli scontri successivi.",
-     "contesto_it": [
-      "Insurgency in Friuli Venezia Giulia"
-     ]
-    },
-    {
-     "testo": "Shadow library Anna's Archive announces the end of its operations following an enforcement action.",
-     "contesto": [],
-     "categoria": "Arts and culture",
-     "fonti": [
-      {
-       "nome": "TorrentFreak",
-       "url": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/"
-      }
-     ],
-     "link": [
-      "Shadow library",
-      "Anna's Archive"
-     ],
-     "testo_it": "La biblioteca ombra Anna's Archive annuncia la fine delle sue operazioni a seguito di un'azione di esecuzione."
-    },
-    {
-     "testo": "India and the European Union sign a free trade agreement in Brussels, Belgium, following nearly two decades of negotiations.",
-     "contesto": [
-      "India–European Union relations"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals"
-      }
-     ],
-     "link": [
-      "India",
-      "European Union",
-      "India–European Union Free Trade Agreement",
-      "Brussels",
-      "Belgium"
-     ],
-     "testo_it": "L'India e l'Unione europea firmano un accordo di libero scambio a Bruxelles, in Belgio, dopo quasi due decenni di negoziati.",
-     "contesto_it": [
-      "Relazioni India-Unione europea"
-     ]
-    },
-    {
-     "testo": "The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not. The new fee, to be brought in from 2028, will be known as the \"National Media Licence\", according to culture secretary Lisa Nandy.",
-     "contesto": [
-      "Television licensing in the United Kingdom"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham?googsrc=ai-uk"
-      }
-     ],
-     "link": [
-      "Government of the United Kingdom",
-      "Pound sterling",
-      "Television licence",
-      "Television",
-      "Secretary of State for Digital, Culture, Media and Sport",
-      "Lisa Nandy"
-     ],
-     "testo_it": "Il governo britannico annuncia che la tassa di licenza televisiva di 180 sterline sarà sostituita con un prelievo universale di 150 sterline su tutte le famiglie, che siano proprietarie o meno di una televisione. La nuova tassa, che sarà introdotta dal 2028, sarà nota come \"Licenza nazionale dei media\", secondo la segretaria alla cultura Lisa Nandy.",
-     "contesto_it": [
-      "Licenze televisive nel Regno Unito"
-     ]
-    },
-    {
-     "testo": "Rescuers locate ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18.",
-     "contesto": [
-      "2026 Kulti coal mine disaster"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
-      }
-     ],
-     "link": [
-      "Asansol",
-      "West Bengal",
-      "India"
-     ],
-     "testo_it": "I soccorritori individuano dieci corpi all'interno della miniera di carbone Chinakuri ad Asansol, nel Bengala Occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 18.",
-     "contesto_it": [
-      "Disastro delle miniere di carbone di Kulti (2026)"
-     ]
-    },
-    {
-     "testo": "At least eighteen people are killed and more than ten others are injured after a truck plunged into a valley in the Eastern Region, Ghana.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261218/a04744a70dad4462b8a4c9bb96398468/c.html"
-      }
-     ],
-     "link": [
-      "Eastern Region, Ghana",
-      "Ghana"
-     ],
-     "testo_it": "Almeno diciotto persone sono morte e più di dieci sono rimaste ferite dopo che un camion è precipitato in una valle nella regione orientale del Ghana."
-    },
-    {
-     "testo": "The death toll from a mine collapse in Penhalonga, Manicaland Province, Zimbabwe, last week increases to nine following a weeklong search.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/zimbabwe-mine-collapse-death-toll-rises-8d445854dc8bd03bdad37d6d7dcca7f1"
-      }
-     ],
-     "link": [
-      "Mining accident",
-      "Penhalonga",
-      "Manicaland Province",
-      "Zimbabwe"
-     ],
-     "testo_it": "Il bilancio delle vittime di un crollo di una miniera a Penhalonga, provincia di Manicaland, Zimbabwe, la scorsa settimana aumenta a nove dopo una ricerca di una settimana."
-    },
-    {
-     "testo": "Kenyan health officials report that at least five people have died and 23 others have been hospitalized after consuming anthrax-contaminated hippopotamus meat, with approximately 1,456 people exposed to the disease.",
-     "contesto": [],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/five-die-kenya-after-eating-anthrax-infected-hippo-meat"
-      }
-     ],
-     "link": [
-      "Kenya",
-      "Ministry of Health (Kenya)",
-      "Anthrax",
-      "Hippopotamus meat"
-     ],
-     "testo_it": "I funzionari sanitari kenioti riferiscono che almeno cinque persone sono morte e altre 23 sono state ricoverate in ospedale dopo aver consumato carne di ippopotamo contaminata dall'antrace, con circa 1.456 persone esposte alla malattia."
-    },
-    {
-     "testo": "Italy bans social media accounts for those younger than 13, and those aged 13 and 14 must use accounts linked to their parents to access social media. Within nine months, social media companies must implement age verification to continue operating in Italy.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Reuters via The Straits Times",
-       "url": "https://www.straitstimes.com/world/europe/italy-joins-global-crackdown-on-childrens-social-media-use"
-      }
-     ],
-     "link": [
-      "Italy",
-      "Social media",
-      "Age verification"
-     ],
-     "testo_it": "L'Italia vieta gli account dei social media ai minori di 13 anni e quelli di 13 e 14 anni devono utilizzare gli account legati ai loro genitori per accedere ai social media. Entro nove mesi, le società di social media devono implementare la verifica dell'età per continuare a operare in Italia."
-    },
-    {
-     "testo": "The Ugandan military arrests former commander and Alliance for National Transformation leader Mugisha Muntu over alleged activities threatening national security. He is expected to face trial before a military court.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261219-uganda-ex-army-chief-s-arrest-exposes-succession-tensions"
-      },
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/c6zxvj0npl0go"
-      }
-     ],
-     "link": [
-      "Uganda",
-      "Uganda People's Defence Force",
-      "Alliance for National Transformation",
-      "Mugisha Muntu",
-      "Military court"
-     ],
-     "testo_it": "L'esercito ugandese arresta l'ex comandante e leader dell'Alleanza per la Trasformazione Nazionale Mugisha Muntu per presunte attività che minacciano la sicurezza nazionale."
-    },
-    {
-     "testo": "The Council of Ministers nominates justice minister Arthur Dowers [nl] to be the next prime minister of Aruba. Dowers, who will replace retiring Prime Minister Mike Eman, is scheduled to take office on 1 January 2027.",
-     "contesto": [
-      "Politics of Aruba"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "The People's Tribune",
-       "url": "https://www.thepeoplestribunesxm.com/articles/arthur-dowers-nominated-to-succeed-mike-eman-as-arubas-prime-minister?fbclid=IwY2xjawWWsohleHRuA2FlbQIxMABwZG9mBWJyaWQRMUY4eFRtOTVBV0dmVmZaV3RzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfolwJHG2ZIUSAS4n1VuNtP5DFG3itpavMysDin-Jp_OgT2ZM9_zfZSRVGwgk_aem_eOKXTCSSMKoo7JS-tbH93A"
-      }
-     ],
-     "link": [
-      "Prime Minister of Aruba",
-      "Aruba",
-      "Mike Eman"
-     ],
-     "testo_it": "Il Consiglio dei ministri nomina il ministro della giustizia Arthur Dowers [nl] come prossimo primo ministro di Aruba. Dowers, che sostituirà il primo ministro in pensione Mike Eman, è programmato per entrare in carica il 1 ° gennaio 2027.",
-     "contesto_it": [
-      "Politica di Aruba"
-     ]
-    },
-    {
-     "testo": "Dominicans vote to elect 21 members of the House of Assembly. Incumbent prime minister Roosevelt Skerrit wins a seventh term in office following a sixth consecutive Labour victory.",
-     "contesto": [
-      "2026 Dominican general election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Caribbean National Weekly",
-       "url": "https://www.caribbeannationalweekly.com/posts/roosevelt-skerrits-ruling-party-wins-general-election-in-dominica"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/americas/dominica-heads-polls-skerrit-looks-extend-22-year-premiership-2026-12-16/"
-      }
-     ],
-     "link": [
-      "Dominica",
-      "House of Assembly of Dominica",
-      "Prime Minister of Dominica",
-      "Roosevelt Skerrit",
-      "Dominica Labour Party"
-     ],
-     "testo_it": "I domenicani votano per eleggere 21 membri della Camera dei deputati e il primo ministro Roosevelt Skerrit vince un settimo mandato in carica dopo una sesta vittoria laburista consecutiva.",
-     "contesto_it": [
-      "Elezioni generali domenicane (2026)"
-     ]
-    },
-    {
-     "testo": "The National Assembly of Republika Srpska, the Serb-majority region in Bosnia and Herzegovina, votes 56–13 with three abstensions to elect Igor Dodik as the new prime minister to succeed Savo Minić, who became President following the general election.",
-     "contesto": [
-      "2026 Republika Srpska general election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/bosnia-elect-prime-minister-dodik-serb-entity-487a6e6e78e87d1f121db618170d1aac"
-      }
-     ],
-     "link": [
-      "National Assembly (Republika Srpska)",
-      "Republika Srpska",
-      "Serbs of Bosnia and Herzegovina",
-      "Bosnia and Herzegovina",
-      "Igor Dodik",
-      "List of prime ministers of Republika Srpska",
-      "Savo Minić",
-      "President of Republika Srpska"
-     ],
-     "testo_it": "L'Assemblea nazionale della Republika Srpska, la regione a maggioranza serba in Bosnia-Erzegovina, vota 56-13 con tre astensioni per eleggere Igor Dodik come nuovo primo ministro per succedere a Savo Minić, che divenne presidente dopo le elezioni generali.",
-     "contesto_it": [
-      "Elezioni generali della Repubblica Srpska (2026)"
-     ]
-    },
-    {
-     "testo": "In association football, French club Paris Saint-Germain win their second consecutive FIFA Intercontinental Cup after defeating South African club Mamelodi Sundowns 2–0 in the final at the Ahmad bin Ali Stadium in Al Rayyan, Qatar.",
-     "contesto": [
-      "2026 FIFA Intercontinental Cup"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "BBC",
-       "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt"
-      }
-     ],
-     "link": [
-      "Association football",
-      "Football in France",
-      "Paris Saint-Germain FC",
-      "FIFA Intercontinental Cup",
-      "Soccer in South Africa",
-      "Mamelodi Sundowns F.C.",
-      "2026 FIFA Intercontinental Cup final",
-      "Ahmad bin Ali Stadium",
-      "Al Rayyan (city)",
-      "Qatar"
-     ],
-     "testo_it": "Nel calcio associativo, il club francese Paris Saint-Germain ha vinto la sua seconda Coppa Intercontinentale FIFA consecutiva dopo aver sconfitto il club sudafricano Mamelodi Sundowns per 2-0 in finale all'Ahmad bin Ali Stadium di Al Rayyan, Qatar.",
-     "contesto_it": [
-      "Coppa Intercontinentale FIFA (2026)"
-     ]
     }
    ]
   }
