@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-24T01:32:22Z",
+ "generato": "2026-12-24T10:35:13Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -76,7 +76,75 @@
  "giorni": [
   {
    "data": "2026-12-24",
-   "voci": []
+   "voci": [
+    {
+     "testo": "A suicide bomber blow himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 18 people and injuring 52 others.",
+     "contesto": [
+      "Insurgency in Khyber Pakhtunkhwa"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+      }
+     ],
+     "link": [
+      "Suicide attack",
+      "Khyber Pakhtunkhwa",
+      "Pakistan"
+     ],
+     "testo_it": "Un attentatore suicida si è fatto esplodere durante un funerale a Qambar Khel, Khyber Pakhtunkhwa, in Pakistan, uccidendo 18 persone e ferendone altre 52.",
+     "contesto_it": [
+      "Insurrezione a Khyber Pakhtunkhwa"
+     ]
+    },
+    {
+     "testo": "The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years, for unlawfully entering the Chinese embassy in Tokyo and threatening its diplomats.",
+     "contesto": [
+      "2025–2026 China–Japan diplomatic crisis, Chinese Embassy in Tokyo attack"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via RFI",
+       "url": "https://www.rfi.fr/en/international-news/20261224-suspended-sentence-for-japanese-patriot-who-stormed-china-embassy"
+      }
+     ],
+     "link": [
+      "Tokyo District Court",
+      "Japan",
+      "Japan Ground Self-Defense Force",
+      "Penal system of Japan",
+      "China",
+      "Embassy of China, Tokyo",
+      "Tokyo"
+     ],
+     "testo_it": "Il tribunale distrettuale di Tokyo in Giappone condanna un ex ufficiale dell'esercito a 18 mesi di prigione, sospeso per quattro anni, per essere entrato illegalmente nell'ambasciata cinese a Tokyo e aver minacciato i suoi diplomatici.",
+     "contesto_it": [
+      "Cina-Giappone crisi diplomatica (2025-2026), Ambasciata cinese a Tokyo attacco"
+     ]
+    },
+    {
+     "testo": "The Hong Kong Court of Final Appeal grants eleven pro-democracy activists permission to appeal their 2024 convictions for conspiracy to commit subversion in connection with their involvement in an unofficial primary election in 2020.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/11-hong-kong-democracy-activists-cleared-appeal-convictions"
+      }
+     ],
+     "link": [
+      "Hong Kong",
+      "Hong Kong Court of Final Appeal",
+      "Pro-democracy camp (Hong Kong)",
+      "Inciting subversion of state power",
+      "2020 Hong Kong pro-democracy primaries"
+     ],
+     "testo_it": "La Corte di Appello Finale di Hong Kong concede a undici attivisti pro-democrazia il permesso di appellarsi alle loro condanne del 2024 per cospirazione per commettere sovversione in relazione al loro coinvolgimento in elezioni primarie non ufficiali nel 2020."
+    }
+   ]
   },
   {
    "data": "2026-12-23",
@@ -120,14 +188,6 @@
      "fonti": [
       {
        "nome": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271730"
-      },
-      {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271904"
-      },
-      {
-       "nome": "Al Jazeera",
        "url": "https://aje.news/uocksi?update=5271402"
       }
      ],
@@ -145,11 +205,41 @@
      ]
     },
     {
+     "testo": "Yemen's internationally-recognized government says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations across Yemen, the majority of which were in Taiz.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "2026 Yemen offensives, Siege of Taiz"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/yemeni-forces-launch-913-operations-against-houthis-neutralizing-649-targets-3017569"
+      },
+      {
+       "nome": "Middle East Eye",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
+      }
+     ],
+     "link": [
+      "Yemen",
+      "Presidential Leadership Council",
+      "Taiz"
+     ],
+     "testo_it": "Il governo dello Yemen, riconosciuto a livello internazionale, afferma che 649 Houthi sono stati eliminati e 116 pezzi di equipaggiamento sono stati distrutti nelle recenti operazioni in tutto lo Yemen, la maggior parte dei quali erano a Taiz.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Yemen offensive (2026), Assedio di Taiz"
+     ]
+    },
+    {
      "testo": "Five civilians are injured by shelling in Taiz, Yemen.",
      "contesto": [
       "Middle Eastern crisis",
       "Yemeni civil war",
-      "Siege of Taiz"
+      "2026 Yemen offensives, Siege of Taiz"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -158,15 +248,12 @@
        "url": "https://aje.news/uocksi?update=5271627"
       }
      ],
-     "link": [
-      "Taiz",
-      "Yemen"
-     ],
+     "link": [],
      "testo_it": "Cinque civili sono rimasti feriti dai bombardamenti a Taiz, nello Yemen.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra civile yemenita",
-      "Assedio di Taiz"
+      "Yemen offensive (2026), Assedio di Taiz"
      ]
     },
     {
@@ -228,28 +315,6 @@
      ]
     },
     {
-     "testo": "Yemen's internationally-recognized government says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Middle East Eye",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
-      }
-     ],
-     "link": [
-      "Presidential Leadership Council"
-     ],
-     "testo_it": "Il governo dello Yemen, riconosciuto a livello internazionale, afferma che 649 Houthi sono stati eliminati e 116 pezzi di equipaggiamento sono stati distrutti nelle recenti operazioni.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita"
-     ]
-    },
-    {
      "testo": "At least six Palestinians are killed by Israeli strikes in the previous 24 hours, according to Gaza's health ministry.",
      "contesto": [
       "Middle Eastern crisis",
@@ -278,7 +343,6 @@
     {
      "testo": "At least 8 civilians are killed and 19 are injured, according to the United Nations, by a Pakistani airstrike in Afghanistan, which Pakistan says targeted militants. The Afghan Taliban government says that most of the victims were women and children.",
      "contesto": [
-      "Afghanistan–Pakistan conflict",
       "2026 Afghanistan–Pakistan war"
      ],
      "categoria": "Armed conflicts and attacks",
@@ -296,7 +360,6 @@
      ],
      "testo_it": "Almeno 8 civili vengono uccisi e 19 feriti, secondo le Nazioni Unite, da un attacco aereo pakistano in Afghanistan, che il Pakistan dice ha preso di mira i militanti. Il governo talebano afghano dice che la maggior parte delle vittime erano donne e bambini.",
      "contesto_it": [
-      "Conflitto Afghanistan-Pakistan",
       "Guerra Afghanistan-Pakistan (2026)"
      ]
     },
@@ -325,6 +388,32 @@
      ]
     },
     {
+     "testo": "United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement for six months, maintaining existing tariff rates until July 10, 2027.",
+     "contesto": [
+      "China–United States trade war"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10"
+      }
+     ],
+     "link": [
+      "United States",
+      "President of the United States",
+      "Donald Trump",
+      "China",
+      "Trade agreement",
+      "2025 China–United States summit in Busan",
+      "Tariff"
+     ],
+     "testo_it": "Il presidente degli Stati Uniti Donald Trump annuncia che la Cina e gli Stati Uniti hanno accettato di estendere la loro tregua commerciale ai sensi dell'accordo di Busan per sei mesi, mantenendo le tariffe tariffarie esistenti fino al 10 luglio 2027.",
+     "contesto_it": [
+      "Guerra commerciale Cina-Stati Uniti"
+     ]
+    },
+    {
      "testo": "At least two people are killed in an explosion at a chemical plant in Xinjiang County, Shanxi, China.",
      "contesto": [],
      "categoria": "Disasters and accidents",
@@ -336,10 +425,29 @@
      ],
      "link": [
       "Xinjiang County",
-      "Shanxi",
-      "China"
+      "Shanxi"
      ],
      "testo_it": "Almeno due persone vengono uccise in un'esplosione in un impianto chimico nella contea di Xinjiang, nello Shanxi, in Cina."
+    },
+    {
+     "testo": "A road accident involving a runaway bus rammed at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing at least 20 injuries. The bus driver involved in the ramming was fatally shot by the police around two hours later.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "The Straits Times",
+       "url": "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act"
+      }
+     ],
+     "link": [
+      "2026 BKE-CTE bus crash",
+      "Vehicle-ramming attack",
+      "Central Expressway, Singapore",
+      "Bukit Timah Expressway",
+      "Singapore",
+      "Singapore Police Force"
+     ],
+     "testo_it": "Un incidente stradale che ha coinvolto un autobus in fuga ha colpito almeno 45 veicoli attraverso le autostrade Central e Bukit Timah Expressways a Singapore, causando almeno 20 feriti. L'autista dell'autobus coinvolto nell'affondamento è stato ucciso mortalmente dalla polizia circa due ore dopo."
     },
     {
      "testo": "Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections.",
@@ -349,11 +457,7 @@
      "categoria": "Health and environment",
      "fonti": [
       {
-       "nome": "BBC",
-       "url": "https://www.bbc.com/news/articles/cqm22902kn23o"
-      },
-      {
-       "nome": "Deutsche Welle",
+       "nome": "DW",
        "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318"
       },
       {
@@ -370,6 +474,28 @@
      "contesto_it": [
       "Epidemia di Ebola (2026)"
      ]
+    },
+    {
+     "testo": "Chile's Ministry of Mining orders the Los Bronces mine to remain closed until it complies with four safety requirements following repeated discharges of acidic solution into a tributary of the Mapocho River, contaminating Santiago's drinking water.",
+     "contesto": [],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/chile-closes-anglo-american-mine-over-toxic-spill"
+      }
+     ],
+     "link": [
+      "Chile",
+      "Ministry of Mining (Chile)",
+      "Los Bronces mine",
+      "Acid mine drainage",
+      "Tributary",
+      "Mapocho River",
+      "Santiago",
+      "Water supply and sanitation in Chile"
+     ],
+     "testo_it": "Il Ministero delle Miniere cileno ordina alla miniera di Los Bronces di rimanere chiusa fino a quando non sarà conforme a quattro requisiti di sicurezza a seguito di ripetuti scarichi di soluzione acida in un affluente del fiume Mapocho, contaminando l'acqua potabile di Santiago."
     },
     {
      "testo": "Catherine Pollard of Guyana is sworn in to a two-month caretaker term as United Nations Secretary-General.",
@@ -447,6 +573,31 @@
      "testo_it": "Il Congresso filippino conferma il senatore Tito Sotto come vicepresidente, succedendo a Sara Duterte che è stata condannata per impeachment e rimossa dall'incarico.",
      "contesto_it": [
       "Conferma presidenziale vice filippina (2026)"
+     ]
+    },
+    {
+     "testo": "The Nigerian Court of Appeal upholds a ruling invalidating the African Democratic Congress's nomination of former vice president Atiku Abubakar for the 2027 presidential election over a party leadership dispute. The party maintains that he remains its candidate.",
+     "contesto": [
+      "2027 Nigerian presidential election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261223-nigeria-court-upholds-bar-on-opposition-presidential-hopeful-abubakar"
+      }
+     ],
+     "link": [
+      "Nigeria",
+      "Nigerian Courts of Appeal",
+      "African Democratic Congress",
+      "Vice President of Nigeria",
+      "Atiku Abubakar",
+      "President of Nigeria"
+     ],
+     "testo_it": "La Corte d'appello nigeriana sostiene una sentenza che invalida la nomina del Congresso democratico africano dell'ex vicepresidente Atiku Abubakar per le elezioni presidenziali del 2027 per una disputa sulla leadership del partito.",
+     "contesto_it": [
+      "Elezioni presidenziali nigeriane (2027)"
      ]
     }
    ]
@@ -794,7 +945,7 @@
      ]
     },
     {
-     "testo": "The provincial court in Pattaya, Thailand, sentences two Thai men to life in prison for killing three members of a Thai family and two Russian siblings in Chonburi province in July.",
+     "testo": "The provincial court in Pattaya, Thailand, sentences two Thai men to death for killing three members of a Thai family and two Russian siblings in Chonburi province in July.",
      "contesto": [
       "Killings of Diana and Roman Nazimova"
      ],
@@ -810,11 +961,11 @@
       "Pattaya",
       "Thailand",
       "Thai people",
-      "Life imprisonment",
+      "Death sentence",
       "Russians in Thailand",
       "Chonburi province"
      ],
-     "testo_it": "Il tribunale provinciale di Pattaya, in Thailandia, condanna due uomini thailandesi all'ergastolo per aver ucciso tre membri di una famiglia thailandese e due fratelli russi nella provincia di Chonburi a luglio.",
+     "testo_it": "Il tribunale provinciale di Pattaya, in Thailandia, condanna a morte due uomini thailandesi per aver ucciso tre membri di una famiglia thailandese e due fratelli russi nella provincia di Chonburi a luglio.",
      "contesto_it": [
       "Uccisioni di Diana e Nazimova romana"
      ]
