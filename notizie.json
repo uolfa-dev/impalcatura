@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-23T19:05:43Z",
+ "generato": "2026-12-24T01:32:22Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -75,8 +75,231 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-24",
+   "voci": []
+  },
+  {
    "data": "2026-12-23",
    "voci": [
+    {
+     "testo": "The Islamic Revolutionary Guard Corps Navy says that four oil tankers caught fire after hitting naval mines near the Strait of Hormuz.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Iran war",
+      "2026 Strait of Hormuz crisis"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271828"
+      }
+     ],
+     "link": [
+      "Islamic Revolutionary Guard Corps Navy",
+      "Oil",
+      "Tanker (ship)",
+      "Naval mine",
+      "Strait of Hormuz"
+     ],
+     "testo_it": "La Marina della Guardia Rivoluzionaria Islamica dice che quattro petroliere hanno preso fuoco dopo aver colpito le mine navali vicino allo Stretto di Hormuz.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran (2026)",
+      "Stretto di Hormuz (2026)"
+     ]
+    },
+    {
+     "testo": "Three oil tankers are attacked by projectiles in Iraqi territorial waters near the Basra Oil Terminal. The Basra Provincial Council reports that the attacks did not originate in Iraqi territory.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Iran war",
+      "Iraq in the 2026 Iran war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271730"
+      },
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271904"
+      },
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271402"
+      }
+     ],
+     "link": [
+      "Iraq",
+      "Territorial waters",
+      "Al Başrah Oil Terminal",
+      "Basra Governorate"
+     ],
+     "testo_it": "Tre petroliere sono attaccate da proiettili nelle acque territoriali irachene vicino al terminal petrolifero di Bassora. Il Consiglio provinciale di Bassora riferisce che gli attacchi non hanno avuto origine nel territorio iracheno.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran (2026)",
+      "L'Iraq nella guerra del 2026 in Iran"
+     ]
+    },
+    {
+     "testo": "Five civilians are injured by shelling in Taiz, Yemen.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Siege of Taiz"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271627"
+      }
+     ],
+     "link": [
+      "Taiz",
+      "Yemen"
+     ],
+     "testo_it": "Cinque civili sono rimasti feriti dai bombardamenti a Taiz, nello Yemen.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Assedio di Taiz"
+     ]
+    },
+    {
+     "testo": "Houthi-led government spokesman Yahya Saree says that Saudi warplanes have launched 156 airstrikes and missile attacks in the past 24 hours, including at Sanaa, causing \"dozens\" of casualties.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5272045"
+      },
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271944"
+      }
+     ],
+     "link": [
+      "Supreme Political Council",
+      "Yahya Saree",
+      "Royal Saudi Air Force",
+      "Airstrike",
+      "Sanaa"
+     ],
+     "testo_it": "Il portavoce del governo guidato dagli Houthi, Yahya Saree, afferma che gli aerei da guerra sauditi hanno lanciato 156 attacchi aerei e missilistici nelle ultime 24 ore, anche a Sanaa, causando \"dozzine\" di vittime.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "Saudi Arabia intercepts four drones launched by the Houthis towards the Riyadh Governorate.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5272238"
+      }
+     ],
+     "link": [
+      "Saudi Arabia",
+      "Houthis",
+      "Riyadh Governorate"
+     ],
+     "testo_it": "L'Arabia Saudita intercetta quattro droni lanciati dagli Houthi verso il Governatorato di Riyadh.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "Yemen's internationally-recognized government says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Middle East Eye",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
+      }
+     ],
+     "link": [
+      "Presidential Leadership Council"
+     ],
+     "testo_it": "Il governo dello Yemen, riconosciuto a livello internazionale, afferma che 649 Houthi sono stati eliminati e 116 pezzi di equipaggiamento sono stati distrutti nelle recenti operazioni.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita"
+     ]
+    },
+    {
+     "testo": "At least six Palestinians are killed by Israeli strikes in the previous 24 hours, according to Gaza's health ministry.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Gaza war",
+      "Israeli bombing of the Gaza Strip"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271436"
+      }
+     ],
+     "link": [
+      "Israel",
+      "Gaza Strip",
+      "Ministry of Health (Gaza)"
+     ],
+     "testo_it": "Almeno sei palestinesi vengono uccisi dagli attacchi israeliani nelle precedenti 24 ore, secondo il ministero della salute di Gaza.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra di Gaza",
+      "Bombardamento israeliano della Striscia di Gaza"
+     ]
+    },
+    {
+     "testo": "At least 8 civilians are killed and 19 are injured, according to the United Nations, by a Pakistani airstrike in Afghanistan, which Pakistan says targeted militants. The Afghan Taliban government says that most of the victims were women and children.",
+     "contesto": [
+      "Afghanistan–Pakistan conflict",
+      "2026 Afghanistan–Pakistan war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/"
+      }
+     ],
+     "link": [
+      "United Nations",
+      "Pakistan",
+      "Afghanistan",
+      "Taliban"
+     ],
+     "testo_it": "Almeno 8 civili vengono uccisi e 19 feriti, secondo le Nazioni Unite, da un attacco aereo pakistano in Afghanistan, che il Pakistan dice ha preso di mira i militanti. Il governo talebano afghano dice che la maggior parte delle vittime erano donne e bambini.",
+     "contesto_it": [
+      "Conflitto Afghanistan-Pakistan",
+      "Guerra Afghanistan-Pakistan (2026)"
+     ]
+    },
     {
      "testo": "A Finnish Air Force F/A-18 Hornet jet shoots down an unmanned aerial vehicle near the town of Pihtipudas in Central Finland.",
      "contesto": [
@@ -117,6 +340,88 @@
       "China"
      ],
      "testo_it": "Almeno due persone vengono uccise in un'esplosione in un impianto chimico nella contea di Xinjiang, nello Shanxi, in Cina."
+    },
+    {
+     "testo": "Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections.",
+     "contesto": [
+      "2026 Ebola epidemic"
+     ],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "BBC",
+       "url": "https://www.bbc.com/news/articles/cqm22902kn23o"
+      },
+      {
+       "nome": "Deutsche Welle",
+       "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/"
+      }
+     ],
+     "link": [
+      "Kenya",
+      "Ministry of Health (Kenya)",
+      "Ebola"
+     ],
+     "testo_it": "Il Ministero della Salute del Kenya dichiara il paese libero da Ebola dopo quarantadue giorni di assenza di nuove infezioni.",
+     "contesto_it": [
+      "Epidemia di Ebola (2026)"
+     ]
+    },
+    {
+     "testo": "Catherine Pollard of Guyana is sworn in to a two-month caretaker term as United Nations Secretary-General.",
+     "contesto": [
+      "2026 United Nations Secretary-General selection"
+     ],
+     "categoria": "International relations",
+     "fonti": [
+      {
+       "nome": "Euronews",
+       "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+      }
+     ],
+     "link": [
+      "Catherine Pollard",
+      "Guyana",
+      "United Nations Secretary-General"
+     ],
+     "testo_it": "Catherine Pollard della Guyana ha prestato giuramento per un mandato di due mesi come segretaria generale delle Nazioni Unite.",
+     "contesto_it": [
+      "Selezione del Segretario generale delle Nazioni Unite (2026)"
+     ]
+    },
+    {
+     "testo": "Saudi Arabia provides US$59.6 million (224 million SAR) in funding to Yemen's internationally-recognized government for economic stability and development in the country, and to strengthen state institutions, according to Yemeni president Rashad al-Alimi.",
+     "contesto": [
+      "Saudi Arabia–Yemen relations"
+     ],
+     "categoria": "International relations",
+     "fonti": [
+      {
+       "nome": "Al Arabiya",
+       "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/saudi-arabia-provides-over-596-mln-in-fresh-budget-support-to-yemen"
+      },
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271398"
+      }
+     ],
+     "link": [
+      "Saudi Arabia",
+      "United States dollar",
+      "Saudi riyal",
+      "Yemen",
+      "Presidential Leadership Council",
+      "President of Yemen",
+      "Rashad al-Alimi"
+     ],
+     "testo_it": "L'Arabia Saudita fornisce 59,6 milioni di dollari (224 milioni di SAR) in finanziamenti al governo dello Yemen riconosciuto a livello internazionale per la stabilità economica e lo sviluppo del paese e per rafforzare le istituzioni statali, secondo il presidente yemenita Rashad al-Alimi.",
+     "contesto_it": [
+      "Relazioni Arabia Saudita-Yemen"
+     ]
     },
     {
      "testo": "The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office.",
@@ -177,39 +482,6 @@
       "Crisi del Medio Oriente",
       "Guerra civile yemenita",
       "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "The Gaza Health Ministry announces that Israeli attacks killed nine Palestinians and injured 32 others in the Gaza Strip over the past 24 hours, while three Palestinians are killed in a missile strike launched by a drone on a car in Gaza City.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Gaza war",
-      "Israeli bombing of the Gaza Strip, Israeli war crimes"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AA",
-       "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"
-      },
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza"
-      }
-     ],
-     "link": [
-      "Gaza Health Ministry",
-      "Israel",
-      "Palestinians",
-      "Gaza Strip",
-      "Drone warfare",
-      "Gaza City"
-     ],
-     "testo_it": "Il Ministero della Salute di Gaza annuncia che gli attacchi israeliani hanno ucciso nove palestinesi e ferito altri 32 nella Striscia di Gaza nelle ultime 24 ore, mentre tre palestinesi sono stati uccisi in un attacco missilistico lanciato da un drone su un'auto a Gaza City.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra di Gaza",
-      "Bombardamento israeliano della Striscia di Gaza, crimini di guerra israeliani"
      ]
     },
     {
@@ -2185,529 +2457,6 @@
      "contesto_it": [
       "Coppa MLS 2026"
      ]
-    }
-   ]
-  },
-  {
-   "data": "2026-12-17",
-   "voci": [
-    {
-     "testo": "Iran attacks at least eight tankers transiting the Strait of Hormuz in the past 24 hours, the most in a single day since the start of the war.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "2026 Strait of Hormuz crisis"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera and AFP",
-       "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
-      }
-     ],
-     "link": [
-      "Iran",
-      "Tanker (ship)",
-      "Strait of Hormuz"
-     ],
-     "testo_it": "L'Iran attacca almeno otto petroliere che transitano nello Stretto di Hormuz nelle ultime 24 ore, il massimo in un solo giorno dall'inizio della guerra.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "Stretto di Hormuz (2026)"
-     ]
-    },
-    {
-     "testo": "Protests are held by residents in Taiz, Yemen, against the Aden government's failure to break the siege of the city by the Houthis.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "2026 Yemen offensives"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The National",
-       "url": "https://www.thenationalnews.com/news/mena/2026/12/17/protests-in-yemens-taiz-as-un-warns-of-humanitarian-catastrophe/"
-      }
-     ],
-     "link": [
-      "Taiz",
-      "Yemen",
-      "Presidential Leadership Council",
-      "Siege of Taiz",
-      "Houthis"
-     ],
-     "testo_it": "Le proteste sono tenute dai residenti a Taiz, Yemen, contro il fallimento del governo di Aden nel rompere l'assedio della città da parte degli Houthi.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Yemen offensive (2026)"
-     ]
-    },
-    {
-     "testo": "Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that the navy and coast guard are conducting a search and rescue operation with the assistance of French forces in the country.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Red Sea crisis, Djibouti–France relations"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
-      }
-     ],
-     "link": [
-      "Djibouti",
-      "President of Djibouti",
-      "Ismaïl Omar Guelleh",
-      "Djiboutian Navy",
-      "Djiboutian Coast Guard",
-      "Search and rescue",
-      "French forces in Djibouti"
-     ],
-     "testo_it": "Il presidente di Gibuti Ismaïl Omar Guelleh annuncia che sette persone sono scomparse dopo l'attacco del giorno precedente sulla petroliera Lilac e che la marina e la guardia costiera stanno conducendo un'operazione di ricerca e soccorso con l'assistenza delle forze francesi nel paese.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Crisi del Mar Rosso, relazioni Gibuti-Francia"
-     ]
-    },
-    {
-     "testo": "At least 30 people, including seven with gunshot wounds, are injured when Awami League supporters clash with security forces while marching toward a police station in Zajira Upazila, Shariatpur District, Bangladesh, amid exchanges of gunfire and more than 100 crude bomb explosions.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "National Herald",
-       "url": "https://www.nationalheraldindia.com/international/bangladesh-30-injured-in-clashes-between-awami-league-security-forces"
-      }
-     ],
-     "link": [
-      "Gunshot wound",
-      "Awami League",
-      "Bangladesh Police",
-      "Zajira Upazila",
-      "Shariatpur District",
-      "Bangladesh",
-      "Improvised explosive device"
-     ],
-     "testo_it": "Almeno 30 persone, di cui sette con ferite da arma da fuoco, sono ferite quando i sostenitori dell'Awami League si scontrano con le forze di sicurezza mentre marciano verso una stazione di polizia a Zajira Upazila, nel distretto di Shariatpur, in Bangladesh, tra scambi di colpi di arma da fuoco e più di 100 esplosioni di bombe crude.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, kills one soldier and wounds three.",
-     "contesto": [
-      "Colombian conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Semana in Spanish",
-       "url": "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/"
-      }
-     ],
-     "link": [
-      "Drone warfare",
-      "Military Forces of Colombia",
-      "Yumbo",
-      "Valle del Cauca Department",
-      "Colombia"
-     ],
-     "testo_it": "Un attacco drone contro un avamposto militare a Yumbo, Dipartimento della Valle del Cauca, Colombia, uccide un soldato e ne ferisce tre.",
-     "contesto_it": [
-      "Conflitto colombiano"
-     ]
-    },
-    {
-     "testo": "The Malian military announces it rescued 18 Chinese mining workers after they were abducted by an unidentified armed group from two Chinese-owned mining sites in the Bougouni Region.",
-     "contesto": [
-      "War in the Sahel, China–Mali relations"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
-      }
-     ],
-     "link": [
-      "Mali",
-      "Malian Armed Forces",
-      "China",
-      "Mining industry of China",
-      "Mining industry of Mali",
-      "Bougouni Region"
-     ],
-     "testo_it": "L'esercito malese annuncia di aver salvato 18 minatori cinesi dopo essere stati rapiti da un gruppo armato non identificato da due siti minerari di proprietà cinese nella regione di Bougouni.",
-     "contesto_it": [
-      "Guerra nel Sahel, relazioni Cina-Mali"
-     ]
-    },
-    {
-     "testo": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
-     "contesto": [
-      "Merger of Korean Air and Asiana Airlines"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "NHK",
-       "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
-      },
-      {
-       "nome": "Yonhap",
-       "url": "https://en.yna.co.kr/view/AEN20261216002551320"
-      }
-     ],
-     "link": [
-      "South Korea",
-      "Asiana Airlines",
-      "Korean Air"
-     ],
-     "testo_it": "La compagnia aerea sudcoreana Asiana Airlines si fonde con Korean Air dopo aver preso il suo volo finale.",
-     "contesto_it": [
-      "Fusione di Korean Air e Asiana Airlines"
-     ]
-    },
-    {
-     "testo": "British variety store Poundland is rescued from closure in a last-minute deal preventing the closure of all its stores in the United Kingdom and Ireland and the loss of around 10,500 jobs. The Gordon Brothers confirm that Poundland was bought from them by Blackburn-based businessman Mohmed Salim Ismail Patel, co-founder of the Adhan property group.",
-     "contesto": [],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo"
-      }
-     ],
-     "link": [
-      "United Kingdom",
-      "Variety store",
-      "Poundland",
-      "United Kingdom",
-      "Republic of Ireland",
-      "Gordon Brothers",
-      "Blackburn"
-     ],
-     "testo_it": "Il negozio di varietà britannico Poundland viene salvato dalla chiusura in un accordo dell'ultimo minuto che impedisce la chiusura di tutti i suoi negozi nel Regno Unito e in Irlanda e la perdita di circa 10.500 posti di lavoro. I Gordon Brothers confermano che Poundland è stato acquistato da loro dall'imprenditore con sede a Blackburn Mohmed Salim Ismail Patel, co-fondatore del gruppo immobiliare Adhan."
-    },
-    {
-     "testo": "Nigeria experiences a major widespread power outage across the country following the failure of its national power grid.",
-     "contesto": [],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/nigeria-electricity-power-grid-collapse-blackout-622ef37ceca68c456f36c0c2e4c375ec"
-      }
-     ],
-     "link": [
-      "Nigeria",
-      "Power outage",
-      "Electricity sector in Nigeria"
-     ],
-     "testo_it": "La Nigeria subisce una grave interruzione di corrente diffusa in tutto il paese a seguito del fallimento della sua rete elettrica nazionale."
-    },
-    {
-     "testo": "Nineteen people are killed, including eight children, and 12 more injured during a landslide caused by heavy rain in Huancavelica, Peru.",
-     "contesto": [
-      "2026–2027 El Niño event"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/business/environment/least-13-dead-peru-landslide-triggered-by-heavy-rains-andean-region-2026-12-17/"
-      }
-     ],
-     "link": [
-      "Landslide",
-      "Huancavelica (Department of Peru)",
-      "Peru"
-     ],
-     "testo_it": "Diciannove persone sono morte, tra cui otto bambini, e altri 12 feriti durante una frana causata da forti piogge a Huancavelica, in Perù.",
-     "contesto_it": [
-      "Evento El Niño (2026-2027)"
-     ]
-    },
-    {
-     "testo": "Rescuers locate fifteen more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33.",
-     "contesto": [
-      "2026 Kulti coal mine disaster"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
-      }
-     ],
-     "link": [
-      "Coal mining",
-      "Asansol",
-      "West Bengal",
-      "India"
-     ],
-     "testo_it": "I soccorritori individuano altri quindici corpi all'interno di una miniera di carbone ad Asansol, nel Bengala occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 33.",
-     "contesto_it": [
-      "Disastro delle miniere di carbone di Kulti (2026)"
-     ]
-    },
-    {
-     "testo": "At least 18 Palestinians are killed and over 160,000 refugee tents are damaged in flooding caused by winter storms in the Gaza Strip.",
-     "contesto": [
-      "Gaza humanitarian crisis"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AA",
-       "url": "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680"
-      }
-     ],
-     "link": [
-      "Palestinians",
-      "Refugee camp",
-      "Winter storm",
-      "Gaza Strip"
-     ],
-     "testo_it": "Almeno 18 palestinesi vengono uccisi e oltre 160.000 tende di rifugiati sono danneggiate dalle inondazioni causate dalle tempeste invernali nella Striscia di Gaza.",
-     "contesto_it": [
-      "Crisi umanitaria di Gaza"
-     ]
-    },
-    {
-     "testo": "Around 150 people are hospitalized after a cholera outbreak is reported in Mozambique.",
-     "contesto": [],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/mozambique-cholera-outbreak-water-food-2ae0262826374c7fb162fb4352fda1e0"
-      }
-     ],
-     "link": [
-      "Cholera",
-      "Mozambique"
-     ],
-     "testo_it": "Circa 150 persone sono ricoverate in ospedale dopo un'epidemia di colera in Mozambico."
-    },
-    {
-     "testo": "A U.S. official says some Cuban leaders have asked the United States for help to leave the country amid an ongoing blockade, deepening economic crisis in the country, nationwide blackouts and the threat by the U.S. government of a military invasion.",
-     "contesto": [
-      "Cuba–United States relations",
-      "2026 United States fuel blockade on Cuba"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261217-some-cuba-leaders-have-asked-us-for-help-to-leave-country-us-official"
-      }
-     ],
-     "link": [
-      "Federal government of the United States",
-      "Cuba",
-      "United States",
-      "Blockade",
-      "Financial crisis",
-      "2024–2026 Cuba blackouts",
-      "Second presidency of Donald Trump",
-      "United States Armed Forces"
-     ],
-     "testo_it": "Un funzionario degli Stati Uniti dice che alcuni leader cubani hanno chiesto aiuto agli Stati Uniti per lasciare il paese in mezzo a un blocco in corso, aggravando la crisi economica nel paese, blackout a livello nazionale e la minaccia da parte del governo degli Stati Uniti di un'invasione militare.",
-     "contesto_it": [
-      "Relazioni Cuba-Stati Uniti",
-      "Blocco del carburante degli Stati Uniti su Cuba (2026)"
-     ]
-    },
-    {
-     "testo": "The Woolwich Crown Court in the United Kingdom sentences two Iranian men to four and nine years in prison respectively after convicting them of spying on Iran International journalists in London to assist the Islamic Revolutionary Guard Corps.",
-     "contesto": [
-      "Iran–United Kingdom relations"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-50ed14bae827a5213a9731840204b694"
-      }
-     ],
-     "link": [
-      "Woolwich Crown Court",
-      "United Kingdom",
-      "Iran",
-      "Espionage",
-      "Iran International",
-      "London",
-      "Islamic Revolutionary Guard Corps"
-     ],
-     "testo_it": "La Corte della Corona di Woolwich nel Regno Unito condanna due uomini iraniani a quattro e nove anni di carcere, rispettivamente, dopo averli condannati a spiare i giornalisti iraniani internazionali a Londra per assistere il Corpo delle Guardie Rivoluzionarie Islamiche.",
-     "contesto_it": [
-      "Relazioni Iran-Regno Unito"
-     ]
-    },
-    {
-     "testo": "The United States Congress votes to override president Donald Trump's veto of the Epstein Files Transparency Act II.",
-     "contesto": [
-      "Relationship of Donald Trump and Jeffrey Epstein"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
-      },
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
-      }
-     ],
-     "link": [
-      "United States",
-      "United States Congress",
-      "President of the United States",
-      "Donald Trump",
-      "Veto power in the United States",
-      "Epstein Files Transparency Act II"
-     ],
-     "testo_it": "Il Congresso degli Stati Uniti vota per ignorare il veto del presidente Donald Trump sull'Epstein Files Transparency Act II.",
-     "contesto_it": [
-      "Il rapporto di Donald Trump e Jeffrey Epstein"
-     ]
-    },
-    {
-     "testo": "The Iraqi Counter Terrorism Service seizes 181 drones and other military equipment at a warehouse in Baghdad, Iraq, amid a crackdown on Kata'ib Hezbollah and other Iran-backed Iraqi militias.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via Iran International",
-       "url": "https://www.iranintl.com/en/202612178860"
-      }
-     ],
-     "link": [
-      "Iraqi Counter Terrorism Service",
-      "Baghdad",
-      "Iraq",
-      "Kata'ib Hezbollah",
-      "Iran",
-      "Iraqi militias"
-     ],
-     "testo_it": "Il servizio antiterrorismo iracheno sequestra 181 droni e altre attrezzature militari in un magazzino a Baghdad, in Iraq, in mezzo a una repressione su Kata'ib Hezbollah e altre milizie irachene sostenute dall'Iran."
-    },
-    {
-     "testo": "A Sessions Court in Lahad Datu, Sabah, Malaysia, sentences seven Filipinos, including two policemen, to 15 years in prison each after pleading guilty to firearms, ammunition, and immigration offenses. They have been detained since their boat was intercepted off a village in the Lahad Datu District on December 8 while reportedly travelling from Sitangkai to Panglima Sugala in Tawi-Tawi, Philippines.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "The Manila Times",
-       "url": "https://www.manilatimes.net/2026/12/19/regions/7-filipinos-sentenced-to-15-years-in-sabah/2494445/"
-      },
-      {
-       "nome": "New Straits Times",
-       "url": "https://www.nst.com.my/amp/news/regional/2026/12/1601131/updated-seven-filipinos-jailed-illegal-entry-sabah-five-given-rotan"
-      }
-     ],
-     "link": [
-      "Sessions Court",
-      "Lahad Datu",
-      "Sabah",
-      "Malaysia",
-      "Filipinos",
-      "Philippine National Police",
-      "Firearms (Increased Penalties) Act 1971",
-      "Arms Act 1960",
-      "Immigration Act 1959/63",
-      "Boat",
-      "Lahad Datu District",
-      "Sitangkai",
-      "Panglima Sugala",
-      "Tawi-Tawi",
-      "Philippines"
-     ],
-     "testo_it": "Un tribunale per le sessioni a Lahad Datu, Sabah, Malesia, condanna sette filippini, tra cui due poliziotti, a 15 anni di carcere ciascuno dopo essersi dichiarati colpevoli di armi da fuoco, munizioni e reati di immigrazione. Sono stati arrestati da quando la loro barca è stata intercettata da un villaggio nel distretto di Lahad Datu l'8 dicembre mentre viaggiava da Sitangkai a Panglima Sugala a Tawi-Tawi, Filippine."
-    },
-    {
-     "testo": "British prime minister Andy Burnham announces his proposal to replace the 700-year-old unelected House of Lords with an elected senate.",
-     "contesto": [
-      "Electoral reform in the United Kingdom",
-      "Proposed replacement of the House of Lords"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/c50mddrpy3j4o"
-      },
-      {
-       "nome": "CNN",
-       "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
-      }
-     ],
-     "link": [
-      "United Kingdom",
-      "Prime Minister of the United Kingdom",
-      "Andy Burnham",
-      "House of Lords",
-      "Senate"
-     ],
-     "testo_it": "Il primo ministro britannico Andy Burnham annuncia la sua proposta di sostituire la Camera dei Lord non eletta con un Senato eletto.",
-     "contesto_it": [
-      "Riforma elettorale nel Regno Unito",
-      "Proposta di sostituzione della Camera dei Lord"
-     ]
-    },
-    {
-     "testo": "The Philippine Senate votes 15–4 with one abstention to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually disqualifying her from holding public office.",
-     "contesto": [
-      "Impeachment trial of Sara Duterte"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
-      },
-      {
-       "nome": "Rappler",
-       "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
-      }
-     ],
-     "link": [
-      "Senate of the Philippines",
-      "Vice President of the Philippines",
-      "Sara Duterte",
-      "Corruption in the Philippines",
-      "Constitution of the Philippines"
-     ],
-     "testo_it": "Il Senato filippino vota 15-4 con un'astensione alla vice presidente condannata Sara Duterte per tradimento della fiducia pubblica e violazione colpevole della costituzione, rimuovendola dalla posizione e squalificandola perpetuamente dallo svolgimento di cariche pubbliche.",
-     "contesto_it": [
-      "Processo di impeachment di Sara Duterte"
-     ]
-    },
-    {
-     "testo": "Gemma Arias-Vasquez becomes the first woman chief minister of Gibraltar after the resignation of Fabian Picardo.",
-     "contesto": [],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Euronews",
-       "url": "https://www.euronews.com/2026/12/17/gemma-arias-vasquez-becomes-gibraltars-first-female-chief-minister"
-      }
-     ],
-     "link": [
-      "Gemma Arias-Vasquez",
-      "Chief Minister of Gibraltar",
-      "Gibraltar",
-      "Fabian Picardo"
-     ],
-     "testo_it": "Gemma Arias-Vasquez diventa la prima donna capo ministro di Gibilterra dopo le dimissioni di Fabian Picardo."
     }
    ]
   }
