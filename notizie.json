@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-24T10:35:13Z",
+ "generato": "2026-12-24T18:52:08Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -71,6 +71,22 @@
     "Gansu"
    ],
    "testo_it": "Almeno 64 persone sono morte in un terremoto di magnitudo 5,4 nella provincia di Gansu, in Cina."
+  },
+  {
+   "testo": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 16 people and injure more than 1,700 others.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+    }
+   ],
+   "link": [
+    "2026 Barič explosions",
+    "Barič"
+   ],
+   "testo_it": "Esplosioni in un impianto di produzione di esplosivi a Barič, in Serbia, uccidono almeno 16 persone e ne feriscono più di 1.700."
   }
  ],
  "giorni": [
@@ -78,7 +94,7 @@
    "data": "2026-12-24",
    "voci": [
     {
-     "testo": "A suicide bomber blow himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 18 people and injuring 52 others.",
+     "testo": "A suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring 52 others.",
      "contesto": [
       "Insurgency in Khyber Pakhtunkhwa"
      ],
@@ -94,10 +110,28 @@
       "Khyber Pakhtunkhwa",
       "Pakistan"
      ],
-     "testo_it": "Un attentatore suicida si è fatto esplodere durante un funerale a Qambar Khel, Khyber Pakhtunkhwa, in Pakistan, uccidendo 18 persone e ferendone altre 52.",
+     "testo_it": "Un attentatore suicida si fa saltare in aria durante un funerale a Qambar Khel, Khyber Pakhtunkhwa, in Pakistan, uccidendo 27 persone e ferendone altre 52.",
      "contesto_it": [
       "Insurrezione a Khyber Pakhtunkhwa"
      ]
+    },
+    {
+     "testo": "At least three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria.",
+     "contesto": [],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
+      }
+     ],
+     "link": [
+      "Car bomb",
+      "Mezzeh",
+      "Damascus",
+      "Syria"
+     ],
+     "testo_it": "Almeno tre persone sono morte e altre sette sono rimaste ferite in un autobomba a Mezzeh, Damasco, Siria."
     },
     {
      "testo": "The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years, for unlawfully entering the Chinese embassy in Tokyo and threatening its diplomats.",
@@ -430,7 +464,7 @@
      "testo_it": "Almeno due persone vengono uccise in un'esplosione in un impianto chimico nella contea di Xinjiang, nello Shanxi, in Cina."
     },
     {
-     "testo": "A road accident involving a runaway bus rammed at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing at least 20 injuries. The bus driver involved in the ramming was fatally shot by the police around two hours later.",
+     "testo": "A road accident involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing at least 20 injuries. The bus driver involved in the crash was fatally shot by the police around two hours later.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -441,13 +475,12 @@
      ],
      "link": [
       "2026 BKE-CTE bus crash",
-      "Vehicle-ramming attack",
       "Central Expressway, Singapore",
       "Bukit Timah Expressway",
       "Singapore",
       "Singapore Police Force"
      ],
-     "testo_it": "Un incidente stradale che ha coinvolto un autobus in fuga ha colpito almeno 45 veicoli attraverso le autostrade Central e Bukit Timah Expressways a Singapore, causando almeno 20 feriti. L'autista dell'autobus coinvolto nell'affondamento è stato ucciso mortalmente dalla polizia circa due ore dopo."
+     "testo_it": "Un incidente stradale che coinvolge un autobus in fuga danneggia almeno 45 veicoli attraverso la Central e Bukit Timah Expressways a Singapore, causando almeno 20 feriti. L'autista dell'autobus coinvolto nell'incidente è stato ucciso mortalmente dalla polizia circa due ore dopo."
     },
     {
      "testo": "Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections.",
@@ -651,7 +684,7 @@
      ],
      "link": [
       "Israeli forces",
-      "Balata refugee camp",
+      "Balata Camp",
       "Nablus",
       "West Bank",
       "Israeli outpost"
@@ -1252,6 +1285,26 @@
      "contesto_it": [
       "Guerra civile sudanese",
       "Campagna del Darfur"
+     ]
+    },
+    {
+     "testo": "At least 30 civilians, including children, are killed in an attack by unidentified gunmen in eastern Burkina Faso.",
+     "contesto": [
+      "Terrorism in Burkina Faso"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261224/a8f8f97ca33f4bb4a4a1a6b2529fca4d/c.html"
+      }
+     ],
+     "link": [
+      "Burkina Faso"
+     ],
+     "testo_it": "Almeno 30 civili, tra cui bambini, vengono uccisi in un attacco di uomini armati non identificati nel Burkina Faso orientale.",
+     "contesto_it": [
+      "Terrorismo in Burkina Faso"
      ]
     },
     {
