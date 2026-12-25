@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-25T01:25:29Z",
+ "generato": "2026-12-25T10:44:10Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -92,7 +92,47 @@
  "giorni": [
   {
    "data": "2026-12-25",
-   "voci": []
+   "voci": [
+    {
+     "testo": "A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens the town of West Melton, burning through 2,300 hectares and destroying homes.",
+     "contesto": [
+      "Wildfires in 2026"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "One News New Zealand",
+       "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
+      }
+     ],
+     "link": [
+      "Christchurch",
+      "Selwyn District",
+      "New Zealand",
+      "West Melton, New Zealand"
+     ],
+     "testo_it": "Uno stato di emergenza viene dichiarato a Christchurch e nel vicino distretto di Selwyn, in Nuova Zelanda, mentre un incendio nel bush minaccia la città di West Melton, bruciando 2.300 ettari e distruggendo case.",
+     "contesto_it": [
+      "Incendio nel 2026"
+     ]
+    },
+    {
+     "testo": "A residential building collapses in Asyut, Egypt, killing two people and wounding six more.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate"
+      }
+     ],
+     "link": [
+      "Asyut",
+      "Egypt"
+     ],
+     "testo_it": "Un edificio residenziale crolla ad Asyut, in Egitto, uccidendo due persone e ferendone altre sei."
+    }
+   ]
   },
   {
    "data": "2026-12-24",
@@ -204,7 +244,7 @@
      ]
     },
     {
-     "testo": "A suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring 52 others.",
+     "testo": "An unknown suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring several others.",
      "contesto": [
       "Insurgency in Khyber Pakhtunkhwa",
       "2026 Qambar Khel bombing"
@@ -221,7 +261,7 @@
       "Khyber Pakhtunkhwa",
       "Pakistan"
      ],
-     "testo_it": "Un attentatore suicida si fa saltare in aria durante un funerale a Qambar Khel, Khyber Pakhtunkhwa, in Pakistan, uccidendo 27 persone e ferendone altre 52.",
+     "testo_it": "Un kamikaze sconosciuto si fa saltare in aria durante un funerale a Qambar Khel, Khyber Pakhtunkhwa, in Pakistan, uccidendo 27 persone e ferendone molte altre.",
      "contesto_it": [
       "Insurrezione a Khyber Pakhtunkhwa",
       "Bombardamento di Qambar Khel (2026)"
@@ -270,6 +310,23 @@
      "contesto_it": [
       "Allagamenti di Kinshasa (2026)"
      ]
+    },
+    {
+     "testo": "The death toll from a landslide two days ago in San Gaban District, Peru, increases to 64 people.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
+      }
+     ],
+     "link": [
+      "Landslide",
+      "San Gaban District",
+      "Peru"
+     ],
+     "testo_it": "Il bilancio delle vittime di una frana due giorni fa nel distretto di San Gaban, in Perù, aumenta a 64 persone."
     },
     {
      "testo": "The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years, for unlawfully entering the Chinese embassy in Tokyo and threatening its diplomats.",
@@ -323,7 +380,25 @@
      ]
     },
     {
-     "testo": "The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy concerns and prohibits the company from using recordings of Dutch residents to train artificial intelligence (AI) models.",
+     "testo": "Nine illegal miners are found shot and killed Johannesburg, South Africa, with reports of a shootout with police.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/south-africa-shooting-illegal-mining-police-5dd6d081df64953a8c7dd7f1cd19139e"
+      }
+     ],
+     "link": [
+      "Illegal mining",
+      "Johannesburg",
+      "South Africa",
+      "Shootout"
+     ],
+     "testo_it": "Nove minatori illegali sono stati trovati colpiti e uccisi a Johannesburg, in Sudafrica, con segnalazioni di una sparatoria con la polizia."
+    },
+    {
+     "testo": "The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy concerns and prohibits the company from using recordings of Dutch residents to train artificial intelligence models.",
      "contesto": [],
      "categoria": "Law and crime",
      "fonti": [
@@ -338,9 +413,9 @@
       "Netherlands",
       "Meta smart glasses",
       "Privacy concerns with Facebook",
-      "AI"
+      "Artificial intelligence"
      ],
-     "testo_it": "Il tribunale distrettuale di Amsterdam, nei Paesi Bassi, vieta le vendite di occhiali intelligenti Meta nel paese per questioni di privacy e vieta all'azienda di utilizzare le registrazioni dei residenti olandesi per addestrare modelli di intelligenza artificiale (AI)."
+     "testo_it": "Il tribunale distrettuale di Amsterdam, nei Paesi Bassi, vieta le vendite di occhiali intelligenti Meta nel paese per questioni di privacy e vieta all'azienda di utilizzare le registrazioni dei residenti olandesi per addestrare modelli di intelligenza artificiale."
     },
     {
      "testo": "The Hong Kong Court of Final Appeal grants eleven pro-democracy activists permission to appeal their 2024 convictions for conspiracy to commit subversion in connection with their involvement in an unofficial primary election in 2020.",
@@ -670,6 +745,24 @@
      "contesto_it": [
       "BKE-CTE bus crash (2026)"
      ]
+    },
+    {
+     "testo": "Six people are killed and eleven more injured during a lightning strike at a sports field in Raphahlelo, Limpopo, South Africa.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/south-africa-lightning-deaths-soccer-tournament-301551d5a367b71904a35561d833d2c3"
+      }
+     ],
+     "link": [
+      "Lightning strike",
+      "Pitch (sports field)",
+      "Limpopo",
+      "South Africa"
+     ],
+     "testo_it": "Sei persone vengono uccise e altre undici ferite durante un fulmine in un campo sportivo a Raphahlelo, Limpopo, in Sudafrica."
     },
     {
      "testo": "Three people are killed and several others are seriously injured when a helicopter crashes near Inoni Falaise, Democratic Republic of the Congo.",
