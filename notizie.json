@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-24T18:52:08Z",
+ "generato": "2026-12-25T01:25:29Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -91,12 +91,123 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-25",
+   "voci": []
+  },
+  {
    "data": "2026-12-24",
    "voci": [
     {
+     "testo": "The Islamic Revolutionary Guard Corps Navy says it destroyed a United States Navy autonomous unmanned surface vessel in the Strait of Hormuz.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Iran war",
+      "2026 Strait of Hormuz crisis"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Asharq al-Awsat",
+       "url": "https://english.aawsat.com/world/5356343-iran%E2%80%99s-revolutionary-guards-say-they-destroyed-us-unmanned-vessel-strait-hormuz"
+      }
+     ],
+     "link": [
+      "Islamic Revolutionary Guard Corps Navy",
+      "United States Navy",
+      "Unmanned surface vehicle",
+      "Strait of Hormuz"
+     ],
+     "testo_it": "La Marina della Guardia Rivoluzionaria Islamica dice che ha distrutto una nave di superficie autonoma senza equipaggio della Marina degli Stati Uniti nello Stretto di Hormuz.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran (2026)",
+      "Stretto di Hormuz (2026)"
+     ]
+    },
+    {
+     "testo": "A tanker is attacked while transiting the Strait of Hormuz.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Iran war",
+      "2026 Strait of Hormuz crisis"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Iran International",
+       "url": "https://www.iranintl.com/en/202612241188"
+      }
+     ],
+     "link": [
+      "Tanker (ship)"
+     ],
+     "testo_it": "Una petroliera viene attaccata mentre attraversa lo Stretto di Hormuz.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran (2026)",
+      "Stretto di Hormuz (2026)"
+     ]
+    },
+    {
+     "testo": "Five people are killed after airstrikes against two vehicles targeting Kata'ib Hezbollah militants in Jurf al-Sakhar, Iraq.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iraq in the 2026 Iran war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
+      }
+     ],
+     "link": [
+      "Airstrike",
+      "Kata'ib Hezbollah",
+      "Jurf al-Sakhar",
+      "Iraq"
+     ],
+     "testo_it": "Cinque persone vengono uccise dopo gli attacchi aerei contro due veicoli che prendono di mira i militanti di Kata'ib Hezbollah a Jurf al-Sakhar, in Iraq.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "L'Iraq nella guerra del 2026 in Iran"
+     ]
+    },
+    {
+     "testo": "The Houthis attempt to storm Taiz after capturing the highest point near the city, resulting in the deaths of at least 25 troops of Yemen's internationally-recognized government and 92 Houthi fighters, the latter mostly from Saudi-led coalition airstrikes.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "2026 Yemen offensives, Siege of Taiz"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Times of Israel",
+       "url": "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/"
+      }
+     ],
+     "link": [
+      "Houthis",
+      "Taiz",
+      "Yemeni Armed Forces",
+      "Yemen",
+      "Presidential Leadership Council",
+      "Saudi-led intervention in the Yemeni civil war",
+      "Airstrike"
+     ],
+     "testo_it": "Gli Houthi tentano di prendere d'assalto Taiz dopo aver catturato il punto più alto vicino alla città, causando la morte di almeno 25 truppe del governo dello Yemen riconosciuto a livello internazionale e 92 combattenti Houthi, quest'ultimo per lo più da attacchi aerei della coalizione guidata dai sauditi.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Yemen offensive (2026), Assedio di Taiz"
+     ]
+    },
+    {
      "testo": "A suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring 52 others.",
      "contesto": [
-      "Insurgency in Khyber Pakhtunkhwa"
+      "Insurgency in Khyber Pakhtunkhwa",
+      "2026 Qambar Khel bombing"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -112,12 +223,15 @@
      ],
      "testo_it": "Un attentatore suicida si fa saltare in aria durante un funerale a Qambar Khel, Khyber Pakhtunkhwa, in Pakistan, uccidendo 27 persone e ferendone altre 52.",
      "contesto_it": [
-      "Insurrezione a Khyber Pakhtunkhwa"
+      "Insurrezione a Khyber Pakhtunkhwa",
+      "Bombardamento di Qambar Khel (2026)"
      ]
     },
     {
      "testo": "At least three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria.",
-     "contesto": [],
+     "contesto": [
+      "Aftermath of the Syrian civil war"
+     ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
@@ -131,12 +245,36 @@
       "Damascus",
       "Syria"
      ],
-     "testo_it": "Almeno tre persone sono morte e altre sette sono rimaste ferite in un autobomba a Mezzeh, Damasco, Siria."
+     "testo_it": "Almeno tre persone sono morte e altre sette sono rimaste ferite in un autobomba a Mezzeh, Damasco, Siria.",
+     "contesto_it": [
+      "Dopo la guerra civile siriana"
+     ]
+    },
+    {
+     "testo": "The death toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115, with 12 others reported missing.",
+     "contesto": [
+      "2026 Kinshasa floods"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
+      }
+     ],
+     "link": [
+      "Kinshasa",
+      "Democratic Republic of the Congo"
+     ],
+     "testo_it": "Il bilancio delle vittime di inondazioni significative negli ultimi giorni in tutta Kinshasa, Repubblica Democratica del Congo, sale a 115, con altri 12 segnalati dispersi.",
+     "contesto_it": [
+      "Allagamenti di Kinshasa (2026)"
+     ]
     },
     {
      "testo": "The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years, for unlawfully entering the Chinese embassy in Tokyo and threatening its diplomats.",
      "contesto": [
-      "2025–2026 China–Japan diplomatic crisis, Chinese Embassy in Tokyo attack"
+      "2026 intrusion at the Embassy of China, Tokyo"
      ],
      "categoria": "Law and crime",
      "fonti": [
@@ -156,8 +294,53 @@
      ],
      "testo_it": "Il tribunale distrettuale di Tokyo in Giappone condanna un ex ufficiale dell'esercito a 18 mesi di prigione, sospeso per quattro anni, per essere entrato illegalmente nell'ambasciata cinese a Tokyo e aver minacciato i suoi diplomatici.",
      "contesto_it": [
-      "Cina-Giappone crisi diplomatica (2025-2026), Ambasciata cinese a Tokyo attacco"
+      "2026 intrusione presso l'Ambasciata della Cina, Tokyo"
      ]
+    },
+    {
+     "testo": "Indian police arrest two executives of the Innovative Mining Projects over the December 13 explosion at the Chinakuri coal mine in Kulti, West Bengal, which killed at least 42 workers, bringing total arrests to ten.",
+     "contesto": [
+      "2026 Kulti coal mine disaster"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via RNZ",
+       "url": "https://www.rnz.co.nz/news/world/3351375/indian-police-arrest-two-more-over-fatal-coal-mine-blast"
+      }
+     ],
+     "link": [
+      "India",
+      "Law enforcement in India",
+      "Coal in India",
+      "Mining in India",
+      "Kulti",
+      "West Bengal"
+     ],
+     "testo_it": "La polizia indiana ha arrestato due dirigenti degli Innovative Mining Projects per l'esplosione del 13 dicembre nella miniera di carbone Chinakuri a Kulti, nel Bengala occidentale, che ha ucciso almeno 42 lavoratori, portando gli arresti totali a dieci.",
+     "contesto_it": [
+      "Disastro delle miniere di carbone di Kulti (2026)"
+     ]
+    },
+    {
+     "testo": "The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy concerns and prohibits the company from using recordings of Dutch residents to train artificial intelligence (AI) models.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "CNN",
+       "url": "https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
+      }
+     ],
+     "link": [
+      "Judiciary of the Netherlands",
+      "Amsterdam",
+      "Netherlands",
+      "Meta smart glasses",
+      "Privacy concerns with Facebook",
+      "AI"
+     ],
+     "testo_it": "Il tribunale distrettuale di Amsterdam, nei Paesi Bassi, vieta le vendite di occhiali intelligenti Meta nel paese per questioni di privacy e vieta all'azienda di utilizzare le registrazioni dei residenti olandesi per addestrare modelli di intelligenza artificiale (AI)."
     },
     {
      "testo": "The Hong Kong Court of Final Appeal grants eleven pro-democracy activists permission to appeal their 2024 convictions for conspiracy to commit subversion in connection with their involvement in an unofficial primary election in 2020.",
@@ -177,6 +360,23 @@
       "2020 Hong Kong pro-democracy primaries"
      ],
      "testo_it": "La Corte di Appello Finale di Hong Kong concede a undici attivisti pro-democrazia il permesso di appellarsi alle loro condanne del 2024 per cospirazione per commettere sovversione in relazione al loro coinvolgimento in elezioni primarie non ufficiali nel 2020."
+    },
+    {
+     "testo": "In Singapore, the personal information of 1.1 million NHG Health customers was accessed without authorisation, including their names, contact details, and National Registration Identity Card numbers.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "CNA",
+       "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
+      }
+     ],
+     "link": [
+      "Singapore",
+      "NHG Health",
+      "National Registration Identity Card"
+     ],
+     "testo_it": "A Singapore, le informazioni personali di 1,1 milioni di clienti NHG Health sono state accessibili senza autorizzazione, compresi i loro nomi, i dettagli di contatto e i numeri di carta d'identità di registrazione nazionale."
     }
    ]
   },
@@ -448,24 +648,10 @@
      ]
     },
     {
-     "testo": "At least two people are killed in an explosion at a chemical plant in Xinjiang County, Shanxi, China.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua in Chinese",
-       "url": "https://www.news.cn/local/20261224/2cebaab87ea14daa8edc88ce2e0954e7/c.html"
-      }
+     "testo": "A vehicle ramming attack involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing 21 injuries. The bus driver involved in the crash was fatally shot by the police around two hours later.",
+     "contesto": [
+      "2026 BKE-CTE bus crash"
      ],
-     "link": [
-      "Xinjiang County",
-      "Shanxi"
-     ],
-     "testo_it": "Almeno due persone vengono uccise in un'esplosione in un impianto chimico nella contea di Xinjiang, nello Shanxi, in Cina."
-    },
-    {
-     "testo": "A road accident involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing at least 20 injuries. The bus driver involved in the crash was fatally shot by the police around two hours later.",
-     "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
@@ -474,13 +660,47 @@
       }
      ],
      "link": [
-      "2026 BKE-CTE bus crash",
+      "Vehicle-ramming attack",
       "Central Expressway, Singapore",
       "Bukit Timah Expressway",
       "Singapore",
       "Singapore Police Force"
      ],
-     "testo_it": "Un incidente stradale che coinvolge un autobus in fuga danneggia almeno 45 veicoli attraverso la Central e Bukit Timah Expressways a Singapore, causando almeno 20 feriti. L'autista dell'autobus coinvolto nell'incidente è stato ucciso mortalmente dalla polizia circa due ore dopo."
+     "testo_it": "Un attacco che coinvolge un autobus in fuga danneggia almeno 45 veicoli attraverso la Central e Bukit Timah Expressways a Singapore, causando 21 feriti. L'autista dell'autobus coinvolto nell'incidente è stato ucciso mortalmente dalla polizia circa due ore dopo.",
+     "contesto_it": [
+      "BKE-CTE bus crash (2026)"
+     ]
+    },
+    {
+     "testo": "Three people are killed and several others are seriously injured when a helicopter crashes near Inoni Falaise, Democratic Republic of the Congo.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261224/d00086806a5445a99a83320bd7f7fba0/c.html"
+      }
+     ],
+     "link": [
+      "Democratic Republic of the Congo"
+     ],
+     "testo_it": "Tre persone vengono uccise e molte altre gravemente ferite quando un elicottero si schianta vicino a Inoni Falaise, Repubblica Democratica del Congo."
+    },
+    {
+     "testo": "At least two people are killed, another is injured and five are reported missing in a massive explosion at a chemical plant in Xinjiang County, Shanxi, China.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/china-explosion-chemical-plant-shanxi-dexin-yuncheng-d01b7036356b9b1ea9f406787e017bca"
+      }
+     ],
+     "link": [
+      "Xinjiang County",
+      "Shanxi"
+     ],
+     "testo_it": "Almeno due persone vengono uccise, un altro è ferito e cinque sono stati segnalati dispersi in una massiccia esplosione in un impianto chimico nella contea di Xinjiang, nello Shanxi, in Cina."
     },
     {
      "testo": "Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections.",
@@ -1328,7 +1548,9 @@
     },
     {
      "testo": "Twenty people, including eight children, are killed in landslides after torrential rains across several neighborhoods in western Kinshasa, Democratic Republic of the Congo.",
-     "contesto": [],
+     "contesto": [
+      "2026 Kinshasa floods"
+     ],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
@@ -1340,7 +1562,10 @@
       "Kinshasa",
       "Democratic Republic of the Congo"
      ],
-     "testo_it": "Venti persone, tra cui otto bambini, vengono uccise in frane dopo piogge torrenziali in diversi quartieri nella parte occidentale di Kinshasa, nella Repubblica Democratica del Congo."
+     "testo_it": "Venti persone, tra cui otto bambini, vengono uccise in frane dopo piogge torrenziali in diversi quartieri nella parte occidentale di Kinshasa, nella Repubblica Democratica del Congo.",
+     "contesto_it": [
+      "Allagamenti di Kinshasa (2026)"
+     ]
     },
     {
      "testo": "Nineteen people, including five children, are killed in weekend floods in San Vicente, Manabí Province, Ecuador.",
@@ -2328,338 +2553,6 @@
      "testo_it": "Il ministro dell'Interno francese Laurent Nuñez annuncia l'arresto di 662 persone e autorizza l'uso di gas lacrimogeni per contenere il costo della vita proteste e rivolte che coinvolgono circa 73.000 manifestanti a Parigi e in altre città come Lione e Marsiglia, tra lo spiegamento di 70.000 personale di sicurezza.",
      "contesto_it": [
       "Insurrezioni civili francesi (2026)"
-     ]
-    }
-   ]
-  },
-  {
-   "data": "2026-12-18",
-   "voci": [
-    {
-     "testo": "The Houthis attack a power station in Jazan Province, Saudi Arabia.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Arabiya",
-       "url": "https://english.alarabiya.net/News/middle-east/2026/12/18/houthis-attacked-power-distribution-station-in-jazan-saudiled-coalition-says"
-      }
-     ],
-     "link": [
-      "Houthis",
-      "Jazan Province",
-      "Saudi Arabia"
-     ],
-     "testo_it": "Gli Houthi attaccano una centrale elettrica nella provincia di Jazan, in Arabia Saudita.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "The United Nations Security Council approves a plan for the gradual withdrawal of the United Nations Interim Force in Lebanon during 2027, which allows the peacekeepers to continue to assist Lebanon's military in the meantime.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Lebanon war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a"
-      }
-     ],
-     "link": [
-      "United Nations Security Council",
-      "United Nations Interim Force in Lebanon",
-      "Lebanon",
-      "Lebanese Armed Forces"
-     ],
-     "testo_it": "Il Consiglio di sicurezza delle Nazioni Unite approva un piano per il ritiro graduale della Forza ad interim delle Nazioni Unite in Libano nel 2027, che consente alle forze di pace di continuare ad assistere i militari libanesi nel frattempo.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra del Libano (2026)"
-     ]
-    },
-    {
-     "testo": "Unidentified drones attack three merchant ships in the Black Sea off the coast of Sulina, Romania, leaving one ship on fire and its captain still missing. The ships departed from Turkey and were headed to ports on the Danube river.",
-     "contesto": [],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
-      }
-     ],
-     "link": [
-      "Drone warfare",
-      "Black Sea",
-      "Sulina",
-      "Romania",
-      "Turkey",
-      "Danube river"
-     ],
-     "testo_it": "I droni non identificati attaccano tre navi mercantili nel Mar Nero al largo della costa di Sulina, in Romania, lasciando una nave in fiamme e il suo capitano ancora disperso. Le navi partirono dalla Turchia e si dirigevano verso i porti sul fiume Danubio."
-    },
-    {
-     "testo": "Rescuers locate six more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 42.",
-     "contesto": [
-      "2026 Kulti coal mine disaster"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
-      }
-     ],
-     "link": [
-      "Coal mining",
-      "Asansol",
-      "West Bengal",
-      "India"
-     ],
-     "testo_it": "I soccorritori individuano altri sei corpi all'interno di una miniera di carbone ad Asansol, nel Bengala occidentale, in India, portando il bilancio delle vittime dell'esplosione domenicale a 42.",
-     "contesto_it": [
-      "Disastro delle miniere di carbone di Kulti (2026)"
-     ]
-    },
-    {
-     "testo": "A boat carrying 49 African migrants from Libya strikes rocks off Lampedusa, Italy, killing 15 people, including seven children. Thirty-two people survive, four of whom require hospitalization, while two remain missing.",
-     "contesto": [
-      "Mediterranean Sea migrant smuggling"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/"
-      }
-     ],
-     "link": [
-      "Emigration from Africa",
-      "Libya",
-      "Lampedusa",
-      "Italy"
-     ],
-     "testo_it": "Una barca che trasporta 49 migranti africani dalla Libia colpisce le rocce al largo di Lampedusa, in Italia, uccidendo 15 persone, tra cui sette bambini. Trentadue persone sopravvivono, quattro delle quali richiedono l'ospedalizzazione, mentre due rimangono disperse.",
-     "contesto_it": [
-      "Traffico di migranti nel Mar Mediterraneo"
-     ]
-    },
-    {
-     "testo": "The death toll from a mudslide in Huancavelica, Peru, two days ago increases to 21, with eleven people still missing.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
-      }
-     ],
-     "link": [
-      "Huancavelica (Department of Peru)",
-      "Peru"
-     ],
-     "testo_it": "Il bilancio delle vittime di una frana a Huancavelica, in Perù, due giorni fa è salito a 21, con undici persone ancora disperse."
-    },
-    {
-     "testo": "China reports its first cases of MERS in 11 years, including one death.",
-     "contesto": [],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "CNA",
-       "url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646"
-      }
-     ],
-     "link": [
-      "China",
-      "MERS"
-     ],
-     "testo_it": "La Cina riporta i suoi primi casi di MERS in 11 anni, tra cui un decesso."
-    },
-    {
-     "testo": "A Chilean court sentences seven firefighters and forestry workers to between 21 to 38 years in prison for deadly arson and criminal conspiracy after they started wildfires that killed 138 people near Viña del Mar in 2024.",
-     "contesto": [
-      "2024 Chilean wildfires"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson"
-      }
-     ],
-     "link": [
-      "Chile",
-      "Judiciary of Chile",
-      "Arson",
-      "Criminal conspiracy",
-      "Viña del Mar"
-     ],
-     "testo_it": "Un tribunale cileno condanna sette vigili del fuoco e lavoratori forestali tra i 21 e i 38 anni di carcere per incendio doloso mortale e cospirazione criminale dopo aver iniziato incendi che hanno ucciso 138 persone vicino a Viña del Mar nel 2024.",
-     "contesto_it": [
-      "Incendi boschivi cileni (2024)"
-     ]
-    },
-    {
-     "testo": "A jury in the Manhattan federal court convicts U.S. soldier Gannon Ken Van Dyke of wire fraud for using insider knowledge to bet on the ousting of former Venezuelan president Nicolás Maduro and win over $400,000 on Polymarket. Van Dyke was acquitted of charges of four other charges related to fraud.",
-     "contesto": [
-      "2026 United States intervention in Venezuela"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/legal/government/us-soldier-convicted-trial-over-polymarket-bets-maduros-ouster-2026-12-18/"
-      }
-     ],
-     "link": [
-      "United States District Court for the Southern District of New York",
-      "United States Armed Forces",
-      "Wire fraud",
-      "Operational security",
-      "Venezuela",
-      "President of Venezuela",
-      "Nicolás Maduro",
-      "Polymarket",
-      "Acquittal",
-      "Fraud"
-     ],
-     "testo_it": "Una giuria del tribunale federale di Manhattan condanna il soldato statunitense Gannon Ken Van Dyke per frode informatica per aver utilizzato la conoscenza interna per scommettere sulla cacciata dell'ex presidente venezuelano Nicolás Maduro e vincere oltre 400.000 dollari su Polymarket. Van Dyke è stato assolto dalle accuse di altre quattro accuse relative alla frode.",
-     "contesto_it": [
-      "Intervento degli Stati Uniti in Venezuela (2026)"
-     ]
-    },
-    {
-     "testo": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.",
-     "contesto": [
-      "Killing of Brian Thompson"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
-      }
-     ],
-     "link": [
-      "Luigi Mangione",
-      "United States",
-      "List of United States federal prisons",
-      "Stalking",
-      "Murder in United States law",
-      "UnitedHealthcare",
-      "U.S. state",
-      "New York (state)"
-     ],
-     "testo_it": "Luigi Mangione viene condannato a oltre 35 anni di carcere federale degli Stati Uniti per lo stalking e l'omicidio del CEO di UnitedHealthcare Brian Thompson nel 2024. Mangione rimane soggetto a ulteriori oneri relativi alla sparatoria portata dallo stato di New York.",
-     "contesto_it": [
-      "L'uccisione di Brian Thompson"
-     ]
-    },
-    {
-     "testo": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State.",
-     "contesto": [
-      "Neo-Nazism in Ukraine"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/legal/government/us-designates-maniac-murder-cult-terrorist-organization-2026-12-18/"
-      }
-     ],
-     "link": [
-      "Neo-Nazism",
-      "Maniac Murder Cult",
-      "United States Department of State list of Foreign Terrorist Organizations",
-      "Department of State"
-     ],
-     "testo_it": "Il neonazista Maniac Murder Cult è designato come organizzazione terroristica straniera dal Dipartimento di Stato degli Stati Uniti.",
-     "contesto_it": [
-      "Il neonazismo in Ucraina"
-     ]
-    },
-    {
-     "testo": "Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.",
-     "contesto": [
-      "2026 Hajiabad mosque shooting"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/"
-      }
-     ],
-     "link": [
-      "Mass shooting",
-      "Mosque",
-      "Zirkuh County",
-      "Iran"
-     ],
-     "testo_it": "Quattro persone vengono uccise e altre nove ferite in una sparatoria di massa vicino a una moschea nella contea di Zirkuh, in Iran.",
-     "contesto_it": [
-      "Sparatoria alla moschea di Hajiabad (2026)"
-     ]
-    },
-    {
-     "testo": "The United Nations Security Council agrees to begin a process to select a caretaker secretary general following continued deadlock.",
-     "contesto": [
-      "2026 United Nations Secretary-General selection"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/china/un-pick-caretaker-chief-after-no-deal-secretary-general-diplomat-says-2026-12-18/"
-      }
-     ],
-     "link": [
-      "United Nations",
-      "United Nations Security Council",
-      "Secretary-General of the United Nations"
-     ],
-     "testo_it": "Il Consiglio di sicurezza delle Nazioni Unite accetta di avviare un processo per selezionare un segretario generale del custode a seguito di una continua situazione di stallo.",
-     "contesto_it": [
-      "Selezione del Segretario generale delle Nazioni Unite (2026)"
-     ]
-    },
-    {
-     "testo": "In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
-     "contesto": [
-      "MLS Cup 2026"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
-      }
-     ],
-     "link": [
-      "Association football",
-      "Vancouver Whitecaps FC",
-      "Major League Soccer",
-      "New England Revolution",
-      "BC Place",
-      "Vancouver",
-      "Canada"
-     ],
-     "testo_it": "In associazione di calcio, Vancouver Whitecaps FC vince il suo primo campionato di calcio della Major League dopo aver sconfitto la rivoluzione del New England 1-0 al BC Place di Vancouver, in Canada.",
-     "contesto_it": [
-      "Coppa MLS 2026"
      ]
     }
    ]
