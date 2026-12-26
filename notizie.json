@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-26T01:16:39Z",
+ "generato": "2026-12-26T10:14:07Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -23,6 +23,25 @@
     "Clint Eastwood"
    ],
    "testo_it": "L'attore e regista americano Clint Eastwood muore all'età di 96 anni."
+  },
+  {
+   "testo": "Following the formation of Israel's 38th government, far-right protests backed by Benjamin Netanyahu erupt in opposition to newly elected prime minister Gadi Eisenkot.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
+    }
+   ],
+   "link": [
+    "2026 Israeli government formation",
+    "Thirty-eighth government of Israel",
+    "Protests against the Eisenkot government",
+    "Benjamin Netanyahu",
+    "Gadi Eisenkot"
+   ],
+   "testo_it": "A seguito della formazione del 38° governo israeliano, le proteste di estrema destra sostenute da Benjamin Netanyahu scoppiano in opposizione al neoeletto primo ministro Gadi Eisenkot."
   },
   {
    "testo": "A coal mine explosion in West Bengal, India, leaves at least 50 people dead.",
@@ -71,22 +90,6 @@
     "Gansu"
    ],
    "testo_it": "Almeno 64 persone sono morte in un terremoto di magnitudo 5,4 nella provincia di Gansu, in Cina."
-  },
-  {
-   "testo": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 16 people and injure more than 1,700 others.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
-    }
-   ],
-   "link": [
-    "2026 Barič explosions",
-    "Barič"
-   ],
-   "testo_it": "Esplosioni in un impianto di produzione di esplosivi a Barič, in Serbia, uccidono almeno 16 persone e ne feriscono più di 1.700."
   }
  ],
  "giorni": [
@@ -106,7 +109,11 @@
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "The New Arab",
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+      },
+      {
+       "nome": "AFP via The New Arab",
        "url": "https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port"
       }
      ],
@@ -122,28 +129,7 @@
      ]
     },
     {
-     "testo": "The Sudanese People's Armed Forces defeats a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.",
-     "contesto": [
-      "Sudanese civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"
-      }
-     ],
-     "link": [
-      "Sudanese Armed Forces",
-      "Rapid Support Forces"
-     ],
-     "testo_it": "Le forze armate del popolo sudanese sconfiggono un attacco transfrontaliero dall'Etiopia da parte delle forze di supporto rapido e affermano di aver ucciso e ferito decine di militanti.",
-     "contesto_it": [
-      "Guerra civile sudanese"
-     ]
-    },
-    {
-     "testo": "A local Bangladesh Nationalist Party leader is killed and over 50 others, including MP Sarowar Alamgir, an Upazila Nirbahi Officer, and seven police, are injured in clashes over the reopening of a mosque in Fatikchhari Upazila, Chattogram District, Bangladesh, leading authorities to impose Section 144.",
+     "testo": "A local Bangladesh Nationalist Party leader is killed and over 50 others, including MP Sarowar Alamgir, an Upazila Nirbahi Officer, and seven police, are injured in clashes over the reopening of a mosque in Fatikchhari Upazila, Chattogram District, leading authorities to impose Section 144.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -167,41 +153,115 @@
       "Mosque",
       "Fatikchhari Upazila",
       "Chittagong District",
-      "Bangladesh",
       "Section 144"
      ],
-     "testo_it": "Un leader locale del Partito nazionalista del Bangladesh viene ucciso e oltre 50 altri, tra cui il deputato Sarowar Alamgir, un ufficiale di Upazila Nirbahi e sette poliziotti, sono feriti negli scontri per la riapertura di una moschea a Fatikchhari Upazila, distretto di Chattogram, Bangladesh, che ha portato le autorità a imporre la Sezione 144.",
+     "testo_it": "Un leader locale del Partito nazionalista del Bangladesh viene ucciso e oltre 50 altri, tra cui il deputato Sarowar Alamgir, un ufficiale di Upazila Nirbahi e sette poliziotti, sono feriti negli scontri per la riapertura di una moschea a Fatikchhari Upazila, nel distretto di Chattogram, che ha portato le autorità a imporre la sezione 144.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
      ]
     },
     {
-     "testo": "A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens the town of West Melton, burning through 2,300 hectares and destroying homes.",
+     "testo": "At least five police officers are injured during clashes with Awami League supporters attempting to free a detained party leader in Shayestaganj Upazila, Habiganj District, Bangladesh.",
      "contesto": [
-      "Wildfires in 2026",
-      "2026 Canterbury wildfires"
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/politics/news/awami-league-activists-clash-police-over-leaders-detention-habiganj-5-cops-injured-4369426"
+      },
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/oc-among-5-policemen-injured-attack-free-arrested-al-leader-habiganj-1642986"
+      }
+     ],
+     "link": [
+      "Bangladesh Police",
+      "Awami League",
+      "Shayestaganj Upazila",
+      "Habiganj District",
+      "Bangladesh"
+     ],
+     "testo_it": "Almeno cinque agenti di polizia sono rimasti feriti durante gli scontri con i sostenitori dell'Awami League che tentavano di liberare un leader del partito detenuto a Shayestaganj Upazila, nel distretto di Habiganj, in Bangladesh.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "The Sudanese Armed Forces defeats a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.",
+     "contesto": [
+      "Sudanese civil war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"
+      }
+     ],
+     "link": [
+      "Sudanese Armed Forces",
+      "Ethiopia",
+      "Rapid Support Forces"
+     ],
+     "testo_it": "Le forze armate sudanesi sconfiggono un attacco transfrontaliero dall'Etiopia da parte delle forze di supporto rapido e affermano di aver ucciso e ferito decine di militanti.",
+     "contesto_it": [
+      "Guerra civile sudanese"
+     ]
+    },
+    {
+     "testo": "Landslides caused by heavy rainfall associated with El Niño kill at least 17 people in Atacames and Esmeraldas, Ecuador.",
+     "contesto": [
+      "2026–2027 El Niño event"
      ],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "One News New Zealand",
-       "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
       }
      ],
      "link": [
-      "Christchurch",
-      "Selwyn District",
-      "New Zealand",
-      "West Melton, New Zealand"
+      "El Niño–Southern Oscillation",
+      "Atacames",
+      "Esmeraldas, Ecuador",
+      "Ecuador"
      ],
-     "testo_it": "Uno stato di emergenza viene dichiarato a Christchurch e nel vicino distretto di Selwyn, in Nuova Zelanda, mentre un incendio nel bush minaccia la città di West Melton, bruciando 2.300 ettari e distruggendo case.",
+     "testo_it": "Le frane causate dalle forti piogge associate a El Niño uccidono almeno 17 persone ad Atacames e Esmeraldas, in Ecuador.",
      "contesto_it": [
-      "Incendio nel 2026",
-      "incendi di Canterbury (2026)"
+      "Evento El Niño (2026-2027)"
      ]
     },
     {
-     "testo": "Nineteen people are killed and 12 more injured in a crowd crush in Calabar, Nigeria, amid erroneous information circulated about a rice distribution.",
+     "testo": "A Paraguayan Army official reports that storms and floods associated with El Niño have killed at least 28 people nationwide since December 8, while the Paraguay River reaches a record level of 9.02 metres (29.6 ft) in Asunción.",
+     "contesto": [
+      "2026–2027 El Niño event"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/el-nino-rains-push-paraguay-river-record-high-storm-deaths-mount"
+      }
+     ],
+     "link": [
+      "Paraguayan Army",
+      "Paraguay",
+      "Paraguay River",
+      "Asunción"
+     ],
+     "testo_it": "Un funzionario dell'esercito paraguaiano riferisce che le tempeste e le inondazioni associate a El Niño hanno ucciso almeno 28 persone a livello nazionale dall'8 dicembre, mentre il fiume Paraguay raggiunge un livello record di 9,02 metri ad Asunción.",
+     "contesto_it": [
+      "Evento El Niño (2026-2027)"
+     ]
+    },
+    {
+     "testo": "Nineteen people are killed and 12 more injured in a crowd crush in Calabar, Cross River State, Nigeria, amid erroneous information circulated about a rice distribution.",
      "contesto": [
       "2026 Calabar crowd crush"
      ],
@@ -215,12 +275,81 @@
      "link": [
       "Crowd collapses and crushes",
       "Calabar",
+      "Cross River State",
       "Nigeria"
      ],
-     "testo_it": "Diciannove persone vengono uccise e altre 12 ferite in una folla schiacciata a Calabar, in Nigeria, tra informazioni errate circolate su una distribuzione di riso.",
+     "testo_it": "Diciannove persone vengono uccise e altre 12 ferite in una folla schiacciata a Calabar, nello stato di Cross River, in Nigeria, tra informazioni errate circolate sulla distribuzione del riso.",
      "contesto_it": [
       "Calabar folla cotta (2026)"
      ]
+    },
+    {
+     "testo": "A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens West Melton, burning through 2,300 hectares and destroying homes.",
+     "contesto": [
+      "2026 Canterbury wildfires"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "One News New Zealand",
+       "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
+      }
+     ],
+     "link": [
+      "State of emergency",
+      "Christchurch",
+      "Selwyn District",
+      "New Zealand",
+      "West Melton, New Zealand"
+     ],
+     "testo_it": "Uno stato di emergenza è dichiarato a Christchurch e nel vicino distretto di Selwyn, in Nuova Zelanda, mentre un incendio boschivo minaccia West Melton, bruciando attraverso 2.300 ettari e distruggendo case.",
+     "contesto_it": [
+      "incendi di Canterbury (2026)"
+     ]
+    },
+    {
+     "testo": "A fire at a retirement home in Porto Belo, Santa Catarina, Brazil, kills at least 13 people and injures seven others.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/"
+      }
+     ],
+     "link": [
+      "Retirement home",
+      "Porto Belo",
+      "Santa Catarina (state)",
+      "Brazil"
+     ],
+     "testo_it": "Un incendio in una casa di riposo a Porto Belo, Santa Catarina, Brasile, uccide almeno 13 persone e ne ferisce altre sette."
+    },
+    {
+     "testo": "At least eight workers are killed and several others are feared trapped following an explosion at an illicit rat-hole coal mine in East Jaintia Hills district, Meghalaya, India.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "The New Indian Express",
+       "url": "https://www.newindianexpress.com/india/2026/Dec/25/meghalaya-illegal-coal-mine-blast"
+      },
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/world/south-asia/8-killed-meghalaya-coal-mine-explosion-several-feared-trapped-1643006"
+      }
+     ],
+     "link": [
+      "Laborer",
+      "Explosion",
+      "Rat-hole mining",
+      "Coal",
+      "Coal mining",
+      "East Jaintia Hills district",
+      "Meghalaya",
+      "India"
+     ],
+     "testo_it": "Almeno otto lavoratori vengono uccisi e molti altri sono temuti intrappolati a seguito di un'esplosione in una miniera di carbone illegale nel distretto di East Jaintia Hills, Meghalaya, India."
     },
     {
      "testo": "A residential building collapses in Asyut, Egypt, killing two people and wounding six more.",
@@ -237,6 +366,44 @@
       "Egypt"
      ],
      "testo_it": "Un edificio residenziale crolla ad Asyut, in Egitto, uccidendo due persone e ferendone altre sei."
+    },
+    {
+     "testo": "The South Korean customs service reports that a suspected artificial intelligence-assisted cyberattack on its online customs declaration system may have exposed the personal data of approximately 860,000 travellers.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/"
+      }
+     ],
+     "link": [
+      "South Korea",
+      "Korea Customs Service",
+      "Artificial intelligence",
+      "Cyberattack",
+      "Customs declaration",
+      "Personal data"
+     ],
+     "testo_it": "Il servizio doganale sudcoreano riferisce che un sospetto attacco informatico assistito da intelligenza artificiale sul suo sistema di dichiarazione doganale online potrebbe aver esposto i dati personali di circa 860.000 viaggiatori."
+    },
+    {
+     "testo": "The Ugandan military releases former commander and Alliance for National Transformation leader Mugisha Muntu without charge following his December 15 arrest over alleged activities threatening national security.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/africa/detained-former-ugandan-military-chief-opposition-leader-released-2026-12-25/"
+      }
+     ],
+     "link": [
+      "Uganda",
+      "Uganda People's Defence Force",
+      "Alliance for National Transformation",
+      "Mugisha Muntu"
+     ],
+     "testo_it": "L'esercito ugandese rilascia l'ex comandante e leader dell'Alleanza per la Trasformazione Nazionale Mugisha Muntu senza accusa dopo il suo arresto del 15 dicembre per presunte attività che minacciano la sicurezza nazionale."
     }
    ]
   },
@@ -812,12 +979,16 @@
      ]
     },
     {
-     "testo": "A Finnish Air Force F/A-18 Hornet fighter jet shoots down a Russian Kh-101 cruise missile near the town of Pihtipudas in Central Finland.",
+     "testo": "A Finnish Air Force F/A-18 Hornet fighter jet shoots down a Russian Kh-101 cruise missile near Pihtipudas, Central Finland.",
      "contesto": [
       "2026 drone incursions into the Baltic states and Finland, Finland–Russia relations"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+      },
       {
        "nome": "Yle",
        "url": "https://yle.fi/a/74-20263893"
@@ -830,11 +1001,13 @@
      "link": [
       "Finnish Air Force",
       "McDonnell Douglas F/A-18 Hornet",
+      "Russian Armed Forces",
       "Kh-101",
+      "Cruise missile",
       "Pihtipudas",
       "Central Finland"
      ],
-     "testo_it": "Un caccia F/A-18 Hornet dell'aeronautica finlandese abbatte un missile da crociera russo Kh-101 vicino alla città di Pihtipudas nella Finlandia centrale.",
+     "testo_it": "Un caccia F/A-18 Hornet dell'aeronautica finlandese abbatte un missile da crociera russo Kh-101 vicino a Pihtipudas, Finlandia centrale.",
      "contesto_it": [
       "2026 incursioni di droni negli Stati baltici e in Finlandia, relazioni Finlandia-Russia"
      ]
@@ -873,6 +1046,10 @@
      "categoria": "Disasters and accidents",
      "fonti": [
       {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/singapore-police-shoot-dead-bus-driver-after-21-injured-by-dangerous-driving-2026-12-24/"
+      },
+      {
        "nome": "The Straits Times",
        "url": "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act"
       }
@@ -887,6 +1064,31 @@
      "testo_it": "Un attacco che coinvolge un autobus in fuga danneggia almeno 45 veicoli attraverso la Central e Bukit Timah Expressways a Singapore, causando 21 feriti. L'autista dell'autobus coinvolto nell'incidente è stato ucciso mortalmente dalla polizia circa due ore dopo.",
      "contesto_it": [
       "Attacco bus BKE-CTE (2026)"
+     ]
+    },
+    {
+     "testo": "Paraguayan president Pedro Alliana declares a state of \"climate catastrophe\" and deploys the military to assist evacuation efforts following storms and floods associated with El Niño.",
+     "contesto": [
+      "2026–2027 El Niño event"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/el-nino-rains-push-paraguay-river-record-high-storm-deaths-mount"
+      }
+     ],
+     "link": [
+      "Paraguay",
+      "President of Paraguay",
+      "Pedro Alliana",
+      "Climate emergency declaration",
+      "Paraguayan Army",
+      "El Niño–Southern Oscillation"
+     ],
+     "testo_it": "Il presidente paraguaiano Pedro Alliana dichiara lo stato di “catastrofe climatica” e schiera i militari per assistere gli sforzi di evacuazione a seguito di tempeste e inondazioni associate a El Niño.",
+     "contesto_it": [
+      "Evento El Niño (2026-2027)"
      ]
     },
     {
