@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-26T10:14:07Z",
+ "generato": "2026-12-26T17:43:59Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -95,13 +95,145 @@
  "giorni": [
   {
    "data": "2026-12-26",
-   "voci": []
+   "voci": [
+    {
+     "testo": "Around 15,000 Awami League supporters stage rallies and block major highways across southwestern and south-central Bangladesh ahead of ousted Prime Minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+      }
+     ],
+     "link": [
+      "Awami League",
+      "Demonstration (protest)",
+      "Blockade",
+      "Highways in Bangladesh",
+      "Khulna Division",
+      "Barisal Division",
+      "Bangladesh",
+      "Prime Minister of Bangladesh",
+      "Sheikh Hasina",
+      "Exile",
+      "India",
+      "Law enforcement in Bangladesh",
+      "Benapole Border Crossing"
+     ],
+     "testo_it": "Circa 15.000 sostenitori dell'Awami League organizzano raduni e bloccano le principali autostrade attraverso il sud-ovest e il centro-sud del Bangladesh prima del previsto ritorno del primo ministro Sheikh Hasina dall'esilio in India, mentre le forze di sicurezza si dispiegano vicino al valico di frontiera Benapole-Petrapole.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "At least four Border Guard Bangladesh personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Bhanga Upazila, Faridpur District.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/crime/faridpur-violence-4-bgb-members-injured-attack-al-activists-bhanga-1643356"
+      }
+     ],
+     "link": [
+      "Border Guard Bangladesh",
+      "Bangladesh Ansar",
+      "Arson",
+      "Awami League",
+      "Bhanga Upazila",
+      "Faridpur District"
+     ],
+     "testo_it": "Almeno quattro membri della Guardia di frontiera del Bangladesh e un membro dell'Ansar sono rimasti feriti e tre veicoli BGB sono stati bruciati durante gli scontri con i sostenitori dell'Awami League che hanno imposto un blocco a Bhanga Upazila, nel distretto di Faridpur.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "Seven Bangladesh Nationalist Party members are injured when masked assailants on speedboats attack their trawler on the Padma River in Harirampur Upazila, Manikganj District.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/crime-justice/news/seven-bnp-men-injured-attack-boat-padma-4369981"
+      }
+     ],
+     "link": [
+      "Bangladesh Nationalist Party",
+      "Motorboat",
+      "Fishing trawler",
+      "Padma River",
+      "Harirampur Upazila",
+      "Manikganj District"
+     ],
+     "testo_it": "Sette membri del Partito Nazionalista del Bangladesh sono feriti quando assalitori mascherati su motoscafi attaccano il loro peschereccio sul fiume Padma a Harirampur Upazila, nel distretto di Manikganj.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "Twenty women are killed in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
+      }
+     ],
+     "link": [
+      "Crowd collapses and crushes",
+      "Bauchi State",
+      "Nigeria",
+      "Food distribution"
+     ],
+     "testo_it": "Venti donne vengono uccise in una folla schiacciata nello Stato di Bauchi, in Nigeria, in mezzo alla distribuzione di cibo. È il secondo evento del genere nel paese in due giorni."
+    },
+    {
+     "testo": "Pakistani security personnel closes an Al Jazeera office in Islamabad following the government's order two days prior to ban its operations in the country amid a dispute over its coverage of an attack by militants on a mining project in Balochistan.",
+     "contesto": [
+      "Censorship in Pakistan"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Reuters via Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage"
+      },
+      {
+       "nome": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
+      }
+     ],
+     "link": [
+      "Pakistan",
+      "Pakistan Armed Forces",
+      "Al Jazeera",
+      "Islamabad",
+      "Government of Pakistan",
+      "2026 Reko Diq mine attack",
+      "Reko Diq Mine",
+      "Balochistan, Pakistan"
+     ],
+     "testo_it": "Il personale di sicurezza pakistano chiude un ufficio di Al Jazeera a Islamabad in seguito all'ordine del governo due giorni prima di vietare le sue operazioni nel paese in mezzo a una disputa sulla copertura di un attacco da parte di militanti su un progetto minerario in Balochistan.",
+     "contesto_it": [
+      "La censura in Pakistan"
+     ]
+    }
+   ]
   },
   {
    "data": "2026-12-25",
    "voci": [
     {
-     "testo": "A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring 10.",
+     "testo": "A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring ten others.",
      "contesto": [
       "Yemeni civil war",
       "2026 Yemen offensives, Houthi–Saudi conflict"
@@ -122,7 +254,7 @@
       "Airstrike",
       "Houthi-controlled territory of Yemen"
      ],
-     "testo_it": "Un attacco aereo della coalizione guidata dai sauditi colpisce una nave che scarica carburante in un porto nel territorio dello Yemen controllato dagli Houthi, uccidendo due persone e ferendone 10.",
+     "testo_it": "Un attacco aereo della coalizione guidata dai sauditi colpisce una nave che scarica carburante in un porto nel territorio dello Yemen controllato dagli Houthi, uccidendo due persone e ferendone altre dieci.",
      "contesto_it": [
       "Guerra civile yemenita",
       "Le offensive yemenite (2026), conflitto Houthi-saudita"
@@ -308,7 +440,26 @@
      ]
     },
     {
-     "testo": "A fire at a retirement home in Porto Belo, Santa Catarina, Brazil, kills at least 13 people and injures seven others.",
+     "testo": "Fifteen people are killed when an air ambulance helicopter of the South Sudan Air Force crashes in Tonj East County, Warrap State, South Sudan.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "ASN",
+       "url": "https://aviation-safety.net/wikibase/589119"
+      }
+     ],
+     "link": [
+      "Air ambulance",
+      "South Sudan Air Force",
+      "Tonj East County",
+      "Warrap (state)",
+      "South Sudan"
+     ],
+     "testo_it": "Quindici persone vengono uccise quando un elicottero ambulanza aerea della South Sudan Air Force si schianta nella contea di Tonj East, Stato di Warrap, Sud Sudan."
+    },
+    {
+     "testo": "A fire at a retirement home in Porto Belo, Santa Catarina, Brazil, kills 14 people and injures seven others.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -323,7 +474,7 @@
       "Santa Catarina (state)",
       "Brazil"
      ],
-     "testo_it": "Un incendio in una casa di riposo a Porto Belo, Santa Catarina, Brasile, uccide almeno 13 persone e ne ferisce altre sette."
+     "testo_it": "Un incendio in una casa di riposo a Porto Belo, Santa Catarina, Brasile, uccide 14 persone e ne ferisce altre sette."
     },
     {
      "testo": "At least eight workers are killed and several others are feared trapped following an explosion at an illicit rat-hole coal mine in East Jaintia Hills district, Meghalaya, India.",
@@ -366,6 +517,39 @@
       "Egypt"
      ],
      "testo_it": "Un edificio residenziale crolla ad Asyut, in Egitto, uccidendo due persone e ferendone altre sei."
+    },
+    {
+     "testo": "Three people are killed in a restaurant fire in Sarajevo, Bosnia and Herzegovina.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Türkiye Today",
+       "url": "https://www.turkiyetoday.com/region/2-turkish-nationals-among-3-killed-in-sarajevo-restaurant-fire-3235239?s=1"
+      }
+     ],
+     "link": [
+      "Sarajevo",
+      "Bosnia and Herzegovina"
+     ],
+     "testo_it": "Tre persone sono state uccise in un incendio in un ristorante a Sarajevo, in Bosnia-Erzegovina."
+    },
+    {
+     "testo": "Ten people are injured in a residential house explosion in Bockau, Saxony, Germany.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Merkur",
+       "url": "https://www.merkur.de/welt/explosionen-an-weihnachten-in-juelich-und-bockau-viele-verletzte-zr-94654128.html"
+      }
+     ],
+     "link": [
+      "Bockau",
+      "Saxony",
+      "Germany"
+     ],
+     "testo_it": "Dieci persone sono rimaste ferite in un'esplosione di una casa residenziale a Bockau, in Sassonia, in Germania."
     },
     {
      "testo": "The South Korean customs service reports that a suspected artificial intelligence-assisted cyberattack on its online customs declaration system may have exposed the personal data of approximately 860,000 travellers.",
@@ -498,7 +682,7 @@
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Times of Israel",
+       "nome": "The Times of Israel",
        "url": "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/"
       }
      ],
@@ -543,29 +727,6 @@
      ]
     },
     {
-     "testo": "Three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria.",
-     "contesto": [
-      "Aftermath of the Syrian civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
-      }
-     ],
-     "link": [
-      "Car bomb",
-      "Mezzeh",
-      "Damascus",
-      "Syria"
-     ],
-     "testo_it": "Tre persone sono morte e altre sette sono rimaste ferite in un autobomba a Mezzeh, Damasco, Siria.",
-     "contesto_it": [
-      "Dopo la guerra civile siriana"
-     ]
-    },
-    {
      "testo": "Over 100 people, including at least 17 police officers, are injured during clashes between Awami League and Bangladesh Nationalist Party supporters, and police in Barguna, Bangladesh, during which over 100 crude bombs are detonated and a district BNP office is set on fire.",
      "contesto": [
       "2026 Bangladesh political violence"
@@ -593,6 +754,78 @@
      "testo_it": "Oltre 100 persone, tra cui almeno 17 agenti di polizia, sono rimaste ferite durante gli scontri tra la Lega Awami e i sostenitori del Partito nazionalista del Bangladesh, e la polizia di Barguna, in Bangladesh, durante i quali oltre 100 bombe grezze sono state fatte esplodere e un ufficio del distretto BNP è stato dato alle fiamme.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "Three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria.",
+     "contesto": [
+      "Aftermath of the Syrian civil war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
+      }
+     ],
+     "link": [
+      "Car bomb",
+      "Mezzeh",
+      "Damascus",
+      "Syria"
+     ],
+     "testo_it": "Tre persone sono morte e altre sette sono rimaste ferite in un autobomba a Mezzeh, Damasco, Siria.",
+     "contesto_it": [
+      "Dopo la guerra civile siriana"
+     ]
+    },
+    {
+     "testo": "At least 56 Chadian soldiers are killed and 145 others are injured in an attack by Boko Haram in the Lake Chad region. The military also reports that more than 200 Boko Haram fighters died and 79 others sustained injuries during the fighting.",
+     "contesto": [
+      "Boko Haram insurgency"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AFP via The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+      }
+     ],
+     "link": [
+      "Chad",
+      "Chadian National Army",
+      "Boko Haram",
+      "Lake Chad"
+     ],
+     "testo_it": "Almeno 56 soldati del Ciad vengono uccisi e altri 145 feriti in un attacco di Boko Haram nella regione del Lago Ciad. L'esercito riferisce anche che più di 200 combattenti di Boko Haram sono morti e altri 79 hanno subito ferite durante i combattimenti.",
+     "contesto_it": [
+      "Insurrezione di Boko Haram"
+     ]
+    },
+    {
+     "testo": "Libya reopens Tripoli International Airport to commercial aviation 12 years after fighting during the country's civil war severely damaged the facility. Prime minister Abdul Hamid Dbeibeh also announces construction of a second airport terminal.",
+     "contesto": [
+      "Libyan crisis"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "DW",
+       "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705"
+      }
+     ],
+     "link": [
+      "Libya",
+      "Tripoli International Airport",
+      "Commercial aviation",
+      "Civil war",
+      "Prime Minister of Libya",
+      "Abdul Hamid Dbeibeh",
+      "Airport terminal"
+     ],
+     "testo_it": "La Libia riapre l'aeroporto internazionale di Tripoli all'aviazione commerciale 12 anni dopo che i combattimenti durante la guerra civile del paese hanno gravemente danneggiato la struttura. Il primo ministro Abdul Hamid Dbeibeh annuncia anche la costruzione di un secondo terminal aeroportuale.",
+     "contesto_it": [
+      "Crisi libica"
      ]
     },
     {
@@ -686,6 +919,34 @@
      ]
     },
     {
+     "testo": "The Seoul High Court in South Korea increases Unification Church leader Hak Ja Han's prison sentence from two years to 28 months for bribery, embezzlement, and illegal political contributions involving former president Yoon Suk Yeol's administration.",
+     "contesto": [
+      "Corruption in South Korea"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/seoul-appeals-court-gives-2-years-4-months-jail-term-unification-church-leader-2026-12-24/"
+      }
+     ],
+     "link": [
+      "Seoul High Court",
+      "South Korea",
+      "Unification Church",
+      "Hak Ja Han",
+      "Bribery",
+      "Embezzlement",
+      "Political party funding",
+      "President of South Korea",
+      "Yoon Suk Yeol"
+     ],
+     "testo_it": "L'Alta Corte di Seoul in Corea del Sud aumenta la pena detentiva del leader della Chiesa dell'Unificazione Hak Ja Han da due anni a 28 mesi per corruzione, appropriazione indebita e contributi politici illegali che coinvolgono l'amministrazione dell'ex presidente Yoon Suk Yeol.",
+     "contesto_it": [
+      "Corruzione in Corea del Sud"
+     ]
+    },
+    {
      "testo": "Nine illegal miners are found shot and killed in Johannesburg, South Africa, with reports of a shootout with police.",
      "contesto": [],
      "categoria": "Law and crime",
@@ -743,7 +1004,7 @@
      "testo_it": "La Corte di Appello Finale di Hong Kong concede a undici attivisti pro-democrazia il permesso di appellarsi alle loro condanne del 2024 per cospirazione per commettere sovversione in relazione al loro coinvolgimento in elezioni primarie non ufficiali nel 2020."
     },
     {
-     "testo": "In Singapore, the personal information of 1.1 million NHG Health customers was accessed without authorisation, including their names, contact details, and National Registration Identity Card numbers.",
+     "testo": "In Singapore, the personal data of 1.1 million NHG Health customers is accessed without authorisation, including their National Registration Identity Card numbers.",
      "contesto": [],
      "categoria": "Law and crime",
      "fonti": [
@@ -754,10 +1015,11 @@
      ],
      "link": [
       "Singapore",
+      "Personal data",
       "NHG Health",
       "National Registration Identity Card"
      ],
-     "testo_it": "A Singapore, le informazioni personali di 1,1 milioni di clienti NHG Health sono state accessibili senza autorizzazione, compresi i loro nomi, i dettagli di contatto e i numeri di carta d'identità di registrazione nazionale."
+     "testo_it": "A Singapore, i dati personali di 1,1 milioni di clienti NHG Health sono accessibili senza autorizzazione, compresi i numeri di carta d'identità di registrazione nazionale."
     }
    ]
   },
