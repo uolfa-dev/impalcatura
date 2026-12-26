@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-26T17:43:59Z",
+ "generato": "2026-12-26T21:58:45Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -97,6 +97,86 @@
    "data": "2026-12-26",
    "voci": [
     {
+     "testo": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and injures 24 other people in Riyadh, Saudi Arabia.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "2026 Yemen offensives, Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+      }
+     ],
+     "link": [
+      "Houthis",
+      "Egypt",
+      "Syria",
+      "Riyadh",
+      "Saudi Arabia"
+     ],
+     "testo_it": "Debris di un missile Houthi intercettato ha ucciso due donne, un egiziano e un siriano, e ferisce altre 24 persone a Riyadh, in Arabia Saudita.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Le offensive yemenite (2026), conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "Seven people are killed and 60 others are injured in a Houthi drone strike on a school in Taiz, Yemen.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "2026 Yemen offensives, Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+      }
+     ],
+     "link": [
+      "Houthis",
+      "Drone warfare",
+      "Taiz",
+      "Yemen"
+     ],
+     "testo_it": "Sette persone sono morte e altre 60 sono rimaste ferite in un attacco di droni Houthi contro una scuola a Taiz, nello Yemen.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Le offensive yemenite (2026), conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "The Israeli Air Force carries out a strike in Beirut, Lebanon, killing a prominent Hezbollah figure.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Lebanon war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+      }
+     ],
+     "link": [
+      "Israeli Air Force",
+      "Beirut",
+      "Lebanon",
+      "Hezbollah"
+     ],
+     "testo_it": "L'aviazione israeliana effettua uno sciopero a Beirut, in Libano, uccidendo una figura di spicco di Hezbollah.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra del Libano (2026)"
+     ]
+    },
+    {
      "testo": "Around 15,000 Awami League supporters stage rallies and block major highways across southwestern and south-central Bangladesh ahead of ousted Prime Minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
      "contesto": [
       "2026 Bangladesh political violence"
@@ -179,8 +259,10 @@
      ]
     },
     {
-     "testo": "Twenty women are killed in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
-     "contesto": [],
+     "testo": "At least 21 people are killed and multiple others are injured in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
+     "contesto": [
+      "2026 Bauchi crowd crush"
+     ],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
@@ -194,7 +276,90 @@
       "Nigeria",
       "Food distribution"
      ],
-     "testo_it": "Venti donne vengono uccise in una folla schiacciata nello Stato di Bauchi, in Nigeria, in mezzo alla distribuzione di cibo. È il secondo evento del genere nel paese in due giorni."
+     "testo_it": "Almeno 21 persone vengono uccise e molte altre ferite in una folla schiacciata nello Stato di Bauchi, in Nigeria, in mezzo alla distribuzione di cibo. È il secondo evento del genere nel paese in due giorni.",
+     "contesto_it": [
+      "Bauchi crowd crush (2026)"
+     ]
+    },
+    {
+     "testo": "The Paraguayan government announces the voluntary evacuation of all 7,500 residents of Alberdi, Ñeembucú Department, as rising Paraguay River levels, caused by rainfall associated with El Niño, threaten to flood the town's only road connection.",
+     "contesto": [
+      "2026–2027 El Niño event"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/paraguay-evacuates-town-7500-amid-floods-linked-el-nino"
+      }
+     ],
+     "link": [
+      "Paraguay",
+      "Government of Paraguay",
+      "Alberdi, Paraguay",
+      "Ñeembucú Department",
+      "Paraguay River",
+      "El Niño–Southern Oscillation"
+     ],
+     "testo_it": "Il governo paraguaiano annuncia l'evacuazione volontaria di tutti i 7.500 residenti di Alberdi, nel dipartimento di Ñeembucú, mentre l'aumento del livello del fiume Paraguay, causato dalle piogge associate a El Niño, minaccia di inondare l'unico collegamento stradale della città.",
+     "contesto_it": [
+      "Evento El Niño (2026-2027)"
+     ]
+    },
+    {
+     "testo": "Seven people are killed in an avalanche and by a falling boulder in Kashmir, India.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "The Standard",
+       "url": "https://www.thestandard.com.hk/world/article/352379/Avalanche-falling-boulder-kill-7-in-Indian-Kashmir-after-heavy-snowfall"
+      }
+     ],
+     "link": [
+      "Avalanche",
+      "Kashmir",
+      "India"
+     ],
+     "testo_it": "Sette persone vengono uccise in una valanga e da un masso cadente nel Kashmir, in India."
+    },
+    {
+     "testo": "Two people are rescued and others are reported missing when an iron bridge over the Neelum River collapses in Neelum District, Azad Kashmir, Pakistan.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "UrduPoint",
+       "url": "https://www.urdupoint.com/en/pakistan/sharda-bridge-collapse-neelum-river-2320896.html"
+      }
+     ],
+     "link": [
+      "Neelum River",
+      "Neelum District",
+      "Azad Kashmir",
+      "Pakistan"
+     ],
+     "testo_it": "Due persone sono state salvate e altre sono scomparse quando un ponte di ferro sul fiume Neelum crolla nel distretto di Neelum, Azad Kashmir, Pakistan."
+    },
+    {
+     "testo": "Four people, three children and a woman, are killed in a stabbing attack at an apartment in St. Petersburg, Florida, United States.",
+     "contesto": [
+      "2026 St. Petersburg, Florida, stabbing"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/"
+      }
+     ],
+     "link": [
+      "St. Petersburg, Florida"
+     ],
+     "testo_it": "Quattro persone, tre bambini e una donna, vengono uccisi in un attacco in un appartamento a San Pietroburgo, in Florida, negli Stati Uniti.",
+     "contesto_it": [
+      "San Pietroburgo (2026), Florida, accoltellamento"
+     ]
     },
     {
      "testo": "Pakistani security personnel closes an Al Jazeera office in Islamabad following the government's order two days prior to ban its operations in the country amid a dispute over its coverage of an attack by militants on a mining project in Balochistan.",
@@ -550,6 +715,24 @@
       "Germany"
      ],
      "testo_it": "Dieci persone sono rimaste ferite in un'esplosione di una casa residenziale a Bockau, in Sassonia, in Germania."
+    },
+    {
+     "testo": "Several people are injured in a large fireworks explosion in Quecholac, Puebla, Mexico.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "CGTN",
+       "url": "https://news.cgtn.com/news/2026-12-26/news-1TbJaeOCAPC/p.html"
+      }
+     ],
+     "link": [
+      "Fireworks",
+      "Quecholac",
+      "Puebla",
+      "Mexico"
+     ],
+     "testo_it": "Diverse persone sono rimaste ferite in una grande esplosione di fuochi d'artificio a Quecholac, Puebla, Messico."
     },
     {
      "testo": "The South Korean customs service reports that a suspected artificial intelligence-assisted cyberattack on its online customs declaration system may have exposed the personal data of approximately 860,000 travellers.",
