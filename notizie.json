@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-25T18:47:37Z",
+ "generato": "2026-12-26T01:16:39Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -91,6 +91,10 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-26",
+   "voci": []
+  },
+  {
    "data": "2026-12-25",
    "voci": [
     {
@@ -139,6 +143,39 @@
      ]
     },
     {
+     "testo": "A local Bangladesh Nationalist Party leader is killed and over 50 others, including MP Sarowar Alamgir, an Upazila Nirbahi Officer, and seven police, are injured in clashes over the reopening of a mosque in Fatikchhari Upazila, Chattogram District, Bangladesh, leading authorities to impose Section 144.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/bnp-leader-killed-ctg-2-mp-among-over-50-hurt-fatikchhari-mosque-clash-section-144"
+      },
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361"
+      }
+     ],
+     "link": [
+      "Bangladesh Nationalist Party",
+      "Member of Parliament (Bangladesh)",
+      "Sarwar Alamgir",
+      "Upazila Nirbahi Officer",
+      "Bangladesh Police",
+      "Mosque",
+      "Fatikchhari Upazila",
+      "Chittagong District",
+      "Bangladesh",
+      "Section 144"
+     ],
+     "testo_it": "Un leader locale del Partito nazionalista del Bangladesh viene ucciso e oltre 50 altri, tra cui il deputato Sarowar Alamgir, un ufficiale di Upazila Nirbahi e sette poliziotti, sono feriti negli scontri per la riapertura di una moschea a Fatikchhari Upazila, distretto di Chattogram, Bangladesh, che ha portato le autorità a imporre la Sezione 144.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
      "testo": "A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens the town of West Melton, burning through 2,300 hectares and destroying homes.",
      "contesto": [
       "Wildfires in 2026",
@@ -165,7 +202,9 @@
     },
     {
      "testo": "Nineteen people are killed and 12 more injured in a crowd crush in Calabar, Nigeria, amid erroneous information circulated about a rice distribution.",
-     "contesto": [],
+     "contesto": [
+      "2026 Calabar crowd crush"
+     ],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
@@ -178,7 +217,10 @@
       "Calabar",
       "Nigeria"
      ],
-     "testo_it": "Diciannove persone vengono uccise e altre 12 ferite in una folla schiacciata a Calabar, in Nigeria, tra informazioni errate circolate su una distribuzione di riso."
+     "testo_it": "Diciannove persone vengono uccise e altre 12 ferite in una folla schiacciata a Calabar, in Nigeria, tra informazioni errate circolate su una distribuzione di riso.",
+     "contesto_it": [
+      "Calabar folla cotta (2026)"
+     ]
     },
     {
      "testo": "A residential building collapses in Asyut, Egypt, killing two people and wounding six more.",
@@ -313,7 +355,7 @@
      "testo": "An unknown suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring several others.",
      "contesto": [
       "Insurgency in Khyber Pakhtunkhwa",
-      "2026 Qambar Khel bombing"
+      "2026 Qambar Khel funeral bombing"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -330,7 +372,7 @@
      "testo_it": "Un kamikaze sconosciuto si fa saltare in aria durante un funerale a Qambar Khel, Khyber Pakhtunkhwa, in Pakistan, uccidendo 27 persone e ferendone molte altre.",
      "contesto_it": [
       "Insurrezione a Khyber Pakhtunkhwa",
-      "Bombardamento di Qambar Khel (2026)"
+      "Attentato funebre di Qambar Khel (2026)"
      ]
     },
     {
@@ -357,6 +399,36 @@
      ]
     },
     {
+     "testo": "Over 100 people, including at least 17 police officers, are injured during clashes between Awami League and Bangladesh Nationalist Party supporters, and police in Barguna, Bangladesh, during which over 100 crude bombs are detonated and a district BNP office is set on fire.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "New Age",
+       "url": "https://www.newagebd.net/post/law-order/328395/17-cops-among-over-100-hurt-as-al-police-bnp-clash-in-barguna"
+      },
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/crime-justice/news/awami-league-activists-clash-bnp-police-barguna-bnp-office-set-fire-4368631"
+      }
+     ],
+     "link": [
+      "Bangladesh Police",
+      "Awami League",
+      "Bangladesh Nationalist Party",
+      "Barguna Sadar Upazila",
+      "Bangladesh",
+      "Improvised explosive device",
+      "Arson"
+     ],
+     "testo_it": "Oltre 100 persone, tra cui almeno 17 agenti di polizia, sono rimaste ferite durante gli scontri tra la Lega Awami e i sostenitori del Partito nazionalista del Bangladesh, e la polizia di Barguna, in Bangladesh, durante i quali oltre 100 bombe grezze sono state fatte esplodere e un ufficio del distretto BNP è stato dato alle fiamme.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
      "testo": "The toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115 people killed and 12 others are missing.",
      "contesto": [
       "2026 Kinshasa floods"
@@ -378,7 +450,7 @@
      ]
     },
     {
-     "testo": "The death toll from a landslide two days ago in San Gaban District, Peru, increases to 64 people.",
+     "testo": "The death toll from a landslide two days ago in San Gaban District, Puno, Peru, increases to 64 people.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -390,9 +462,10 @@
      "link": [
       "Landslide",
       "San Gaban District",
+      "Department of Puno",
       "Peru"
      ],
-     "testo_it": "Il bilancio delle vittime di una frana due giorni fa nel distretto di San Gaban, in Perù, aumenta a 64 persone."
+     "testo_it": "Il bilancio delle vittime di una frana due giorni fa nel distretto di San Gaban, a Puno, in Perù, aumenta a 64 persone."
     },
     {
      "testo": "The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years, for unlawfully entering the Chinese embassy in Tokyo and threatening its diplomats.",
@@ -795,7 +868,7 @@
     {
      "testo": "A vehicle ramming attack involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing 21 injuries. The bus driver involved in the crash was fatally shot by the police around two hours later.",
      "contesto": [
-      "2026 BKE-CTE bus crash"
+      "2026 BKE-CTE bus attack"
      ],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -813,7 +886,7 @@
      ],
      "testo_it": "Un attacco che coinvolge un autobus in fuga danneggia almeno 45 veicoli attraverso la Central e Bukit Timah Expressways a Singapore, causando 21 feriti. L'autista dell'autobus coinvolto nell'incidente è stato ucciso mortalmente dalla polizia circa due ore dopo.",
      "contesto_it": [
-      "BKE-CTE bus crash (2026)"
+      "Attacco bus BKE-CTE (2026)"
      ]
     },
     {
@@ -2334,389 +2407,6 @@
       "AI agent"
      ],
      "testo_it": "Almeno 17 banche del Bangladesh sospendono i servizi bancari digitali tra i timori di attacchi informatici, a seguito di attacchi segnalati su tre banche, una delle quali ha perso 1,3 milioni di Tk (10.400 USD). BGD e-Gov CIRT ha riferito che gli agenti di IA erano stati utilizzati negli attacchi contro il National Data Center e altri sistemi."
-    }
-   ]
-  },
-  {
-   "data": "2026-12-19",
-   "voci": [
-    {
-     "testo": "The Houthis attack three power stations in the Jazan Province, Saudi Arabia, including at Al Madaya.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
-      }
-     ],
-     "link": [
-      "Houthis",
-      "Power station",
-      "Jazan Province",
-      "Saudi Arabia",
-      "Al Madaya"
-     ],
-     "testo_it": "Gli Houthi attaccano tre centrali elettriche nella provincia di Jazan, in Arabia Saudita, anche ad Al Madaya.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "Seven people are killed and 20 others are wounded by Saudi airstrikes in Sanaa, Houthi-controlled Yemen.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
-      }
-     ],
-     "link": [
-      "Saudi-led intervention in the Yemeni civil war",
-      "Sanaa",
-      "Houthi-controlled territory of Yemen"
-     ],
-     "testo_it": "Sette persone vengono uccise e altre 20 sono ferite da attacchi aerei sauditi a Sanaa, Yemen controllato dagli Houthi.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling weapons to the Houthis.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
-      }
-     ],
-     "link": [
-      "Saudi Arabia",
-      "Yemen",
-      "Arms trafficking"
-     ],
-     "testo_it": "L'Arabia Saudita “agisce” contro tre navi nelle acque yemenite accusate di contrabbando di armi agli Houthi.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "Israeli attacks kill eight Palestinians in the Gaza Strip, including a girl and a man who died from wounds sustained the previous night. Three other people are killed in an Israeli strike on a police station in Khan Younis.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Gaza war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via Anadolu Agency",
-       "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
-      },
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
-      }
-     ],
-     "link": [
-      "Israel",
-      "Palestinians",
-      "Gaza Strip",
-      "Palestinian Civil Police Force (Hamas)",
-      "Khan Younis"
-     ],
-     "testo_it": "Gli attacchi israeliani uccidono otto palestinesi nella Striscia di Gaza, tra cui una ragazza e un uomo morto per ferite riportate la notte precedente. Altre tre persone vengono uccise in un attacco israeliano contro una stazione di polizia a Khan Younis.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra di Gaza"
-     ]
-    },
-    {
-     "testo": "Four Pakistani nationals are killed and two others are injured in an attack in Darkas, Sistan and Baluchestan province, Iran.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Insurgency in Sistan and Balochistan"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Dawn",
-       "url": "https://www.dawn.com/news/2052591"
-      }
-     ],
-     "link": [
-      "Pakistanis in Iran",
-      "Darkas",
-      "Sistan and Baluchestan province",
-      "Iran"
-     ],
-     "testo_it": "Quattro cittadini pakistani vengono uccisi e altri due feriti in un attacco a Darkas, nella provincia di Sistan e Baluchestan, in Iran.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Insurrezione in Sistan e Balochistan"
-     ]
-    },
-    {
-     "testo": "Ukrainian drones attack the Rostvertol military helicopter manufacturing plant in Rostov-on-Don, Russia.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Ukrainian drone strikes against Russia during the Russian invasion of Ukraine"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Kyiv Post",
-       "url": "https://www.kyivpost.com/post/93429"
-      }
-     ],
-     "link": [
-      "Armed Forces of Ukraine",
-      "Drone warfare",
-      "Rostvertol",
-      "Military helicopter",
-      "Rostov-on-Don",
-      "Russia"
-     ],
-     "testo_it": "I droni ucraini attaccano lo stabilimento di produzione di elicotteri militari Rostvertol a Rostov-on-Don, in Russia.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Ucraino drone attacchi contro la Russia durante l'invasione russa dell'Ucraina"
-     ]
-    },
-    {
-     "testo": "At least nine people are killed and over 100 others are injured in clashes between Awami League supporters and security forces in Muksudpur Upazila, Gopalganj District, and Rajoir Upazila, Madaripur District, Bangladesh.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
-      },
-      {
-       "nome": "The Hindu",
-       "url": "https://www.thehindu.com/news/international/former-bangladesh-sheikh-hasina-return-updates/article71843878.ece"
-      }
-     ],
-     "link": [
-      "Awami League",
-      "Muksudpur Upazila",
-      "Gopalganj District, Bangladesh",
-      "Rajoir Upazila",
-      "Madaripur District",
-      "Bangladesh"
-     ],
-     "testo_it": "Almeno nove persone sono morte e oltre 100 sono rimaste ferite negli scontri tra i sostenitori dell'Awami League e le forze di sicurezza a Muksudpur Upazila, nel distretto di Gopalganj, e Rajoir Upazila, nel distretto di Madaripur, in Bangladesh.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "At least 15 people are injured in clashes between members of the Bangladesh Nationalist Party and its student wing, Chhatra Dal, in Satkhira District, Bangladesh.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/15-injured-clashes-between-two-groups-over-local-dominance-satkhira-1637786"
-      }
-     ],
-     "link": [
-      "Bangladesh Nationalist Party",
-      "Bangladesh Jatiotabadi Chatra Dal",
-      "Satkhira District",
-      "Bangladesh"
-     ],
-     "testo_it": "Almeno 15 persone sono rimaste ferite negli scontri tra i membri del Partito nazionalista del Bangladesh e la sua ala studentesca, Chhatra Dal, nel distretto di Satkhira, in Bangladesh.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "US intelligence believes Russia's military intelligence service, the GRU, was behind the deadly explosions at the Serbian explosives factory in Barič according to a New York Times report.",
-     "contesto": [
-      "2026 Barič explosions"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The New York Times",
-       "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false"
-      }
-     ],
-     "link": [
-      "GRU (Russian Federation)",
-      "Serbia",
-      "Barič",
-      "New York Times"
-     ],
-     "testo_it": "I servizi segreti statunitensi ritengono che il servizio di intelligence militare russo, il GRU, fosse dietro le esplosioni mortali nella fabbrica di esplosivi serba a Barič, secondo un rapporto del New York Times.",
-     "contesto_it": [
-      "Esplosioni bariche (2026)"
-     ]
-    },
-    {
-     "testo": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
-     "contesto": [
-      "Protests against Gadi Eisenkot"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
-      },
-      {
-       "nome": "Ynet News",
-       "url": "https://www.ynetnews.com/article/r1m3z2ezql"
-      }
-     ],
-     "link": [
-      "Israel Police",
-      "Prime Minister of Israel",
-      "Benjamin Netanyahu",
-      "Tel Aviv",
-      "Israel",
-      "Ayalon Highway",
-      "Arson",
-      "Stone throwing",
-      "Pyrotechnics",
-      "Thirty-eighth government of Israel",
-      "Gadi Eisenkot"
-     ],
-     "testo_it": "Almeno 43 agenti di polizia e 24 manifestanti sono feriti mentre migliaia di sostenitori dell'ex primo ministro Benjamin Netanyahu si scontrano con la polizia di Tel Aviv, Israele, bloccando l'autostrada Ayalon, incendiando un veicolo della polizia e lanciando pietre e pirotecnici durante le proteste contro il nuovo governo dell'attuale primo ministro Gadi Eisenkot.",
-     "contesto_it": [
-      "Proteste contro Gadi Eisenkot"
-     ]
-    },
-    {
-     "testo": "Four people are killed and four others are abducted in two bandit attacks in Lokoja, Kogi State, Nigeria.",
-     "contesto": [
-      "Nigerian bandit conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Punch",
-       "url": "https://punchng.com/gunmen-kill-four-rustle-cattle-in-kogi-community/"
-      },
-      {
-       "nome": "Daily Trust",
-       "url": "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/"
-      }
-     ],
-     "link": [
-      "Lokoja",
-      "Kogi State",
-      "Nigeria"
-     ],
-     "testo_it": "Quattro persone sono state uccise e altre quattro sono state rapite in due attacchi di banditi a Lokoja, nello stato di Kogi, in Nigeria.",
-     "contesto_it": [
-      "Conflitto bandito nigeriano"
-     ]
-    },
-    {
-     "testo": "The death toll from the explosion in a coal mine in Asansol, West Bengal, India, rises to 50, while around eight others are ‌missing. State chief minister Suvendu Adhikari announces that six of ten individuals accused, including the managing director of the private company operating the mine, have been arrested.",
-     "contesto": [
-      "2026 Kulti coal mine disaster"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/"
-      },
-      {
-       "nome": "The Times of India",
-       "url": "https://timesofindia.indiatimes.com/india/missing-cctv-registers-found-cm-suvendu-adhikari-gives-update-as-6-held-in-chinakuri-blast-34-of-42-bodies-out/amp_articleshow/136879282.cms"
-      }
-     ],
-     "link": [
-      "Asansol",
-      "West Bengal",
-      "India",
-      "Chief Minister of West Bengal",
-      "Suvendu Adhikari"
-     ],
-     "testo_it": "Il bilancio delle vittime dell'esplosione in una miniera di carbone ad Asansol, nel Bengala Occidentale, in India, sale a 50, mentre circa altri otto sono dispersi. Il ministro Suvendu Adhikari annuncia che sei dei dieci individui accusati, tra cui l'amministratore delegato della società privata che gestisce la miniera, sono stati arrestati.",
-     "contesto_it": [
-      "Disastro delle miniere di carbone di Kulti (2026)"
-     ]
-    },
-    {
-     "testo": "Five people are killed after a pickup truck crashes into a tree in San Lorenzo, Guimaras, Philippines, while heading to Jordan.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Manila Bulletin",
-       "url": "https://mb.com.ph/2026/12/19/5-killed-in-guimaras-road-crash"
-      }
-     ],
-     "link": [
-      "Pickup truck",
-      "San Lorenzo, Guimaras",
-      "Philippines",
-      "Jordan, Guimaras"
-     ],
-     "testo_it": "Cinque persone vengono uccise dopo che un camioncino si schianta contro un albero a San Lorenzo, Guimaras, nelle Filippine, mentre si dirige in Giordania."
-    },
-    {
-     "testo": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
-     "contesto": [
-      "2026 French civil unrest"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
-      }
-     ],
-     "link": [
-      "France",
-      "Minister of the Interior (France)",
-      "Laurent Nuñez",
-      "Tear gas",
-      "Cost-of-living crisis",
-      "Paris",
-      "Lyon",
-      "Marseille"
-     ],
-     "testo_it": "Il ministro dell'Interno francese Laurent Nuñez annuncia l'arresto di 662 persone e autorizza l'uso di gas lacrimogeni per contenere il costo della vita proteste e rivolte che coinvolgono circa 73.000 manifestanti a Parigi e in altre città come Lione e Marsiglia, tra lo spiegamento di 70.000 personale di sicurezza.",
-     "contesto_it": [
-      "Insurrezioni civili francesi (2026)"
-     ]
     }
    ]
   }
