@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-27T05:56:33Z",
+ "generato": "2026-12-27T13:31:08Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -97,7 +97,33 @@
    "data": "2026-12-27",
    "voci": [
     {
-     "testo": "Serbians vote to elect a president more than two weeks after the Barič explosions. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
+     "testo": "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India. Hasina received a death sentence in absentia for crimes against humanity in 2025.",
+     "contesto": [
+      "Trial of Sheikh Hasina"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+      }
+     ],
+     "link": [
+      "Bangladesh",
+      "Prime Minister of Bangladesh",
+      "Sheikh Hasina",
+      "India",
+      "Capital punishment in Bangladesh",
+      "Trial in absentia",
+      "Crimes against humanity"
+     ],
+     "testo_it": "Il procuratore capo del Bangladesh, Aminul Islam, afferma che le autorità arresteranno l'ex primo ministro Sheikh Hasina se tornerà dall'esilio in India. Hasina ha ricevuto una condanna a morte in contumacia per crimini contro l'umanità nel 2025.",
+     "contesto_it": [
+      "Il processo allo sceicco Hasina"
+     ]
+    },
+    {
+     "testo": "Serbians vote to elect a president. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
      "contesto": [
       "2026 Serbian presidential election"
      ],
@@ -111,7 +137,6 @@
      "link": [
       "Serbia",
       "President of Serbia",
-      "2026 Barič explosions",
       "Student List",
       "Radomir Saičić",
       "Socialist Party of Serbia",
@@ -119,9 +144,34 @@
       "Strength of Serbia Movement",
       "Bogoljub Karić"
      ],
-     "testo_it": "I serbi votano per eleggere un presidente più di due settimane dopo le esplosioni bariche. Ci sono tre candidati al ballottaggio, con il candidato della lista degli studenti Radomir Saičić che affronta sia il leader socialista Ivica Dačić che la forza del leader serbo Bogoljub Karić.",
+     "testo_it": "I serbi votano per eleggere un presidente. Ci sono tre candidati al ballottaggio, con il candidato della lista degli studenti Radomir Saičić che affronta sia il leader socialista Ivica Dačić che il leader della forza della Serbia Bogoljub Karić.",
      "contesto_it": [
       "Elezioni presidenziali in Serbia (2026)"
+     ]
+    },
+    {
+     "testo": "After a meeting with the King of Malaysia, Ibrahim Iskandar of Johor, Barisan Nasional (BN) leader Ahmad Zahid Hamidi announces that BN will comply with the King's order to reverse the resignations of BN ministers from the Cabinet of Malaysia. Additionally, Zahid claims the King announced that the next Malaysian general election should be held no later than June 2027.",
+     "contesto": [
+      "Anwar Ibrahim cabinet"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Free Malaysia Today",
+       "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm"
+      }
+     ],
+     "link": [
+      "King of Malaysia",
+      "Ibrahim Iskandar of Johor",
+      "Barisan Nasional",
+      "Ahmad Zahid Hamidi",
+      "Cabinet of Malaysia",
+      "Next Malaysian general election"
+     ],
+     "testo_it": "Dopo un incontro con il re di Malesia, Ibrahim Iskandar di Johor, il leader di Barisan Nasional (BN) Ahmad Zahid Hamidi annuncia che BN rispetterà l'ordine del re di annullare le dimissioni dei ministri del BN dal Gabinetto della Malesia. Inoltre, Zahid afferma che il re ha annunciato che le prossime elezioni generali malesi dovrebbero tenersi entro il giugno 2027.",
+     "contesto_it": [
+      "Gabinetto di Anwar Ibrahim"
      ]
     }
    ]
@@ -185,7 +235,7 @@
      ]
     },
     {
-     "testo": "An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Hezbollah's chief of staff.",
+     "testo": "An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Mohammad Ali Sharf, Hezbollah's chief of staff.",
      "contesto": [
       "Middle Eastern crisis",
       "2026 Lebanon war"
@@ -206,9 +256,10 @@
       "Airstrike",
       "Beirut",
       "Lebanon",
+      "Mohammad Ali Sharf",
       "Hezbollah"
      ],
-     "testo_it": "Un attacco aereo dell'aviazione israeliana a sud di Beirut, in Libano, uccide il capo di stato maggiore di Hezbollah.",
+     "testo_it": "Un attacco aereo dell'aviazione israeliana a sud di Beirut, in Libano, uccide Mohammad Ali Sharf, capo dello staff di Hezbollah.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra del Libano (2026)"
@@ -2088,7 +2139,7 @@
      "contesto": [
       "Impact of the COVID-19 pandemic on cinema"
      ],
-     "categoria": "Arts and culture Clint Eastwood dies at 96",
+     "categoria": "Arts and culture",
      "fonti": [
       {
        "nome": "Axios",
