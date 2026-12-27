@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-26T21:58:45Z",
+ "generato": "2026-12-27T05:56:33Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -94,6 +94,39 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-27",
+   "voci": [
+    {
+     "testo": "Serbians vote to elect a president more than two weeks after the Barič explosions. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
+     "contesto": [
+      "2026 Serbian presidential election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AFP via RTÉ",
+       "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/"
+      }
+     ],
+     "link": [
+      "Serbia",
+      "President of Serbia",
+      "2026 Barič explosions",
+      "Student List",
+      "Radomir Saičić",
+      "Socialist Party of Serbia",
+      "Ivica Dačić",
+      "Strength of Serbia Movement",
+      "Bogoljub Karić"
+     ],
+     "testo_it": "I serbi votano per eleggere un presidente più di due settimane dopo le esplosioni bariche. Ci sono tre candidati al ballottaggio, con il candidato della lista degli studenti Radomir Saičić che affronta sia il leader socialista Ivica Dačić che la forza del leader serbo Bogoljub Karić.",
+     "contesto_it": [
+      "Elezioni presidenziali in Serbia (2026)"
+     ]
+    }
+   ]
+  },
+  {
    "data": "2026-12-26",
    "voci": [
     {
@@ -152,7 +185,7 @@
      ]
     },
     {
-     "testo": "The Israeli Air Force carries out a strike in Beirut, Lebanon, killing a prominent Hezbollah figure.",
+     "testo": "An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Hezbollah's chief of staff.",
      "contesto": [
       "Middle Eastern crisis",
       "2026 Lebanon war"
@@ -162,22 +195,56 @@
       {
        "nome": "Reuters",
        "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+      },
+      {
+       "nome": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
       }
      ],
      "link": [
       "Israeli Air Force",
+      "Airstrike",
       "Beirut",
       "Lebanon",
       "Hezbollah"
      ],
-     "testo_it": "L'aviazione israeliana effettua uno sciopero a Beirut, in Libano, uccidendo una figura di spicco di Hezbollah.",
+     "testo_it": "Un attacco aereo dell'aviazione israeliana a sud di Beirut, in Libano, uccide il capo di stato maggiore di Hezbollah.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra del Libano (2026)"
      ]
     },
     {
-     "testo": "Around 15,000 Awami League supporters stage rallies and block major highways across southwestern and south-central Bangladesh ahead of ousted Prime Minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
+     "testo": "Five people are killed and more than 20 others are injured from renewed Russian attacks across the Ukrainian cities of Kyiv, Sloviansk, and Zaporizhzhia, following the expiration of a United States-mediated Christmas ceasefire.",
+     "contesto": [
+      "Russo-Ukrainian war",
+      "Kyiv strikes, Zaporizhzhia strikes"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "ABC News",
+       "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
+      }
+     ],
+     "link": [
+      "Russian Armed Forces",
+      "Ukraine",
+      "Kyiv",
+      "Sloviansk",
+      "Zaporizhzhia",
+      "United States",
+      "United States and the Russo-Ukrainian war",
+      "2026–2027 Christmas/New Year Russo-Ukrainian ceasefires"
+     ],
+     "testo_it": "Cinque persone vengono uccise e più di altri 20 sono feriti da rinnovati attacchi russi nelle città ucraine di Kiev, Sloviansk e Zaporizhzhia, dopo la scadenza di un cessate il fuoco di Natale mediato dagli Stati Uniti.",
+     "contesto_it": [
+      "Guerra russo-ucraina",
+      "Scioperi di Kiev, scioperi di Zaporizhzhia"
+     ]
+    },
+    {
+     "testo": "Around 15,000 Awami League supporters stage rallies and block major highways across southwestern and south-central Bangladesh ahead of ousted prime minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -209,7 +276,7 @@
      ]
     },
     {
-     "testo": "At least four Border Guard Bangladesh personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Bhanga Upazila, Faridpur District.",
+     "testo": "At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Bhanga Upazila, Faridpur District.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -228,7 +295,7 @@
       "Bhanga Upazila",
       "Faridpur District"
      ],
-     "testo_it": "Almeno quattro membri della Guardia di frontiera del Bangladesh e un membro dell'Ansar sono rimasti feriti e tre veicoli BGB sono stati bruciati durante gli scontri con i sostenitori dell'Awami League che hanno imposto un blocco a Bhanga Upazila, nel distretto di Faridpur.",
+     "testo_it": "Almeno quattro membri del personale della Guardia di frontiera del Bangladesh (BGB) e un membro dell'Ansar sono rimasti feriti, e tre veicoli BGB sono stati bruciati, durante gli scontri con i sostenitori dell'Awami League che hanno imposto un blocco a Bhanga Upazila, nel distretto di Faridpur.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
      ]
@@ -256,6 +323,64 @@
      "testo_it": "Sette membri del Partito Nazionalista del Bangladesh sono feriti quando assalitori mascherati su motoscafi attaccano il loro peschereccio sul fiume Padma a Harirampur Upazila, nel distretto di Manikganj.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
+     "testo": "The Dominican Republic government seizes 70,000 gallons of fuel from the Comoros Islands-flagged merchant vessel Grace docked in Bajos de Haina, on the suspicion that it was bound for Cuba.",
+     "contesto": [
+      "2026 United States fuel blockade on Cuba"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4"
+      }
+     ],
+     "link": [
+      "Dominican Republic",
+      "Government of the Dominican Republic",
+      "Gallon",
+      "Comoros Islands",
+      "Merchant vessel",
+      "Bajos de Haina",
+      "Cuba"
+     ],
+     "testo_it": "Il governo della Repubblica Dominicana sequestra 70.000 galloni di carburante dalla nave mercantile battente bandiera delle Comore Grace attraccata a Bajos de Haina, con il sospetto che fosse diretta a Cuba.",
+     "contesto_it": [
+      "Blocco del carburante degli Stati Uniti su Cuba (2026)"
+     ]
+    },
+    {
+     "testo": "Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and blockade roads with rubble from South Beirut caused by Israeli airstrikes.",
+     "contesto": [
+      "2026 Lebanese protests"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
+      }
+     ],
+     "link": [
+      "Flight cancellation and delay",
+      "Beirut–Rafic Hariri International Airport",
+      "Hezbollah",
+      "Sit-in",
+      "Blockade",
+      "Rubble",
+      "South Beirut",
+      "Israel",
+      "Airstrike"
+     ],
+     "testo_it": "Oltre 30 voli vengono cancellati all'aeroporto internazionale Hariri di Beirut-Rafic mentre i sostenitori di Hezbollah mettono in scena le loro strade più lunghe e bloccano le macerie di Beirut meridionale causate da attacchi aerei israeliani.",
+     "contesto_it": [
+      "Proteste libanesi (2026)"
      ]
     },
     {
@@ -307,10 +432,35 @@
      ]
     },
     {
-     "testo": "Seven people are killed in an avalanche and by a falling boulder in Kashmir, India.",
+     "testo": "The Democratic Republic of the Congo's health ministry reports that the death toll has surpassed 7,000 people, confirming 7,021 deaths among the 13,946 confirmed cases.",
+     "contesto": [
+      "2026 Ebola epidemic"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+      }
+     ],
+     "link": [
+      "Democratic Republic of the Congo",
+      "Ministry of Public Health (Democratic Republic of the Congo)"
+     ],
+     "testo_it": "Il Ministero della Salute della Repubblica Democratica del Congo riferisce che il bilancio delle vittime ha superato le 7.000 persone, confermando 7.021 morti tra i 1.946 casi confermati.",
+     "contesto_it": [
+      "Epidemia di Ebola (2026)"
+     ]
+    },
+    {
+     "testo": "Seven people are killed in an avalanche and by a falling boulder in Jammu and Kashmir, India.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
+      {
+       "nome": "The Hindu",
+       "url": "https://www.thehindu.com/news/national/ladakh/several-people-dead-and-many-rescued-following-avalanche-in-ladakh/article71858625.ece"
+      },
       {
        "nome": "The Standard",
        "url": "https://www.thestandard.com.hk/world/article/352379/Avalanche-falling-boulder-kill-7-in-Indian-Kashmir-after-heavy-snowfall"
@@ -318,10 +468,10 @@
      ],
      "link": [
       "Avalanche",
-      "Kashmir",
+      "Jammu and Kashmir (union territory)",
       "India"
      ],
-     "testo_it": "Sette persone vengono uccise in una valanga e da un masso cadente nel Kashmir, in India."
+     "testo_it": "Sette persone vengono uccise in una valanga e da un masso cadente nel Jammu e Kashmir, in India."
     },
     {
      "testo": "Two people are rescued and others are reported missing when an iron bridge over the Neelum River collapses in Neelum District, Azad Kashmir, Pakistan.",
@@ -342,21 +492,27 @@
      "testo_it": "Due persone sono state salvate e altre sono scomparse quando un ponte di ferro sul fiume Neelum crolla nel distretto di Neelum, Azad Kashmir, Pakistan."
     },
     {
-     "testo": "Four people, three children and a woman, are killed in a stabbing attack at an apartment in St. Petersburg, Florida, United States.",
+     "testo": "Three children and a woman are killed in a stabbing attack at an apartment in St. Petersburg, Florida, United States.",
      "contesto": [
       "2026 St. Petersburg, Florida, stabbing"
      ],
      "categoria": "Law and crime",
      "fonti": [
       {
+       "nome": "AP",
+       "url": "https://apnews.com/article/florida-st-petersburg-stabbing-murder-family-4bed26151c7526eab594d798db4621fc"
+      },
+      {
        "nome": "Reuters",
        "url": "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/"
       }
      ],
      "link": [
-      "St. Petersburg, Florida"
+      "St. Petersburg, Florida",
+      "Florida",
+      "United States"
      ],
-     "testo_it": "Quattro persone, tre bambini e una donna, vengono uccisi in un attacco in un appartamento a San Pietroburgo, in Florida, negli Stati Uniti.",
+     "testo_it": "Tre bambini e una donna vengono uccisi in un attacco in un appartamento a San Pietroburgo, Florida, Stati Uniti.",
      "contesto_it": [
       "San Pietroburgo (2026), Florida, accoltellamento"
      ]
@@ -369,8 +525,8 @@
      "categoria": "Politics and elections",
      "fonti": [
       {
-       "nome": "Reuters via Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage"
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
       },
       {
        "nome": "The New York Times",
@@ -1932,7 +2088,7 @@
      "contesto": [
       "Impact of the COVID-19 pandemic on cinema"
      ],
-     "categoria": "Arts and culture",
+     "categoria": "Arts and culture Clint Eastwood dies at 96",
      "fonti": [
       {
        "nome": "Axios",
@@ -2701,359 +2857,6 @@
       "Booster (rocketry)"
      ],
      "testo_it": "SpaceX Starship lancia il volo 16 dal porto spaziale di Boca Chica in Texas, negli Stati Uniti, e recupera con successo il booster con la cattura della torre di atterraggio propulsiva, con una cattura prevista il giorno successivo."
-    }
-   ]
-  },
-  {
-   "data": "2026-12-20",
-   "voci": [
-    {
-     "testo": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Gaza war",
-      "Israeli bombing of the Gaza Strip"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
-      }
-     ],
-     "link": [
-      "Palestinians",
-      "Israel",
-      "Gaza Strip"
-     ],
-     "testo_it": "Cinque palestinesi vengono uccisi nei bombardamenti israeliani su aree della Striscia di Gaza, in violazione dell'accordo di cessate il fuoco firmato nell'ottobre 2025.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra di Gaza",
-      "Bombardamento israeliano della Striscia di Gaza"
-     ]
-    },
-    {
-     "testo": "The Houthis attack a liquefied petroleum gas company in Jeddah, Saudi Arabia.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The New Arab",
-       "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah"
-      }
-     ],
-     "link": [
-      "Houthis",
-      "Liquefied petroleum gas",
-      "Jeddah",
-      "Saudi Arabia"
-     ],
-     "testo_it": "Gli Houthi attaccano una compagnia di gas di petrolio liquefatto a Jeddah, in Arabia Saudita.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "Saudi airstrikes kill four people in Hodeidah Governorate and one person in Sanaa, Houthi-controlled Yemen.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The New Arab",
-       "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah"
-      }
-     ],
-     "link": [
-      "Saudi-led intervention in the Yemeni civil war",
-      "Hodeidah Governorate",
-      "Sanaa",
-      "Houthi-controlled territory of Yemen",
-      "Yemen"
-     ],
-     "testo_it": "Gli attacchi aerei sauditi uccidono quattro persone nel Governatorato di Hodeidah e una persona a Sanaa, Yemen controllato dagli Houthi.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "Two people are killed in a car bombing in Safadasht, Tehran province, Iran. Iranian and Israeli media describe the bombing as a targeted assassination of researchers related to the Iranian nuclear program.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via L'Orient Today",
-       "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
-      },
-      {
-       "nome": "The Jerusalem Post",
-       "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
-      }
-     ],
-     "link": [
-      "Car bombing",
-      "Safadasht",
-      "Tehran province",
-      "Iran",
-      "Mass media in Iran",
-      "Mass media in Israel",
-      "Assassination",
-      "Nuclear program of Iran"
-     ],
-     "testo_it": "Due persone vengono uccise in un autobomba a Safadasht, nella provincia di Teheran, in Iran. I media iraniani e israeliani descrivono il bombardamento come un assassinio mirato di ricercatori legati al programma nucleare iraniano.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)"
-     ]
-    },
-    {
-     "testo": "One person is killed and 23 others are injured in a shooting shortly after a Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Lebanon war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
-      }
-     ],
-     "link": [
-      "Hezbollah",
-      "Disarmament of Hezbollah",
-      "Beirut",
-      "Lebanon",
-      "Lebanese Armed Forces"
-     ],
-     "testo_it": "Una persona viene uccisa e altre 23 sono ferite in una sparatoria poco dopo una protesta anti-governativa organizzata da Hezbollah contro i piani per il disarmo di Hezbollah a Beirut, in Libano.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra del Libano (2026)"
-     ]
-    },
-    {
-     "testo": "Five people are killed and twelve others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Zaporizhzhia strikes"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Ukrainska Pravda",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
-      }
-     ],
-     "link": [
-      "Unmanned Systems Forces of Russia",
-      "Drone attacks",
-      "Zaporizhzhia",
-      "Ukraine"
-     ],
-     "testo_it": "Cinque persone vengono uccise e altre dodici ferite in diversi attacchi di droni russi a Zaporizhzhia, in Ucraina.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Zaporizhzhia scioperi"
-     ]
-    },
-    {
-     "testo": "Rebel forces allied with former president Joseph Kabila seize the town of Sange in South Kivu, Democratic Republic of the Congo, following heavy clashes with government forces and pro-government militia groups.",
-     "contesto": [
-      "Kivu conflict",
-      "M23 campaign"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8"
-      }
-     ],
-     "link": [
-      "Front for the Refoundation of the Nation",
-      "President of the Democratic Republic of the Congo",
-      "Joseph Kabila",
-      "South Kivu",
-      "Democratic Republic of the Congo",
-      "Armed Forces of the Democratic Republic of the Congo",
-      "Wazalendo"
-     ],
-     "testo_it": "Le forze ribelli alleate con l'ex presidente Joseph Kabila sequestrano la città di Sange nel Sud Kivu, nella Repubblica Democratica del Congo, a seguito di pesanti scontri con le forze governative e gruppi di miliziani filo-governativi.",
-     "contesto_it": [
-      "Conflitto Kivu",
-      "Campagna M23"
-     ]
-    },
-    {
-     "testo": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
-      }
-     ],
-     "link": [
-      "Border Guard Bangladesh",
-      "Bangladesh",
-      "Platoon",
-      "Districts of Bangladesh",
-      "Prime Minister of Bangladesh",
-      "Sheikh Hasina",
-      "India"
-     ],
-     "testo_it": "La Guardia di frontiera del Bangladesh schiera 132 plotoni in nove distretti in mezzo a proteste mortali a sostegno del previsto ritorno dell'ex primo ministro Sheikh Hasina dall'India.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of the American video game Grand Theft Auto VI in the country, joining Iraq in doing so.",
-     "contesto": [
-      "Censorship in Iran"
-     ],
-     "categoria": "Arts and culture",
-     "fonti": [
-      {
-       "nome": "CNN",
-       "url": "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl"
-      }
-     ],
-     "link": [
-      "Iran Computer and Video Games Foundation",
-      "Iran",
-      "Video games in the United States",
-      "Grand Theft Auto VI",
-      "Iraq"
-     ],
-     "testo_it": "La Iranian Computer and Video Games Foundation annuncia che l'Iran ha vietato la vendita del videogioco americano Grand Theft Auto VI nel paese, unendosi così all'Iraq.",
-     "contesto_it": [
-      "La censura in Iran"
-     ]
-    },
-    {
-     "testo": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "The Tribune",
-       "url": "https://www.tribuneindia.com/news/india/9-dead-after-fire-breaks-out-at-furniture-warehouse-in-gujarats-surat/"
-      }
-     ],
-     "link": [
-      "Surat",
-      "Gujarat",
-      "India"
-     ],
-     "testo_it": "Nove persone vengono uccise e un vigile del fuoco viene ferito in un incendio in un magazzino a Surat, Gujarat, India."
-    },
-    {
-     "testo": "Nine people are killed when a SUV collides with a truck on N2 in uPhongolo Local Municipality, KwaZulu-Natal, South Africa.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "SA News",
-       "url": "https://www.sanews.gov.za/south-africa/nine-family-members-killed-horrific-n2-crash"
-      }
-     ],
-     "link": [
-      "N2 (South Africa)",
-      "UPhongolo Local Municipality",
-      "KwaZulu-Natal",
-      "South Africa"
-     ],
-     "testo_it": "Nove persone vengono uccise quando un SUV si scontra con un camion sulla N2 nella municipalità locale di uPhongolo, KwaZulu-Natal, in Sudafrica."
-    },
-    {
-     "testo": "Three people are killed and nine others are injured in a three car collision on Autostrada A4 near Brescia, Lombardy, Italy.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "La Repubblica",
-       "url": "https://milano.repubblica.it/en/news/2026/12/20/news/brescia_van_crashes_into_stationary_lorry_on_the_a4_three_dead_and_nine_injured-425812360/"
-      }
-     ],
-     "link": [
-      "Autostrada A4 (Italy)",
-      "Brescia",
-      "Lombardy",
-      "Italy"
-     ],
-     "testo_it": "Tre persone sono morte e altre nove sono rimaste ferite in un incidente stradale su Autostrada A4 vicino a Brescia, Lombardia, Italia."
-    },
-    {
-     "testo": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed fourteen.",
-     "contesto": [
-      "Capital punishment in Jordan"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Asharq Al-Awsat",
-       "url": "https://english.aawsat.com/arab-world/5354754-jordan-hangs-nine-convicted-terrorism-offenses"
-      }
-     ],
-     "link": [
-      "Jordan",
-      "Capital punishment",
-      "2026 Amman stabbing",
-      "Sri Lankan embassy",
-      "Amman",
-      "2026 Karak church shooting",
-      "Hamoud, Karak",
-      "2016 Karak attack",
-      "Al-Karak"
-     ],
-     "testo_it": "La Giordania giustizia nove prigionieri condannati per reati di terrorismo, tra cui l'autore di un accoltellamento all'ambasciata dello Sri Lanka ad Amman che ha ucciso un ufficiale di sicurezza a novembre, i tre autori di una sparatoria in una chiesa ad Hamoud che ha ucciso dieci persone in ottobre e due autori in un attacco del 2016 ad Al-Karak che ha ucciso quattordici.",
-     "contesto_it": [
-      "La pena di morte in Giordania"
-     ]
-    },
-    {
-     "testo": "At least 17 Bangladeshi banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million (US$10,400). BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "The Financial Express",
-       "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
-      },
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/technology/news/cyber-threats-put-banks-alert-4365536"
-      }
-     ],
-     "link": [
-      "Banking in Bangladesh",
-      "Digital banking",
-      "Cyberattack",
-      "Bangladeshi taka",
-      "BGD e-Gov CIRT",
-      "AI agent"
-     ],
-     "testo_it": "Almeno 17 banche del Bangladesh sospendono i servizi bancari digitali tra i timori di attacchi informatici, a seguito di attacchi segnalati su tre banche, una delle quali ha perso 1,3 milioni di Tk (10.400 USD). BGD e-Gov CIRT ha riferito che gli agenti di IA erano stati utilizzati negli attacchi contro il National Data Center e altri sistemi."
     }
    ]
   }
