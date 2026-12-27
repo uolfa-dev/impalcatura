@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-27T13:31:08Z",
+ "generato": "2026-12-27T19:52:17Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -97,6 +97,23 @@
    "data": "2026-12-27",
    "voci": [
     {
+     "testo": "Two are killed and another is injured in a motorcycle accident on the Senai–Desaru Expressway, in Johor, Malaysia.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "CNA",
+       "url": "https://www.channelnewsasia.com/singapore/motorcycle-accident-singaporean-woman-senai-desaru-6738381"
+      }
+     ],
+     "link": [
+      "Senai–Desaru Expressway",
+      "Johor",
+      "Malaysia"
+     ],
+     "testo_it": "Due sono stati uccisi e un altro è rimasto ferito in un incidente motociclistico sulla Senai-Desaru Expressway, a Johor, in Malesia."
+    },
+    {
      "testo": "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India. Hasina received a death sentence in absentia for crimes against humanity in 2025.",
      "contesto": [
       "Trial of Sheikh Hasina"
@@ -130,8 +147,12 @@
      "categoria": "Politics and elections",
      "fonti": [
       {
-       "nome": "AFP via RTÉ",
-       "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/"
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
       }
      ],
      "link": [
@@ -150,29 +171,77 @@
      ]
     },
     {
-     "testo": "After a meeting with the King of Malaysia, Ibrahim Iskandar of Johor, Barisan Nasional (BN) leader Ahmad Zahid Hamidi announces that BN will comply with the King's order to reverse the resignations of BN ministers from the Cabinet of Malaysia. Additionally, Zahid claims the King announced that the next Malaysian general election should be held no later than June 2027.",
+     "testo": "The Haitian electoral commission approves 19 of 33 applicants for the 2027 presidential election, excluding former presidents Michel Martelly and Jocelerme Privert, former first lady Martine Moïse, and former acting prime minister Claude Joseph from its preliminary list.",
      "contesto": [
-      "Anwar Ibrahim cabinet"
+      "2027 Haitian general election"
      ],
      "categoria": "Politics and elections",
      "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/americas/haiti-omits-former-president-candidate-list-2027-presidential-election-2026-12-27/"
+      }
+     ],
+     "link": [
+      "Haiti",
+      "Provisional Electoral Council",
+      "President of Haiti",
+      "Michel Martelly",
+      "Jocelerme Privert",
+      "First Lady of Haiti",
+      "Martine Moïse",
+      "Prime Minister of Haiti",
+      "Claude Joseph"
+     ],
+     "testo_it": "La commissione elettorale haitiana approva 19 dei 33 candidati alle elezioni presidenziali del 2027, escludendo gli ex presidenti Michel Martelly e Jocelerme Privert, l'ex first lady Martine Moïse e l'ex primo ministro Claude Joseph dalla sua lista preliminare.",
+     "contesto_it": [
+      "Elezioni generali in Haiti (2027)"
+     ]
+    },
+    {
+     "testo": "Barisan Nasional (BN) chairperson Ahmad Zahid Hamidi announces that BN's ministers and deputy ministers will remain in Malaysian prime minister Anwar Ibrahim's cabinet in compliance with King Ibrahim Iskandar's directive, following BN's December 21 withdrawal of support.",
+     "contesto": [],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AFP via The Manila Times",
+       "url": "https://www.manilatimes.net/2026/12/27/world/political-coalition-agrees-to-stay-in-malaysian-government/2497880"
+      },
       {
        "nome": "Free Malaysia Today",
        "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm"
       }
      ],
      "link": [
-      "King of Malaysia",
-      "Ibrahim Iskandar of Johor",
       "Barisan Nasional",
       "Ahmad Zahid Hamidi",
-      "Cabinet of Malaysia",
-      "Next Malaysian general election"
+      "Malaysia",
+      "Prime Minister of Malaysia",
+      "Anwar Ibrahim",
+      "Anwar Ibrahim cabinet",
+      "King of Malaysia",
+      "Ibrahim Iskandar of Johor"
      ],
-     "testo_it": "Dopo un incontro con il re di Malesia, Ibrahim Iskandar di Johor, il leader di Barisan Nasional (BN) Ahmad Zahid Hamidi annuncia che BN rispetterà l'ordine del re di annullare le dimissioni dei ministri del BN dal Gabinetto della Malesia. Inoltre, Zahid afferma che il re ha annunciato che le prossime elezioni generali malesi dovrebbero tenersi entro il giugno 2027.",
-     "contesto_it": [
-      "Gabinetto di Anwar Ibrahim"
-     ]
+     "testo_it": "Il presidente di Barisan Nasional (BN) Ahmad Zahid Hamidi annuncia che i ministri e i viceministri di BN rimarranno nel gabinetto del primo ministro malese Anwar Ibrahim in conformità con la direttiva del re Ibrahim Iskandar, in seguito al ritiro del sostegno di BN il 21 dicembre."
+    },
+    {
+     "testo": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following international criticism.",
+     "contesto": [],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AFP via Malay Mail",
+       "url": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651"
+      }
+     ],
+     "link": [
+      "Maldives",
+      "Government of the Maldives",
+      "Christmas",
+      "New Year",
+      "Tourism in the Maldives"
+     ],
+     "testo_it": "Il governo maldiviano inverte le restrizioni sulle celebrazioni di Natale e Capodanno nelle località turistiche a seguito di critiche internazionali."
     }
    ]
   },
@@ -184,7 +253,8 @@
      "contesto": [
       "Middle Eastern crisis",
       "Yemeni civil war",
-      "2026 Yemen offensives, Houthi–Saudi conflict"
+      "2026 Yemen offensives",
+      "Houthi–Saudi conflict"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -204,7 +274,8 @@
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra civile yemenita",
-      "Le offensive yemenite (2026), conflitto Houthi-saudita"
+      "Yemen offensive (2026)",
+      "Conflitto Houthi-saudita"
      ]
     },
     {
@@ -212,7 +283,8 @@
      "contesto": [
       "Middle Eastern crisis",
       "Yemeni civil war",
-      "2026 Yemen offensives, Houthi–Saudi conflict"
+      "2026 Yemen offensives",
+      "Siege of Taiz"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -231,7 +303,35 @@
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra civile yemenita",
-      "Le offensive yemenite (2026), conflitto Houthi-saudita"
+      "Yemen offensive (2026)",
+      "Assedio di Taiz"
+     ]
+    },
+    {
+     "testo": "Shakib Baher al-Aweiwi, a senior Hamas militant who served as a member of the group's leadership bureau in the occupied West Bank command, is assassinated in an Israeli airstrike in Gaza City.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Gaza war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Palestine Chronicle",
+       "url": "https://www.palestinechronicle.com/israel-assassinates-senior-hamas-leader-kills-two-more-palestinians-in-gaza/"
+      }
+     ],
+     "link": [
+      "Hamas",
+      "West Bank",
+      "Assassination",
+      "Israel",
+      "Airstrike",
+      "Gaza City"
+     ],
+     "testo_it": "Shakib Baher al-Aweiwi, un alto militante di Hamas che ha servito come membro dell'ufficio di direzione del gruppo nel comando occupato della Cisgiordania, viene assassinato in un attacco aereo israeliano a Gaza City.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra di Gaza"
      ]
     },
     {
@@ -253,7 +353,6 @@
      ],
      "link": [
       "Israeli Air Force",
-      "Airstrike",
       "Beirut",
       "Lebanon",
       "Mohammad Ali Sharf",
@@ -327,7 +426,7 @@
      ]
     },
     {
-     "testo": "At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Bhanga Upazila, Faridpur District.",
+     "testo": "At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Faridpur District, Bangladesh.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -343,16 +442,16 @@
       "Bangladesh Ansar",
       "Arson",
       "Awami League",
-      "Bhanga Upazila",
-      "Faridpur District"
+      "Faridpur District",
+      "Bangladesh"
      ],
-     "testo_it": "Almeno quattro membri del personale della Guardia di frontiera del Bangladesh (BGB) e un membro dell'Ansar sono rimasti feriti, e tre veicoli BGB sono stati bruciati, durante gli scontri con i sostenitori dell'Awami League che hanno imposto un blocco a Bhanga Upazila, nel distretto di Faridpur.",
+     "testo_it": "Almeno quattro membri del personale della Guardia di frontiera del Bangladesh (BGB) e un membro di Ansar sono rimasti feriti, e tre veicoli BGB sono stati bruciati, durante gli scontri con i sostenitori dell'Awami League che hanno imposto un blocco nel distretto di Faridpur, in Bangladesh.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
      ]
     },
     {
-     "testo": "Seven Bangladesh Nationalist Party members are injured when masked assailants on speedboats attack their trawler on the Padma River in Harirampur Upazila, Manikganj District.",
+     "testo": "Seven Bangladesh Nationalist Party members are injured when masked assailants on speedboats attack their trawler on the Padma River.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -367,11 +466,9 @@
       "Bangladesh Nationalist Party",
       "Motorboat",
       "Fishing trawler",
-      "Padma River",
-      "Harirampur Upazila",
-      "Manikganj District"
+      "Padma River"
      ],
-     "testo_it": "Sette membri del Partito Nazionalista del Bangladesh sono feriti quando assalitori mascherati su motoscafi attaccano il loro peschereccio sul fiume Padma a Harirampur Upazila, nel distretto di Manikganj.",
+     "testo_it": "Sette membri del Partito Nazionalista del Bangladesh sono feriti quando assalitori mascherati su motoscafi attaccano il loro peschereccio sul fiume Padma.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
      ]
@@ -435,6 +532,29 @@
      ]
     },
     {
+     "testo": "At least 21 people are killed and 31 others are injured in a crowd crush during a concert attended by thousands of fans of the rap artist Tiakola in Yaoundé, Cameroon.",
+     "contesto": [
+      "2026 Yaoundé crowd crush"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
+      }
+     ],
+     "link": [
+      "Crowd collapses and crushes",
+      "Tiakola",
+      "Yaoundé",
+      "Cameroon"
+     ],
+     "testo_it": "Almeno 21 persone sono state uccise e 31 altre sono rimaste ferite in una folla durante un concerto a cui hanno partecipato migliaia di fan del rapper Tiakola a Yaoundé, in Camerun.",
+     "contesto_it": [
+      "Frammento della folla di Yaoundé (2026)"
+     ]
+    },
+    {
      "testo": "At least 21 people are killed and multiple others are injured in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
      "contesto": [
       "2026 Bauchi crowd crush"
@@ -443,7 +563,7 @@
      "fonti": [
       {
        "nome": "AP",
-       "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
+       "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o"
       }
      ],
      "link": [
@@ -504,6 +624,22 @@
      ]
     },
     {
+     "testo": "At least 12 people are killed and scores are injured in a crowd crush in Ebonyi State, Nigeria.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Premium Times",
+       "url": "https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html"
+      }
+     ],
+     "link": [
+      "Ebonyi State",
+      "Nigeria"
+     ],
+     "testo_it": "Almeno 12 persone vengono uccise e i punteggi sono feriti in una folla schiacciata nello Stato di Ebonyi, in Nigeria."
+    },
+    {
      "testo": "Seven people are killed in an avalanche and by a falling boulder in Jammu and Kashmir, India.",
      "contesto": [],
      "categoria": "Disasters and accidents",
@@ -543,7 +679,7 @@
      "testo_it": "Due persone sono state salvate e altre sono scomparse quando un ponte di ferro sul fiume Neelum crolla nel distretto di Neelum, Azad Kashmir, Pakistan."
     },
     {
-     "testo": "Three children and a woman are killed in a stabbing attack at an apartment in St. Petersburg, Florida, United States.",
+     "testo": "Three children and a woman are killed, and two more children are injured, in a mass stabbing at an apartment in St. Petersburg, Florida, United States. The perpetrator is arrested.",
      "contesto": [
       "2026 St. Petersburg, Florida, stabbing"
      ],
@@ -559,11 +695,12 @@
       }
      ],
      "link": [
+      "Mass stabbing",
       "St. Petersburg, Florida",
       "Florida",
       "United States"
      ],
-     "testo_it": "Tre bambini e una donna vengono uccisi in un attacco in un appartamento a San Pietroburgo, Florida, Stati Uniti.",
+     "testo_it": "Tre bambini e una donna vengono uccisi, e altri due bambini sono feriti, in un accoltellamento di massa in un appartamento a San Pietroburgo, Florida, Stati Uniti.",
      "contesto_it": [
       "San Pietroburgo (2026), Florida, accoltellamento"
      ]
@@ -605,8 +742,35 @@
    "data": "2026-12-25",
    "voci": [
     {
+     "testo": "Israeli Defense Minister Avigdor Lieberman sets a April 15 deadline for Hamas to disarm.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Gaza war",
+      "Gaza peace plan"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "JNS",
+       "url": "https://www.jns.org/news/israel-news/israel-sets-april-15-date-for-hamas-disarmament-with-idf-prepared-to-act"
+      }
+     ],
+     "link": [
+      "Ministry of Defense (Israel)",
+      "Avigdor Lieberman",
+      "Hamas"
+     ],
+     "testo_it": "Il ministro della Difesa israeliano Avigdor Lieberman stabilisce una scadenza per il disarmo di Hamas il 15 aprile.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra di Gaza",
+      "Piano di pace di Gaza"
+     ]
+    },
+    {
      "testo": "A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring ten others.",
      "contesto": [
+      "Middle Eastern crisis",
       "Yemeni civil war",
       "2026 Yemen offensives, Houthi–Saudi conflict"
      ],
@@ -628,6 +792,7 @@
      ],
      "testo_it": "Un attacco aereo della coalizione guidata dai sauditi colpisce una nave che scarica carburante in un porto nel territorio dello Yemen controllato dagli Houthi, uccidendo due persone e ferendone altre dieci.",
      "contesto_it": [
+      "Crisi del Medio Oriente",
       "Guerra civile yemenita",
       "Le offensive yemenite (2026), conflitto Houthi-saudita"
      ]
