@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-27T19:52:17Z",
+ "generato": "2026-12-28T01:17:16Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -94,24 +94,70 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-28",
+   "voci": []
+  },
+  {
    "data": "2026-12-27",
    "voci": [
     {
-     "testo": "Two are killed and another is injured in a motorcycle accident on the Senai–Desaru Expressway, in Johor, Malaysia.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
+     "testo": "Sudan declares Ethiopia as an aggressor state, stating that units of the Rapid Support Forces had conducted attacks at the Gallabat–Metemma border from Ethiopian territory.",
+     "contesto": [
+      "Sudanese civil war",
+      "2026 Blue Nile campaign"
+     ],
+     "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "CNA",
-       "url": "https://www.channelnewsasia.com/singapore/motorcycle-accident-singaporean-woman-senai-desaru-6738381"
+       "nome": "AFP via Euronews",
+       "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+      },
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+      },
+      {
+       "nome": "NYT",
+       "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
       }
      ],
      "link": [
-      "Senai–Desaru Expressway",
-      "Johor",
-      "Malaysia"
+      "Sudan",
+      "Ethiopia",
+      "Rapid Support Forces",
+      "Gallabat",
+      "Metemma",
+      "Ethiopia–Sudan border"
      ],
-     "testo_it": "Due sono stati uccisi e un altro è rimasto ferito in un incidente motociclistico sulla Senai-Desaru Expressway, a Johor, in Malesia."
+     "testo_it": "Il Sudan dichiara l'Etiopia uno stato aggressore, affermando che le unità delle forze di supporto rapido avevano condotto attacchi al confine Gallabat-Metemma dal territorio etiope.",
+     "contesto_it": [
+      "Guerra civile sudanese",
+      "Campagna Blue Nile (2026)"
+     ]
+    },
+    {
+     "testo": "Three airstrikes are carried out against a building in Dahieh, Beirut, Lebanon. Israeli medias denies responsibility.",
+     "contesto": [
+      "2026 Lebanon war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/9cu07l?update=5282349"
+      }
+     ],
+     "link": [
+      "Airstrike",
+      "Dahieh",
+      "Beirut",
+      "Lebanon",
+      "Israel"
+     ],
+     "testo_it": "Tre attacchi aerei sono effettuati contro un edificio a Dahieh, Beirut, Libano. I media israeliani negano la responsabilità.",
+     "contesto_it": [
+      "Guerra del Libano (2026)"
+     ]
     },
     {
      "testo": "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India. Hasina received a death sentence in absentia for crimes against humanity in 2025.",
@@ -140,6 +186,25 @@
      ]
     },
     {
+     "testo": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following US criticism.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via Malay Mail",
+       "url": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651"
+      }
+     ],
+     "link": [
+      "Maldives",
+      "Government of the Maldives",
+      "Christmas",
+      "New Year",
+      "Tourism in the Maldives"
+     ],
+     "testo_it": "Il governo maldiviano inverte le restrizioni sulle celebrazioni di Natale e Capodanno nelle località turistiche a seguito delle critiche degli Stati Uniti."
+    },
+    {
      "testo": "Serbians vote to elect a president. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
      "contesto": [
       "2026 Serbian presidential election"
@@ -166,6 +231,24 @@
       "Bogoljub Karić"
      ],
      "testo_it": "I serbi votano per eleggere un presidente. Ci sono tre candidati al ballottaggio, con il candidato della lista degli studenti Radomir Saičić che affronta sia il leader socialista Ivica Dačić che il leader della forza della Serbia Bogoljub Karić.",
+     "contesto_it": [
+      "Elezioni presidenziali in Serbia (2026)"
+     ]
+    },
+    {
+     "testo": "Saičić wins the election with at least 85% of the vote, followed by Dačić in second place with under 10% of the vote.",
+     "contesto": [
+      "2026 Serbian presidential election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d"
+      }
+     ],
+     "link": [],
+     "testo_it": "Saičić vince le elezioni con almeno l'85% dei voti, seguito da Dačić al secondo posto con meno del 10% dei voti.",
      "contesto_it": [
       "Elezioni presidenziali in Serbia (2026)"
      ]
@@ -223,25 +306,6 @@
       "Ibrahim Iskandar of Johor"
      ],
      "testo_it": "Il presidente di Barisan Nasional (BN) Ahmad Zahid Hamidi annuncia che i ministri e i viceministri di BN rimarranno nel gabinetto del primo ministro malese Anwar Ibrahim in conformità con la direttiva del re Ibrahim Iskandar, in seguito al ritiro del sostegno di BN il 21 dicembre."
-    },
-    {
-     "testo": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following international criticism.",
-     "contesto": [],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AFP via Malay Mail",
-       "url": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651"
-      }
-     ],
-     "link": [
-      "Maldives",
-      "Government of the Maldives",
-      "Christmas",
-      "New Year",
-      "Tourism in the Maldives"
-     ],
-     "testo_it": "Il governo maldiviano inverte le restrizioni sulle celebrazioni di Natale e Capodanno nelle località turistiche a seguito di critiche internazionali."
     }
    ]
   },
@@ -489,7 +553,7 @@
       "Dominican Republic",
       "Government of the Dominican Republic",
       "Gallon",
-      "Comoros Islands",
+      "Comoros",
       "Merchant vessel",
       "Bajos de Haina",
       "Cuba"
@@ -497,6 +561,37 @@
      "testo_it": "Il governo della Repubblica Dominicana sequestra 70.000 galloni di carburante dalla nave mercantile battente bandiera delle Comore Grace attraccata a Bajos de Haina, con il sospetto che fosse diretta a Cuba.",
      "contesto_it": [
       "Blocco del carburante degli Stati Uniti su Cuba (2026)"
+     ]
+    },
+    {
+     "testo": "At least 123 people are injured, including 37 police officers, during clashes at right-wing anti-government protests against Prime Minister Gadi Eisenkot's coalition in Tel Aviv, Israel, as demonstrators block the Ayalon Highway and burn a Border Police patrol car.",
+     "contesto": [
+      "Protests against the Eisenkot government"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Ynetnews",
+       "url": "https://www.ynetnews.com/article/rkydett117x"
+      }
+     ],
+     "link": [
+      "Israel Police",
+      "Civil disorder",
+      "Right-wing politics",
+      "Prime Minister of Israel",
+      "Gadi Eisenkot",
+      "Thirty-eighth government of Israel",
+      "Tel Aviv",
+      "Israel",
+      "Ayalon Highway",
+      "Arson",
+      "Israel Border Police",
+      "Police car"
+     ],
+     "testo_it": "Almeno 123 persone sono rimaste ferite, tra cui 37 agenti di polizia, durante gli scontri alle proteste anti-governative di destra contro la coalizione del primo ministro Gadi Eisenkot a Tel Aviv, Israele, mentre i manifestanti bloccano l'autostrada Ayalon e bruciano un'auto di pattuglia della polizia di frontiera.",
+     "contesto_it": [
+      "Proteste contro il governo di Eisenkot"
      ]
     },
     {
@@ -2594,485 +2689,6 @@
       "US$"
      ],
      "testo_it": "Il presidente keniano William Ruto firma emendamenti alla legge antidoping del paese per aumentare le sanzioni per la fornitura di sostanze proibite agli atleti a multe di almeno 5 milioni di KSh (US $ 38.300), la reclusione di almeno cinque anni, o entrambi."
-    }
-   ]
-  },
-  {
-   "data": "2026-12-21",
-   "voci": [
-    {
-     "testo": "Four people, including three Iranians, are killed and one was injured in an alleged United States drone strike on a car on Highway 6 in Iraq.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "Iraq in the 2026 Iran war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261222-drone-strike-in-iraq-kills-kataeb-hezbollah-commander-3-iranians"
-      },
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
-      }
-     ],
-     "link": [
-      "Iranians in Iraq",
-      "United States Armed Forces",
-      "Drone warfare",
-      "Highway 6 (Iraq)",
-      "Iraq"
-     ],
-     "testo_it": "Quattro persone, tra cui tre iraniani, vengono uccise e uno è rimasto ferito in un presunto attacco drone degli Stati Uniti su un'auto sulla Highway 6 in Iraq.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "L'Iraq nella guerra del 2026 in Iran"
-     ]
-    },
-    {
-     "testo": "Israeli authorities order Palestinians in the occupied town of 'Anata in the West Bank to demolish eleven homes, including seven where families have lived for years.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Israeli occupation of the West Bank"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes"
-      }
-     ],
-     "link": [
-      "Israel",
-      "Palestinian",
-      "'Anata",
-      "West Bank"
-     ],
-     "testo_it": "Le autorità israeliane ordinano ai palestinesi nella città occupata di 'Anata in Cisgiordania di demolire undici case, tra cui sette in cui le famiglie hanno vissuto per anni.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "L'occupazione israeliana della Cisgiordania"
-     ]
-    },
-    {
-     "testo": "Front for the Refoundation of the Nation rebels renew their advance toward Uvira, South Kivu, Democratic Republic of the Congo, with local sources saying they are less than 30 km (19 mi) from the city.",
-     "contesto": [
-      "Kivu conflict",
-      "M23 campaign"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/"
-      }
-     ],
-     "link": [
-      "Front for the Refoundation of the Nation",
-      "Uvira",
-      "South Kivu",
-      "Democratic Republic of the Congo"
-     ],
-     "testo_it": "Il Fronte per la Rifondazione dei ribelli della Nazione rinnova la loro avanzata verso Uvira, Sud Kivu, Repubblica Democratica del Congo, con fonti locali che affermano di essere a meno di 30 km (19 miglia) dalla città.",
-     "contesto_it": [
-      "Conflitto Kivu",
-      "Campagna M23"
-     ]
-    },
-    {
-     "testo": "Ukrainian forces recapture three villages and 100 square kilometers of territory from Russian-occupied areas of the Donetsk and Luhansk oblasts, as part of the fifth stage of \"Operation Vivaldi\". Ukraine also claims that the operation eliminated more than 5,000 Russian troops.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "2026 Ukrainian counteroffensives § Operation Vivaldi"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Kyiv Independent",
-       "url": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/"
-      }
-     ],
-     "link": [
-      "Armed Forces of Ukraine",
-      "Russian occupation of Ukraine",
-      "Donetsk People's Republic",
-      "Luhansk People's Republic",
-      "Russian Ground Forces"
-     ],
-     "testo_it": "Le forze ucraine riconquistano tre villaggi e 100 chilometri quadrati di territorio dalle aree occupate dalla Russia delle oblast' di Donetsk e Luhansk, come parte della quinta fase dell'operazione Vivaldi.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Controffensiva ucraina  Operazione Vivaldi (2026)"
-     ]
-    },
-    {
-     "testo": "Two people are killed and fourteen others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Zaporizhzhia strikes"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Ukrainska Pravda",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/"
-      }
-     ],
-     "link": [
-      "Unmanned Systems Forces of Russia",
-      "Drone attacks",
-      "Zaporizhzhia",
-      "Ukraine"
-     ],
-     "testo_it": "Due persone sono morte e altre quattordici sono rimaste ferite in diversi attacchi di droni russi a Zaporizhzhia, in Ucraina.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Zaporizhzhia scioperi"
-     ]
-    },
-    {
-     "testo": "The Médecins Sans Frontières condemns a deadly drone attack in Nyala, South Darfur, Sudan, on a crowded market and football pitch that has killed over 43 people, including 10 children.",
-     "contesto": [
-      "Sudanese civil war",
-      "Darfur campaign"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/"
-      },
-      {
-       "nome": "MEO",
-       "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
-      }
-     ],
-     "link": [
-      "Médecins Sans Frontières",
-      "Nyala, Sudan",
-      "South Darfur",
-      "Sudan"
-     ],
-     "testo_it": "I Medici Senza Frontiere condannano un attacco mortale di droni a Nyala, Sud Darfur, Sudan, su un mercato affollato e un campo da calcio che ha ucciso oltre 43 persone, tra cui 10 bambini.",
-     "contesto_it": [
-      "Guerra civile sudanese",
-      "Campagna del Darfur"
-     ]
-    },
-    {
-     "testo": "At least 30 civilians, including children, are killed in an attack by unidentified gunmen in eastern Burkina Faso.",
-     "contesto": [
-      "Terrorism in Burkina Faso"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261224/a8f8f97ca33f4bb4a4a1a6b2529fca4d/c.html"
-      }
-     ],
-     "link": [
-      "Burkina Faso"
-     ],
-     "testo_it": "Almeno 30 civili, tra cui bambini, vengono uccisi in un attacco di uomini armati non identificati nel Burkina Faso orientale.",
-     "contesto_it": [
-      "Terrorismo in Burkina Faso"
-     ]
-    },
-    {
-     "testo": "Forty-three people are killed and 47 others are injured in a gold mine collapse in Nahr Atbara District, Kassala State, Sudan.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Middle East Monitor",
-       "url": "https://www.middleeastmonitor.com/20261222-gold-mine-collapse-kills-43-injures-47-in-eastern-sudan/"
-      }
-     ],
-     "link": [
-      "Gold mining",
-      "Mining accident",
-      "Nahr Atbara District",
-      "Kassala State",
-      "Sudan"
-     ],
-     "testo_it": "Quarantatré persone vengono uccise e altre 47 sono ferite in un crollo della miniera d'oro nel distretto di Nahr Atbara, nello stato di Kassala, in Sudan."
-    },
-    {
-     "testo": "Twenty people, including eight children, are killed in landslides after torrential rains across several neighborhoods in western Kinshasa, Democratic Republic of the Congo.",
-     "contesto": [
-      "2026 Kinshasa floods"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Radio Okapi in French",
-       "url": "https://www.radiookapi.net/2026/12/22/actualite/societe/kinshasa-20-morts-dont-8-enfants-apres-des-eboulements-de-terre-mont"
-      }
-     ],
-     "link": [
-      "Kinshasa",
-      "Democratic Republic of the Congo"
-     ],
-     "testo_it": "Venti persone, tra cui otto bambini, vengono uccise in frane dopo piogge torrenziali in diversi quartieri nella parte occidentale di Kinshasa, nella Repubblica Democratica del Congo.",
-     "contesto_it": [
-      "Allagamenti di Kinshasa (2026)"
-     ]
-    },
-    {
-     "testo": "Nineteen people, including five children, are killed in weekend floods in San Vicente, Manabí Province, Ecuador.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/c8y5542lpp35o"
-      }
-     ],
-     "link": [
-      "San Vicente, Ecuador",
-      "Manabí Province",
-      "Ecuador"
-     ],
-     "testo_it": "Diciannove persone, tra cui cinque bambini, vengono uccise nelle inondazioni del fine settimana a San Vicente, nella provincia di Manabí, in Ecuador."
-    },
-    {
-     "testo": "Sixteen people are killed and nineteen others are injured when a bus collides with a truck on the R36 provincial route in Tzaneen, Limpopo, South Africa.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "SABC News",
-       "url": "https://www.sabcnews.com/sabcnews/ten-of-16-people-killed-in-r36-crash-near-tzaneen-identified/"
-      }
-     ],
-     "link": [
-      "R36 (South Africa)",
-      "Tzaneen",
-      "Limpopo",
-      "South Africa"
-     ],
-     "testo_it": "Sedici persone vengono uccise e diciannove altre rimangono ferite quando un autobus si scontra con un camion sulla rotta provinciale R36 a Tzaneen, Limpopo, Sud Africa."
-    },
-    {
-     "testo": "Twelve people are killed and 31 others are injured when a bus collides with a truck on E 611 road in Sharjah, United Arab Emirates.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12"
-      }
-     ],
-     "link": [
-      "E 611 road (United Arab Emirates)",
-      "Sharjah",
-      "United Arab Emirates"
-     ],
-     "testo_it": "Dodici persone vengono uccise e altre 31 sono ferite quando un autobus si scontra con un camion sulla strada E 611 a Sharjah, negli Emirati Arabi Uniti."
-    },
-    {
-     "testo": "Eight people are killed and 35 others are injured when a bus crashes into several other vehicles and pedestrians in Delhi, India.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "The Hindu",
-       "url": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece"
-      }
-     ],
-     "link": [
-      "Delhi",
-      "India"
-     ],
-     "testo_it": "Otto persone sono rimaste uccise e altre 35 sono rimaste ferite quando un autobus si è schiantato contro diversi altri veicoli e pedoni a Delhi, in India."
-    },
-    {
-     "testo": "Five people are killed and 22 others are injured when a bus overturns on the N1 in Kroonstad, Free State, South Africa.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "SABC News",
-       "url": "https://www.sabcnews.com/sabcnews/free-state-govt-saddened-by-bus-crash-that-claimed-five-lives/"
-      }
-     ],
-     "link": [
-      "N1 (South Africa)",
-      "Kroonstad",
-      "Free State (province)"
-     ],
-     "testo_it": "Cinque persone sono morte e altre 22 sono rimaste ferite quando un autobus si è rovesciato sulla N1 a Kroonstad, nello Stato Libero del Sud Africa."
-    },
-    {
-     "testo": "Five people are killed in floods in Lima Puluh Kota Regency, West Sumatra, Indonesia.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Anadolu Agency",
-       "url": "https://aa.com.tr/en/pg/photo-gallery/flooding-kills-5-in-indonesia-s-west-sumatra/171469"
-      }
-     ],
-     "link": [
-      "Lima Puluh Kota Regency",
-      "West Sumatra",
-      "Indonesia"
-     ],
-     "testo_it": "Cinque persone sono morte in inondazioni a Lima Puluh Kota Regency, West Sumatra, Indonesia."
-    },
-    {
-     "testo": "Two polar bears are shot dead in Iceland following an hours-long search by police and the coast guard. The bears, which are not native to Iceland, were first spotted on the Skagi peninsula and are believed to have reached the country on an ice floe that broke off from Greenland.",
-     "contesto": [],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no"
-      }
-     ],
-     "link": [
-      "Polar bear",
-      "Iceland",
-      "Icelandic Police",
-      "Icelandic Coast Guard",
-      "Skagi",
-      "Peninsula",
-      "Ice floe",
-      "Greenland"
-     ],
-     "testo_it": "Due orsi polari vengono uccisi in Islanda a seguito di una ricerca di ore da parte della polizia e della guardia costiera. Gli orsi, che non sono nativi dell'Islanda, sono stati avvistati per la prima volta sulla penisola di Skagi e si ritiene che abbiano raggiunto il paese su una banchisa di ghiaccio che si è staccata dalla Groenlandia."
-    },
-    {
-     "testo": "Far-right white supremacist and neo-Nazi Payton Gendron, the perpetrator of the 2022 shooting in Buffalo, New York, United States, is convicted of federal hate crimes.",
-     "contesto": [
-      "2022 Buffalo shooting"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting/"
-      }
-     ],
-     "link": [
-      "Far-right politics in the United States",
-      "White supremacy in the United States",
-      "Neo-Nazism in the United States",
-      "Payton Gendron",
-      "2022 Buffalo shooting",
-      "Buffalo, New York",
-      "New York (state)",
-      "United States",
-      "Hate crime laws in the United States"
-     ],
-     "testo_it": "Il suprematista bianco di estrema destra e neonazista Payton Gendron, l'autore della sparatoria del 2022 a Buffalo, New York, Stati Uniti, è condannato per crimini di odio federali.",
-     "contesto_it": [
-      "Tiro al bufalo (2022)"
-     ]
-    },
-    {
-     "testo": "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as vice president to replace Sara Duterte, who was removed from office after being convicted by impeachment over unexplained wealth.",
-     "contesto": [
-      "2026 Philippine vice presidential confirmation"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Rappler",
-       "url": "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/"
-      }
-     ],
-     "link": [
-      "Philippines",
-      "Philippine president",
-      "Bongbong Marcos",
-      "Senate of the Philippines",
-      "President pro tempore of the Senate of the Philippines",
-      "Tito Sotto",
-      "Vice president of the Philippines",
-      "Sara Duterte",
-      "Impeachment trial of Sara Duterte"
-     ],
-     "testo_it": "Il presidente filippino Bongbong Marcos nomina il presidente del Senato pro tempore Tito Sotto come vice presidente in sostituzione di Sara Duterte, che è stata rimossa dall'incarico dopo essere stata condannata per impeachment su ricchezza inspiegabile.",
-     "contesto_it": [
-      "Conferma presidenziale vice filippina (2026)"
-     ]
-    },
-    {
-     "testo": "The Malaysian political coalition Barisan Nasional (BN) withdraws support for the unity government led by Anwar Ibrahim, and announces that all BN ministers and deputy ministers in the Cabinet of Malaysia will resign. BN says that its withdrawal of support is due to an alleged plan by Anwar to remove BN leader Ahmad Zahid Hamidi from the post of Deputy Prime Minister.",
-     "contesto": [
-      "Anwar Ibrahim cabinet"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "The Jakarta Post",
-       "url": "https://www.thejakartapost.com/world/2026/12/21/barisan-nasional-coalition-withdraws-support-for-pm-anwar-ministers-to-resign"
-      }
-     ],
-     "link": [
-      "Malaysia",
-      "Barisan Nasional",
-      "Unity government",
-      "Anwar Ibrahim",
-      "Cabinet of Malaysia",
-      "Ahmad Zahid Hamidi",
-      "Deputy Prime Minister of Malaysia"
-     ],
-     "testo_it": "La coalizione politica malese Barisan Nasional (BN) ritira il sostegno al governo di unità guidato da Anwar Ibrahim e annuncia che tutti i ministri BN e vice ministri del Gabinetto della Malesia si dimetteranno. BN dice che il suo ritiro del sostegno è dovuto a un presunto piano di Anwar per rimuovere il leader BN Ahmad Zahid Hamidi dalla carica di vice primo ministro.",
-     "contesto_it": [
-      "Gabinetto di Anwar Ibrahim"
-     ]
-    },
-    {
-     "testo": "Libyan National Army commander Khalifa Haftar transfers leadership powers to his son, Saddam Haftar.",
-     "contesto": [
-      "Libyan crisis"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/"
-      }
-     ],
-     "link": [
-      "Libyan Arab Armed Forces",
-      "Khalifa Haftar",
-      "Saddam Haftar"
-     ],
-     "testo_it": "Il comandante dell'esercito nazionale libico Khalifa Haftar trasferisce i poteri di comando a suo figlio, Saddam Haftar.",
-     "contesto_it": [
-      "Crisi libica"
-     ]
-    },
-    {
-     "testo": "SpaceX Starship launches Flight 16 from the Boca Chica spaceport in Texas, United States, and successfully recovers the booster by propulsive landing tower catch, with a planned Starship catch the following day.",
-     "contesto": [],
-     "categoria": "Science and technology",
-     "fonti": [
-      {
-       "nome": "Space.com",
-       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
-      }
-     ],
-     "link": [
-      "SpaceX Starship",
-      "Starship flight 16",
-      "Boca Chica, Texas",
-      "Spaceport",
-      "Texas",
-      "Booster (rocketry)"
-     ],
-     "testo_it": "SpaceX Starship lancia il volo 16 dal porto spaziale di Boca Chica in Texas, negli Stati Uniti, e recupera con successo il booster con la cattura della torre di atterraggio propulsiva, con una cattura prevista il giorno successivo."
     }
    ]
   }
