@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-28T11:46:24Z",
+ "generato": "2026-12-28T22:37:05Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -10,7 +10,23 @@
  },
  "itn": [
   {
-   "testo": "Following a stalemate in the Security Council, the General Assembly appoints Catherine Pollard of Guyana as caretaker secretary-general of the United Nations.",
+   "testo": "The United States launches airstrikes against targets in Havana, Cuba.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+    }
+   ],
+   "link": [
+    "2026 United States attack on Cuba",
+    "Havana"
+   ],
+   "testo_it": "Gli Stati Uniti lanciano attacchi aerei contro obiettivi a L'Avana, Cuba."
+  },
+  {
+   "testo": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
@@ -20,12 +36,11 @@
     }
    ],
    "link": [
-    "United Nations General Assembly",
-    "2026 United Nations Secretary-General selection",
     "Catherine Pollard",
+    "2026 United Nations Secretary-General selection",
     "Secretary-General of the United Nations"
    ],
-   "testo_it": "Dopo uno stallo nel Consiglio di Sicurezza, l'Assemblea Generale nomina Catherine Pollard della Guyana come segretaria generale delle Nazioni Unite."
+   "testo_it": "Catherine Pollard della Guyana è nominata segretario generale delle Nazioni Unite a seguito di uno stallo nel Consiglio di sicurezza."
   },
   {
    "testo": "American actor and filmmaker Clint Eastwood dies at the age of 96.",
@@ -60,22 +75,6 @@
     "Gadi Eisenkot"
    ],
    "testo_it": "A seguito della formazione del 38° governo israeliano, le proteste di estrema destra sostenute da Benjamin Netanyahu scoppiano in opposizione al neoeletto primo ministro Gadi Eisenkot."
-  },
-  {
-   "testo": "A coal mine explosion in West Bengal, India, leaves at least 50 people dead.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
-    }
-   ],
-   "link": [
-    "2026 Kulti coal mine disaster",
-    "West Bengal"
-   ],
-   "testo_it": "Un'esplosione di una miniera di carbone nel Bengala occidentale, in India, ha causato la morte di almeno 50 persone."
   }
  ],
  "giorni": [
@@ -83,8 +82,9 @@
    "data": "2026-12-28",
    "voci": [
     {
-     "testo": "The United States launches a military strike on the Port of Havana, Cuba, with President Donald Trump claiming the operation destroyed Cuban offensive drone and missile programs.",
+     "testo": "The United States launches an attack on the Havana Harbor in Havana, Cuba, with U.S. president Donald Trump claiming the operation destroyed Cuban offensive drone and missile programs. One person is injured in the strikes.",
      "contesto": [
+      "2026 Cuban crisis",
       "2026 United States attack on Cuba"
      ],
      "categoria": "Armed conflicts and attacks",
@@ -96,87 +96,201 @@
      ],
      "link": [
       "United States",
-      "Port of Havana",
+      "Havana Harbor",
+      "Havana",
       "Cuba",
       "President of the United States",
       "Donald Trump",
       "Unmanned aerial vehicle",
       "Missile"
      ],
-     "testo_it": "Gli Stati Uniti lanciano un attacco militare sul porto dell'Avana, Cuba, con il presidente Donald Trump che sostiene che l'operazione ha distrutto i programmi di droni e missili offensivi cubani.",
+     "testo_it": "Gli Stati Uniti lanciano un attacco al porto dell'Avana a L'Avana, Cuba, con il presidente degli Stati Uniti Donald Trump che sostiene che l'operazione ha distrutto i programmi di droni e missili offensivi cubani.",
      "contesto_it": [
+      "Crisi cubana (2026)",
       "Attacco degli Stati Uniti a Cuba (2026)"
      ]
     },
     {
-     "testo": "At least seven people are killed and at least 50 others are injured, mostly by gunfire, in clashes between Awami League supporters, Bangladesh Nationalist Party supporters, and law enforcement near the Kalna Bridge in Kashiani Upazila, Gopalganj District, and in Lohagara Upazila, Narail District, Bangladesh, as they attempt to travel to the Benapole Border Crossing.",
+     "testo": "The U.S. Federal Aviation Administration issues restrictions on U.S. aircraft operating in Cuban airspace following the U.S. strikes.",
+     "contesto": [
+      "2026 Cuban crisis",
+      "2026 United States attack on Cuba"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+      }
+     ],
+     "link": [
+      "Federal Aviation Administration",
+      "Airspace"
+     ],
+     "testo_it": "La Federal Aviation Administration degli Stati Uniti limita gli aerei statunitensi che operano nello spazio aereo cubano a seguito degli attacchi statunitensi.",
+     "contesto_it": [
+      "Crisi cubana (2026)",
+      "Attacco degli Stati Uniti a Cuba (2026)"
+     ]
+    },
+    {
+     "testo": "American Airlines and Delta Air Lines cancels flights to Cuba following the U.S. strikes.",
+     "contesto": [
+      "2026 Cuban crisis",
+      "2026 United States attack on Cuba"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "CBS News",
+       "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
+      }
+     ],
+     "link": [
+      "American Airlines",
+      "Delta Air Lines",
+      "Cuba"
+     ],
+     "testo_it": "American Airlines e Delta Air Lines annullano i voli per Cuba a seguito degli scioperi degli Stati Uniti.",
+     "contesto_it": [
+      "Crisi cubana (2026)",
+      "Attacco degli Stati Uniti a Cuba (2026)"
+     ]
+    },
+    {
+     "testo": "Cuba severs diplomatic relations with the United States in response to the attacks, plus expelling U.S. personnel and suspending deportation flights.",
+     "contesto": [
+      "2026 Cuban crisis",
+      "2026 United States attack on Cuba"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Wall Street Journal",
+       "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/cuba-breaks-off-diplomatic-ties-with-the-u-s--4nosE0VapDmhQ2HPNVI9"
+      }
+     ],
+     "link": [
+      "Cuba–United States relations"
+     ],
+     "testo_it": "Cuba taglia le relazioni diplomatiche con gli Stati Uniti in risposta agli attacchi, oltre ad espellere il personale degli Stati Uniti e sospendere i voli di deportazione.",
+     "contesto_it": [
+      "Crisi cubana (2026)",
+      "Attacco degli Stati Uniti a Cuba (2026)"
+     ]
+    },
+    {
+     "testo": "Saudi Arabia intercepts three drones over its airspace fired by the Houthis from the Houthi-controlled territory of Yemen.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest"
+      }
+     ],
+     "link": [
+      "Saudi Arabia",
+      "Houthis",
+      "Houthi-controlled territory of Yemen"
+     ],
+     "testo_it": "L'Arabia Saudita intercetta tre droni sul suo spazio aereo sparato dagli Houthi dal territorio dello Yemen controllato dagli Houthi.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "At least three civilians are killed during fighting in Taiz, Yemen, between the Houthis and Yemen's internationally-recognized government backed by the Saudi-led coalition.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "Siege of Taiz"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest"
+      }
+     ],
+     "link": [
+      "Taiz",
+      "Yemen",
+      "Presidential Leadership Council",
+      "Saudi-led intervention in the Yemeni civil war"
+     ],
+     "testo_it": "Almeno tre civili vengono uccisi durante i combattimenti a Taiz, nello Yemen, tra gli Houthi e il governo riconosciuto a livello internazionale sostenuto dalla coalizione guidata dai sauditi.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Assedio di Taiz"
+     ]
+    },
+    {
+     "testo": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Gaza war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Gulf Times",
+       "url": "https://www.gulf-times.com/article/741062/region/gaza-war-death-toll-reaches-75000-health-ministry"
+      }
+     ],
+     "link": [
+      "Gaza Strip",
+      "Israel",
+      "Israel Defense Forces",
+      "Gaza humanitarian crisis",
+      "Gaza Strip famine"
+     ],
+     "testo_it": "Il ministero della Salute di Gaza riferisce che il numero totale di morti di persone uccise nelle operazioni militari israeliane nella Striscia di Gaza dall'inizio della guerra nel 2023 ha superato le 75.000 persone. Questo numero non include quelli uccisi da freddo, malnutrizione, malattie, maltempo o crolli di edifici.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra di Gaza"
+     ]
+    },
+    {
+     "testo": "At least seven people are killed and over 80 others are injured, mostly by gunfire, in clashes between Awami League supporters, Bangladesh Nationalist Party (BNP) supporters, and law enforcement in Gopalganj and Narail, Bangladesh, as they attempt to travel to the Benapole Border Crossing.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/2-killed-firing-near-kalna-bridge-1645011"
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/crime-justice/news/two-killed-shooting-near-kalna-bridge-amid-awami-league-march-4371646"
       },
       {
-       "nome": "Prothom Alo",
-       "url": "https://en.prothomalo.com/bangladesh/local-news/324vqctjrb"
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/2-killed-firing-near-kalna-bridge-1645011"
       }
      ],
      "link": [
       "Awami League",
       "Bangladesh Nationalist Party",
       "Law enforcement in Bangladesh",
-      "Kalna Bridge",
-      "Kashiani Upazila",
       "Gopalganj District, Bangladesh",
-      "Lohagara Upazila, Narail",
       "Narail District",
       "Bangladesh",
       "Benapole Border Crossing"
      ],
-     "testo_it": "Almeno sette persone vengono uccise e almeno altre 50 sono ferite, per lo più da colpi di arma da fuoco, negli scontri tra i sostenitori dell'Awami League, i sostenitori del Partito Nazionalista del Bangladesh e le forze dell'ordine vicino al ponte di Kalna a Kashiani Upazila, nel distretto di Gopalganj, e a Lohagara Upazila, nel distretto di Narail, in Bangladesh, mentre tentano di recarsi al valico di frontiera di Benapole.",
+     "testo_it": "Almeno sette persone vengono uccise e oltre 80 sono ferite, per lo più da colpi di arma da fuoco, negli scontri tra i sostenitori dell'Awami League, i sostenitori del Partito nazionalista del Bangladesh (BNP) e le forze dell'ordine a Gopalganj e Narail, in Bangladesh, mentre tentano di recarsi al valico di frontiera di Benapole.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
      ]
     },
     {
-     "testo": "At least 10 journalists, including reporters from Agence France-Presse and Channel One, are injured and several television network vehicles are vandalised when armed Bangladesh Nationalist Party and Bangladesh Jamaat-e-Islami supporters attack media personnel near the Benapole Border Crossing in Jessore, Bangladesh.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/least-10-journalists-injured-bnp-activists-attack-jashore-1645176"
-      },
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/news/benapole-deserted-security-restrictions-block-roads-4371616"
-      }
-     ],
-     "link": [
-      "Journalist",
-      "Agence France-Presse",
-      "Channel 1 (Bangladesh)",
-      "Bangladesh Nationalist Party",
-      "Bangladesh Jamaat-e-Islami",
-      "Benapole Border Crossing",
-      "Jashore District",
-      "Bangladesh"
-     ],
-     "testo_it": "Almeno 10 giornalisti, tra cui giornalisti dell'Agence France-Presse e di Channel One, sono rimasti feriti e diversi veicoli della rete televisiva sono stati vandalizzati quando il Partito nazionalista del Bangladesh armato e i sostenitori del Bangladesh Jamaat-e-Islami hanno attaccato il personale dei media vicino al valico di frontiera di Benapole a Jessore, in Bangladesh.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "A residential building collapses in Leverkusen, Germany. Several people are missing.",
-     "contesto": [
-      "2026 Leverkusen building collapse"
-     ],
+     "testo": "A residential building collapses in Leverkusen, Germany, killing two people and wounding others.",
+     "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
@@ -185,84 +299,10 @@
       }
      ],
      "link": [
-      "Leverkusen"
+      "Leverkusen",
+      "Germany"
      ],
-     "testo_it": "Un edificio residenziale crolla a Leverkusen, in Germania. Diverse persone sono scomparse.",
-     "contesto_it": [
-      "Leverkusen crollo dell'edificio (2026)"
-     ]
-    },
-    {
-     "testo": "Ousted Prime Minister of Bangladesh Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ouster, and is denied entry into Bangladesh after waiting at the immigration check post, despite facing a death sentence for her role in the July massacre, and announces she will return to New Delhi.",
-     "contesto": [
-      "Trial of Sheikh Hasina, Bangladesh–India relations"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "The Hindu",
-       "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
-      },
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
-      },
-      {
-       "nome": "The New York Times",
-       "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
-      }
-     ],
-     "link": [
-      "Prime Minister of Bangladesh",
-      "Sheikh Hasina",
-      "Petrapole",
-      "West Bengal",
-      "India",
-      "Resignation of Sheikh Hasina",
-      "Bangladesh",
-      "Capital punishment",
-      "July massacre",
-      "New Delhi"
-     ],
-     "testo_it": "Lo sceicco Hasina arriva al valico di frontiera di Petrapole nel Bengala occidentale, in India, si rivolge ai media per la prima volta dalla sua estromissione nel 2024, e gli viene negato l'ingresso in Bangladesh dopo aver aspettato al posto di controllo dell'immigrazione, nonostante abbia affrontato una condanna a morte per il suo ruolo nel massacro di luglio, e annuncia che tornerà a Nuova Delhi.",
-     "contesto_it": [
-      "Il processo allo sceicco Hasina, relazioni Bangladesh-India"
-     ]
-    },
-    {
-     "testo": "West Bengal Police arrest three men with two pistols and 15 rounds of ammunition in Bongaon, India, after uncovering an alleged plot by a Benapole-based Bangladesh Nationalist Party leader to pay for the assassination of Hasina ahead of her planned return through the Petrapole–Benapole Border Crossing.",
-     "contesto": [
-      "Trial of Sheikh Hasina, Bangladesh–India relations"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "The Hindu",
-       "url": "https://www.thehindu.com/news/international/alleged-bnp-leader-among-three-held-with-firearms-ahead-of-hasinas-planned-bangladesh-return/article71864056.ece"
-      },
-      {
-       "nome": "The Tribune",
-       "url": "https://www.tribuneindia.com/news/world/plot-to-assassinate-sheikh-hasina-busted-3-held-in-west-bengal/"
-      }
-     ],
-     "link": [
-      "West Bengal Police",
-      "Pistol",
-      "Cartridge (firearms)",
-      "Ammunition",
-      "Bongaon",
-      "India",
-      "Benapole",
-      "Bangladesh Nationalist Party",
-      "Contract killing",
-      "Assassination",
-      "Petrapole",
-      "Benapole Border Crossing"
-     ],
-     "testo_it": "La polizia del Bengala Occidentale arresta tre uomini con due pistole e 15 colpi di munizioni a Bongaon, in India, dopo aver scoperto un presunto complotto da parte di un leader del Partito Nazionalista del Bangladesh con sede a Benapole per pagare l'assassinio di Hasina prima del suo previsto ritorno attraverso il valico di frontiera Petrapole-Benapole.",
-     "contesto_it": [
-      "Il processo allo sceicco Hasina, relazioni Bangladesh-India"
-     ]
+     "testo_it": "Un edificio residenziale crolla a Leverkusen, in Germania, uccidendo due persone e ferendone altre."
     },
     {
      "testo": "Japan executes Satoshi Uematsu, convicted of murdering 19 residents of an assisted living facility in Sagamihara, Kanagawa Prefecture, in 2016, and Shozo Nishiyama, convicted of murdering a woman during a robbery in 1992.",
@@ -288,6 +328,76 @@
      "contesto_it": [
       "Pena di morte in Giappone, accoltellamenti di Sagamihara"
      ]
+    },
+    {
+     "testo": "Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ousting, and is denied entry into Bangladesh after waiting at the immigration check post, despite facing a death sentence for her role in the July massacre, and announces she will return to New Delhi.",
+     "contesto": [
+      "Trial of Sheikh Hasina, Bangladesh–India relations"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Hindu",
+       "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
+      },
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+      },
+      {
+       "nome": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+      }
+     ],
+     "link": [
+      "Prime Minister of Bangladesh",
+      "Sheikh Hasina",
+      "Petrapole",
+      "West Bengal",
+      "India",
+      "Resignation of Sheikh Hasina",
+      "Border control",
+      "Capital punishment",
+      "July massacre",
+      "New Delhi"
+     ],
+     "testo_it": "L'ex primo ministro del Bangladesh Sheikh Hasina arriva al valico di frontiera di Petrapole nel Bengala occidentale, in India, si rivolge ai media per la prima volta dalla sua destituzione nel 2024, e gli viene negato l'ingresso in Bangladesh dopo aver aspettato al posto di controllo dell'immigrazione, nonostante abbia affrontato una condanna a morte per il suo ruolo nel massacro di luglio, e annuncia che tornerà a Nuova Delhi.",
+     "contesto_it": [
+      "Il processo allo sceicco Hasina, relazioni Bangladesh-India"
+     ]
+    },
+    {
+     "testo": "West Bengal Police arrest three men with two pistols and 15 rounds of ammunition in Bongaon, India, after uncovering an alleged plot by a Benapole-based BNP leader to pay for the assassination of Hasina ahead of her planned return through the border crossing.",
+     "contesto": [
+      "Trial of Sheikh Hasina, Bangladesh–India relations"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Hindu",
+       "url": "https://www.thehindu.com/news/international/alleged-bnp-leader-among-three-held-with-firearms-ahead-of-hasinas-planned-bangladesh-return/article71864056.ece"
+      },
+      {
+       "nome": "The Tribune",
+       "url": "https://www.tribuneindia.com/news/world/plot-to-assassinate-sheikh-hasina-busted-3-held-in-west-bengal/"
+      }
+     ],
+     "link": [
+      "West Bengal Police",
+      "Pistol",
+      "Cartridge (firearms)",
+      "Ammunition",
+      "Bongaon",
+      "India",
+      "Benapole",
+      "Contract killing",
+      "Assassination",
+      "Benapole Border Crossing"
+     ],
+     "testo_it": "La polizia del Bengala Occidentale arresta tre uomini con due pistole e 15 colpi di munizioni a Bongaon, in India, dopo aver scoperto un presunto complotto da parte di un leader del BNP con sede a Benapole per pagare l'assassinio di Hasina prima del suo previsto ritorno attraverso il valico di frontiera.",
+     "contesto_it": [
+      "Il processo allo sceicco Hasina, relazioni Bangladesh-India"
+     ]
     }
    ]
   },
@@ -295,7 +405,37 @@
    "data": "2026-12-27",
    "voci": [
     {
-     "testo": "At least 18 people are killed near Taiz, Yemen, by a ballistic missile. The Houthis accuse Saudi Arabia of the attack; Yemen's internationally-recognized government accuses the Houthis.",
+     "testo": "A Houthi missile hits a transformer at a power station in Jeddah, Saudi Arabia.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "2026 Yemen offensives",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Middle East Eye",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia"
+      }
+     ],
+     "link": [
+      "Houthi",
+      "Transformer",
+      "Power station",
+      "Jeddah",
+      "Saudi Arabia"
+     ],
+     "testo_it": "Un missile Houthi colpisce un trasformatore in una centrale elettrica a Jeddah, in Arabia Saudita.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Yemen offensive (2026)",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "At least 18 people are killed near Taiz, Yemen, by a ballistic missile. The Houthis accuse Saudi Arabia of the attack, while Yemen's internationally-recognized government accuses the Houthis.",
      "contesto": [
       "Middle Eastern crisis",
       "Yemeni civil war",
@@ -317,11 +457,9 @@
       "Taiz",
       "Yemen",
       "Ballistic missile",
-      "Houthis",
-      "Saudi Arabia",
       "Presidential Leadership Council"
      ],
-     "testo_it": "Almeno 18 persone vengono uccise vicino a Taiz, Yemen, da un missile balistico. Gli Houthi accusano l'Arabia Saudita dell'attacco; il governo dello Yemen riconosciuto a livello internazionale accusa gli Houthi.",
+     "testo_it": "Almeno 18 persone vengono uccise vicino a Taiz, Yemen, da un missile balistico. Gli Houthi accusano l'Arabia Saudita dell'attacco, mentre il governo dello Yemen riconosciuto a livello internazionale accusa gli Houthi.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra civile yemenita",
@@ -330,60 +468,34 @@
      ]
     },
     {
-     "testo": "A Houthi missile hits a transformer at a power station in Jeddah, Saudi Arabia.",
+     "testo": "A general of the Yemeni military is killed in combat while leading troops to break the siege.",
      "contesto": [
       "Middle Eastern crisis",
       "Yemeni civil war",
       "2026 Yemen offensives",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Middle East Eye",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia"
-      }
-     ],
-     "link": [
-      "Transformer",
-      "Jeddah"
-     ],
-     "testo_it": "Un missile Houthi colpisce un trasformatore in una centrale elettrica a Jeddah, in Arabia Saudita.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Yemen offensive (2026)",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "Three airstrikes are carried out against a building in Dahieh, Beirut, Lebanon. Israeli media sources deny responsibility.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Lebanon war"
+      "Siege of Taiz"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
        "nome": "Al Jazeera",
-       "url": "https://aje.news/9cu07l?update=5282349"
+       "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"
       }
      ],
      "link": [
-      "Airstrike",
-      "Dahieh",
-      "Beirut",
-      "Lebanon",
-      "Israel"
+      "General officer",
+      "Yemeni Armed Forces"
      ],
-     "testo_it": "Tre attacchi aerei sono stati effettuati contro un edificio a Dahieh, Beirut, Libano. Fonti dei media israeliani negano la responsabilità.",
+     "testo_it": "Un generale dell'esercito yemenita viene ucciso in combattimento mentre guida le truppe per rompere l'assedio.",
      "contesto_it": [
       "Crisi del Medio Oriente",
-      "Guerra del Libano (2026)"
+      "Guerra civile yemenita",
+      "Yemen offensive (2026)",
+      "Assedio di Taiz"
      ]
     },
     {
-     "testo": "Israel launches airstrikes on Hezbollah infrastructure in the Beqaa Valley, Lebanon, including a building in Nabi Chit.",
+     "testo": "Israel launches airstrikes on Hezbollah infrastructure in the Beqaa Valley, Lebanon, including a building in Al-Nabi Shayth.",
      "contesto": [
       "Middle Eastern crisis",
       "2026 Lebanon war"
@@ -396,10 +508,11 @@
       }
      ],
      "link": [
+      "Hezbollah",
       "Beqaa Valley",
-      "Nabi Chit"
+      "Al-Nabi Shayth"
      ],
-     "testo_it": "Israele lancia attacchi aerei sulle infrastrutture di Hezbollah nella valle di Beqaa, in Libano, tra cui un edificio a Nabi Chit.",
+     "testo_it": "Israele lancia attacchi aerei sulle infrastrutture di Hezbollah nella valle di Beqaa, in Libano, tra cui un edificio ad Al-Nabi Shayth.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra del Libano (2026)"
@@ -441,7 +554,7 @@
      ]
     },
     {
-     "testo": "A Detective Branch sub-inspector is killed and five others, including four police personnel, are critically injured when Awami League activists open fire and detonate bombs at a police patrol in Jessore.",
+     "testo": "A Detective Branch sub-inspector is killed and five others, including four police personnel, are critically injured when Awami League (BAL) activists open fire and detonate bombs at a police patrol in Jessore, Bangladesh.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -459,15 +572,16 @@
       "Awami League",
       "Improvised explosive device",
       "Police patrol",
-      "Jessore"
+      "Jessore",
+      "Bangladesh"
      ],
-     "testo_it": "Un sotto-ispettore della sezione investigativa viene ucciso e altri cinque, tra cui quattro agenti di polizia, sono gravemente feriti quando gli attivisti della Awami League aprono il fuoco e fanno detonare bombe a una pattuglia della polizia a Jessore.",
+     "testo_it": "Un sotto-ispettore della sezione investigativa viene ucciso e altri cinque, tra cui quattro agenti di polizia, sono gravemente feriti quando gli attivisti dell'Awami League (BAL) aprono il fuoco e fanno detonare bombe a una pattuglia della polizia a Jessore, in Bangladesh.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
      ]
     },
     {
-     "testo": "A local Bangladesh Nationalist Party leader is killed and two others are injured when over 200 armed Awami League supporters attack a sit-in protest in Pangsha Upazila, Rajbari District, Bangladesh.",
+     "testo": "A local Bangladesh Nationalist Party leader is killed and two others are injured when over 200 armed BAL supporters attack a sit-in protest in Pangsha Upazila, Rajbari District, Bangladesh.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -480,13 +594,11 @@
      ],
      "link": [
       "Bangladesh Nationalist Party",
-      "Awami League",
       "Sit-in",
       "Pangsha Upazila",
-      "Rajbari District",
-      "Bangladesh"
+      "Rajbari District"
      ],
-     "testo_it": "Un leader locale del Partito Nazionalista del Bangladesh viene ucciso e altri due sono feriti quando oltre 200 sostenitori armati dell'Awami League attaccano una protesta sit-in a Pangsha Upazila, nel distretto di Rajbari, in Bangladesh.",
+     "testo_it": "Un leader locale del Partito nazionalista del Bangladesh viene ucciso e altri due sono feriti quando oltre 200 sostenitori armati della BAL attaccano una protesta sit-in a Pangsha Upazila, nel distretto di Rajbari, in Bangladesh.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
      ]
@@ -517,7 +629,7 @@
      ]
     },
     {
-     "testo": "A mass shooting occurs at a Gurdwara in San Joaquin County, California, United States. Six people are injured and hospitalized, and a suspect is arrested.",
+     "testo": "Six people are injured and hospitalized in a mass shooting at a gurdwara in San Joaquin County, California, United States, with the suspect being arrested.",
      "contesto": [
       "2026 California Sikh temple shooting"
      ],
@@ -539,7 +651,7 @@
       "California",
       "United States"
      ],
-     "testo_it": "Una sparatoria di massa si verifica in un Gurdwara nella contea di San Joaquin, California, Stati Uniti. Sei persone sono ferite e ricoverate in ospedale, e un sospetto viene arrestato.",
+     "testo_it": "Sei persone sono ferite e ricoverate in ospedale in una sparatoria di massa in un gurdwara nella contea di San Joaquin, California, Stati Uniti, con il sospetto arrestato.",
      "contesto_it": [
       "California Sikh tempio di tiro (2026)"
      ]
@@ -557,7 +669,7 @@
       }
      ],
      "link": [
-      "Bangladesh",
+      "Judiciary of Bangladesh",
       "Prime Minister of Bangladesh",
       "Sheikh Hasina",
       "India",
@@ -571,7 +683,7 @@
      ]
     },
     {
-     "testo": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following US criticism.",
+     "testo": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following U.S. criticism.",
      "contesto": [],
      "categoria": "Law and crime",
      "fonti": [
@@ -590,7 +702,7 @@
      "testo_it": "Il governo maldiviano inverte le restrizioni sulle celebrazioni di Natale e Capodanno nelle località turistiche a seguito delle critiche degli Stati Uniti."
     },
     {
-     "testo": "The 5th Lancang–Mekong Cooperation Leaders' Meeting is taking place in Guilin, China.",
+     "testo": "The 5th Lancang–Mekong Cooperation Leaders' Meeting takes place in Guilin, China.",
      "contesto": [],
      "categoria": "International relations",
      "fonti": [
@@ -604,10 +716,10 @@
       "Guilin",
       "China"
      ],
-     "testo_it": "Il quinto incontro dei leader della cooperazione Lancang-Mekong si terrà a Guilin, in Cina."
+     "testo_it": "Il quinto incontro dei leader della cooperazione Lancang-Mekong si svolge a Guilin, in Cina."
     },
     {
-     "testo": "Serbians vote to elect a president. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
+     "testo": "Serbians vote to elect a president between three candidates, Student List candidate Radomir Saičić, Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
      "contesto": [
       "2026 Serbian presidential election"
      ],
@@ -632,13 +744,13 @@
       "Strength of Serbia Movement",
       "Bogoljub Karić"
      ],
-     "testo_it": "I serbi votano per eleggere un presidente. Ci sono tre candidati al ballottaggio, con il candidato della lista degli studenti Radomir Saičić che affronta sia il leader socialista Ivica Dačić che il leader della forza della Serbia Bogoljub Karić.",
+     "testo_it": "I serbi votano per eleggere un presidente tra tre candidati, il candidato alla lista degli studenti Radomir Saičić, il leader socialista Ivica Dačić e il leader serbo Bogoljub Karić.",
      "contesto_it": [
       "Elezioni presidenziali in Serbia (2026)"
      ]
     },
     {
-     "testo": "Saičić wins the election with at least 85% of the vote, followed by Dačić in second place with under 10% of the vote.",
+     "testo": "Student List candidate Radomir Saičić wins the election in a landslide victory with at least 85% of the vote, followed by Dačić in second place with under 10% of the vote.",
      "contesto": [
       "2026 Serbian presidential election"
      ],
@@ -649,8 +761,10 @@
        "url": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d"
       }
      ],
-     "link": [],
-     "testo_it": "Saičić vince le elezioni con almeno l'85% dei voti, seguito da Dačić al secondo posto con meno del 10% dei voti.",
+     "link": [
+      "Landslide victory"
+     ],
+     "testo_it": "Il candidato della lista studentesca Radomir Saičić vince le elezioni con una vittoria schiacciante con almeno l'85% dei voti, seguito da Dačić al secondo posto con meno del 10% dei voti.",
      "contesto_it": [
       "Elezioni presidenziali in Serbia (2026)"
      ]
@@ -774,33 +888,6 @@
      ]
     },
     {
-     "testo": "Shakib Baher al-Aweiwi, a senior Hamas militant who served as a member of the group's leadership bureau in the occupied West Bank command, is assassinated in an Israeli airstrike in Gaza City.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Gaza war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Palestine Chronicle",
-       "url": "https://www.palestinechronicle.com/israel-assassinates-senior-hamas-leader-kills-two-more-palestinians-in-gaza/"
-      }
-     ],
-     "link": [
-      "Hamas",
-      "West Bank",
-      "Assassination",
-      "Israel",
-      "Airstrike",
-      "Gaza City"
-     ],
-     "testo_it": "Shakib Baher al-Aweiwi, un alto militante di Hamas che ha servito come membro dell'ufficio di direzione del gruppo nel comando occupato della Cisgiordania, viene assassinato in un attacco aereo israeliano a Gaza City.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra di Gaza"
-     ]
-    },
-    {
      "testo": "An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Mohammad Ali Sharf, Hezbollah's chief of staff.",
      "contesto": [
       "Middle Eastern crisis",
@@ -828,6 +915,33 @@
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra del Libano (2026)"
+     ]
+    },
+    {
+     "testo": "Shakib Baher al-Aweiwi, a senior Hamas militant who served as a member of the group's leadership bureau in the occupied West Bank command, is assassinated in an Israeli airstrike in Gaza City.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Gaza war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Palestine Chronicle",
+       "url": "https://www.palestinechronicle.com/israel-assassinates-senior-hamas-leader-kills-two-more-palestinians-in-gaza/"
+      }
+     ],
+     "link": [
+      "Hamas",
+      "West Bank",
+      "Assassination",
+      "Israel",
+      "Airstrike",
+      "Gaza City"
+     ],
+     "testo_it": "Shakib Baher al-Aweiwi, un alto militante di Hamas che ha servito come membro dell'ufficio di direzione del gruppo nel comando occupato della Cisgiordania, viene assassinato in un attacco aereo israeliano a Gaza City.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra di Gaza"
      ]
     },
     {
@@ -860,7 +974,7 @@
      ]
     },
     {
-     "testo": "Around 15,000 Awami League supporters stage rallies and block major highways across southwestern and south-central Bangladesh ahead of ousted prime minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
+     "testo": "Around 15,000 Awami League (BAL) supporters stage rallies and block major highways across Khulna and Barisal divisions in Bangladesh ahead of ousted prime minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -886,13 +1000,13 @@
       "Law enforcement in Bangladesh",
       "Benapole Border Crossing"
      ],
-     "testo_it": "Circa 15.000 sostenitori dell'Awami League organizzano raduni e bloccano le principali autostrade attraverso il sud-ovest e il centro-sud del Bangladesh prima del previsto ritorno del primo ministro Sheikh Hasina dall'esilio in India, mentre le forze di sicurezza si dispiegano vicino al valico di frontiera Benapole-Petrapole.",
+     "testo_it": "Circa 15.000 sostenitori della Lega Awami (BAL) organizzano raduni e bloccano le principali autostrade attraverso le divisioni di Khulna e Barisal in Bangladesh prima del previsto ritorno del primo ministro Sheikh Hasina dall'esilio in India, mentre le forze di sicurezza si dispiegano vicino al valico di frontiera Benapole-Petrapole.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
      ]
     },
     {
-     "testo": "At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Faridpur District, Bangladesh.",
+     "testo": "At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with BAL supporters enforcing a blockade in Faridpur District, Bangladesh.",
      "contesto": [
       "2026 Bangladesh political violence"
      ],
@@ -907,11 +1021,9 @@
       "Border Guard Bangladesh",
       "Bangladesh Ansar",
       "Arson",
-      "Awami League",
-      "Faridpur District",
-      "Bangladesh"
+      "Faridpur District"
      ],
-     "testo_it": "Almeno quattro membri del personale della Guardia di frontiera del Bangladesh (BGB) e un membro di Ansar sono rimasti feriti, e tre veicoli BGB sono stati bruciati, durante gli scontri con i sostenitori dell'Awami League che hanno imposto un blocco nel distretto di Faridpur, in Bangladesh.",
+     "testo_it": "Almeno quattro membri del personale della Guardia di frontiera del Bangladesh (BGB) e un membro di Ansar sono rimasti feriti, e tre veicoli BGB sono stati bruciati, durante gli scontri con i sostenitori della BAL che hanno imposto un blocco nel distretto di Faridpur, in Bangladesh.",
      "contesto_it": [
       "Bangladesh violenza politica (2026)"
      ]
@@ -966,7 +1078,7 @@
      ]
     },
     {
-     "testo": "At least 123 people are injured, including 37 police officers, during clashes at right-wing anti-government protests against Prime Minister Gadi Eisenkot's coalition in Tel Aviv, Israel, as demonstrators block the Ayalon Highway and burn a Border Police patrol car.",
+     "testo": "At least 123 people are injured, including 37 police officers, during clashes at right-wing anti-government protests against prime minister Gadi Eisenkot's coalition in Tel Aviv, Israel, as demonstrators block the Ayalon Highway and burn a Border Police patrol car.",
      "contesto": [
       "Protests against the Eisenkot government"
      ],
@@ -997,7 +1109,7 @@
      ]
     },
     {
-     "testo": "Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and blockade roads with rubble from South Beirut caused by Israeli airstrikes.",
+     "testo": "Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and block roads with rubble from South Beirut caused by Israeli airstrikes.",
      "contesto": [
       "2026 Lebanese protests"
      ],
@@ -1017,61 +1129,14 @@
       "Beirut–Rafic Hariri International Airport",
       "Hezbollah",
       "Sit-in",
-      "Blockade",
       "Rubble",
       "South Beirut",
       "Israel",
       "Airstrike"
      ],
-     "testo_it": "Oltre 30 voli vengono cancellati all'aeroporto internazionale Hariri di Beirut-Rafic mentre i sostenitori di Hezbollah mettono in scena le loro strade più lunghe e bloccano le macerie di Beirut meridionale causate da attacchi aerei israeliani.",
+     "testo_it": "Oltre 30 voli vengono cancellati all'aeroporto internazionale Hariri di Beirut-Rafic mentre i sostenitori di Hezbollah mettono in scena il loro sit-in più lungo e bloccano le strade con macerie da Beirut meridionale causate da attacchi aerei israeliani.",
      "contesto_it": [
       "Proteste libanesi (2026)"
-     ]
-    },
-    {
-     "testo": "At least 21 people are killed and 31 others are injured in a crowd crush during a concert attended by thousands of fans of the rap artist Tiakola in Yaoundé, Cameroon.",
-     "contesto": [
-      "2026 Yaoundé crowd crush"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
-      }
-     ],
-     "link": [
-      "Crowd collapses and crushes",
-      "Tiakola",
-      "Yaoundé",
-      "Cameroon"
-     ],
-     "testo_it": "Almeno 21 persone sono state uccise e 31 altre sono rimaste ferite in una folla durante un concerto a cui hanno partecipato migliaia di fan del rapper Tiakola a Yaoundé, in Camerun.",
-     "contesto_it": [
-      "Frammento della folla di Yaoundé (2026)"
-     ]
-    },
-    {
-     "testo": "At least 21 people are killed and multiple others are injured in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
-     "contesto": [
-      "2026 Bauchi crowd crush"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o"
-      }
-     ],
-     "link": [
-      "Crowd collapses and crushes",
-      "Bauchi State",
-      "Nigeria",
-      "Food distribution"
-     ],
-     "testo_it": "Almeno 21 persone vengono uccise e molte altre ferite in una folla schiacciata nello Stato di Bauchi, in Nigeria, in mezzo alla distribuzione di cibo. È il secondo evento del genere nel paese in due giorni.",
-     "contesto_it": [
-      "Bauchi crowd crush (2026)"
      ]
     },
     {
@@ -1100,7 +1165,30 @@
      ]
     },
     {
-     "testo": "The Democratic Republic of the Congo's health ministry reports that the death toll has surpassed 7,000 people, confirming 7,021 deaths among the 13,946 confirmed cases.",
+     "testo": "At least 21 people are killed and multiple others are injured in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
+     "contesto": [
+      "2026 Bauchi crowd crush"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o"
+      }
+     ],
+     "link": [
+      "Crowd collapses and crushes",
+      "Bauchi State",
+      "Nigeria",
+      "Food distribution"
+     ],
+     "testo_it": "Almeno 21 persone vengono uccise e molte altre ferite in una folla schiacciata nello Stato di Bauchi, in Nigeria, in mezzo alla distribuzione di cibo. È il secondo evento del genere nel paese in due giorni.",
+     "contesto_it": [
+      "Bauchi crowd crush (2026)"
+     ]
+    },
+    {
+     "testo": "The Democratic Republic of the Congo's health ministry reports that the death toll from Ebola has surpassed 7,000 people, with 7,021 deaths among the 13,946 confirmed cases.",
      "contesto": [
       "2026 Ebola epidemic"
      ],
@@ -1113,15 +1201,39 @@
      ],
      "link": [
       "Democratic Republic of the Congo",
-      "Ministry of Public Health (Democratic Republic of the Congo)"
+      "Ministry of Public Health (Democratic Republic of the Congo)",
+      "Ebola"
      ],
-     "testo_it": "Il Ministero della Salute della Repubblica Democratica del Congo riferisce che il bilancio delle vittime ha superato le 7.000 persone, confermando 7.021 morti tra i 1.946 casi confermati.",
+     "testo_it": "Il Ministero della Salute della Repubblica Democratica del Congo riferisce che il bilancio delle vittime di Ebola ha superato le 7.000 persone, con 7.021 morti tra i 1.946 casi confermati.",
      "contesto_it": [
       "Epidemia di Ebola (2026)"
      ]
     },
     {
-     "testo": "At least 12 people are killed and scores are injured in a crowd crush in Ebonyi State, Nigeria.",
+     "testo": "At least 21 people are killed and 31 others are injured in a crowd crush during a concert attended by thousands of fans of the rap artist Tiakola in Yaoundé, Cameroon.",
+     "contesto": [
+      "2026 Yaoundé crowd crush"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
+      }
+     ],
+     "link": [
+      "Crowd collapses and crushes",
+      "Tiakola",
+      "Yaoundé",
+      "Cameroon"
+     ],
+     "testo_it": "Almeno 21 persone sono state uccise e 31 altre sono rimaste ferite in una folla durante un concerto a cui hanno partecipato migliaia di fan del rapper Tiakola a Yaoundé, in Camerun.",
+     "contesto_it": [
+      "Frammento della folla di Yaoundé (2026)"
+     ]
+    },
+    {
+     "testo": "At least twelve people are killed and many others are injured in a crowd crush in Ebonyi State, Nigeria.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -1134,7 +1246,7 @@
       "Ebonyi State",
       "Nigeria"
      ],
-     "testo_it": "Almeno 12 persone vengono uccise e i punteggi sono feriti in una folla schiacciata nello Stato di Ebonyi, in Nigeria."
+     "testo_it": "Almeno dodici persone vengono uccise e molte altre ferite in una folla schiacciata nello Stato di Ebonyi, in Nigeria."
     },
     {
      "testo": "Seven people are killed in an avalanche and by a falling boulder in Jammu and Kashmir, India.",
@@ -1158,7 +1270,7 @@
      "testo_it": "Sette persone vengono uccise in una valanga e da un masso cadente nel Jammu e Kashmir, in India."
     },
     {
-     "testo": "Two people are rescued and others are reported missing when an iron bridge over the Neelum River collapses in Neelum District, Azad Kashmir, Pakistan.",
+     "testo": "Two people are rescued and several others are reported missing when an iron bridge over the Neelum River collapses in Neelum District, Azad Kashmir, Pakistan.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -1173,7 +1285,7 @@
       "Azad Kashmir",
       "Pakistan"
      ],
-     "testo_it": "Due persone sono state salvate e altre sono scomparse quando un ponte di ferro sul fiume Neelum crolla nel distretto di Neelum, Azad Kashmir, Pakistan."
+     "testo_it": "Due persone sono state salvate e molte altre sono scomparse quando un ponte di ferro sul fiume Neelum crolla nel distretto di Neelum, Azad Kashmir, Pakistan."
     },
     {
      "testo": "Three children and a woman are killed, and two more children are injured, in a mass stabbing at an apartment in St. Petersburg, Florida, United States. The perpetrator is arrested.",
@@ -1239,7 +1351,7 @@
    "data": "2026-12-25",
    "voci": [
     {
-     "testo": "Israeli Defense Minister Avigdor Lieberman sets a April 15 deadline for Hamas to disarm.",
+     "testo": "Israeli defense minister Avigdor Lieberman sets an April 15, 2027, deadline for Hamas to disarm.",
      "contesto": [
       "Middle Eastern crisis",
       "Gaza war",
@@ -1253,11 +1365,12 @@
       }
      ],
      "link": [
+      "Israel",
       "Ministry of Defense (Israel)",
       "Avigdor Lieberman",
       "Hamas"
      ],
-     "testo_it": "Il ministro della Difesa israeliano Avigdor Lieberman stabilisce una scadenza per il disarmo di Hamas il 15 aprile.",
+     "testo_it": "Il ministro della Difesa israeliano Avigdor Lieberman stabilisce una scadenza per il disarmo di Hamas il 15 aprile 2027.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra di Gaza",
@@ -1285,7 +1398,8 @@
      "link": [
       "Saudi-led intervention in the Yemeni civil war",
       "Airstrike",
-      "Houthi-controlled territory of Yemen"
+      "Houthi-controlled territory of Yemen",
+      "Yemen"
      ],
      "testo_it": "Un attacco aereo della coalizione guidata dai sauditi colpisce una nave che scarica carburante in un porto nel territorio dello Yemen controllato dagli Houthi, uccidendo due persone e ferendone altre dieci.",
      "contesto_it": [
@@ -1355,7 +1469,7 @@
      ]
     },
     {
-     "testo": "The Sudanese Armed Forces defeats a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.",
+     "testo": "The Sudanese Armed Forces subdues a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.",
      "contesto": [
       "Sudanese civil war"
      ],
@@ -1372,10 +1486,11 @@
      ],
      "link": [
       "Sudanese Armed Forces",
+      "Ethiopia–Sudan border",
       "Ethiopia",
       "Rapid Support Forces"
      ],
-     "testo_it": "Le forze armate sudanesi sconfiggono un attacco transfrontaliero dall'Etiopia da parte delle forze di supporto rapido e affermano di aver ucciso e ferito decine di militanti.",
+     "testo_it": "Le forze armate sudanesi soggiogano un attacco transfrontaliero dall'Etiopia da parte delle forze di supporto rapido e affermano di aver ucciso e ferito decine di militanti.",
      "contesto_it": [
       "Guerra civile sudanese"
      ]
@@ -1404,7 +1519,7 @@
      ]
     },
     {
-     "testo": "A Paraguayan Army official reports that storms and floods associated with El Niño have killed at least 28 people nationwide since December 8, while the Paraguay River reaches a record level of 9.02 metres (29.6 ft) in Asunción.",
+     "testo": "A Paraguayan Army official reports that storms and floods associated with El Niño have killed at least 28 people nationwide since December 8, while the Paraguay River reaches a record level of 9.02 m (29.6 ft) in Asunción.",
      "contesto": [
       "2026–2027 El Niño event"
      ],
@@ -1421,7 +1536,7 @@
       "Paraguay River",
       "Asunción"
      ],
-     "testo_it": "Un funzionario dell'esercito paraguaiano riferisce che le tempeste e le inondazioni associate a El Niño hanno ucciso almeno 28 persone a livello nazionale dall'8 dicembre, mentre il fiume Paraguay raggiunge un livello record di 9,02 metri ad Asunción.",
+     "testo_it": "Un funzionario dell'esercito paraguaiano riferisce che le tempeste e le inondazioni associate a El Niño hanno ucciso almeno 28 persone a livello nazionale dall'8 dicembre, mentre il fiume Paraguay raggiunge un livello record di 9,02 m ad Asunción.",
      "contesto_it": [
       "Evento El Niño (2026-2027)"
      ]
@@ -1457,7 +1572,7 @@
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "One News New Zealand",
+       "nome": "1News",
        "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
       }
      ],
@@ -1637,7 +1752,8 @@
       "Uganda",
       "Uganda People's Defence Force",
       "Alliance for National Transformation",
-      "Mugisha Muntu"
+      "Mugisha Muntu",
+      "National security"
      ],
      "testo_it": "L'esercito ugandese rilascia l'ex comandante e leader dell'Alleanza per la Trasformazione Nazionale Mugisha Muntu senza accusa dopo il suo arresto del 15 dicembre per presunte attività che minacciano la sicurezza nazionale."
     }
