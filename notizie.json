@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-29T17:22:13Z",
+ "generato": "2026-12-29T23:46:05Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -83,10 +83,70 @@
    "data": "2026-12-29",
    "voci": [
     {
+     "testo": "The Houthis update the death toll from the Saudi Arabian airstrike on Mocha, Yemen, to 37 people killed.",
+     "contesto": [
+      "Yemeni civil war",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
+      }
+     ],
+     "link": [
+      "Houthis",
+      "Saudi Arabia",
+      "Airstrike",
+      "Mocha, Yemen"
+     ],
+     "testo_it": "Gli Houthi aggiornano il bilancio delle vittime del raid aereo saudita su Mocha, Yemen, a 37 persone uccise.",
+     "contesto_it": [
+      "Guerra civile yemenita",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "The Ivory Coast deploys 750 military personnel to Haiti to join the United Nations Gang Suppression Force, marking the country's first military deployment outside of Africa.",
+     "contesto": [
+      "Haitian crisis",
+      "Haitian conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/ivory-coast-haiti-gangs-troops-db64904c025e76453ff85682055864d6"
+      },
+      {
+       "nome": "UPI",
+       "url": "https://www.upi.com/Top_News/World-News/2026/12/29/1671798559056/"
+      }
+     ],
+     "link": [
+      "Ivory Coast",
+      "Armed Forces of the Republic of Ivory Coast",
+      "Haiti",
+      "United Nations",
+      "Gang Suppression Force",
+      "Africa"
+     ],
+     "testo_it": "La Costa d'Avorio schiera 750 militari ad Haiti per unirsi alla Forza di repressione delle bande delle Nazioni Unite, segnando il primo dispiegamento militare del paese al di fuori dell'Africa.",
+     "contesto_it": [
+      "Crisi haitiana",
+      "Conflitto haitiano"
+     ]
+    },
+    {
      "testo": "The Philippine labor and employment department, announcing its jurisdiction over a dispute involving AirAsia Philippines, suspends the airline's planned layoff of 235 employees on January 1, 2027, as well as a labor strike by the pilots' union scheduled on December 31.",
      "contesto": [],
      "categoria": "Business and economy",
      "fonti": [
+      {
+       "nome": "ABS-CBN News",
+       "url": "https://www.abs-cbn.com/news/business/2026/12/29/dole-stops-impending-termination-of-airasia-pilots-fas-1605"
+      },
       {
        "nome": "Philippine Daily Inquirer",
        "url": "https://newsinfo.inquirer.net/2365138/dole-steps-in-to-halt-airasia-layoffs-avert-dec-31-strike/"
@@ -106,6 +166,58 @@
      "testo_it": "Il dipartimento del lavoro e dell'occupazione filippino, annunciando la sua giurisdizione su una controversia che coinvolge AirAsia Filippine, sospende il licenziamento previsto della compagnia aerea di 235 dipendenti il 1 ° gennaio 2027, così come uno sciopero del lavoro da parte del sindacato dei piloti in programma il 31 dicembre."
     },
     {
+     "testo": "At least 23 people are killed when a record-breaking 75-hour continuous snowfall causes multiple snow avalanches and a rockslide in Jammu and Kashmir, India.",
+     "contesto": [
+      "2026–2027 El Niño event"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "India Today",
+       "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/kashmir-snowfall-16-dead-avalanches-rockslide-sonamarg-evacuations-3070566-2026-12-29"
+      }
+     ],
+     "link": [
+      "Winter storm",
+      "Avalanche",
+      "Rockslide",
+      "Jammu and Kashmir (union territory)",
+      "India"
+     ],
+     "testo_it": "Almeno 23 persone vengono uccise quando una nevicata continua da record di 75 ore provoca più valanghe di neve e uno scivolo di roccia in Jammu e Kashmir, in India.",
+     "contesto_it": [
+      "Evento El Niño (2026-2027)"
+     ]
+    },
+    {
+     "testo": "The government of Tamil Nadu, India, which has a population of 77.6 million people, declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts.",
+     "contesto": [
+      "2026–2027 El Niño event"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "India Today",
+       "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
+      }
+     ],
+     "link": [
+      "Government of Tamil Nadu",
+      "Tamil Nadu",
+      "India",
+      "State of emergency",
+      "List of districts of Tamil Nadu",
+      "Drought",
+      "Indian rupee",
+      "Crore",
+      "United States dollar"
+     ],
+     "testo_it": "Il governo del Tamil Nadu, in India, che ha una popolazione di 77,6 milioni di persone, dichiara lo stato di emergenza in tutti i 38 distretti a causa della siccità diffusa, e assegna Rs 6.000 crore (US $ 640,7 milioni) per gli sforzi di soccorso.",
+     "contesto_it": [
+      "Evento El Niño (2026-2027)"
+     ]
+    },
+    {
      "testo": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji.",
      "contesto": [],
      "categoria": "Disasters and accidents",
@@ -121,6 +233,128 @@
       "Fiji"
      ],
      "testo_it": "Quattro persone vengono uccise e altre dodici ferite quando un autobus si scontra con un camion a Nadi, nella provincia di Ba, nelle Fiji."
+    },
+    {
+     "testo": "A Kyrgyz parliamentary committee advances a bill to prohibit surrogacy for foreign nationals and impose prison sentences of eight to 20 years for violations, following the discovery of 22 infants born through surrogacy at a residence in Bishkek.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261229-kyrgyzstan-moves-to-tighten-laws-as-surrogacy-scandal-grips-country"
+      }
+     ],
+     "link": [
+      "Kyrgyzstan",
+      "Supreme Council (Kyrgyzstan)",
+      "Surrogacy",
+      "Bishkek"
+     ],
+     "testo_it": "Una commissione parlamentare kirghisa avanza un disegno di legge per vietare la maternità surrogata per i cittadini stranieri e imporre pene detentive da otto a 20 anni per violazioni, a seguito della scoperta di 22 bambini nati per maternità surrogata in una residenza a Bishkek."
+    },
+    {
+     "testo": "Sıla Usar İncirli becomes the prime minister of Northern Cyprus, leading a coalition comprising the Republican Turkish Party and the Communal Democracy Party, the territory's first government since 2019 to support the reunification of Cyprus.",
+     "contesto": [
+      "2026 Northern Cypriot parliamentary election"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AFP via RFI",
+       "url": "https://www.rfi.fr/en/international-news/20261229-north-cyprus-new-pro-reunification-govt-takes-office"
+      },
+      {
+       "nome": "Al Jazerra",
+       "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
+      }
+     ],
+     "link": [
+      "Sıla Usar İncirli",
+      "Prime Minister of Northern Cyprus",
+      "Northern Cyprus",
+      "Coalition government",
+      "Republican Turkish Party",
+      "Communal Democracy Party",
+      "Politics of Northern Cyprus",
+      "Reunification of Cyprus"
+     ],
+     "testo_it": "Sıla Usar İncirli diventa il primo ministro di Cipro del Nord, guidando una coalizione che comprende il Partito Repubblicano Turco e il Partito della Democrazia Comunitaria, il primo governo del territorio dal 2019 a sostenere la riunificazione di Cipro.",
+     "contesto_it": [
+      "Elezioni parlamentari cipriote del nord (2026)"
+     ]
+    },
+    {
+     "testo": "Hundreds of people gather outside the United States embassy in Nicosia, Cyprus, to protest against the American military strikes on Cuba, condemning the intervention as a violation of the United Nations Charter and of Cuba's sovereignty.",
+     "contesto": [
+      "2026 United States attack on Cuba"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "Cyprus Mail",
+       "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
+      }
+     ],
+     "link": [
+      "United States",
+      "Cyprus–United States relations",
+      "Nicosia",
+      "Cyprus",
+      "United States Armed Forces",
+      "Cuba",
+      "Charter of the United Nations",
+      "Sovereignty"
+     ],
+     "testo_it": "Centinaia di persone si riuniscono fuori dall'ambasciata degli Stati Uniti a Nicosia, Cipro, per protestare contro gli attacchi militari americani su Cuba, condannando l'intervento come una violazione della Carta delle Nazioni Unite e della sovranità di Cuba.",
+     "contesto_it": [
+      "Attacco degli Stati Uniti a Cuba (2026)"
+     ]
+    },
+    {
+     "testo": "The 10th Jebtsundamba Khutuktu is formally enthroned as the reincarnation of the Jebtsundamba Khutuktu during a ceremony at Gandantegchinlen Monastery in Ulaanbaatar, Mongolia. In response, the government of China calls on the government of Mongolia to oppose the influence of the 14th Dalai Lama in the country.",
+     "contesto": [],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
+      },
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57"
+      }
+     ],
+     "link": [
+      "10th Jebtsundamba Khutuktu",
+      "Jebtsundamba Khutuktu",
+      "Gandantegchinlen Monastery",
+      "Ulaanbaatar",
+      "Mongolia",
+      "Government of China",
+      "China",
+      "14th Dalai Lama"
+     ],
+     "testo_it": "Il decimo Jebtsundamba Khutuktu è formalmente intronizzato come reincarnazione del Jebtsundamba Khutuktu durante una cerimonia al monastero di Gandantegchinlen a Ulaanbaatar, in Mongolia. In risposta, il governo della Cina chiede al governo della Mongolia di opporsi all'influenza del XIV Dalai Lama nel paese."
+    },
+    {
+     "testo": "Iraqi Prime Minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign against Iranian-backed factions.",
+     "contesto": [],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "The National",
+       "url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/"
+      }
+     ],
+     "link": [
+      "Iraq",
+      "Prime Minister of Iraq",
+      "Ali al-Zaidi",
+      "Harakat Hezbollah al-Nujaba",
+      "Popular Mobilization Forces",
+      "Iran"
+     ],
+     "testo_it": "Il primo ministro iracheno Ali al-Zaidi ordina che le formazioni della milizia Harakat Hezbollah al-Nujaba siano distaccate e poste sotto il comando delle Forze di mobilitazione popolare, come parte di una campagna contro le fazioni sostenute dall'Iran."
     }
    ]
   },
