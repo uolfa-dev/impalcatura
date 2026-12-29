@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-29T07:20:00Z",
+ "generato": "2026-12-29T17:22:13Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -81,7 +81,48 @@
  "giorni": [
   {
    "data": "2026-12-29",
-   "voci": []
+   "voci": [
+    {
+     "testo": "The Philippine labor and employment department, announcing its jurisdiction over a dispute involving AirAsia Philippines, suspends the airline's planned layoff of 235 employees on January 1, 2027, as well as a labor strike by the pilots' union scheduled on December 31.",
+     "contesto": [],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "Philippine Daily Inquirer",
+       "url": "https://newsinfo.inquirer.net/2365138/dole-steps-in-to-halt-airasia-layoffs-avert-dec-31-strike/"
+      },
+      {
+       "nome": "The Philippine Star",
+       "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike"
+      }
+     ],
+     "link": [
+      "Philippines",
+      "Department of Labor and Employment (Philippines)",
+      "AirAsia Philippines",
+      "Layoff",
+      "Labor strike"
+     ],
+     "testo_it": "Il dipartimento del lavoro e dell'occupazione filippino, annunciando la sua giurisdizione su una controversia che coinvolge AirAsia Filippine, sospende il licenziamento previsto della compagnia aerea di 235 dipendenti il 1 ° gennaio 2027, così come uno sciopero del lavoro da parte del sindacato dei piloti in programma il 31 dicembre."
+    },
+    {
+     "testo": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Fiji Times",
+       "url": "https://www.fijitimes.com.fj/four-dead-12-critically-injured-in-nadi-bus-and-truck-accident/"
+      }
+     ],
+     "link": [
+      "Nadi",
+      "Ba Province",
+      "Fiji"
+     ],
+     "testo_it": "Quattro persone vengono uccise e altre dodici ferite quando un autobus si scontra con un camion a Nadi, nella provincia di Ba, nelle Fiji."
+    }
+   ]
   },
   {
    "data": "2026-12-28",
@@ -113,7 +154,7 @@
      ]
     },
     {
-     "testo": "The Houthi-run Saba News Agency reports that over ten people were killed and several others wounded in a Saudi Arabian attack in Mocha, Yemen.",
+     "testo": "The Houthi-run Saba News Agency reports that 28 people were killed, twelve were wounded and several others are missing following a Saudi Arabian airstrike in Mocha, Yemen.",
      "contesto": [
       "Middle Eastern crisis",
       "Yemeni civil war",
@@ -128,9 +169,10 @@
      ],
      "link": [
       "Saba News Agency",
+      "Airstrike",
       "Mocha, Yemen"
      ],
-     "testo_it": "L'agenzia di stampa Saba, gestita dagli Houthi, riferisce che oltre dieci persone sono state uccise e diverse altre ferite in un attacco saudita a Mocha, nello Yemen.",
+     "testo_it": "La Saba News Agency di Houthi riferisce che 28 persone sono state uccise, dodici sono state ferite e diverse altre sono scomparse a seguito di un attacco aereo saudita a Mocha, nello Yemen.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra civile yemenita",
@@ -270,7 +312,7 @@
      ]
     },
     {
-     "testo": "Cuba severs diplomatic relations with the United States in response to the attacks, plus expelling U.S. personnel and suspending deportation flights.",
+     "testo": "Cuba severs diplomatic relations with the United States in response to the attacks, and expels U.S. personnel and suspends deportation flights.",
      "contesto": [
       "Operation Southern Spear",
       "2026 United States fuel blockade on Cuba",
@@ -284,9 +326,10 @@
       }
      ],
      "link": [
-      "Cuba–United States relations"
+      "Cuba–United States relations",
+      "Deportation in the second Trump presidency"
      ],
-     "testo_it": "Cuba taglia le relazioni diplomatiche con gli Stati Uniti in risposta agli attacchi, oltre ad espellere il personale degli Stati Uniti e sospendere i voli di deportazione.",
+     "testo_it": "Cuba taglia le relazioni diplomatiche con gli Stati Uniti in risposta agli attacchi, espelle il personale degli Stati Uniti e sospende i voli di deportazione.",
      "contesto_it": [
       "Operazione Southern Spear",
       "Blocco del carburante degli Stati Uniti su Cuba (2026)",
@@ -352,31 +395,6 @@
      ]
     },
     {
-     "testo": "At least 23 civilians are killed and 33 others are injured in clashes between the Sudanese Armed Forces and Rapid Support Forces in and around Metemma, Amhara Region, Ethiopia. The Amhara Fano National Movement claims an unverified casualty count of over 102 killed and 160 injured.",
-     "contesto": [
-      "Sudanese civil war, Amhara war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Mereja",
-       "url": "https://mereja.com/index/840927"
-      }
-     ],
-     "link": [
-      "Sudanese Armed Forces",
-      "Rapid Support Forces",
-      "Metemma",
-      "Amhara Region",
-      "Ethiopia",
-      "Amhara Fano National Movement"
-     ],
-     "testo_it": "Almeno 23 civili vengono uccisi e altri 33 feriti negli scontri tra le forze armate sudanesi e le forze di supporto rapido a Metemma, nella regione di Amhara, in Etiopia. Il Movimento Nazionale di Amhara Fano rivendica un conteggio delle vittime non verificato di oltre 102 morti e 160 feriti.",
-     "contesto_it": [
-      "Guerra civile sudanese, guerra di Amhara"
-     ]
-    },
-    {
      "testo": "At least seven people are killed and over 80 others are injured, mostly by gunfire, in clashes between Awami League supporters, Bangladesh Nationalist Party (BNP) supporters, and law enforcement in Gopalganj and Narail, Bangladesh, as they attempt to travel to the Benapole Border Crossing.",
      "contesto": [
       "2026 Bangladesh political violence"
@@ -407,6 +425,74 @@
      ]
     },
     {
+     "testo": "At least 23 civilians are killed and 33 others are injured in clashes between the Sudanese Armed Forces and Rapid Support Forces in and around Metemma, Amhara Region, Ethiopia. The Amhara Fano National Movement claims an unverified casualty count of over 102 killed and 160 injured.",
+     "contesto": [
+      "Sudanese civil war, Amhara war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Mereja",
+       "url": "https://mereja.com/index/840927"
+      }
+     ],
+     "link": [
+      "Sudanese Armed Forces",
+      "Rapid Support Forces",
+      "Metemma",
+      "Amhara Region",
+      "Ethiopia",
+      "Amhara Fano National Movement"
+     ],
+     "testo_it": "Almeno 23 civili vengono uccisi e altri 33 feriti negli scontri tra le forze armate sudanesi e le forze di supporto rapido a Metemma, nella regione di Amhara, in Etiopia. Il Movimento Nazionale di Amhara Fano rivendica un conteggio delle vittime non verificato di oltre 102 morti e 160 feriti.",
+     "contesto_it": [
+      "Guerra civile sudanese, guerra di Amhara"
+     ]
+    },
+    {
+     "testo": "At least 41 people are killed and over 70 more are injured after a truck crashes along the Lapai–Lambata road in Niger State, Nigeria.",
+     "contesto": [
+      "2026 Lapai-Lambata truck crash"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/africa/truck-crash-kills-least-41-nigeria-2026-12-29/"
+      }
+     ],
+     "link": [
+      "Niger State",
+      "Nigeria"
+     ],
+     "testo_it": "Almeno 41 persone sono morte e oltre 70 sono rimaste ferite dopo che un camion si è schiantato lungo la strada Lapai-Lambata nello Stato del Niger, in Nigeria.",
+     "contesto_it": [
+      "Lapai-Lambata incidente camion (2026)"
+     ]
+    },
+    {
+     "testo": "Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
+     "contesto": [
+      "2026 XEJet Embraer ERJ-145 crash"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "The Punch",
+       "url": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/"
+      }
+     ],
+     "link": [
+      "Embraer 145",
+      "Sam Mbakwe Airport",
+      "Owerri"
+     ],
+     "testo_it": "Quattro occupanti vengono uccisi e il sopravvissuto rimanente rimane ferito dopo che un Embraer 145 si schianta vicino all'aeroporto Sam Mbakwe, Owerri, Nigeria.",
+     "contesto_it": [
+      "XEJet Embraer ERJ-145 crash (2026)"
+     ]
+    },
+    {
      "testo": "Six people are killed and ten others are injured when a vehicle carrying cricket players collides with a truck in Kurnool district, Andhra Pradesh, India.",
      "contesto": [],
      "categoria": "Disasters and accidents",
@@ -425,25 +511,39 @@
      "testo_it": "Sei persone vengono uccise e altre dieci ferite quando un veicolo che trasporta giocatori di cricket si scontra con un camion nel distretto di Kurnool, Andhra Pradesh, India."
     },
     {
-     "testo": "Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
+     "testo": "Three people are killed and 34 others are injured in a head-on collision between two government buses in Sriperumbudur, Tamil Nadu, India.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
-       "nome": "The Punch",
-       "url": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/"
+       "nome": "The New Indian Express",
+       "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/28/three-killed-34-injured-after-government-buses-collide-near-sriperumbudur-in-kanchipuram-district"
       }
      ],
      "link": [
-      "Embraer 145",
-      "Sam Mbakwe Airport",
-      "Owerri",
-      "Nigeria"
+      "Sriperumbudur",
+      "Tamil Nadu"
      ],
-     "testo_it": "Quattro occupanti vengono uccisi e il sopravvissuto rimanente rimane ferito dopo che un Embraer 145 si schianta vicino all'aeroporto Sam Mbakwe, Owerri, Nigeria."
+     "testo_it": "Tre persone sono state uccise e altre 34 sono rimaste ferite in uno scontro frontale tra due autobus governativi a Sriperumbudur, Tamil Nadu, India."
     },
     {
-     "testo": "Two people are killed and at least ten others are missing following a residential building collapse in Leverkusen, North Rhine-Westphalia, Germany.",
+     "testo": "Three people are killed and 22 others are injured when a bus overturns in El Menia, Algeria.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "NessmaTV",
+       "url": "https://www.nessma.tv/en/world/actu/algeria-three-dead-and-22-injured-in-bus-rollover/613478"
+      }
+     ],
+     "link": [
+      "El Menia",
+      "Algeria"
+     ],
+     "testo_it": "Tre persone sono morte e altre 22 sono rimaste ferite quando un autobus si è rovesciato a El Menia, in Algeria."
+    },
+    {
+     "testo": "Two people are killed and ten others are missing following a residential building collapse in Leverkusen, North Rhine-Westphalia, Germany.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -457,7 +557,7 @@
       "North Rhine-Westphalia",
       "Germany"
      ],
-     "testo_it": "Due persone vengono uccise e almeno altre dieci sono scomparse a seguito di un crollo di un edificio residenziale a Leverkusen, nella Renania settentrionale-Vestfalia, in Germania."
+     "testo_it": "Due persone vengono uccise e altre dieci sono scomparse a seguito di un crollo di un edificio residenziale a Leverkusen, nella Renania settentrionale-Vestfalia, in Germania."
     },
     {
      "testo": "The Supreme Court of Thailand suspends 25 senators from their legislative duties pending a ruling on an Election Commission petition accusing 77 individuals of manipulating the results of the 2024 Senate election.",
@@ -881,6 +981,47 @@
      ]
     },
     {
+     "testo": "Ten people are killed and three others are injured in two separate multiple-vehicle collisions on the A121 highway in Sagamu, Ogun State, Nigeria.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://guardian.ng/news/nigeria/metro/seven-killed-in-sagamu-crash-as-residents-block-highway-demand-safety-measures/"
+      },
+      {
+       "nome": "The Punch",
+       "url": "https://punchng.com/10-die-64-escape-death-in-separate-ogun-crashes/"
+      }
+     ],
+     "link": [
+      "Multiple-vehicle collision",
+      "A121 highway (Nigeria)",
+      "Sagamu",
+      "Ogun State"
+     ],
+     "testo_it": "Dieci persone sono morte e altre tre sono rimaste ferite in due distinte collisioni a più veicoli sull'autostrada A121 a Sagamu, nello stato di Ogun, in Nigeria."
+    },
+    {
+     "testo": "Ten people are killed and two children are injured when a van crashes into a median strip on the National Highway 275 in Bidadi, Karnataka, India.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Demócrata",
+       "url": "https://www.democrata.es/en/international/ten-dead-and-two-children-injured-in-a-crash-of-an-suv-in-southern-india/"
+      }
+     ],
+     "link": [
+      "Median strip",
+      "National Highway 275 (India)",
+      "Bidadi",
+      "Karnataka",
+      "India"
+     ],
+     "testo_it": "Dieci persone vengono uccise e due bambini feriti quando un furgone si schianta su una striscia mediana sulla National Highway 275 a Bidadi, Karnataka, India."
+    },
+    {
      "testo": "Two people are killed and five others are injured when a SUV plunges into a ravine in Mussoorie, Uttarakhand, India.",
      "contesto": [],
      "categoria": "Disasters and accidents",
@@ -892,8 +1033,7 @@
      ],
      "link": [
       "Mussoorie",
-      "Uttarakhand",
-      "India"
+      "Uttarakhand"
      ],
      "testo_it": "Due persone vengono uccise e altre cinque ferite quando un SUV si tuffa in un burrone a Mussoorie, Uttarakhand, India."
     },
