@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-30T06:43:48Z",
+ "generato": "2026-12-30T20:17:47Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -24,6 +24,22 @@
     "Havana"
    ],
    "testo_it": "Gli Stati Uniti lanciano attacchi aerei contro obiettivi a L'Avana, Cuba."
+  },
+  {
+   "testo": "Flooding in Kinshasa, Democratic Republic of the Congo, kills 115 people and leaves 12 others missing.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
+    }
+   ],
+   "link": [
+    "2026 Kinshasa floods",
+    "Kinshasa"
+   ],
+   "testo_it": "Inondazione a Kinshasa, Repubblica Democratica del Congo, uccide 115 persone e lascia altri 12 dispersi."
   },
   {
    "testo": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council.",
@@ -57,31 +73,272 @@
     "Clint Eastwood"
    ],
    "testo_it": "L'attore e regista americano Clint Eastwood muore all'età di 96 anni."
-  },
-  {
-   "testo": "Following the formation of Israel's 38th government, far-right protests backed by Benjamin Netanyahu erupt in opposition to newly elected prime minister Gadi Eisenkot.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
-    }
-   ],
-   "link": [
-    "2026 Israeli government formation",
-    "Thirty-eighth government of Israel",
-    "Protests against the Eisenkot government",
-    "Benjamin Netanyahu",
-    "Gadi Eisenkot"
-   ],
-   "testo_it": "A seguito della formazione del 38° governo israeliano, le proteste di estrema destra sostenute da Benjamin Netanyahu scoppiano in opposizione al neoeletto primo ministro Gadi Eisenkot."
   }
  ],
  "giorni": [
   {
    "data": "2026-12-30",
-   "voci": []
+   "voci": [
+    {
+     "testo": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
+     "contesto": [
+      "Yemeni civil war",
+      "2026 Yemen offensives",
+      "Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Middle East Monitor",
+       "url": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/"
+      }
+     ],
+     "link": [
+      "Saudi-led intervention in the Yemeni civil war",
+      "Cruise missiles",
+      "Houthis",
+      "Saudi Arabia"
+     ],
+     "testo_it": "La coalizione a guida saudita intercetta due droni e due missili da crociera lanciati dagli Houthi verso l'Arabia Saudita.",
+     "contesto_it": [
+      "Guerra civile yemenita",
+      "Yemen offensive (2026)",
+      "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
+     "contesto": [
+      "Yemeni civil war",
+      "2026 Yemen offensives",
+      "Siege of Taiz"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278"
+      }
+     ],
+     "link": [
+      "Taiz",
+      "Yemen",
+      "Ballistic missile"
+     ],
+     "testo_it": "Molti civili vengono uccisi o feriti a Taiz, nello Yemen, da un missile balistico lanciato dagli Houthi.",
+     "contesto_it": [
+      "Guerra civile yemenita",
+      "Yemen offensive (2026)",
+      "Assedio di Taiz"
+     ]
+    },
+    {
+     "testo": "Kursk Oblast governor Alexander Khinshtein reports at least ten deaths and over 25 injuries from a Ukrainian strike in Lgov, Russia.",
+     "contesto": [
+      "Russo-Ukrainian war",
+      "Attacks in Russia during the Russo-Ukrainian war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "CNN",
+       "url": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+      }
+     ],
+     "link": [
+      "Kursk Oblast",
+      "Governor of Kursk Oblast",
+      "Alexander Khinshtein",
+      "Armed Forces of Ukraine",
+      "Lgov, Kursk Oblast",
+      "Russia"
+     ],
+     "testo_it": "Il governatore dell'Oblast' di Kursk Alexander Khinshtein riferisce di almeno dieci morti e oltre 25 feriti da uno sciopero ucraino a Lgov, in Russia.",
+     "contesto_it": [
+      "Guerra russo-ucraina",
+      "Attacchi in Russia durante la guerra russo-ucraina"
+     ]
+    },
+    {
+     "testo": "Ukrainian regional authorities report that Russian attacks have killed at least eight civilians, injured dozens more, and disrupted utilities in Kharkiv, Kryvyi Rih, Kyiv, and Odesa.",
+     "contesto": [
+      "Russo-Ukrainian war",
+      "Kharkiv strikes, Kryvyi Rih strikes, Kyiv strikes, Odesa strikes, Russian strikes against Ukrainian infrastructure"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "CNN",
+       "url": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+      }
+     ],
+     "link": [
+      "Ukraine",
+      "Local government in Ukraine",
+      "Russian Armed Forces",
+      "Energy in Ukraine",
+      "Kharkiv",
+      "Kryvyi Rih",
+      "Kyiv",
+      "Odesa"
+     ],
+     "testo_it": "Le autorità regionali ucraine riferiscono che gli attacchi russi hanno ucciso almeno otto civili, ne hanno feriti decine e hanno interrotto le utenze a Kharkiv, Kryvyi Rih, Kyiv e Odesa.",
+     "contesto_it": [
+      "Guerra russo-ucraina",
+      "Attacchi di Kharkiv, attacchi di Kryvyi Rih, attacchi di Kiev, attacchi di Odesa, attacchi russi contro le infrastrutture ucraine"
+     ]
+    },
+    {
+     "testo": "Russia and Ukraine exchange 350 prisoners of war each along the Belarus–Ukraine border, completing the first stage of a two-day exchange involving a total of 1,400 prisoners.",
+     "contesto": [
+      "Russo-Ukrainian war",
+      "Prisoners of war in the Russo-Ukrainian war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261230/beae348a9a42412a80f6a64d29bdedd6/c.html"
+      }
+     ],
+     "link": [
+      "Prisoners of war",
+      "Belarus–Ukraine border"
+     ],
+     "testo_it": "Russia e Ucraina si scambiano 350 prigionieri di guerra ciascuno lungo il confine Bielorussia-Ucraina, completando la prima fase di uno scambio di due giorni che coinvolge un totale di 1.400 prigionieri.",
+     "contesto_it": [
+      "Guerra russo-ucraina",
+      "Prigionieri di guerra nella guerra russo-ucraina"
+     ]
+    },
+    {
+     "testo": "Six people are killed and 14 others are injured after a roof of a building housing factory workers collapsed in Sheikhupura, Pakistan.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Dawn",
+       "url": "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6"
+      }
+     ],
+     "link": [
+      "Sheikhupura",
+      "Pakistan"
+     ],
+     "testo_it": "Sei persone sono state uccise e altre 14 sono rimaste ferite dopo che un tetto di un edificio che ospitava i lavoratori della fabbrica è crollato a Sheikhupura, in Pakistan."
+    },
+    {
+     "testo": "One person is killed and another is trapped after an unlicensed coal mine collapses in Zonguldak, Turkey.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20261230/9a9c2b5eea1b461a8deb017e27ec7892/c.html"
+      }
+     ],
+     "link": [
+      "Illegal mining",
+      "Coal in Turkey",
+      "Zonguldak",
+      "Turkey"
+     ],
+     "testo_it": "Una persona viene uccisa e un'altra viene intrappolata dopo il crollo di una miniera di carbone senza licenza a Zonguldak, in Turchia."
+    },
+    {
+     "testo": "The European Union's regulation on deforestation takes effect for large and medium-sized companies, prohibiting trade in specified commodities sourced from land deforested after December 31, 2020.",
+     "contesto": [],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/new-eu-deforestation-law-sparks-concern-among-small-farmers"
+      },
+      {
+       "nome": "Mongabay",
+       "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/"
+      }
+     ],
+     "link": [
+      "European Union",
+      "EU Regulation on Deforestation-free products",
+      "Small and medium enterprises",
+      "Economy of the European Union",
+      "Deforested"
+     ],
+     "testo_it": "Il regolamento dell'Unione europea sulla deforestazione ha effetto per le grandi e medie imprese, vietando il commercio di merci specifiche provenienti da terreni deforestati dopo il 31 dicembre 2020."
+    },
+    {
+     "testo": "The Greek government prohibits ministers and deputy ministers from testifying in an appeals trial concerning its alleged use of Predator spyware to monitor dozens of individuals, citing national security concerns. The government denies using the software.",
+     "contesto": [
+      "2022 Greek surveillance scandal"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via RFI",
+       "url": "https://www.rfi.fr/en/middle-east/20261230-greece-bans-ministers-from-testifying-in-israeli-made-spyware-trial"
+      }
+     ],
+     "link": [
+      "Greece",
+      "Government of Greece",
+      "Cabinet of Greece",
+      "Judiciary of Greece",
+      "Predator (spyware)",
+      "Spyware"
+     ],
+     "testo_it": "Il governo greco vieta ai ministri e ai vice ministri di testimoniare in un processo d'appello relativo al suo presunto uso di spyware Predator per monitorare dozzine di individui, citando preoccupazioni per la sicurezza nazionale.",
+     "contesto_it": [
+      "Scandalo di sorveglianza greco (2022)"
+     ]
+    },
+    {
+     "testo": "The South Korean intelligence service reports that North Korea obtained an unprecedented US$7 billion in cryptocurrency through cyberattacks against foreign companies in 2026, including the alleged theft of $6 billion from Binance, to circumvent international sanctions.",
+     "contesto": [
+      "2026 Binance hack"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/north-korea-stole-record-7-billion-cryptocurrency-2026-seoul"
+      }
+     ],
+     "link": [
+      "South Korea",
+      "National Intelligence Service (South Korea)",
+      "North Korea",
+      "US$",
+      "Cryptocurrency",
+      "Cyberattack",
+      "Cryptocurrency and crime",
+      "Binance",
+      "International sanctions against North Korea"
+     ],
+     "testo_it": "Il servizio di intelligence sudcoreano riferisce che la Corea del Nord ha ottenuto 7 miliardi di dollari di criptovaluta senza precedenti attraverso attacchi informatici contro società straniere nel 2026, tra cui il presunto furto di 6 miliardi di dollari da Binance, per eludere le sanzioni internazionali.",
+     "contesto_it": [
+      "Binance hack (2026)"
+     ]
+    },
+    {
+     "testo": "The bodies of the last people reported missing after a four-story building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll to eight. A resident is suspected of causing an explosion before the collapse.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "Euronews",
+       "url": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say"
+      }
+     ],
+     "link": [
+      "Leverkusen",
+      "North Rhine-Westphalia",
+      "Germany"
+     ],
+     "testo_it": "I corpi delle ultime persone scomparse dopo che un edificio di quattro piani è crollato due giorni fa a Leverkusen, nella Renania settentrionale-Vestfalia, in Germania, sono stati trovati sotto i detriti, portando il bilancio finale delle vittime a otto. Un residente è sospettato di causare un'esplosione prima del crollo."
+    }
+   ]
   },
   {
    "data": "2026-12-29",
@@ -137,7 +394,8 @@
       "Houthis",
       "Saudi Arabia",
       "Airstrike",
-      "Mocha, Yemen"
+      "Mocha, Yemen",
+      "Yemen"
      ],
      "testo_it": "Gli Houthi aggiornano il bilancio delle vittime del raid aereo saudita su Mocha, Yemen, a 37 persone uccise.",
      "contesto_it": [
@@ -147,7 +405,7 @@
      ]
     },
     {
-     "testo": "The Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
+     "testo": "The U.S. Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
      "contesto": [
       "Operation Southern Spear",
       "2026 United States fuel blockade on Cuba",
@@ -164,7 +422,7 @@
       "Federal Aviation Administration",
       "Cuba"
      ],
-     "testo_it": "La Federal Aviation Administration riduce il suo divieto alle compagnie aeree che viaggiano da e per Cuba dopo gli scioperi degli Stati Uniti il giorno prima.",
+     "testo_it": "La Federal Aviation Administration degli Stati Uniti riduce il suo divieto alle compagnie aeree che viaggiano da e per Cuba dopo gli scioperi degli Stati Uniti un giorno prima.",
      "contesto_it": [
       "Operazione Southern Spear",
       "Blocco del carburante degli Stati Uniti su Cuba (2026)",
@@ -332,6 +590,25 @@
      ]
     },
     {
+     "testo": "Brazilian football player Diógenes, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off Armação dos Búzios, Rio de Janeiro, Brazil. Rescuers recover 25 survivors, most with minor injuries.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/santos-goalkeeper-diogenes-and-baby-son-among-four-killed-speedboat-accident"
+      }
+     ],
+     "link": [
+      "Football in Brazil",
+      "Diógenes (footballer, born 2001)",
+      "Armação dos Búzios",
+      "Rio de Janeiro (state)",
+      "Brazil"
+     ],
+     "testo_it": "Il calciatore brasiliano Diógenes, suo figlio di 11 mesi, sua madre e la tata del bambino vengono uccisi in un incidente in motoscafo al largo di Armação dos Búzios, Rio de Janeiro, Brasile. I soccorritori recuperano 25 sopravvissuti, la maggior parte con lesioni minori."
+    },
+    {
      "testo": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji.",
      "contesto": [],
      "categoria": "Disasters and accidents",
@@ -437,6 +714,7 @@
       }
      ],
      "link": [
+      "South Korea",
       "Ministry of Health and Welfare (South Korea)",
       "International adoption",
       "Government of South Korea",
@@ -842,7 +1120,7 @@
      ]
     },
     {
-     "testo": "Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
+     "testo": "Five people are killed after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
      "contesto": [
       "2026 XEJet Embraer ERJ-145 crash"
      ],
@@ -851,6 +1129,10 @@
       {
        "nome": "The Punch",
        "url": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/"
+      },
+      {
+       "nome": "The Punch",
+       "url": "https://punchng.com/breaking-sole-survivor-of-owerri-plane-crash-dies-says-keyamo/"
       }
      ],
      "link": [
@@ -858,7 +1140,7 @@
       "Sam Mbakwe Airport",
       "Owerri"
      ],
-     "testo_it": "Quattro occupanti vengono uccisi e il sopravvissuto rimanente rimane ferito dopo che un Embraer 145 si schianta vicino all'aeroporto Sam Mbakwe, Owerri, Nigeria.",
+     "testo_it": "Cinque persone vengono uccise dopo che un Embraer 145 si è schiantato vicino all'aeroporto Sam Mbakwe, Owerri, Nigeria.",
      "contesto_it": [
       "XEJet Embraer ERJ-145 crash (2026)"
      ]
