@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-29T23:46:05Z",
+ "generato": "2026-12-30T06:43:48Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -80,16 +80,54 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-30",
+   "voci": []
+  },
+  {
    "data": "2026-12-29",
    "voci": [
     {
+     "testo": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move following months of pressure from the United States.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "2026 Iran war",
+      "2026 Strait of Hormuz crisis, Iran–South Korea relations"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/"
+      }
+     ],
+     "link": [
+      "Iran",
+      "South Korea",
+      "Republic of Korea Navy",
+      "Strait of Hormuz",
+      "National Assembly (South Korea)",
+      "United States"
+     ],
+     "testo_it": "L'Iran avverte la marina sudcoreana che sarà ritenuta responsabile delle conseguenze dell'espansione delle sue operazioni navali più vicine allo Stretto di Hormuz, dopo che il parlamento coreano ha approvato la mossa dopo mesi di pressioni da parte degli Stati Uniti.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran (2026)",
+      "Crisi dello Stretto di Hormuz (2026), relazioni Iran-Corea del Sud"
+     ]
+    },
+    {
      "testo": "The Houthis update the death toll from the Saudi Arabian airstrike on Mocha, Yemen, to 37 people killed.",
      "contesto": [
-      "Yemeni civil war",
+      "Middle Eastern crisis",
+      "Yemeni Civil War",
       "Houthi–Saudi conflict"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/amp/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+      },
       {
        "nome": "Reuters",
        "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
@@ -103,8 +141,34 @@
      ],
      "testo_it": "Gli Houthi aggiornano il bilancio delle vittime del raid aereo saudita su Mocha, Yemen, a 37 persone uccise.",
      "contesto_it": [
+      "Crisi del Medio Oriente",
       "Guerra civile yemenita",
       "Conflitto Houthi-saudita"
+     ]
+    },
+    {
+     "testo": "The Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
+     "contesto": [
+      "Operation Southern Spear",
+      "2026 United States fuel blockade on Cuba",
+      "2026 United States attack on Cuba"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Miami Herald",
+       "url": "https://www.miamiherald.com/news/business/article318773303.html"
+      }
+     ],
+     "link": [
+      "Federal Aviation Administration",
+      "Cuba"
+     ],
+     "testo_it": "La Federal Aviation Administration riduce il suo divieto alle compagnie aeree che viaggiano da e per Cuba dopo gli scioperi degli Stati Uniti il giorno prima.",
+     "contesto_it": [
+      "Operazione Southern Spear",
+      "Blocco del carburante degli Stati Uniti su Cuba (2026)",
+      "Attacco degli Stati Uniti a Cuba (2026)"
      ]
     },
     {
@@ -139,6 +203,30 @@
      ]
     },
     {
+     "testo": "The Cameroonian defense ministry reports that twelve soldiers were killed over the weekend in an ambush by Islamist militants near Lake Chad.",
+     "contesto": [
+      "Boko Haram insurgency"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/cameroon-attack-militants-deaths-lake-chad-afe0bb42265de002235423e21a7663e7"
+      }
+     ],
+     "link": [
+      "Cameroon",
+      "Ministry of Defense (Cameroon)",
+      "Cameroon Armed Forces",
+      "Boko Haram",
+      "Lake Chad"
+     ],
+     "testo_it": "Il ministero della Difesa camerunense riferisce che dodici soldati sono stati uccisi durante il fine settimana in un'imboscata da militanti islamici vicino al lago Ciad.",
+     "contesto_it": [
+      "Insurrezione di Boko Haram"
+     ]
+    },
+    {
      "testo": "The Philippine labor and employment department, announcing its jurisdiction over a dispute involving AirAsia Philippines, suspends the airline's planned layoff of 235 employees on January 1, 2027, as well as a labor strike by the pilots' union scheduled on December 31.",
      "contesto": [],
      "categoria": "Business and economy",
@@ -166,6 +254,32 @@
      "testo_it": "Il dipartimento del lavoro e dell'occupazione filippino, annunciando la sua giurisdizione su una controversia che coinvolge AirAsia Filippine, sospende il licenziamento previsto della compagnia aerea di 235 dipendenti il 1 ° gennaio 2027, così come uno sciopero del lavoro da parte del sindacato dei piloti in programma il 31 dicembre."
     },
     {
+     "testo": "At least three people are killed by fallen trees caused by a winter storm in Rockbridge County, Virginia, and Clarkstown, New York, United States.",
+     "contesto": [
+      "2026–2027 El Niño event",
+      "2026–27 North American winter"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b"
+      }
+     ],
+     "link": [
+      "Rockbridge County, Virginia",
+      "Virginia",
+      "Clarkstown, New York",
+      "New York (state)",
+      "United States"
+     ],
+     "testo_it": "Almeno tre persone vengono uccise da alberi caduti causati da una tempesta invernale nella contea di Rockbridge, Virginia, e Clarkstown, New York, Stati Uniti.",
+     "contesto_it": [
+      "Evento El Niño (2026-2027)",
+      "Inverno nordamericano (2026-27)"
+     ]
+    },
+    {
      "testo": "At least 23 people are killed when a record-breaking 75-hour continuous snowfall causes multiple snow avalanches and a rockslide in Jammu and Kashmir, India.",
      "contesto": [
       "2026–2027 El Niño event"
@@ -190,7 +304,7 @@
      ]
     },
     {
-     "testo": "The government of Tamil Nadu, India, which has a population of 77.6 million people, declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts.",
+     "testo": "The government of Tamil Nadu, India declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts.",
      "contesto": [
       "2026–2027 El Niño event"
      ],
@@ -212,7 +326,7 @@
       "Crore",
       "United States dollar"
      ],
-     "testo_it": "Il governo del Tamil Nadu, in India, che ha una popolazione di 77,6 milioni di persone, dichiara lo stato di emergenza in tutti i 38 distretti a causa della siccità diffusa, e assegna Rs 6.000 crore (US $ 640,7 milioni) per gli sforzi di soccorso.",
+     "testo_it": "Il governo del Tamil Nadu, in India, dichiara lo stato di emergenza in tutti i 38 distretti a causa della diffusa siccità, e alloca 6.000 corone (US $ 640,7 milioni) per gli sforzi di soccorso.",
      "contesto_it": [
       "Evento El Niño (2026-2027)"
      ]
@@ -311,6 +425,30 @@
      ]
     },
     {
+     "testo": "The South Korean health and welfare ministry projects that the country will end 2026 without approving any foreign adoption of South Korean children to nonrelatives, marking the first time in seven decades that the practice has halted, following the government's takeover of adoption services from private agencies in July 2025 and its ratification of the Hague Adoption Convention.",
+     "contesto": [
+      "International adoption of South Korean children"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156"
+      }
+     ],
+     "link": [
+      "Ministry of Health and Welfare (South Korea)",
+      "International adoption",
+      "Government of South Korea",
+      "Adoption in South Korea",
+      "Hague Adoption Convention"
+     ],
+     "testo_it": "Il ministero della salute e del welfare sudcoreano prevede che il paese terminerà il 2026 senza approvare alcuna adozione straniera di bambini sudcoreani a non parenti, segnando la prima volta in sette decenni che la pratica si è fermata, in seguito all'acquisizione da parte del governo dei servizi di adozione da parte di agenzie private nel luglio 2025 e alla ratifica della Convenzione di adozione dell'Aia.",
+     "contesto_it": [
+      "Adozione internazionale di bambini sudcoreani"
+     ]
+    },
+    {
      "testo": "The 10th Jebtsundamba Khutuktu is formally enthroned as the reincarnation of the Jebtsundamba Khutuktu during a ceremony at Gandantegchinlen Monastery in Ulaanbaatar, Mongolia. In response, the government of China calls on the government of Mongolia to oppose the influence of the 14th Dalai Lama in the country.",
      "contesto": [],
      "categoria": "Politics and elections",
@@ -337,7 +475,7 @@
      "testo_it": "Il decimo Jebtsundamba Khutuktu è formalmente intronizzato come reincarnazione del Jebtsundamba Khutuktu durante una cerimonia al monastero di Gandantegchinlen a Ulaanbaatar, in Mongolia. In risposta, il governo della Cina chiede al governo della Mongolia di opporsi all'influenza del XIV Dalai Lama nel paese."
     },
     {
-     "testo": "Iraqi Prime Minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign against Iranian-backed factions.",
+     "testo": "Iraqi prime minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign against Iranian-backed factions.",
      "contesto": [],
      "categoria": "Politics and elections",
      "fonti": [
@@ -351,8 +489,7 @@
       "Prime Minister of Iraq",
       "Ali al-Zaidi",
       "Harakat Hezbollah al-Nujaba",
-      "Popular Mobilization Forces",
-      "Iran"
+      "Popular Mobilization Forces"
      ],
      "testo_it": "Il primo ministro iracheno Ali al-Zaidi ordina che le formazioni della milizia Harakat Hezbollah al-Nujaba siano distaccate e poste sotto il comando delle Forze di mobilitazione popolare, come parte di una campagna contro le fazioni sostenute dall'Iran."
     }
@@ -441,7 +578,7 @@
      ]
     },
     {
-     "testo": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
+     "testo": "The Gaza Health Ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
      "contesto": [
       "Middle Eastern crisis",
       "Gaza war"
@@ -454,14 +591,14 @@
       }
      ],
      "link": [
-      "Gaza Strip",
       "Gaza Health Ministry",
       "Israel",
       "Israel Defense Forces",
+      "Gaza Strip",
       "Gaza humanitarian crisis",
       "Gaza Strip famine"
      ],
-     "testo_it": "Il ministero della Salute di Gaza riferisce che il numero totale di morti di persone uccise nelle operazioni militari israeliane nella Striscia di Gaza dall'inizio della guerra nel 2023 ha superato le 75.000 persone. Questo numero non include quelli uccisi da freddo, malnutrizione, malattie, maltempo o crolli di edifici.",
+     "testo_it": "Il Ministero della Salute di Gaza riferisce che il numero totale di morti di persone uccise nelle operazioni militari israeliane nella Striscia di Gaza dall'inizio della guerra nel 2023 ha superato le 75.000 persone. Questo numero non include quelli uccisi da freddo, malnutrizione, malattie, maltempo o crolli di edifici.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra di Gaza"
@@ -2854,538 +2991,6 @@
       "National Registration Identity Card"
      ],
      "testo_it": "A Singapore, i dati personali di 1,1 milioni di clienti NHG Health sono accessibili senza autorizzazione, compresi i numeri di carta d'identità di registrazione nazionale."
-    }
-   ]
-  },
-  {
-   "data": "2026-12-23",
-   "voci": [
-    {
-     "testo": "The Islamic Revolutionary Guard Corps Navy says that four oil tankers caught fire after hitting naval mines near the Strait of Hormuz.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "2026 Strait of Hormuz crisis"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271828"
-      }
-     ],
-     "link": [
-      "Islamic Revolutionary Guard Corps Navy",
-      "Oil",
-      "Tanker (ship)",
-      "Naval mine",
-      "Strait of Hormuz"
-     ],
-     "testo_it": "La Marina della Guardia Rivoluzionaria Islamica dice che quattro petroliere hanno preso fuoco dopo aver colpito le mine navali vicino allo Stretto di Hormuz.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "Stretto di Hormuz (2026)"
-     ]
-    },
-    {
-     "testo": "Three oil tankers are attacked by projectiles in Iraqi territorial waters near the Basra Oil Terminal. The Basra Provincial Council reports that the attacks did not originate in Iraqi territory.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "Iraq in the 2026 Iran war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271402"
-      }
-     ],
-     "link": [
-      "Iraq",
-      "Territorial waters",
-      "Al Başrah Oil Terminal",
-      "Basra Governorate"
-     ],
-     "testo_it": "Tre petroliere sono attaccate da proiettili nelle acque territoriali irachene vicino al terminal petrolifero di Bassora. Il Consiglio provinciale di Bassora riferisce che gli attacchi non hanno avuto origine nel territorio iracheno.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "L'Iraq nella guerra del 2026 in Iran"
-     ]
-    },
-    {
-     "testo": "Yemen's internationally-recognized government says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations across Yemen, the majority of which were in Taiz.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "2026 Yemen offensives, Siege of Taiz"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Arab News",
-       "url": "https://www.arabnews.com/middle-east/yemeni-forces-launch-913-operations-against-houthis-neutralizing-649-targets-3017569"
-      },
-      {
-       "nome": "Middle East Eye",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
-      }
-     ],
-     "link": [
-      "Yemen",
-      "Presidential Leadership Council",
-      "Taiz"
-     ],
-     "testo_it": "Il governo dello Yemen, riconosciuto a livello internazionale, afferma che 649 Houthi sono stati eliminati e 116 pezzi di equipaggiamento sono stati distrutti nelle recenti operazioni in tutto lo Yemen, la maggior parte dei quali erano a Taiz.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Yemen offensive (2026), Assedio di Taiz"
-     ]
-    },
-    {
-     "testo": "Five civilians are injured by shelling in Taiz, Yemen.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "2026 Yemen offensives, Siege of Taiz"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271627"
-      }
-     ],
-     "link": [],
-     "testo_it": "Cinque civili sono rimasti feriti dai bombardamenti a Taiz, nello Yemen.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Yemen offensive (2026), Assedio di Taiz"
-     ]
-    },
-    {
-     "testo": "Houthi-led government spokesman Yahya Saree says that Saudi warplanes have launched 156 airstrikes and missile attacks in the past 24 hours, including at Sanaa, causing \"dozens\" of casualties.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5272045"
-      },
-      {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271944"
-      }
-     ],
-     "link": [
-      "Supreme Political Council",
-      "Yahya Saree",
-      "Royal Saudi Air Force",
-      "Airstrike",
-      "Sanaa"
-     ],
-     "testo_it": "Il portavoce del governo guidato dagli Houthi, Yahya Saree, afferma che gli aerei da guerra sauditi hanno lanciato 156 attacchi aerei e missilistici nelle ultime 24 ore, anche a Sanaa, causando \"dozzine\" di vittime.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "Saudi Arabia intercepts four drones launched by the Houthis towards the Riyadh Governorate.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5272238"
-      }
-     ],
-     "link": [
-      "Saudi Arabia",
-      "Houthis",
-      "Riyadh Governorate"
-     ],
-     "testo_it": "L'Arabia Saudita intercetta quattro droni lanciati dagli Houthi verso il Governatorato di Riyadh.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "At least six Palestinians are killed by Israeli strikes in the previous 24 hours, according to Gaza's health ministry.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Gaza war",
-      "Israeli bombing of the Gaza Strip"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271436"
-      }
-     ],
-     "link": [
-      "Israel",
-      "Gaza Strip",
-      "Ministry of Health (Gaza)"
-     ],
-     "testo_it": "Almeno sei palestinesi vengono uccisi dagli attacchi israeliani nelle precedenti 24 ore, secondo il ministero della salute di Gaza.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra di Gaza",
-      "Bombardamento israeliano della Striscia di Gaza"
-     ]
-    },
-    {
-     "testo": "At least 8 civilians are killed and 19 are injured, according to the United Nations, by a Pakistani airstrike in Afghanistan, which Pakistan says targeted militants. The Afghan Taliban government says that most of the victims were women and children.",
-     "contesto": [
-      "2026 Afghanistan–Pakistan war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/"
-      }
-     ],
-     "link": [
-      "United Nations",
-      "Pakistan",
-      "Afghanistan",
-      "Taliban"
-     ],
-     "testo_it": "Almeno 8 civili vengono uccisi e 19 feriti, secondo le Nazioni Unite, da un attacco aereo pakistano in Afghanistan, che il Pakistan dice ha preso di mira i militanti. Il governo talebano afghano dice che la maggior parte delle vittime erano donne e bambini.",
-     "contesto_it": [
-      "Guerra Afghanistan-Pakistan (2026)"
-     ]
-    },
-    {
-     "testo": "A Finnish Air Force F/A-18 Hornet fighter jet shoots down a Russian Kh-101 cruise missile near Pihtipudas, Central Finland.",
-     "contesto": [
-      "2026 drone incursions into the Baltic states and Finland, Finland–Russia relations"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
-      },
-      {
-       "nome": "Yle",
-       "url": "https://yle.fi/a/74-20263893"
-      },
-      {
-       "nome": "Yle",
-       "url": "https://yle.fi/a/74-20264001"
-      }
-     ],
-     "link": [
-      "Finnish Air Force",
-      "McDonnell Douglas F/A-18 Hornet",
-      "Russian Armed Forces",
-      "Kh-101",
-      "Cruise missile",
-      "Pihtipudas",
-      "Central Finland"
-     ],
-     "testo_it": "Un caccia F/A-18 Hornet dell'aeronautica finlandese abbatte un missile da crociera russo Kh-101 vicino a Pihtipudas, Finlandia centrale.",
-     "contesto_it": [
-      "2026 incursioni di droni negli Stati baltici e in Finlandia, relazioni Finlandia-Russia"
-     ]
-    },
-    {
-     "testo": "United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement for six months, maintaining existing tariff rates until July 10, 2027.",
-     "contesto": [
-      "China–United States trade war"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10"
-      }
-     ],
-     "link": [
-      "United States",
-      "President of the United States",
-      "Donald Trump",
-      "China",
-      "Trade agreement",
-      "2025 China–United States summit in Busan",
-      "Tariff"
-     ],
-     "testo_it": "Il presidente degli Stati Uniti Donald Trump annuncia che la Cina e gli Stati Uniti hanno accettato di estendere la loro tregua commerciale ai sensi dell'accordo di Busan per sei mesi, mantenendo le tariffe tariffarie esistenti fino al 10 luglio 2027.",
-     "contesto_it": [
-      "Guerra commerciale Cina-Stati Uniti"
-     ]
-    },
-    {
-     "testo": "A vehicle ramming attack involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing 21 injuries. The bus driver involved in the crash was fatally shot by the police around two hours later.",
-     "contesto": [
-      "2026 BKE-CTE bus attack"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/singapore-police-shoot-dead-bus-driver-after-21-injured-by-dangerous-driving-2026-12-24/"
-      },
-      {
-       "nome": "The Straits Times",
-       "url": "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act"
-      }
-     ],
-     "link": [
-      "Vehicle-ramming attack",
-      "Central Expressway, Singapore",
-      "Bukit Timah Expressway",
-      "Singapore",
-      "Singapore Police Force"
-     ],
-     "testo_it": "Un attacco che coinvolge un autobus in fuga danneggia almeno 45 veicoli attraverso la Central e Bukit Timah Expressways a Singapore, causando 21 feriti. L'autista dell'autobus coinvolto nell'incidente è stato ucciso mortalmente dalla polizia circa due ore dopo.",
-     "contesto_it": [
-      "Attacco bus BKE-CTE (2026)"
-     ]
-    },
-    {
-     "testo": "Paraguayan president Pedro Alliana declares a state of \"climate catastrophe\" and deploys the military to assist evacuation efforts following storms and floods associated with El Niño.",
-     "contesto": [
-      "2026–2027 El Niño event"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/el-nino-rains-push-paraguay-river-record-high-storm-deaths-mount"
-      }
-     ],
-     "link": [
-      "Paraguay",
-      "President of Paraguay",
-      "Pedro Alliana",
-      "Climate emergency declaration",
-      "Paraguayan Army",
-      "El Niño–Southern Oscillation"
-     ],
-     "testo_it": "Il presidente paraguaiano Pedro Alliana dichiara lo stato di “catastrofe climatica” e schiera i militari per assistere gli sforzi di evacuazione a seguito di tempeste e inondazioni associate a El Niño.",
-     "contesto_it": [
-      "Evento El Niño (2026-2027)"
-     ]
-    },
-    {
-     "testo": "Six people are killed and eleven more injured during a lightning strike at a sports field in Raphahlelo, Limpopo, South Africa.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/south-africa-lightning-deaths-soccer-tournament-301551d5a367b71904a35561d833d2c3"
-      }
-     ],
-     "link": [
-      "Lightning strike",
-      "Pitch (sports field)",
-      "Limpopo",
-      "South Africa"
-     ],
-     "testo_it": "Sei persone vengono uccise e altre undici ferite durante un fulmine in un campo sportivo a Raphahlelo, Limpopo, in Sudafrica."
-    },
-    {
-     "testo": "Three people are killed and several others are seriously injured when a helicopter crashes near Inoni Falaise, Democratic Republic of the Congo.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261224/d00086806a5445a99a83320bd7f7fba0/c.html"
-      }
-     ],
-     "link": [
-      "Democratic Republic of the Congo"
-     ],
-     "testo_it": "Tre persone vengono uccise e molte altre gravemente ferite quando un elicottero si schianta vicino a Inoni Falaise, Repubblica Democratica del Congo."
-    },
-    {
-     "testo": "At least two people are killed, another is injured and five are reported missing in a massive explosion at a chemical plant in Xinjiang County, Shanxi, China.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/china-explosion-chemical-plant-shanxi-dexin-yuncheng-d01b7036356b9b1ea9f406787e017bca"
-      }
-     ],
-     "link": [
-      "Xinjiang County",
-      "Shanxi"
-     ],
-     "testo_it": "Almeno due persone vengono uccise, un altro è ferito e cinque sono stati segnalati dispersi in una massiccia esplosione in un impianto chimico nella contea di Xinjiang, nello Shanxi, in Cina."
-    },
-    {
-     "testo": "Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections.",
-     "contesto": [
-      "2026 Ebola epidemic"
-     ],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "DW",
-       "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/"
-      }
-     ],
-     "link": [
-      "Kenya",
-      "Ministry of Health (Kenya)",
-      "Ebola"
-     ],
-     "testo_it": "Il Ministero della Salute del Kenya dichiara il paese libero da Ebola dopo quarantadue giorni di assenza di nuove infezioni.",
-     "contesto_it": [
-      "Epidemia di Ebola (2026)"
-     ]
-    },
-    {
-     "testo": "Chile's Ministry of Mining orders the Los Bronces mine to remain closed until it complies with four safety requirements following repeated discharges of acidic solution into a tributary of the Mapocho River, contaminating Santiago's drinking water.",
-     "contesto": [],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/chile-closes-anglo-american-mine-over-toxic-spill"
-      }
-     ],
-     "link": [
-      "Chile",
-      "Ministry of Mining (Chile)",
-      "Los Bronces mine",
-      "Acid mine drainage",
-      "Tributary",
-      "Mapocho River",
-      "Santiago",
-      "Water supply and sanitation in Chile"
-     ],
-     "testo_it": "Il Ministero delle Miniere cileno ordina alla miniera di Los Bronces di rimanere chiusa fino a quando non sarà conforme a quattro requisiti di sicurezza a seguito di ripetuti scarichi di soluzione acida in un affluente del fiume Mapocho, contaminando l'acqua potabile di Santiago."
-    },
-    {
-     "testo": "Catherine Pollard of Guyana is sworn in to a two-month caretaker term as United Nations Secretary-General.",
-     "contesto": [
-      "2026 United Nations Secretary-General selection"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "Euronews",
-       "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
-      }
-     ],
-     "link": [
-      "Catherine Pollard",
-      "Guyana",
-      "United Nations Secretary-General"
-     ],
-     "testo_it": "Catherine Pollard della Guyana ha prestato giuramento per un mandato di due mesi come segretaria generale delle Nazioni Unite.",
-     "contesto_it": [
-      "Selezione del Segretario generale delle Nazioni Unite (2026)"
-     ]
-    },
-    {
-     "testo": "Saudi Arabia provides US$59.6 million (224 million SAR) in funding to Yemen's internationally-recognized government for economic stability and development in the country, and to strengthen state institutions, according to Yemeni president Rashad al-Alimi.",
-     "contesto": [
-      "Saudi Arabia–Yemen relations"
-     ],
-     "categoria": "International relations",
-     "fonti": [
-      {
-       "nome": "Al Arabiya",
-       "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/saudi-arabia-provides-over-596-mln-in-fresh-budget-support-to-yemen"
-      },
-      {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271398"
-      }
-     ],
-     "link": [
-      "Saudi Arabia",
-      "United States dollar",
-      "Saudi riyal",
-      "Yemen",
-      "Presidential Leadership Council",
-      "President of Yemen",
-      "Rashad al-Alimi"
-     ],
-     "testo_it": "L'Arabia Saudita fornisce 59,6 milioni di dollari (224 milioni di SAR) in finanziamenti al governo dello Yemen riconosciuto a livello internazionale per la stabilità economica e lo sviluppo del paese e per rafforzare le istituzioni statali, secondo il presidente yemenita Rashad al-Alimi.",
-     "contesto_it": [
-      "Relazioni Arabia Saudita-Yemen"
-     ]
-    },
-    {
-     "testo": "The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office.",
-     "contesto": [
-      "2026 Philippine vice presidential confirmation"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
-      }
-     ],
-     "link": [
-      "Philippines",
-      "Congress of the Philippines",
-      "Senate of the Philippines",
-      "Tito Sotto",
-      "Vice President of the Philippines",
-      "Sara Duterte",
-      "Impeachment trial of Sara Duterte"
-     ],
-     "testo_it": "Il Congresso filippino conferma il senatore Tito Sotto come vicepresidente, succedendo a Sara Duterte che è stata condannata per impeachment e rimossa dall'incarico.",
-     "contesto_it": [
-      "Conferma presidenziale vice filippina (2026)"
-     ]
-    },
-    {
-     "testo": "The Nigerian Court of Appeal upholds a ruling invalidating the African Democratic Congress's nomination of former vice president Atiku Abubakar for the 2027 presidential election over a party leadership dispute. The party maintains that he remains its candidate.",
-     "contesto": [
-      "2027 Nigerian presidential election"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "AFP via France 24",
-       "url": "https://www.france24.com/en/live-news/20261223-nigeria-court-upholds-bar-on-opposition-presidential-hopeful-abubakar"
-      }
-     ],
-     "link": [
-      "Nigeria",
-      "Nigerian Courts of Appeal",
-      "African Democratic Congress",
-      "Vice President of Nigeria",
-      "Atiku Abubakar",
-      "President of Nigeria"
-     ],
-     "testo_it": "La Corte d'appello nigeriana sostiene una sentenza che invalida la nomina del Congresso democratico africano dell'ex vicepresidente Atiku Abubakar per le elezioni presidenziali del 2027 per una disputa sulla leadership del partito.",
-     "contesto_it": [
-      "Elezioni presidenziali nigeriane (2027)"
-     ]
     }
    ]
   }
