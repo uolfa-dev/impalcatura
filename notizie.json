@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-30T20:17:47Z",
+ "generato": "2026-12-30T23:43:17Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -26,7 +26,7 @@
    "testo_it": "Gli Stati Uniti lanciano attacchi aerei contro obiettivi a L'Avana, Cuba."
   },
   {
-   "testo": "Flooding in Kinshasa, Democratic Republic of the Congo, kills 115 people and leaves 12 others missing.",
+   "testo": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 115 people dead.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
@@ -39,7 +39,7 @@
     "2026 Kinshasa floods",
     "Kinshasa"
    ],
-   "testo_it": "Inondazione a Kinshasa, Repubblica Democratica del Congo, uccide 115 persone e lascia altri 12 dispersi."
+   "testo_it": "Inondazione a Kinshasa, Repubblica Democratica del Congo, lascia 115 morti."
   },
   {
    "testo": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council.",
@@ -82,12 +82,17 @@
     {
      "testo": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
      "contesto": [
+      "Middle Eastern crisis",
       "Yemeni civil war",
       "2026 Yemen offensives",
       "Houthi–Saudi conflict"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
+      },
       {
        "nome": "Middle East Monitor",
        "url": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/"
@@ -101,6 +106,7 @@
      ],
      "testo_it": "La coalizione a guida saudita intercetta due droni e due missili da crociera lanciati dagli Houthi verso l'Arabia Saudita.",
      "contesto_it": [
+      "Crisi del Medio Oriente",
       "Guerra civile yemenita",
       "Yemen offensive (2026)",
       "Conflitto Houthi-saudita"
@@ -109,6 +115,7 @@
     {
      "testo": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
      "contesto": [
+      "Middle Eastern crisis",
       "Yemeni civil war",
       "2026 Yemen offensives",
       "Siege of Taiz"
@@ -116,7 +123,7 @@
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Arab News",
+       "nome": "AFP via Arab News",
        "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278"
       }
      ],
@@ -127,6 +134,7 @@
      ],
      "testo_it": "Molti civili vengono uccisi o feriti a Taiz, nello Yemen, da un missile balistico lanciato dagli Houthi.",
      "contesto_it": [
+      "Crisi del Medio Oriente",
       "Guerra civile yemenita",
       "Yemen offensive (2026)",
       "Assedio di Taiz"
@@ -209,6 +217,72 @@
      "contesto_it": [
       "Guerra russo-ucraina",
       "Prigionieri di guerra nella guerra russo-ucraina"
+     ]
+    },
+    {
+     "testo": "Donald Trump has formally notified the Congress of the United States government of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security\".",
+     "contesto": [
+      "Operation Southern Spear",
+      "2026 United States fuel blockade on Cuba",
+      "2026 United States attack on Cuba"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
+      }
+     ],
+     "link": [
+      "Donald Trump",
+      "United States Congress",
+      "United States",
+      "Federal government of the United States",
+      "Havana"
+     ],
+     "testo_it": "Donald Trump ha formalmente notificato al Congresso del governo degli Stati Uniti la sua azione militare a Cuba, definendo gli attacchi aerei su un cantiere navale a L'Avana \"coerente con la mia responsabilità di proteggere gli interessi degli americani e degli Stati Uniti sia in patria che all'estero e in favore della sicurezza nazionale degli Stati Uniti\".",
+     "contesto_it": [
+      "Operazione Southern Spear",
+      "Blocco del carburante degli Stati Uniti su Cuba (2026)",
+      "Attacco degli Stati Uniti a Cuba (2026)"
+     ]
+    },
+    {
+     "testo": "The Filiz Sultan barge carrying the first of two floating power plants from the Turkish Karpowership energy company arrives in Lake Maracaibo in Zulia, Venezuela, to help ease daily blackouts, including major nationwide events in 2019 and 2024. It will start supplying energy to the Venezuelan national grid in one week.",
+     "contesto": [
+      "Energy crisis in Venezuela, Turkey–Venezuela relations",
+      "Zulia energy collapse"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "Turkish Minute",
+       "url": "https://www.turkishminute.com/2026/12/30/turkish-energy-company-sends-first-floating-power-plant-to-venezuela/"
+      },
+      {
+       "nome": "Bloomberg News",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-29/turkey-s-karpowership-deploys-first-power-barge-in-venezuela"
+      }
+     ],
+     "link": [
+      "Barge",
+      "Powership",
+      "Power plant",
+      "Energy in Turkey",
+      "Karpowership",
+      "Lake Maracaibo",
+      "Zulia",
+      "Venezuela",
+      "Power outage",
+      "2019 Venezuelan blackouts",
+      "2024 Venezuelan blackouts",
+      "Energy in Venezuela",
+      "Electrical grid"
+     ],
+     "testo_it": "La chiatta del sultano Filiz che trasporta la prima di due centrali elettriche galleggianti della compagnia energetica turca Karpowership arriva nel lago Maracaibo a Zulia, in Venezuela, per aiutare ad alleviare i blackout quotidiani, compresi i principali eventi nazionali nel 2019 e 2024. Inizierà a fornire energia alla rete nazionale venezuelana in una settimana.",
+     "contesto_it": [
+      "Crisi energetica in Venezuela, relazioni Turchia-Venezuela",
+      "Zulia collasso energetico"
      ]
     },
     {
