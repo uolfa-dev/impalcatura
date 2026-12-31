@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-30T23:43:17Z",
+ "generato": "2026-12-31T06:39:18Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -77,22 +77,39 @@
  ],
  "giorni": [
   {
+   "data": "2026-12-31",
+   "voci": [
+    {
+     "testo": "23 people are killed and 25 others are injured after a tour bus crashed and plunged down a cliff in Erzurum, Erzurum Province, Turkey.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
+      }
+     ],
+     "link": [
+      "Erzurum",
+      "Erzurum Province",
+      "Turkey"
+     ],
+     "testo_it": "23 persone sono morte e altre 25 sono rimaste ferite dopo che un autobus si è schiantato e si è schiantato su una scogliera a Erzurum, nella provincia di Erzurum, in Turchia."
+    }
+   ]
+  },
+  {
    "data": "2026-12-30",
    "voci": [
     {
      "testo": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
      "contesto": [
-      "Middle Eastern crisis",
       "Yemeni civil war",
       "2026 Yemen offensives",
       "Houthi–Saudi conflict"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
-      },
       {
        "nome": "Middle East Monitor",
        "url": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/"
@@ -106,7 +123,6 @@
      ],
      "testo_it": "La coalizione a guida saudita intercetta due droni e due missili da crociera lanciati dagli Houthi verso l'Arabia Saudita.",
      "contesto_it": [
-      "Crisi del Medio Oriente",
       "Guerra civile yemenita",
       "Yemen offensive (2026)",
       "Conflitto Houthi-saudita"
@@ -115,7 +131,6 @@
     {
      "testo": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
      "contesto": [
-      "Middle Eastern crisis",
       "Yemeni civil war",
       "2026 Yemen offensives",
       "Siege of Taiz"
@@ -123,7 +138,7 @@
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "AFP via Arab News",
+       "nome": "Arab News",
        "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278"
       }
      ],
@@ -134,14 +149,13 @@
      ],
      "testo_it": "Molti civili vengono uccisi o feriti a Taiz, nello Yemen, da un missile balistico lanciato dagli Houthi.",
      "contesto_it": [
-      "Crisi del Medio Oriente",
       "Guerra civile yemenita",
       "Yemen offensive (2026)",
       "Assedio di Taiz"
      ]
     },
     {
-     "testo": "Kursk Oblast governor Alexander Khinshtein reports at least ten deaths and over 25 injuries from a Ukrainian strike in Lgov, Russia.",
+     "testo": "Kursk Oblast governor Alexander Khinshtein reports at least 18 deaths and over 40 injuries from a Ukrainian strike in Lgov, Russia.",
      "contesto": [
       "Russo-Ukrainian war",
       "Attacks in Russia during the Russo-Ukrainian war"
@@ -149,8 +163,8 @@
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "CNN",
-       "url": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+       "nome": "The Kyiv Independent",
+       "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
       }
      ],
      "link": [
@@ -161,7 +175,7 @@
       "Lgov, Kursk Oblast",
       "Russia"
      ],
-     "testo_it": "Il governatore dell'Oblast' di Kursk Alexander Khinshtein riferisce di almeno dieci morti e oltre 25 feriti da uno sciopero ucraino a Lgov, in Russia.",
+     "testo_it": "Il governatore dell'Oblast' di Kursk, Alexander Khinshtein, riporta almeno 18 morti e oltre 40 feriti da uno sciopero ucraino a Lgov, in Russia.",
      "contesto_it": [
       "Guerra russo-ucraina",
       "Attacchi in Russia durante la guerra russo-ucraina"
@@ -220,31 +234,24 @@
      ]
     },
     {
-     "testo": "Donald Trump has formally notified the Congress of the United States government of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security\".",
+     "testo": "The Rose Parade in Pasadena, California, United States, is postponed for the first time in its history due to bad weather.",
      "contesto": [
-      "Operation Southern Spear",
-      "2026 United States fuel blockade on Cuba",
-      "2026 United States attack on Cuba"
+      "2026–2027 El Niño event"
      ],
-     "categoria": "Armed conflicts and attacks",
+     "categoria": "Arts and culture",
      "fonti": [
       {
-       "nome": "AP",
-       "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
+       "nome": "CNN",
+       "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
       }
      ],
      "link": [
-      "Donald Trump",
-      "United States Congress",
-      "United States",
-      "Federal government of the United States",
-      "Havana"
+      "Rose Parade",
+      "Pasadena, California"
      ],
-     "testo_it": "Donald Trump ha formalmente notificato al Congresso del governo degli Stati Uniti la sua azione militare a Cuba, definendo gli attacchi aerei su un cantiere navale a L'Avana \"coerente con la mia responsabilità di proteggere gli interessi degli americani e degli Stati Uniti sia in patria che all'estero e in favore della sicurezza nazionale degli Stati Uniti\".",
+     "testo_it": "La Parata delle Rose a Pasadena, California, Stati Uniti, è rinviata per la prima volta nella sua storia a causa del maltempo.",
      "contesto_it": [
-      "Operazione Southern Spear",
-      "Blocco del carburante degli Stati Uniti su Cuba (2026)",
-      "Attacco degli Stati Uniti a Cuba (2026)"
+      "Evento El Niño (2026-2027)"
      ]
     },
     {
@@ -300,6 +307,22 @@
       "Pakistan"
      ],
      "testo_it": "Sei persone sono state uccise e altre 14 sono rimaste ferite dopo che un tetto di un edificio che ospitava i lavoratori della fabbrica è crollato a Sheikhupura, in Pakistan."
+    },
+    {
+     "testo": "At least two people are killed and three others are injured when an Ecuadorian Air Force Beechcraft Super King Air overshoots the runway and crashes into a building.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Gulf News",
+       "url": "https://gulfnews.com/world/americas/ecuador-military-plane-crashes-near-cuenca-airport-leaving-dead-and-injured-1.500801129"
+      }
+     ],
+     "link": [
+      "Ecuadorian Air Force",
+      "Beechcraft Super King Air"
+     ],
+     "testo_it": "Almeno due persone vengono uccise e altre tre ferite quando un'aeronautica ecuadoriana Beechcraft Super King Air scavalca la pista e si schianta contro un edificio."
     },
     {
      "testo": "One person is killed and another is trapped after an unlicensed coal mine collapses in Zonguldak, Turkey.",
@@ -397,7 +420,9 @@
     },
     {
      "testo": "The bodies of the last people reported missing after a four-story building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll to eight. A resident is suspected of causing an explosion before the collapse.",
-     "contesto": [],
+     "contesto": [
+      "2026 Leverkusen building collapse"
+     ],
      "categoria": "Law and crime",
      "fonti": [
       {
@@ -410,7 +435,27 @@
       "North Rhine-Westphalia",
       "Germany"
      ],
-     "testo_it": "I corpi delle ultime persone scomparse dopo che un edificio di quattro piani è crollato due giorni fa a Leverkusen, nella Renania settentrionale-Vestfalia, in Germania, sono stati trovati sotto i detriti, portando il bilancio finale delle vittime a otto. Un residente è sospettato di causare un'esplosione prima del crollo."
+     "testo_it": "I corpi delle ultime persone scomparse dopo che un edificio di quattro piani è crollato due giorni fa a Leverkusen, nella Renania settentrionale-Vestfalia, in Germania, sono stati trovati sotto i detriti, portando il bilancio finale delle vittime a otto. Un residente è sospettato di causare un'esplosione prima del crollo.",
+     "contesto_it": [
+      "Leverkusen crollo dell'edificio (2026)"
+     ]
+    },
+    {
+     "testo": "Three people are killed and five others are injured during unrest at a Seyi Vibez concert in Lagos, Nigeria. Police have launched a manhunt for the singer.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Punch",
+       "url": "https://punchng.com/police-launch-manhunt-for-seyi-vibez-after-three-die-at-lagos-concert/"
+      }
+     ],
+     "link": [
+      "Seyi Vibez",
+      "Lagos",
+      "Nigeria"
+     ],
+     "testo_it": "Tre persone vengono uccise e altre cinque ferite durante i disordini durante un concerto di Seyi Vibez a Lagos, in Nigeria. La polizia ha lanciato una caccia all'uomo per il cantante."
     }
    ]
   },
@@ -729,7 +774,7 @@
        "url": "https://www.rfi.fr/en/international-news/20261229-north-cyprus-new-pro-reunification-govt-takes-office"
       },
       {
-       "nome": "Al Jazerra",
+       "nome": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
       }
      ],
@@ -2915,438 +2960,6 @@
       "National security"
      ],
      "testo_it": "L'esercito ugandese rilascia l'ex comandante e leader dell'Alleanza per la Trasformazione Nazionale Mugisha Muntu senza accusa dopo il suo arresto del 15 dicembre per presunte attività che minacciano la sicurezza nazionale."
-    }
-   ]
-  },
-  {
-   "data": "2026-12-24",
-   "voci": [
-    {
-     "testo": "The Islamic Revolutionary Guard Corps Navy says it destroyed a United States Navy autonomous unmanned surface vessel in the Strait of Hormuz.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "2026 Strait of Hormuz crisis"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Asharq al-Awsat",
-       "url": "https://english.aawsat.com/world/5356343-iran%E2%80%99s-revolutionary-guards-say-they-destroyed-us-unmanned-vessel-strait-hormuz"
-      }
-     ],
-     "link": [
-      "Islamic Revolutionary Guard Corps Navy",
-      "United States Navy",
-      "Unmanned surface vehicle",
-      "Strait of Hormuz"
-     ],
-     "testo_it": "La Marina della Guardia Rivoluzionaria Islamica dice che ha distrutto una nave di superficie autonoma senza equipaggio della Marina degli Stati Uniti nello Stretto di Hormuz.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "Stretto di Hormuz (2026)"
-     ]
-    },
-    {
-     "testo": "A tanker is attacked while transiting the Strait of Hormuz.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "2026 Strait of Hormuz crisis"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Iran International",
-       "url": "https://www.iranintl.com/en/202612241188"
-      }
-     ],
-     "link": [
-      "Tanker (ship)"
-     ],
-     "testo_it": "Una petroliera viene attaccata mentre attraversa lo Stretto di Hormuz.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "Stretto di Hormuz (2026)"
-     ]
-    },
-    {
-     "testo": "Five people are killed after airstrikes against two vehicles targeting Kata'ib Hezbollah militants in Jurf al-Sakhar, Iraq.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Iran war",
-      "Iraq in the 2026 Iran war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
-      }
-     ],
-     "link": [
-      "Airstrike",
-      "Kata'ib Hezbollah",
-      "Jurf al-Sakhar",
-      "Iraq"
-     ],
-     "testo_it": "Cinque persone vengono uccise dopo gli attacchi aerei contro due veicoli che prendono di mira i militanti di Kata'ib Hezbollah a Jurf al-Sakhar, in Iraq.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
-      "L'Iraq nella guerra del 2026 in Iran"
-     ]
-    },
-    {
-     "testo": "The Houthis attempt to storm Taiz after capturing the highest point near the city, resulting in the deaths of at least 25 troops of Yemen's internationally-recognized government and 92 Houthi fighters, the latter mostly from Saudi-led coalition airstrikes.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "2026 Yemen offensives, Siege of Taiz"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Times of Israel",
-       "url": "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/"
-      }
-     ],
-     "link": [
-      "Houthis",
-      "Taiz",
-      "Yemeni Armed Forces",
-      "Yemen",
-      "Presidential Leadership Council",
-      "Saudi-led intervention in the Yemeni civil war",
-      "Airstrike"
-     ],
-     "testo_it": "Gli Houthi tentano di prendere d'assalto Taiz dopo aver catturato il punto più alto vicino alla città, causando la morte di almeno 25 truppe del governo dello Yemen riconosciuto a livello internazionale e 92 combattenti Houthi, quest'ultimo per lo più da attacchi aerei della coalizione guidata dai sauditi.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Yemen offensive (2026), Assedio di Taiz"
-     ]
-    },
-    {
-     "testo": "An unknown suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring several others.",
-     "contesto": [
-      "Insurgency in Khyber Pakhtunkhwa",
-      "2026 Qambar Khel funeral bombing"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
-      }
-     ],
-     "link": [
-      "Suicide attack",
-      "Khyber Pakhtunkhwa",
-      "Pakistan"
-     ],
-     "testo_it": "Un kamikaze sconosciuto si fa saltare in aria durante un funerale a Qambar Khel, Khyber Pakhtunkhwa, in Pakistan, uccidendo 27 persone e ferendone molte altre.",
-     "contesto_it": [
-      "Insurrezione a Khyber Pakhtunkhwa",
-      "Attentato funebre di Qambar Khel (2026)"
-     ]
-    },
-    {
-     "testo": "Over 100 people, including at least 17 police officers, are injured during clashes between Awami League and Bangladesh Nationalist Party supporters, and police in Barguna, Bangladesh, during which over 100 crude bombs are detonated and a district BNP office is set on fire.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "New Age",
-       "url": "https://www.newagebd.net/post/law-order/328395/17-cops-among-over-100-hurt-as-al-police-bnp-clash-in-barguna"
-      },
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/crime-justice/news/awami-league-activists-clash-bnp-police-barguna-bnp-office-set-fire-4368631"
-      }
-     ],
-     "link": [
-      "Bangladesh Police",
-      "Awami League",
-      "Bangladesh Nationalist Party",
-      "Barguna Sadar Upazila",
-      "Bangladesh",
-      "Improvised explosive device",
-      "Arson"
-     ],
-     "testo_it": "Oltre 100 persone, tra cui almeno 17 agenti di polizia, sono rimaste ferite durante gli scontri tra la Lega Awami e i sostenitori del Partito nazionalista del Bangladesh, e la polizia di Barguna, in Bangladesh, durante i quali oltre 100 bombe grezze sono state fatte esplodere e un ufficio del distretto BNP è stato dato alle fiamme.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria.",
-     "contesto": [
-      "Aftermath of the Syrian civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
-      }
-     ],
-     "link": [
-      "Car bomb",
-      "Mezzeh",
-      "Damascus",
-      "Syria"
-     ],
-     "testo_it": "Tre persone sono morte e altre sette sono rimaste ferite in un autobomba a Mezzeh, Damasco, Siria.",
-     "contesto_it": [
-      "Dopo la guerra civile siriana"
-     ]
-    },
-    {
-     "testo": "At least 56 Chadian soldiers are killed and 145 others are injured in an attack by Boko Haram in the Lake Chad region. The military also reports that more than 200 Boko Haram fighters died and 79 others sustained injuries during the fighting.",
-     "contesto": [
-      "Boko Haram insurgency"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AFP via The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
-      }
-     ],
-     "link": [
-      "Chad",
-      "Chadian National Army",
-      "Boko Haram",
-      "Lake Chad"
-     ],
-     "testo_it": "Almeno 56 soldati del Ciad vengono uccisi e altri 145 feriti in un attacco di Boko Haram nella regione del Lago Ciad. L'esercito riferisce anche che più di 200 combattenti di Boko Haram sono morti e altri 79 hanno subito ferite durante i combattimenti.",
-     "contesto_it": [
-      "Insurrezione di Boko Haram"
-     ]
-    },
-    {
-     "testo": "Libya reopens Tripoli International Airport to commercial aviation 12 years after fighting during the country's civil war severely damaged the facility. Prime minister Abdul Hamid Dbeibeh also announces construction of a second airport terminal.",
-     "contesto": [
-      "Libyan crisis"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "DW",
-       "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705"
-      }
-     ],
-     "link": [
-      "Libya",
-      "Tripoli International Airport",
-      "Commercial aviation",
-      "Civil war",
-      "Prime Minister of Libya",
-      "Abdul Hamid Dbeibeh",
-      "Airport terminal"
-     ],
-     "testo_it": "La Libia riapre l'aeroporto internazionale di Tripoli all'aviazione commerciale 12 anni dopo che i combattimenti durante la guerra civile del paese hanno gravemente danneggiato la struttura. Il primo ministro Abdul Hamid Dbeibeh annuncia anche la costruzione di un secondo terminal aeroportuale.",
-     "contesto_it": [
-      "Crisi libica"
-     ]
-    },
-    {
-     "testo": "The toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115 people killed and 12 others are missing.",
-     "contesto": [
-      "2026 Kinshasa floods"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Xinhua",
-       "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
-      }
-     ],
-     "link": [
-      "Kinshasa",
-      "Democratic Republic of the Congo"
-     ],
-     "testo_it": "Il bilancio delle inondazioni significative negli ultimi giorni in tutta Kinshasa, Repubblica Democratica del Congo, sale a 115 persone uccise e altre 12 sono scomparse.",
-     "contesto_it": [
-      "Allagamenti di Kinshasa (2026)"
-     ]
-    },
-    {
-     "testo": "The death toll from a landslide two days ago in San Gaban District, Puno, Peru, increases to 64 people.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
-      }
-     ],
-     "link": [
-      "Landslide",
-      "San Gaban District",
-      "Department of Puno",
-      "Peru"
-     ],
-     "testo_it": "Il bilancio delle vittime di una frana due giorni fa nel distretto di San Gaban, a Puno, in Perù, aumenta a 64 persone."
-    },
-    {
-     "testo": "The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years, for unlawfully entering the Chinese embassy in Tokyo and threatening its diplomats.",
-     "contesto": [
-      "2026 intrusion at the Embassy of China, Tokyo"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via RFI",
-       "url": "https://www.rfi.fr/en/international-news/20261224-suspended-sentence-for-japanese-patriot-who-stormed-china-embassy"
-      }
-     ],
-     "link": [
-      "Tokyo District Court",
-      "Japan",
-      "Japan Ground Self-Defense Force",
-      "Penal system of Japan",
-      "China",
-      "Embassy of China, Tokyo",
-      "Tokyo"
-     ],
-     "testo_it": "Il tribunale distrettuale di Tokyo in Giappone condanna un ex ufficiale dell'esercito a 18 mesi di prigione, sospeso per quattro anni, per essere entrato illegalmente nell'ambasciata cinese a Tokyo e aver minacciato i suoi diplomatici.",
-     "contesto_it": [
-      "2026 intrusione presso l'Ambasciata della Cina, Tokyo"
-     ]
-    },
-    {
-     "testo": "Indian police arrest two executives of the Innovative Mining Projects over the December 13 explosion at the Chinakuri coal mine in Kulti, West Bengal, which killed at least 42 workers, bringing total arrests to ten.",
-     "contesto": [
-      "2026 Kulti coal mine disaster"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP via RNZ",
-       "url": "https://www.rnz.co.nz/news/world/3351375/indian-police-arrest-two-more-over-fatal-coal-mine-blast"
-      }
-     ],
-     "link": [
-      "India",
-      "Law enforcement in India",
-      "Coal in India",
-      "Mining in India",
-      "Kulti",
-      "West Bengal"
-     ],
-     "testo_it": "La polizia indiana ha arrestato due dirigenti degli Innovative Mining Projects per l'esplosione del 13 dicembre nella miniera di carbone Chinakuri a Kulti, nel Bengala occidentale, che ha ucciso almeno 42 lavoratori, portando gli arresti totali a dieci.",
-     "contesto_it": [
-      "Disastro delle miniere di carbone di Kulti (2026)"
-     ]
-    },
-    {
-     "testo": "The Seoul High Court in South Korea increases Unification Church leader Hak Ja Han's prison sentence from two years to 28 months for bribery, embezzlement, and illegal political contributions involving former president Yoon Suk Yeol's administration.",
-     "contesto": [
-      "Corruption in South Korea"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/seoul-appeals-court-gives-2-years-4-months-jail-term-unification-church-leader-2026-12-24/"
-      }
-     ],
-     "link": [
-      "Seoul High Court",
-      "South Korea",
-      "Unification Church",
-      "Hak Ja Han",
-      "Bribery",
-      "Embezzlement",
-      "Political party funding",
-      "President of South Korea",
-      "Yoon Suk Yeol"
-     ],
-     "testo_it": "L'Alta Corte di Seoul in Corea del Sud aumenta la pena detentiva del leader della Chiesa dell'Unificazione Hak Ja Han da due anni a 28 mesi per corruzione, appropriazione indebita e contributi politici illegali che coinvolgono l'amministrazione dell'ex presidente Yoon Suk Yeol.",
-     "contesto_it": [
-      "Corruzione in Corea del Sud"
-     ]
-    },
-    {
-     "testo": "Nine illegal miners are found shot and killed in Johannesburg, South Africa, with reports of a shootout with police.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/south-africa-shooting-illegal-mining-police-5dd6d081df64953a8c7dd7f1cd19139e"
-      }
-     ],
-     "link": [
-      "Illegal mining",
-      "Johannesburg",
-      "South Africa",
-      "Shootout"
-     ],
-     "testo_it": "Nove minatori illegali sono stati trovati uccisi a Johannesburg, in Sudafrica, con segnalazioni di una sparatoria con la polizia."
-    },
-    {
-     "testo": "The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy concerns and prohibits the company from using recordings of Dutch residents to train artificial intelligence models.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "CNN",
-       "url": "https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
-      }
-     ],
-     "link": [
-      "Judiciary of the Netherlands",
-      "Amsterdam",
-      "Netherlands",
-      "Meta smart glasses",
-      "Privacy concerns with Facebook",
-      "Artificial intelligence"
-     ],
-     "testo_it": "Il tribunale distrettuale di Amsterdam, nei Paesi Bassi, vieta le vendite di occhiali intelligenti Meta nel paese per questioni di privacy e vieta all'azienda di utilizzare le registrazioni dei residenti olandesi per addestrare modelli di intelligenza artificiale."
-    },
-    {
-     "testo": "The Hong Kong Court of Final Appeal grants eleven pro-democracy activists permission to appeal their 2024 convictions for conspiracy to commit subversion in connection with their involvement in an unofficial primary election in 2020.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/11-hong-kong-democracy-activists-cleared-appeal-convictions"
-      }
-     ],
-     "link": [
-      "Hong Kong",
-      "Hong Kong Court of Final Appeal",
-      "Pro-democracy camp (Hong Kong)",
-      "Inciting subversion of state power",
-      "2020 Hong Kong pro-democracy primaries"
-     ],
-     "testo_it": "La Corte di Appello Finale di Hong Kong concede a undici attivisti pro-democrazia il permesso di appellarsi alle loro condanne del 2024 per cospirazione per commettere sovversione in relazione al loro coinvolgimento in elezioni primarie non ufficiali nel 2020."
-    },
-    {
-     "testo": "In Singapore, the personal data of 1.1 million NHG Health customers is accessed without authorisation, including their National Registration Identity Card numbers.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "CNA",
-       "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
-      }
-     ],
-     "link": [
-      "Singapore",
-      "Personal data",
-      "NHG Health",
-      "National Registration Identity Card"
-     ],
-     "testo_it": "A Singapore, i dati personali di 1,1 milioni di clienti NHG Health sono accessibili senza autorizzazione, compresi i numeri di carta d'identità di registrazione nazionale."
     }
    ]
   }
