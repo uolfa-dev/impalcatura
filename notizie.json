@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-31T06:39:18Z",
+ "generato": "2026-12-31T17:18:01Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -80,10 +80,94 @@
    "data": "2026-12-31",
    "voci": [
     {
-     "testo": "23 people are killed and 25 others are injured after a tour bus crashed and plunged down a cliff in Erzurum, Erzurum Province, Turkey.",
-     "contesto": [],
+     "testo": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
+     "contesto": [
+      "Sudanese civil war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322974"
+      }
+     ],
+     "link": [
+      "Al Jazeera",
+      "Gedaref",
+      "Sudan"
+     ],
+     "testo_it": "Tre civili, tra cui un cameraman di Al Jazeera, vengono uccisi a seguito di un attacco aereo su un hotel a Gedaref, in Sudan.",
+     "contesto_it": [
+      "Guerra civile sudanese"
+     ]
+    },
+    {
+     "testo": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the country.",
+     "contesto": [
+      "Economy of Bangladesh"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "The Daily Star",
+       "url": "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446"
+      },
+      {
+       "nome": "bdnews24",
+       "url": "https://bdnews24.com/business/aty6841w1s"
+      }
+     ],
+     "link": [
+      "Bangladesh Bank",
+      "Liquidation",
+      "Padma Bank",
+      "Non-performing loan",
+      "Commercial bank",
+      "Bangladesh"
+     ],
+     "testo_it": "Bangladesh Bank annuncia la liquidazione di Padma Bank dopo che circa l'89% dei suoi prestiti è fallito, la prima chiusura di una banca commerciale nel paese.",
+     "contesto_it": [
+      "Economia del Bangladesh"
+     ]
+    },
+    {
+     "testo": "At least 65 people are killed and dozens are reported missing after an avalanche struck yesterday in Gurez, Jammu and Kashmir, India.",
+     "contesto": [
+      "2026 Gurez avalanche"
+     ],
      "categoria": "Disasters and accidents",
      "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+      },
+      {
+       "nome": "DW",
+       "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748"
+      }
+     ],
+     "link": [
+      "Avalanche",
+      "Gurez",
+      "Jammu and Kashmir (union territory)",
+      "India"
+     ],
+     "testo_it": "Almeno 65 persone sono morte e decine sono scomparse dopo una valanga colpita ieri a Gurez, Jammu e Kashmir, in India.",
+     "contesto_it": [
+      "La valanga di Gurez (2026)"
+     ]
+    },
+    {
+     "testo": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
+     "contesto": [
+      "2026 Erzurum bus crash"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88"
+      },
       {
        "nome": "TRT Haber",
        "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
@@ -94,7 +178,10 @@
       "Erzurum Province",
       "Turkey"
      ],
-     "testo_it": "23 persone sono morte e altre 25 sono rimaste ferite dopo che un autobus si è schiantato e si è schiantato su una scogliera a Erzurum, nella provincia di Erzurum, in Turchia."
+     "testo_it": "Ventitré persone sono morte e altre 25 sono rimaste ferite quando un autobus si è schiantato e si è schiantato su una scogliera a Erzurum, nella provincia di Erzurum, in Turchia.",
+     "contesto_it": [
+      "Erzurum bus crash (2026)"
+     ]
     }
    ]
   },
@@ -234,27 +321,6 @@
      ]
     },
     {
-     "testo": "The Rose Parade in Pasadena, California, United States, is postponed for the first time in its history due to bad weather.",
-     "contesto": [
-      "2026–2027 El Niño event"
-     ],
-     "categoria": "Arts and culture",
-     "fonti": [
-      {
-       "nome": "CNN",
-       "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
-      }
-     ],
-     "link": [
-      "Rose Parade",
-      "Pasadena, California"
-     ],
-     "testo_it": "La Parata delle Rose a Pasadena, California, Stati Uniti, è rinviata per la prima volta nella sua storia a causa del maltempo.",
-     "contesto_it": [
-      "Evento El Niño (2026-2027)"
-     ]
-    },
-    {
      "testo": "The Filiz Sultan barge carrying the first of two floating power plants from the Turkish Karpowership energy company arrives in Lake Maracaibo in Zulia, Venezuela, to help ease daily blackouts, including major nationwide events in 2019 and 2024. It will start supplying energy to the Venezuelan national grid in one week.",
      "contesto": [
       "Energy crisis in Venezuela, Turkey–Venezuela relations",
@@ -290,6 +356,24 @@
      "contesto_it": [
       "Crisi energetica in Venezuela, relazioni Turchia-Venezuela",
       "Zulia collasso energetico"
+     ]
+    },
+    {
+     "testo": "The death toll from the floods rises to 123, with eight people still missing.",
+     "contesto": [
+      "2026 Kinshasa floods"
+     ],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Radio Okapi in French",
+       "url": "https://www.radiookapi.net/2026/12/31/actualite/societe/inondations-kinshasa-le-bilan-salourdit-123-morts"
+      }
+     ],
+     "link": [],
+     "testo_it": "Il bilancio delle vittime delle inondazioni sale a 123, con otto persone ancora disperse.",
+     "contesto_it": [
+      "Allagamenti di Kinshasa (2026)"
      ]
     },
     {
@@ -438,6 +522,36 @@
      "testo_it": "I corpi delle ultime persone scomparse dopo che un edificio di quattro piani è crollato due giorni fa a Leverkusen, nella Renania settentrionale-Vestfalia, in Germania, sono stati trovati sotto i detriti, portando il bilancio finale delle vittime a otto. Un residente è sospettato di causare un'esplosione prima del crollo.",
      "contesto_it": [
       "Leverkusen crollo dell'edificio (2026)"
+     ]
+    },
+    {
+     "testo": "A Panamanian court sentences former president Ricardo Martinelli in absentia to ten years in prison and imposes an US$11 million fine for money laundering involving Brazilian construction company Odebrecht. Martinelli resides in Colombia under political asylum.",
+     "contesto": [
+      "Odebrecht case"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/ex-panama-president-hit-10-year-jail-term-money-laundering"
+      }
+     ],
+     "link": [
+      "Panama",
+      "President of Panama",
+      "Ricardo Martinelli",
+      "Trial in absentia",
+      "Penal system of Panama",
+      "US$",
+      "Money laundering",
+      "Brazil",
+      "Odebrecht",
+      "Colombia",
+      "Political asylum"
+     ],
+     "testo_it": "Un tribunale panamense condanna l'ex presidente Ricardo Martinelli in contumacia a dieci anni di carcere e impone una multa di 11 milioni di dollari per riciclaggio di denaro che coinvolge la società di costruzioni brasiliana Odebrecht. Martinelli risiede in Colombia sotto asilo politico.",
+     "contesto_it": [
+      "Caso Odebrecht"
      ]
     },
     {
@@ -743,6 +857,21 @@
       "Fiji"
      ],
      "testo_it": "Quattro persone vengono uccise e altre dodici ferite quando un autobus si scontra con un camion a Nadi, nella provincia di Ba, nelle Fiji."
+    },
+    {
+     "testo": "41 people are killed and 71 others are injured when an overloaded truck crashes in Old Gawu, Nigeria.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/nigeria-road-crash-f655e84e5d482b623e5b22f4025f91c0"
+      }
+     ],
+     "link": [
+      "Nigeria"
+     ],
+     "testo_it": "41 persone sono morte e 71 sono rimaste ferite quando un camion sovraccarico si è schiantato a Old Gawu, in Nigeria."
     },
     {
      "testo": "A Kyrgyz parliamentary committee advances a bill to prohibit surrogacy for foreign nationals and impose prison sentences of eight to 20 years for violations, following the discovery of 22 infants born through surrogacy at a residence in Bishkek.",
