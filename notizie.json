@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-31T17:18:01Z",
+ "generato": "2026-12-31T23:41:44Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -26,7 +26,7 @@
    "testo_it": "Gli Stati Uniti lanciano attacchi aerei contro obiettivi a L'Avana, Cuba."
   },
   {
-   "testo": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 115 people dead.",
+   "testo": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 123 people dead.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
@@ -39,25 +39,25 @@
     "2026 Kinshasa floods",
     "Kinshasa"
    ],
-   "testo_it": "Inondazione a Kinshasa, Repubblica Democratica del Congo, lascia 115 morti."
+   "testo_it": "Inondazione a Kinshasa, Repubblica Democratica del Congo, lascia 123 morti."
   },
   {
-   "testo": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council.",
+   "testo": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations amid a stalemate in the Security Council.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
     {
      "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection"
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Nations_Secretary-General_selection"
     }
    ],
    "link": [
     "Catherine Pollard",
-    "2026 United Nations Secretary-General selection",
+    "2026–27 United Nations Secretary-General selection",
     "Secretary-General of the United Nations",
     "United Nations Security Council"
    ],
-   "testo_it": "Catherine Pollard della Guyana è nominata segretario generale delle Nazioni Unite a seguito di uno stallo nel Consiglio di sicurezza."
+   "testo_it": "Catherine Pollard della Guyana è nominata segretario generale delle Nazioni Unite in uno stallo nel Consiglio di sicurezza."
   },
   {
    "testo": "American actor and filmmaker Clint Eastwood dies at the age of 96.",
@@ -79,6 +79,36 @@
   {
    "data": "2026-12-31",
    "voci": [
+    {
+     "testo": "The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea, and that the coalition's naval forces disarmed 26 mines along international shipping routes, while the Yemeni Navy found four mines washed ashore in the Midi district.",
+     "contesto": [
+      "Yemeni civil war",
+      "Red Sea crisis, Houthi–Saudi conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/"
+      }
+     ],
+     "link": [
+      "Saudi-led intervention in the Yemeni civil war",
+      "Yemen",
+      "Presidential Leadership Council",
+      "Houthis",
+      "Naval mines",
+      "Red Sea",
+      "Royal Saudi Navy",
+      "Yemeni Navy",
+      "Midi district"
+     ],
+     "testo_it": "La coalizione a guida saudita e il governo dello Yemen, riconosciuto a livello internazionale, annunciano che gli Houthi hanno iniziato a deporre mine navali nel Mar Rosso meridionale e che le forze navali della coalizione hanno disarmato 26 mine lungo le rotte marittime internazionali, mentre la Marina yemenita ha trovato quattro mine lavate a terra nel distretto di Midi.",
+     "contesto_it": [
+      "Guerra civile yemenita",
+      "Crisi del Mar Rosso, conflitto Houthi-saudita"
+     ]
+    },
     {
      "testo": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
      "contesto": [
@@ -131,7 +161,7 @@
      ]
     },
     {
-     "testo": "At least 65 people are killed and dozens are reported missing after an avalanche struck yesterday in Gurez, Jammu and Kashmir, India.",
+     "testo": "At least 65 people are killed and dozens are reported missing after an avalanche struck in the past days in Gurez, Jammu and Kashmir, India.",
      "contesto": [
       "2026 Gurez avalanche"
      ],
@@ -152,16 +182,14 @@
       "Jammu and Kashmir (union territory)",
       "India"
      ],
-     "testo_it": "Almeno 65 persone sono morte e decine sono scomparse dopo una valanga colpita ieri a Gurez, Jammu e Kashmir, in India.",
+     "testo_it": "Almeno 65 persone sono morte e decine sono scomparse dopo una valanga colpita nei giorni scorsi a Gurez, Jammu e Kashmir, in India.",
      "contesto_it": [
       "La valanga di Gurez (2026)"
      ]
     },
     {
-     "testo": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
-     "contesto": [
-      "2026 Erzurum bus crash"
-     ],
+     "testo": "23 people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
+     "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
       {
@@ -178,16 +206,39 @@
       "Erzurum Province",
       "Turkey"
      ],
-     "testo_it": "Ventitré persone sono morte e altre 25 sono rimaste ferite quando un autobus si è schiantato e si è schiantato su una scogliera a Erzurum, nella provincia di Erzurum, in Turchia.",
-     "contesto_it": [
-      "Erzurum bus crash (2026)"
-     ]
+     "testo_it": "23 persone sono morte e altre 25 sono rimaste ferite quando un autobus si è schiantato e si è schiantato su una scogliera a Erzurum, nella provincia di Erzurum, in Turchia."
     }
    ]
   },
   {
    "data": "2026-12-30",
    "voci": [
+    {
+     "testo": "A Wall Street Journal report confirms that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
+     "contesto": [
+      "Sudanese civil war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479"
+      },
+      {
+       "nome": "Middle East Eye",
+       "url": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals"
+      }
+     ],
+     "link": [
+      "Wall Street Journal",
+      "Rapid Support Forces",
+      "Siege of El Fasher"
+     ],
+     "testo_it": "Un rapporto del Wall Street Journal conferma che l'Ucraina ha inviato 300 soldati in Sudan per sostenere le forze di supporto rapido durante l'assedio di El Fasher.",
+     "contesto_it": [
+      "Guerra civile sudanese"
+     ]
+    },
     {
      "testo": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
      "contesto": [
@@ -857,21 +908,6 @@
       "Fiji"
      ],
      "testo_it": "Quattro persone vengono uccise e altre dodici ferite quando un autobus si scontra con un camion a Nadi, nella provincia di Ba, nelle Fiji."
-    },
-    {
-     "testo": "41 people are killed and 71 others are injured when an overloaded truck crashes in Old Gawu, Nigeria.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/nigeria-road-crash-f655e84e5d482b623e5b22f4025f91c0"
-      }
-     ],
-     "link": [
-      "Nigeria"
-     ],
-     "testo_it": "41 persone sono morte e 71 sono rimaste ferite quando un camion sovraccarico si è schiantato a Old Gawu, in Nigeria."
     },
     {
      "testo": "A Kyrgyz parliamentary committee advances a bill to prohibit surrogacy for foreign nationals and impose prison sentences of eight to 20 years for violations, following the discovery of 22 infants born through surrogacy at a residence in Bishkek.",
