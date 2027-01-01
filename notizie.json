@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2027-01-01T17:33:39Z",
+ "generato": "2027-01-01T23:48:37Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -9,6 +9,37 @@
   "completa": true
  },
  "itn": [
+  {
+   "testo": "In the United Kingdom, a law comes into force prohibiting anyone born after 2008 from ever legally buying tobacco.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tobacco_and_Vapes_Act_2026"
+    }
+   ],
+   "link": [
+    "Tobacco and Vapes Act 2026"
+   ],
+   "testo_it": "Nel Regno Unito, entra in vigore una legge che vieta a chiunque sia nato dopo il 2008 di acquistare legalmente tabacco."
+  },
+  {
+   "testo": "An avalanche buries several villages in Gurez, Indian-administered Kashmir, killing at least 72 people.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Gurez_avalanche"
+    }
+   ],
+   "link": [
+    "2026 Gurez avalanche",
+    "Gurez"
+   ],
+   "testo_it": "Una valanga seppellisce diversi villaggi a Gurez, Kashmir amministrato dall'India, uccidendo almeno 72 persone."
+  },
   {
    "testo": "The United States launches airstrikes against targets in Havana, Cuba.",
    "contesto": [],
@@ -39,38 +70,6 @@
     "2026 Christmas and holiday season Nigeria crowd crushes"
    ],
    "testo_it": "Almeno 52 persone sono state uccise in una serie di frange di Natale in tutta la Nigeria."
-  },
-  {
-   "testo": "A crowd crush at a concert in Yaoundé, Cameroon, leaves at least 21 people dead.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush"
-    }
-   ],
-   "link": [
-    "2026 Yaoundé crowd crush",
-    "Yaoundé"
-   ],
-   "testo_it": "Una folla schiacciata ad un concerto a Yaoundé, in Camerun, lascia almeno 21 morti."
-  },
-  {
-   "testo": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 123 people dead.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
-    }
-   ],
-   "link": [
-    "2026 Kinshasa floods",
-    "Kinshasa"
-   ],
-   "testo_it": "Inondazione a Kinshasa, Repubblica Democratica del Congo, lascia 123 morti."
   }
  ],
  "giorni": [
@@ -78,17 +77,81 @@
    "data": "2027-01-01",
    "voci": [
     {
-     "testo": "The Yemeni Air Force launches five airstrikes on the Houthis in the Taiz Governorate, Yemen.",
+     "testo": "The United States military and Israeli Air Force launch renewed attacks upon multiple targets in Tehran. Explosions are also reported in other Iranian cities, including Isfahan, Mashhad, and Qazvin.",
      "contesto": [
-      "Middle Eastern crisis",
+      "2026 Iran War"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+      },
+      {
+       "nome": "AP",
+       "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+      }
+     ],
+     "link": [
+      "United States",
+      "United States Armed Forces",
+      "Israel",
+      "Israeli Air Force",
+      "Tehran",
+      "Iran",
+      "Isfahan",
+      "Mashhad",
+      "Qazvin"
+     ],
+     "testo_it": "L'esercito degli Stati Uniti e l'aviazione israeliana lanciano nuovi attacchi su più obiettivi a Teheran. Esplosioni sono segnalate anche in altre città iraniane, tra cui Isfahan, Mashhad e Qazvin.",
+     "contesto_it": [
+      "Guerra dell'Iran (2026)"
+     ]
+    },
+    {
+     "testo": "Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian Supreme Leader Mojtaba Khamenei.",
+     "contesto": [
+      "2026 Iran War"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Axios",
+       "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/israel-tried-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports-2027-01-01/"
+      },
+      {
+       "nome": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/liveblog_entry/israel-tried-to-assassinate-irans-supreme-leader-mojtaba-khamenei/"
+      }
+     ],
+     "link": [
+      "Supreme Leader of Iran",
+      "Mojtaba Khamenei"
+     ],
+     "testo_it": "Fonti israeliane confermano che l'aviazione del paese ha colpito Mashhad nel tentativo di assassinare il leader supremo iraniano Mojtaba Khamenei.",
+     "contesto_it": [
+      "Guerra dell'Iran (2026)"
+     ]
+    },
+    {
+     "testo": "The Yemeni Air Force launches five airstrikes on Houthis in Taiz Governorate, Yemen.",
+     "contesto": [
       "Yemeni civil war",
       "2026–2027 Yemen offensives"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/xmjeo3?update=5296343"
+       "nome": "Al Jazeera English",
+       "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5296343"
       }
      ],
      "link": [
@@ -100,34 +163,183 @@
      ],
      "testo_it": "L'aviazione yemenita lancia cinque attacchi aerei contro gli Houthi nel Governatorato di Taiz, nello Yemen.",
      "contesto_it": [
-      "Crisi del Medio Oriente",
       "Guerra civile yemenita",
       "Yemen offensive (2026-2027)"
      ]
     },
     {
-     "testo": "At least 19 Palestinians are killed by Israeli attacks across Gaza.",
+     "testo": "Israel launches airstrikes and artillery attacks across the Gaza Strip in Palestine, killing at least 20 Palestinians, including two children and a paramedic.",
      "contesto": [
-      "Middle Eastern crisis",
       "Gaza war",
       "Israeli bombing of the Gaza Strip"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Al Jazeera",
-       "url": "https://aje.news/xmjeo3?update=5297143"
+       "nome": "Al Jazeera English",
+       "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143"
+      },
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o"
       }
      ],
      "link": [
-      "Israel",
-      "Gaza Strip"
+      "Gaza Strip",
+      "Palestine",
+      "Palestinians",
+      "Killing of health workers in the Gaza war"
      ],
-     "testo_it": "Almeno 19 palestinesi sono stati uccisi dagli attacchi israeliani in tutta Gaza.",
+     "testo_it": "Israele lancia attacchi aerei e attacchi di artiglieria attraverso la Striscia di Gaza in Palestina, uccidendo almeno 20 palestinesi, tra cui due bambini e un paramedico.",
      "contesto_it": [
-      "Crisi del Medio Oriente",
       "Guerra di Gaza",
       "Bombardamento israeliano della Striscia di Gaza"
+     ]
+    },
+    {
+     "testo": "The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in its recent attacks, including a Hamas sniper who took part in the October 7 attacks.",
+     "contesto": [
+      "Gaza war",
+      "Israeli bombing of the Gaza Strip"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Jerusalem Post",
+       "url": "https://www.jpost.com/israel-news/defense-news/article-920058"
+      }
+     ],
+     "link": [
+      "Israel Defense Forces",
+      "Hamas",
+      "Palestinian Islamic Jihad",
+      "October 7 attacks"
+     ],
+     "testo_it": "Le forze di difesa israeliane dicono di aver ucciso cinque militanti di Hamas e della Jihad islamica palestinese nei suoi recenti attacchi, tra cui un cecchino di Hamas che ha preso parte agli attacchi del 7 ottobre.",
+     "contesto_it": [
+      "Guerra di Gaza",
+      "Bombardamento israeliano della Striscia di Gaza"
+     ]
+    },
+    {
+     "testo": "A truck explodes outside a military base in Pamplona, Colombia, killing two people and wounding 10 more.",
+     "contesto": [
+      "Colombian conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Punch",
+       "url": "https://punchng.com/bomb-attack-kills-two-injures-six-in-colombia/"
+      }
+     ],
+     "link": [
+      "Pamplona, Norte de Santander",
+      "Colombia"
+     ],
+     "testo_it": "Un camion esplode fuori da una base militare a Pamplona, in Colombia, uccidendo due persone e ferendone altre 10.",
+     "contesto_it": [
+      "Conflitto colombiano"
+     ]
+    },
+    {
+     "testo": "Colombian authorities blame the National Liberation Army for the explosion, saying the truck was laden with explosives.",
+     "contesto": [
+      "Colombian conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Jamaica Observer",
+       "url": "https://www.jamaicaobserver.com/2027/01/01/two-civilians-killed-truck-bombing-colombia/"
+      }
+     ],
+     "link": [
+      "National Liberation Army (Colombia)"
+     ],
+     "testo_it": "Le autorità colombiane incolpano l'Esercito di Liberazione Nazionale per l'esplosione, dicendo che il camion era carico di esplosivi.",
+     "contesto_it": [
+      "Conflitto colombiano"
+     ]
+    },
+    {
+     "testo": "The Colombian military bombs what President Abelardo de la Espriella calls \"high-value strategic narco-terrorist targets\" in the country, killing or wounding at least 29 people.",
+     "contesto": [
+      "Colombian conflict"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "CNN",
+       "url": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl?utm_source=cnn_Breaking_News&utm_medium=email"
+      }
+     ],
+     "link": [
+      "President of Colombia",
+      "Abelardo de la Espriella"
+     ],
+     "testo_it": "I militari colombiani bombardano quelli che il presidente Abelardo de la Espriella chiama “obiettivi narcoterroristici strategici di alto valore” nel paese, uccidendo o ferendo almeno 29 persone.",
+     "contesto_it": [
+      "Conflitto colombiano"
+     ]
+    },
+    {
+     "testo": "Public Domain Day occurs in international copyright law. Works newly entering the public domain include the 1931 American films Frankenstein and Dracula, the first named appearance of the Disney character Pluto, and the first appearance of the French children's book character Babar the Elephant.",
+     "contesto": [
+      "2027 in public domain"
+     ],
+     "categoria": "Arts and culture",
+     "fonti": [
+      {
+       "nome": "Smithsonian",
+       "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/"
+      },
+      {
+       "nome": "CBS News",
+       "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+      }
+     ],
+     "link": [
+      "Public Domain Day",
+      "Copyright",
+      "Public domain",
+      "Cinema of the United States",
+      "Frankenstein (1931 film)",
+      "Dracula (1931 English-language film)",
+      "The Walt Disney Company",
+      "Pluto (Disney)",
+      "French literature",
+      "Babar the Elephant"
+     ],
+     "testo_it": "Le opere appena entrate nel pubblico dominio includono i film americani del 1931 Frankenstein e Dracula, la prima apparizione del personaggio Disney Plutone, e la prima apparizione del personaggio del libro per bambini francese Babar l'Elefante.",
+     "contesto_it": [
+      "2027 di pubblico dominio"
+     ]
+    },
+    {
+     "testo": "An intermediate people's court in Guangzhou, China, declares Hengda Real Estate Group, Evergrande Group's principal property development subsidiary, bankrupt after determining that the company cannot repay its debts and lacks sufficient assets to cover its liabilities.",
+     "contesto": [
+      "Collapse of Evergrande Group"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "Agence France-Presse",
+       "url": "https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt"
+      }
+     ],
+     "link": [
+      "Intermediate people's court",
+      "Guangzhou",
+      "China",
+      "Evergrande Group",
+      "Property development",
+      "Bankruptcy in China",
+      "Liabilities"
+     ],
+     "testo_it": "Un tribunale popolare intermedio di Guangzhou, in Cina, dichiara Hengda Real Estate Group, la principale filiale di sviluppo immobiliare del Gruppo Evergrande, in bancarotta dopo aver stabilito che la società non può rimborsare i suoi debiti e manca di attività sufficienti per coprire le sue passività.",
+     "contesto_it": [
+      "Collasso di Evergrande Group"
      ]
     },
     {
@@ -138,8 +350,8 @@
      "categoria": "Health and environment",
      "fonti": [
       {
-       "nome": "AFP via Radio New Zealand",
-       "url": "https://www.rnz.co.nz/news/world/3397366/law-creating-smoke-free-generation-enters-force-in-uk"
+       "nome": "Agence France-Presse",
+       "url": "https://www.afp.com/en/law-creating-smoke-free-generation-enters-force-uk"
       }
      ],
      "link": [
@@ -177,22 +389,43 @@
      ]
     },
     {
-     "testo": "One person is killed and two others are injured in a stabbing attack in Slough, Berkshire, England. Two men are arrested in connection.",
-     "contesto": [],
-     "categoria": "Law and crime",
+     "testo": "In American college football, organizers for the Rose Bowl Game postpone the matchup, traditionally played on New Year's Day, to January 2, due to severe weather. It is the first time the game has been postponed in its 125-year history.",
+     "contesto": [
+      "2027 Rose Bowl"
+     ],
+     "categoria": "Sports",
      "fonti": [
       {
-       "nome": "The Independent",
-       "url": "https://www.independent.co.uk/news/uk/home-news/slough-thames-valley-cctv-press-association-dave-clark-b3110948.html"
+       "nome": "CNN",
+       "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino?t=1798830587859&post-id=cmydclxad00013b6ttz7qs8hi&utm_source=cnn_Breaking_News&utm_medium=email"
       }
      ],
      "link": [
-      "Stabbing",
-      "Slough",
-      "Berkshire",
-      "England"
+      "American football",
+      "College football",
+      "Rose Bowl Game",
+      "New Year's Day"
      ],
-     "testo_it": "Una persona viene uccisa e altri due feriti in un attacco a Slough, Berkshire, Inghilterra. Due uomini vengono arrestati in connessione."
+     "testo_it": "Nel football americano, gli organizzatori del Rose Bowl Game rinviano la partita, tradizionalmente giocata il giorno di Capodanno, al 2 gennaio, a causa del maltempo. È la prima volta che la partita è stata posticipata nei suoi 125 anni di storia.",
+     "contesto_it": [
+      "Ciotola di rose (2027)"
+     ]
+    },
+    {
+     "testo": "The FAA issues a ground stop at Fort Lauderdale-Hollywood International Airport after a Jetblue flight lands with nose gear up and slid partially off the runway.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "New York Times",
+       "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
+      }
+     ],
+     "link": [
+      "FAA",
+      "Jetblue"
+     ],
+     "testo_it": "La FAA emette una sosta a terra all'aeroporto internazionale di Fort Lauderdale-Hollywood dopo che un volo Jetblue atterra con l'ingranaggio del naso e scivola parzialmente fuori dalla pista."
     }
    ]
   },
