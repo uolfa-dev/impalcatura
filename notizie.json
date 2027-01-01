@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2026-12-31T23:41:44Z",
+ "generato": "2027-01-01T07:07:18Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -26,6 +26,38 @@
    "testo_it": "Gli Stati Uniti lanciano attacchi aerei contro obiettivi a L'Avana, Cuba."
   },
   {
+   "testo": "At least 52 people are killed in a series of Christmas holiday crowd crushes across Nigeria.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Christmas_and_holiday_season_Nigeria_crowd_crushes"
+    }
+   ],
+   "link": [
+    "Christmas",
+    "2026 Christmas and holiday season Nigeria crowd crushes"
+   ],
+   "testo_it": "Almeno 52 persone sono state uccise in una serie di frange di Natale in tutta la Nigeria."
+  },
+  {
+   "testo": "At least 21 people are killed in a crowd crush at a concert in Yaoundé, Cameroon.",
+   "contesto": [],
+   "categoria": "In primo piano",
+   "fonti": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush"
+    }
+   ],
+   "link": [
+    "2026 Yaoundé crowd crush",
+    "Yaoundé"
+   ],
+   "testo_it": "Almeno 21 persone vengono uccise in una folla durante un concerto a Yaoundé, in Camerun."
+  },
+  {
    "testo": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 123 people dead.",
    "contesto": [],
    "categoria": "In primo piano",
@@ -40,42 +72,60 @@
     "Kinshasa"
    ],
    "testo_it": "Inondazione a Kinshasa, Repubblica Democratica del Congo, lascia 123 morti."
-  },
-  {
-   "testo": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations amid a stalemate in the Security Council.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Nations_Secretary-General_selection"
-    }
-   ],
-   "link": [
-    "Catherine Pollard",
-    "2026–27 United Nations Secretary-General selection",
-    "Secretary-General of the United Nations",
-    "United Nations Security Council"
-   ],
-   "testo_it": "Catherine Pollard della Guyana è nominata segretario generale delle Nazioni Unite in uno stallo nel Consiglio di sicurezza."
-  },
-  {
-   "testo": "American actor and filmmaker Clint Eastwood dies at the age of 96.",
-   "contesto": [],
-   "categoria": "In primo piano",
-   "fonti": [
-    {
-     "nome": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
-    }
-   ],
-   "link": [
-    "Clint Eastwood"
-   ],
-   "testo_it": "L'attore e regista americano Clint Eastwood muore all'età di 96 anni."
   }
  ],
  "giorni": [
+  {
+   "data": "2027-01-01",
+   "voci": [
+    {
+     "testo": "The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale of cigarettes and tobacco products to anyone born in 2009 or later.",
+     "contesto": [
+      "Smoking in the United Kingdom"
+     ],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "AFP via Radio New Zealand",
+       "url": "https://www.rnz.co.nz/news/world/3397366/law-creating-smoke-free-generation-enters-force-in-uk"
+      }
+     ],
+     "link": [
+      "Tobacco and Vapes Act 2026",
+      "United Kingdom",
+      "Generational smoking ban",
+      "Cigarette",
+      "Tobacco"
+     ],
+     "testo_it": "Il Tobacco and Vapes Act 2026 entra in vigore nel Regno Unito, vietando la vendita di sigarette e prodotti del tabacco a chiunque sia nato nel 2009 o più tardi.",
+     "contesto_it": [
+      "Fumare nel Regno Unito"
+     ]
+    },
+    {
+     "testo": "The exemption of Singaporean citizens from the Malaysia Digital Arrival Card ends, requiring them to fill out an online form before crossing the Malaysia–Singapore border.",
+     "contesto": [
+      "Malaysia–Singapore relations"
+     ],
+     "categoria": "International relations",
+     "fonti": [
+      {
+       "nome": "The Straits Times",
+       "url": "https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear"
+      }
+     ],
+     "link": [
+      "Singapore",
+      "Malaysia Digital Arrival Card",
+      "Malaysia–Singapore border"
+     ],
+     "testo_it": "L'esenzione dei cittadini di Singapore dalla Malaysia Digital Arrival Card termina, richiedendo loro di compilare un modulo online prima di attraversare il confine Malesia-Singapore.",
+     "contesto_it": [
+      "Relazioni Malesia-Singapore"
+     ]
+    }
+   ]
+  },
   {
    "data": "2026-12-31",
    "voci": [
@@ -129,6 +179,61 @@
      "testo_it": "Tre civili, tra cui un cameraman di Al Jazeera, vengono uccisi a seguito di un attacco aereo su un hotel a Gedaref, in Sudan.",
      "contesto_it": [
       "Guerra civile sudanese"
+     ]
+    },
+    {
+     "testo": "United States president Donald Trump orders an increase from 25% to 35% in tariffs on vehicle and automotive part imports from Canada, including non-U.S. components of goods covered by the United States–Mexico–Canada Agreement.",
+     "contesto": [
+      "Economic policy of the second Trump administration",
+      "2025–present Canada–United States trade war, Tariffs in the second Trump administration"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/us-says-tariffs-canadian-vehicles-and-auto-parts-rise-35"
+      }
+     ],
+     "link": [
+      "United States",
+      "President of the United States",
+      "Donald Trump",
+      "Tariff",
+      "Automotive industry in Canada",
+      "List of imports of the United States",
+      "Canada",
+      "United States–Mexico–Canada Agreement"
+     ],
+     "testo_it": "Il presidente degli Stati Uniti Donald Trump ordina un aumento dal 25% al 35% delle tariffe sulle importazioni di componenti di veicoli e automobili dal Canada, compresi i componenti non statunitensi delle merci coperte dall'accordo Stati Uniti-Messico-Canada.",
+     "contesto_it": [
+      "La politica economica della seconda amministrazione Trump",
+      "2025-presente Canada-Stati Uniti guerra commerciale, tariffe nella seconda amministrazione Trump"
+     ]
+    },
+    {
+     "testo": "U.S. president Trump issues a proclamation terminating Rwanda's and South Africa's preferential trade benefits under the African Growth and Opportunity Act, effective January 1, 2027, citing their alleged failure to meet the program's eligibility requirements.",
+     "contesto": [
+      "Economic policy of the second Trump administration",
+      "Rwanda–United States relations, South Africa–United States relations"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/trump-removes-south-africa-rwanda-africa-trade-deal"
+      }
+     ],
+     "link": [
+      "Presidential proclamation",
+      "Rwanda",
+      "South Africa",
+      "Preferential trading area",
+      "African Growth and Opportunity Act"
+     ],
+     "testo_it": "Il presidente degli Stati Uniti Trump emette un proclama che pone fine ai benefici commerciali preferenziali del Ruanda e del Sud Africa ai sensi dell'African Growth and Opportunity Act, a partire dal 1 ° gennaio 2027, citando il loro presunto fallimento nel soddisfare i requisiti di ammissibilità del programma.",
+     "contesto_it": [
+      "La politica economica della seconda amministrazione Trump",
+      "Relazioni Ruanda-Stati Uniti d'America, relazioni Sud Africa-Stati Uniti d'America"
      ]
     },
     {
@@ -188,7 +293,7 @@
      ]
     },
     {
-     "testo": "23 people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
+     "testo": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey.",
      "contesto": [],
      "categoria": "Disasters and accidents",
      "fonti": [
@@ -206,39 +311,40 @@
       "Erzurum Province",
       "Turkey"
      ],
-     "testo_it": "23 persone sono morte e altre 25 sono rimaste ferite quando un autobus si è schiantato e si è schiantato su una scogliera a Erzurum, nella provincia di Erzurum, in Turchia."
+     "testo_it": "Ventitré persone sono morte e altre 25 sono rimaste ferite quando un autobus si è schiantato e si è schiantato su una scogliera a Erzurum, nella provincia di Erzurum, in Turchia."
+    },
+    {
+     "testo": "The Council for a Democratic Transition in Cuba reports that authorities transferred opposition activist Manuel Cuesta Morúa from detention to house arrest and impose a fine over alleged incitement following a United States airstrike in Havana.",
+     "contesto": [
+      "2026 United States attack on Cuba"
+     ],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261231-cuba-releases-dissident-detained-after-us-airstrike"
+      }
+     ],
+     "link": [
+      "Cuban dissident movement",
+      "Cuba",
+      "Government of Cuba",
+      "Manuel Cuesta Morúa",
+      "House arrest",
+      "Incitement",
+      "United States",
+      "Havana"
+     ],
+     "testo_it": "Il Consiglio per una transizione democratica a Cuba riferisce che le autorità hanno trasferito l'attivista dell'opposizione Manuel Cuesta Morúa dalla detenzione agli arresti domiciliari e impongono una multa per presunto incitamento a seguito di un attacco aereo degli Stati Uniti a L'Avana.",
+     "contesto_it": [
+      "Attacco degli Stati Uniti a Cuba (2026)"
+     ]
     }
    ]
   },
   {
    "data": "2026-12-30",
    "voci": [
-    {
-     "testo": "A Wall Street Journal report confirms that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
-     "contesto": [
-      "Sudanese civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Wall Street Journal",
-       "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479"
-      },
-      {
-       "nome": "Middle East Eye",
-       "url": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals"
-      }
-     ],
-     "link": [
-      "Wall Street Journal",
-      "Rapid Support Forces",
-      "Siege of El Fasher"
-     ],
-     "testo_it": "Un rapporto del Wall Street Journal conferma che l'Ucraina ha inviato 300 soldati in Sudan per sostenere le forze di supporto rapido durante l'assedio di El Fasher.",
-     "contesto_it": [
-      "Guerra civile sudanese"
-     ]
-    },
     {
      "testo": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
      "contesto": [
@@ -369,6 +475,95 @@
      "contesto_it": [
       "Guerra russo-ucraina",
       "Prigionieri di guerra nella guerra russo-ucraina"
+     ]
+    },
+    {
+     "testo": "A Wall Street Journal report claims that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
+     "contesto": [
+      "Sudanese civil war, Sudan–Ukraine relations"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Middle East Eye",
+       "url": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals"
+      },
+      {
+       "nome": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479"
+      }
+     ],
+     "link": [
+      "Wall Street Journal",
+      "Sudan",
+      "Rapid Support Forces",
+      "Siege of El Fasher"
+     ],
+     "testo_it": "Un rapporto del Wall Street Journal afferma che l'Ucraina ha inviato 300 soldati in Sudan per sostenere le forze di supporto rapido durante l'assedio di El Fasher.",
+     "contesto_it": [
+      "Guerra civile sudanese, relazioni Sudan-Ucraina"
+     ]
+    },
+    {
+     "testo": "United States president Donald Trump signs legislation prohibiting Chinese passenger vehicles from entering the American automobile market through at least 2042, while extending existing restrictions on Chinese heavy-duty trucks and buses through 2032.",
+     "contesto": [
+      "Economic policy of the second Trump administration",
+      "China–United States trade war"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/"
+      }
+     ],
+     "link": [
+      "United States",
+      "President of the United States",
+      "Donald Trump",
+      "Law of the United States",
+      "China",
+      "Automotive industry in China",
+      "Automotive industry in the United States",
+      "Trade restriction",
+      "Heavy-duty truck"
+     ],
+     "testo_it": "Il presidente degli Stati Uniti Donald Trump firma una legge che vieta ai veicoli passeggeri cinesi di entrare nel mercato automobilistico americano almeno fino al 2042, estendendo le restrizioni esistenti sui camion pesanti e sugli autobus cinesi fino al 2032.",
+     "contesto_it": [
+      "La politica economica della seconda amministrazione Trump",
+      "Guerra commerciale Cina-Stati Uniti"
+     ]
+    },
+    {
+     "testo": "U.S. president Trump signs an executive order prohibiting most money transfers to Somalia originating from or passing through the U.S., citing concerns over terrorist financing.",
+     "contesto": [
+      "Economic policy of the second Trump administration",
+      "Somalia–United States relations"
+     ],
+     "categoria": "Business and economy",
+     "fonti": [
+      {
+       "nome": "AFP",
+       "url": "https://www.afp.com/en/somalia-expresses-grave-concern-over-us-remittances-ban"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/us/trump-signs-order-end-money-transfers-somalia-us-white-house-says-2026-12-31/"
+      }
+     ],
+     "link": [
+      "Executive order (United States)",
+      "Somalia",
+      "Terrorism financing"
+     ],
+     "testo_it": "Il presidente degli Stati Uniti Trump firma un ordine esecutivo che vieta la maggior parte dei trasferimenti di denaro in Somalia provenienti da o attraverso gli Stati Uniti, citando preoccupazioni per il finanziamento del terrorismo.",
+     "contesto_it": [
+      "La politica economica della seconda amministrazione Trump",
+      "Relazioni Somalia-Stati Uniti"
      ]
     },
     {
@@ -2690,441 +2885,6 @@
      "contesto_it": [
       "La censura in Pakistan"
      ]
-    }
-   ]
-  },
-  {
-   "data": "2026-12-25",
-   "voci": [
-    {
-     "testo": "Israeli defense minister Avigdor Lieberman sets an April 15, 2027, deadline for Hamas to disarm.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Gaza war",
-      "Gaza peace plan"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "JNS",
-       "url": "https://www.jns.org/news/israel-news/israel-sets-april-15-date-for-hamas-disarmament-with-idf-prepared-to-act"
-      }
-     ],
-     "link": [
-      "Israel",
-      "Ministry of Defense (Israel)",
-      "Avigdor Lieberman",
-      "Hamas"
-     ],
-     "testo_it": "Il ministro della Difesa israeliano Avigdor Lieberman stabilisce una scadenza per il disarmo di Hamas il 15 aprile 2027.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra di Gaza",
-      "Piano di pace di Gaza"
-     ]
-    },
-    {
-     "testo": "A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring ten others.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "2026 Yemen offensives, Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
-      },
-      {
-       "nome": "AFP via The New Arab",
-       "url": "https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port"
-      }
-     ],
-     "link": [
-      "Saudi-led intervention in the Yemeni civil war",
-      "Airstrike",
-      "Houthi-controlled territory of Yemen",
-      "Yemen"
-     ],
-     "testo_it": "Un attacco aereo della coalizione guidata dai sauditi colpisce una nave che scarica carburante in un porto nel territorio dello Yemen controllato dagli Houthi, uccidendo due persone e ferendone altre dieci.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Le offensive yemenite (2026), conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "A local Bangladesh Nationalist Party leader is killed and over 50 others, including MP Sarowar Alamgir, an Upazila Nirbahi Officer, and seven police, are injured in clashes over the reopening of a mosque in Fatikchhari Upazila, Chattogram District, leading authorities to impose Section 144.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/bnp-leader-killed-ctg-2-mp-among-over-50-hurt-fatikchhari-mosque-clash-section-144"
-      },
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361"
-      }
-     ],
-     "link": [
-      "Bangladesh Nationalist Party",
-      "Member of Parliament (Bangladesh)",
-      "Sarwar Alamgir",
-      "Upazila Nirbahi Officer",
-      "Bangladesh Police",
-      "Mosque",
-      "Fatikchhari Upazila",
-      "Chittagong District",
-      "Section 144"
-     ],
-     "testo_it": "Un leader locale del Partito nazionalista del Bangladesh viene ucciso e oltre 50 altri, tra cui il deputato Sarowar Alamgir, un ufficiale di Upazila Nirbahi e sette poliziotti, sono feriti negli scontri per la riapertura di una moschea a Fatikchhari Upazila, nel distretto di Chattogram, che ha portato le autorità a imporre la sezione 144.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "At least five police officers are injured during clashes with Awami League supporters attempting to free a detained party leader in Shayestaganj Upazila, Habiganj District, Bangladesh.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/politics/news/awami-league-activists-clash-police-over-leaders-detention-habiganj-5-cops-injured-4369426"
-      },
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/oc-among-5-policemen-injured-attack-free-arrested-al-leader-habiganj-1642986"
-      }
-     ],
-     "link": [
-      "Bangladesh Police",
-      "Awami League",
-      "Shayestaganj Upazila",
-      "Habiganj District",
-      "Bangladesh"
-     ],
-     "testo_it": "Almeno cinque agenti di polizia sono rimasti feriti durante gli scontri con i sostenitori dell'Awami League che tentavano di liberare un leader del partito detenuto a Shayestaganj Upazila, nel distretto di Habiganj, in Bangladesh.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "The Sudanese Armed Forces subdues a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.",
-     "contesto": [
-      "Sudanese civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"
-      }
-     ],
-     "link": [
-      "Sudanese Armed Forces",
-      "Ethiopia–Sudan border",
-      "Ethiopia",
-      "Rapid Support Forces"
-     ],
-     "testo_it": "Le forze armate sudanesi soggiogano un attacco transfrontaliero dall'Etiopia da parte delle forze di supporto rapido e affermano di aver ucciso e ferito decine di militanti.",
-     "contesto_it": [
-      "Guerra civile sudanese"
-     ]
-    },
-    {
-     "testo": "Eight people, including four Mozambique Defence Armed Forces soldiers, are killed in a shooting attack on the Namacande market in Muidumbe District, Cabo Delgado Province, Mozambique.",
-     "contesto": [
-      "Insurgency in Cabo Delgado"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "ABC News",
-       "url": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728"
-      }
-     ],
-     "link": [
-      "Mozambique Defence Armed Forces",
-      "Muidumbe District",
-      "Cabo Delgado Province",
-      "Mozambique"
-     ],
-     "testo_it": "Otto persone, tra cui quattro soldati delle Forze Armate della Difesa del Mozambico, sono state uccise in un attacco al mercato di Namacande nel distretto di Muidumbe, nella provincia di Cabo Delgado, in Mozambico.",
-     "contesto_it": [
-      "Insurrezione a Cabo Delgado"
-     ]
-    },
-    {
-     "testo": "Landslides caused by heavy rainfall associated with El Niño kill at least 17 people in Atacames and Esmeraldas, Ecuador.",
-     "contesto": [
-      "2026–2027 El Niño event"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
-      }
-     ],
-     "link": [
-      "El Niño–Southern Oscillation",
-      "Atacames",
-      "Esmeraldas, Ecuador",
-      "Ecuador"
-     ],
-     "testo_it": "Le frane causate dalle forti piogge associate a El Niño uccidono almeno 17 persone ad Atacames e Esmeraldas, in Ecuador.",
-     "contesto_it": [
-      "Evento El Niño (2026-2027)"
-     ]
-    },
-    {
-     "testo": "A Paraguayan Army official reports that storms and floods associated with El Niño have killed at least 28 people nationwide since December 8, while the Paraguay River reaches a record level of 9.02 m (29.6 ft) in Asunción.",
-     "contesto": [
-      "2026–2027 El Niño event"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/el-nino-rains-push-paraguay-river-record-high-storm-deaths-mount"
-      }
-     ],
-     "link": [
-      "Paraguayan Army",
-      "Paraguay",
-      "Paraguay River",
-      "Asunción"
-     ],
-     "testo_it": "Un funzionario dell'esercito paraguaiano riferisce che le tempeste e le inondazioni associate a El Niño hanno ucciso almeno 28 persone a livello nazionale dall'8 dicembre, mentre il fiume Paraguay raggiunge un livello record di 9,02 m ad Asunción.",
-     "contesto_it": [
-      "Evento El Niño (2026-2027)"
-     ]
-    },
-    {
-     "testo": "Nineteen people are killed and 12 more injured in a crowd crush in Calabar, Cross River State, Nigeria, amid erroneous information circulated about a rice distribution.",
-     "contesto": [
-      "2026 Calabar crowd crush"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"
-      }
-     ],
-     "link": [
-      "Crowd collapses and crushes",
-      "Calabar",
-      "Cross River State",
-      "Nigeria"
-     ],
-     "testo_it": "Diciannove persone vengono uccise e altre 12 ferite in una folla schiacciata a Calabar, nello stato di Cross River, in Nigeria, tra informazioni errate circolate sulla distribuzione del riso.",
-     "contesto_it": [
-      "Calabar folla cotta (2026)"
-     ]
-    },
-    {
-     "testo": "A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens West Melton, burning through 2,300 hectares and destroying homes.",
-     "contesto": [
-      "2026 Canterbury wildfires"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "1News",
-       "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
-      }
-     ],
-     "link": [
-      "State of emergency",
-      "Christchurch",
-      "Selwyn District",
-      "New Zealand",
-      "West Melton, New Zealand"
-     ],
-     "testo_it": "Uno stato di emergenza è dichiarato a Christchurch e nel vicino distretto di Selwyn, in Nuova Zelanda, mentre un incendio boschivo minaccia West Melton, bruciando attraverso 2.300 ettari e distruggendo case.",
-     "contesto_it": [
-      "incendi di Canterbury (2026)"
-     ]
-    },
-    {
-     "testo": "Fifteen people are killed when an air ambulance helicopter of the South Sudan Air Force crashes in Tonj East County, Warrap State, South Sudan.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "ASN",
-       "url": "https://aviation-safety.net/wikibase/589119"
-      }
-     ],
-     "link": [
-      "Air ambulance",
-      "South Sudan Air Force",
-      "Tonj East County",
-      "Warrap (state)",
-      "South Sudan"
-     ],
-     "testo_it": "Quindici persone vengono uccise quando un elicottero ambulanza aerea della South Sudan Air Force si schianta nella contea di Tonj East, Stato di Warrap, Sud Sudan."
-    },
-    {
-     "testo": "Fourteen people are killed and seven others are injured in a fire at a retirement home in Porto Belo, Santa Catarina, Brazil.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/"
-      }
-     ],
-     "link": [
-      "Retirement home",
-      "Porto Belo",
-      "Santa Catarina (state)",
-      "Brazil"
-     ],
-     "testo_it": "Quattordici persone vengono uccise e altre sette ferite in un incendio in una casa di riposo a Porto Belo, Santa Catarina, Brasile."
-    },
-    {
-     "testo": "At least eight workers are killed and several others are feared trapped following an explosion at an illicit rat-hole coal mine in East Jaintia Hills district, Meghalaya, India.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "The New Indian Express",
-       "url": "https://www.newindianexpress.com/india/2026/Dec/25/meghalaya-illegal-coal-mine-blast"
-      },
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/world/south-asia/8-killed-meghalaya-coal-mine-explosion-several-feared-trapped-1643006"
-      }
-     ],
-     "link": [
-      "Laborer",
-      "Explosion",
-      "Rat-hole mining",
-      "Coal",
-      "Coal mining",
-      "East Jaintia Hills district",
-      "Meghalaya",
-      "India"
-     ],
-     "testo_it": "Almeno otto lavoratori vengono uccisi e molti altri sono temuti intrappolati a seguito di un'esplosione in una miniera di carbone illegale nel distretto di East Jaintia Hills, Meghalaya, India."
-    },
-    {
-     "testo": "Two people are killed and six others are injured in a residential building collapse in Asyut, Egypt.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate"
-      }
-     ],
-     "link": [
-      "Asyut",
-      "Egypt"
-     ],
-     "testo_it": "Due persone vengono uccise e altre sei ferite in un crollo di un edificio residenziale ad Asyut, in Egitto."
-    },
-    {
-     "testo": "Three people are killed in a restaurant fire in Sarajevo, Bosnia and Herzegovina.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Türkiye Today",
-       "url": "https://www.turkiyetoday.com/region/2-turkish-nationals-among-3-killed-in-sarajevo-restaurant-fire-3235239?s=1"
-      }
-     ],
-     "link": [
-      "Sarajevo",
-      "Bosnia and Herzegovina"
-     ],
-     "testo_it": "Tre persone sono state uccise in un incendio in un ristorante a Sarajevo, in Bosnia-Erzegovina."
-    },
-    {
-     "testo": "Ten people are injured in a residential house explosion in Bockau, Saxony, Germany.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Merkur",
-       "url": "https://www.merkur.de/welt/explosionen-an-weihnachten-in-juelich-und-bockau-viele-verletzte-zr-94654128.html"
-      }
-     ],
-     "link": [
-      "Bockau",
-      "Saxony",
-      "Germany"
-     ],
-     "testo_it": "Dieci persone sono rimaste ferite in un'esplosione di una casa residenziale a Bockau, in Sassonia, in Germania."
-    },
-    {
-     "testo": "Several people are injured in a large fireworks explosion in Quecholac, Puebla, Mexico.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "CGTN",
-       "url": "https://news.cgtn.com/news/2026-12-26/news-1TbJaeOCAPC/p.html"
-      }
-     ],
-     "link": [
-      "Fireworks",
-      "Quecholac",
-      "Puebla",
-      "Mexico"
-     ],
-     "testo_it": "Diverse persone sono rimaste ferite in una grande esplosione di fuochi d'artificio a Quecholac, Puebla, Messico."
-    },
-    {
-     "testo": "The South Korean customs service reports that a suspected artificial intelligence-assisted cyberattack on its online customs declaration system may have exposed the personal data of approximately 860,000 travellers.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/"
-      }
-     ],
-     "link": [
-      "South Korea",
-      "Korea Customs Service",
-      "Artificial intelligence",
-      "Cyberattack",
-      "Customs declaration",
-      "Personal data"
-     ],
-     "testo_it": "Il servizio doganale sudcoreano riferisce che un sospetto attacco informatico assistito da intelligenza artificiale sul suo sistema di dichiarazione doganale online potrebbe aver esposto i dati personali di circa 860.000 viaggiatori."
-    },
-    {
-     "testo": "The Ugandan military releases former commander and Alliance for National Transformation leader Mugisha Muntu without charge following his December 15 arrest over alleged activities threatening national security.",
-     "contesto": [],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/detained-former-ugandan-military-chief-opposition-leader-released-2026-12-25/"
-      }
-     ],
-     "link": [
-      "Uganda",
-      "Uganda People's Defence Force",
-      "Alliance for National Transformation",
-      "Mugisha Muntu",
-      "National security"
-     ],
-     "testo_it": "L'esercito ugandese rilascia l'ex comandante e leader dell'Alleanza per la Trasformazione Nazionale Mugisha Muntu senza accusa dopo il suo arresto del 15 dicembre per presunte attività che minacciano la sicurezza nazionale."
     }
    ]
   }
