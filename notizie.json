@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2027-01-01T07:07:18Z",
+ "generato": "2027-01-01T17:33:39Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -36,13 +36,12 @@
     }
    ],
    "link": [
-    "Christmas",
     "2026 Christmas and holiday season Nigeria crowd crushes"
    ],
    "testo_it": "Almeno 52 persone sono state uccise in una serie di frange di Natale in tutta la Nigeria."
   },
   {
-   "testo": "At least 21 people are killed in a crowd crush at a concert in Yaoundé, Cameroon.",
+   "testo": "A crowd crush at a concert in Yaoundé, Cameroon, leaves at least 21 people dead.",
    "contesto": [],
    "categoria": "In primo piano",
    "fonti": [
@@ -55,7 +54,7 @@
     "2026 Yaoundé crowd crush",
     "Yaoundé"
    ],
-   "testo_it": "Almeno 21 persone vengono uccise in una folla durante un concerto a Yaoundé, in Camerun."
+   "testo_it": "Una folla schiacciata ad un concerto a Yaoundé, in Camerun, lascia almeno 21 morti."
   },
   {
    "testo": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 123 people dead.",
@@ -78,6 +77,59 @@
   {
    "data": "2027-01-01",
    "voci": [
+    {
+     "testo": "The Yemeni Air Force launches five airstrikes on the Houthis in the Taiz Governorate, Yemen.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "2026–2027 Yemen offensives"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/xmjeo3?update=5296343"
+      }
+     ],
+     "link": [
+      "Yemeni Air Force",
+      "Airstrike",
+      "Houthis",
+      "Taiz Governorate",
+      "Yemen"
+     ],
+     "testo_it": "L'aviazione yemenita lancia cinque attacchi aerei contro gli Houthi nel Governatorato di Taiz, nello Yemen.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Yemen offensive (2026-2027)"
+     ]
+    },
+    {
+     "testo": "At least 19 Palestinians are killed by Israeli attacks across Gaza.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Gaza war",
+      "Israeli bombing of the Gaza Strip"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/xmjeo3?update=5297143"
+      }
+     ],
+     "link": [
+      "Israel",
+      "Gaza Strip"
+     ],
+     "testo_it": "Almeno 19 palestinesi sono stati uccisi dagli attacchi israeliani in tutta Gaza.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra di Gaza",
+      "Bombardamento israeliano della Striscia di Gaza"
+     ]
+    },
     {
      "testo": "The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale of cigarettes and tobacco products to anyone born in 2009 or later.",
      "contesto": [
@@ -123,6 +175,24 @@
      "contesto_it": [
       "Relazioni Malesia-Singapore"
      ]
+    },
+    {
+     "testo": "One person is killed and two others are injured in a stabbing attack in Slough, Berkshire, England. Two men are arrested in connection.",
+     "contesto": [],
+     "categoria": "Law and crime",
+     "fonti": [
+      {
+       "nome": "The Independent",
+       "url": "https://www.independent.co.uk/news/uk/home-news/slough-thames-valley-cctv-press-association-dave-clark-b3110948.html"
+      }
+     ],
+     "link": [
+      "Stabbing",
+      "Slough",
+      "Berkshire",
+      "England"
+     ],
+     "testo_it": "Una persona viene uccisa e altri due feriti in un attacco a Slough, Berkshire, Inghilterra. Due uomini vengono arrestati in connessione."
     }
    ]
   },
@@ -160,6 +230,29 @@
      ]
     },
     {
+     "testo": "A number of people are killed or wounded by the Houthi shelling of a mosque in Taiz, Yemen.",
+     "contesto": [
+      "Yemeni civil war",
+      "2026 Yemen offensives, Siege of Taiz"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Arabiya",
+       "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/yemen-says-houthis-shelled-mosque-in-taiz-killing-and-wounding-dozens"
+      }
+     ],
+     "link": [
+      "Mosque",
+      "Taiz"
+     ],
+     "testo_it": "Un certo numero di persone viene ucciso o ferito dal bombardamento Houthi di una moschea a Taiz, Yemen.",
+     "contesto_it": [
+      "Guerra civile yemenita",
+      "Yemen offensive (2026), Assedio di Taiz"
+     ]
+    },
+    {
      "testo": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
      "contesto": [
       "Sudanese civil war"
@@ -179,6 +272,29 @@
      "testo_it": "Tre civili, tra cui un cameraman di Al Jazeera, vengono uccisi a seguito di un attacco aereo su un hotel a Gedaref, in Sudan.",
      "contesto_it": [
       "Guerra civile sudanese"
+     ]
+    },
+    {
+     "testo": "At least 35 protesters and several Lebanese Armed Forces soldiers are injured in clashes with Hezbollah supporters in Beirut, Lebanon.",
+     "contesto": [
+      "2026 Lebanese protests"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Xinhua",
+       "url": "https://english.news.cn/20270101/5cdaf8a9052344479228abf8d9b49d16/c.html"
+      }
+     ],
+     "link": [
+      "Lebanese Armed Forces",
+      "Hezbollah",
+      "Beirut",
+      "Lebanon"
+     ],
+     "testo_it": "Almeno 35 manifestanti e diversi soldati delle forze armate libanesi sono rimasti feriti negli scontri con i sostenitori di Hezbollah a Beirut, in Libano.",
+     "contesto_it": [
+      "Proteste libanesi (2026)"
      ]
     },
     {
@@ -314,7 +430,41 @@
      "testo_it": "Ventitré persone sono morte e altre 25 sono rimaste ferite quando un autobus si è schiantato e si è schiantato su una scogliera a Erzurum, nella provincia di Erzurum, in Turchia."
     },
     {
-     "testo": "The Council for a Democratic Transition in Cuba reports that authorities transferred opposition activist Manuel Cuesta Morúa from detention to house arrest and impose a fine over alleged incitement following a United States airstrike in Havana.",
+     "testo": "Twelve people are killed and several others are injured after a traffic collision on the R36 in Limpopo, South Africa.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "Independent Online",
+       "url": "https://iol.co.za/news/crime-and-courts/12-killed-in-limpopo-crash-days-after-16-die-on-same-road/"
+      }
+     ],
+     "link": [
+      "R36 (South Africa)",
+      "Limpopo",
+      "South Africa"
+     ],
+     "testo_it": "Dodici persone vengono uccise e molte altre ferite dopo un incidente stradale sulla R36 a Limpopo, in Sudafrica."
+    },
+    {
+     "testo": "One person is killed and ten others are injured after a structural collapse at a bar in Salvador, Bahia, Brazil.",
+     "contesto": [],
+     "categoria": "Disasters and accidents",
+     "fonti": [
+      {
+       "nome": "g1",
+       "url": "https://g1.globo.com/ba/bahia/noticia/2027/01/01/desabamento-morte-feridos-durante-festa-de-reveillon-em-salvador.ghtml"
+      }
+     ],
+     "link": [
+      "Salvador, Bahia",
+      "Bahia",
+      "Brazil"
+     ],
+     "testo_it": "Una persona viene uccisa e altre dieci sono ferite dopo un crollo strutturale in un bar a Salvador, Bahia, Brasile."
+    },
+    {
+     "testo": "The Council for a Democratic Transition in Cuba reports that Cuban authorities transferred opposition activist Manuel Cuesta Morúa from detention to house arrest and impose a fine over alleged incitement following a United States airstrike in Havana.",
      "contesto": [
       "2026 United States attack on Cuba"
      ],
@@ -335,7 +485,7 @@
       "United States",
       "Havana"
      ],
-     "testo_it": "Il Consiglio per una transizione democratica a Cuba riferisce che le autorità hanno trasferito l'attivista dell'opposizione Manuel Cuesta Morúa dalla detenzione agli arresti domiciliari e impongono una multa per presunto incitamento a seguito di un attacco aereo degli Stati Uniti a L'Avana.",
+     "testo_it": "Il Consiglio per una transizione democratica a Cuba riferisce che le autorità cubane hanno trasferito l'attivista dell'opposizione Manuel Cuesta Morúa dalla detenzione agli arresti domiciliari e impongono una multa per presunto incitamento a seguito di un attacco aereo degli Stati Uniti all'Avana.",
      "contesto_it": [
       "Attacco degli Stati Uniti a Cuba (2026)"
      ]
@@ -1553,6 +1703,32 @@
      ]
     },
     {
+     "testo": "At least 41 police officers are injured in clashes with protesters during an arson and demolition attack on the central office of the Jatiya Party in Kakrail, Dhaka, Bangladesh.",
+     "contesto": [
+      "2026 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/police-service-association-condemns-kakrail-attack-claims-41-personnel-were-injured"
+      }
+     ],
+     "link": [
+      "Bangladesh Police",
+      "Arson",
+      "Demolition",
+      "Jatiya Party (Ershad)",
+      "Kakrail",
+      "Dhaka",
+      "Bangladesh"
+     ],
+     "testo_it": "Almeno 41 agenti di polizia sono rimasti feriti negli scontri con i manifestanti durante un incendio doloso e un attacco di demolizione contro l'ufficio centrale del partito Jatiya a Kakrail, Dhaka, Bangladesh.",
+     "contesto_it": [
+      "Bangladesh violenza politica (2026)"
+     ]
+    },
+    {
      "testo": "At least 23 civilians are killed and 33 others are injured in clashes between the Sudanese Armed Forces and Rapid Support Forces in and around Metemma, Amhara Region, Ethiopia. The Amhara Fano National Movement claims an unverified casualty count of over 102 killed and 160 injured.",
      "contesto": [
       "Sudanese civil war, Amhara war"
@@ -1578,7 +1754,7 @@
      ]
     },
     {
-     "testo": "At least 41 people are killed and over 70 more are injured after a truck crashes along the Lapai–Lambata road in Niger State, Nigeria.",
+     "testo": "At least 41 people are killed and over 70 more are injured after a truck crashes along the Lapai-Lambata road in Niger State, Nigeria.",
      "contesto": [
       "2026 Lapai-Lambata truck crash"
      ],
@@ -2729,28 +2905,6 @@
      ]
     },
     {
-     "testo": "The Democratic Republic of the Congo's health ministry reports that the death toll from Ebola has surpassed 7,000 people, with 7,021 deaths among the 13,946 confirmed cases.",
-     "contesto": [
-      "2026 Ebola epidemic"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
-      }
-     ],
-     "link": [
-      "Democratic Republic of the Congo",
-      "Ministry of Public Health (Democratic Republic of the Congo)",
-      "Ebola"
-     ],
-     "testo_it": "Il Ministero della Salute della Repubblica Democratica del Congo riferisce che il bilancio delle vittime di Ebola ha superato le 7.000 persone, con 7.021 morti tra i 1.946 casi confermati.",
-     "contesto_it": [
-      "Epidemia di Ebola (2026)"
-     ]
-    },
-    {
      "testo": "At least 21 people are killed and 31 others are injured in a crowd crush during a concert attended by thousands of fans of the rap artist Tiakola in Yaoundé, Cameroon.",
      "contesto": [
       "2026 Yaoundé crowd crush"
@@ -2827,6 +2981,28 @@
       "Pakistan"
      ],
      "testo_it": "Due persone sono state salvate e molte altre sono scomparse quando un ponte di ferro sul fiume Neelum crolla nel distretto di Neelum, Azad Kashmir, Pakistan."
+    },
+    {
+     "testo": "The Democratic Republic of the Congo's health ministry reports that the death toll from Ebola has surpassed 7,000 people, with 7,021 deaths among the 13,946 confirmed cases.",
+     "contesto": [
+      "2026 Ebola epidemic"
+     ],
+     "categoria": "Health and environment",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+      }
+     ],
+     "link": [
+      "Democratic Republic of the Congo",
+      "Ministry of Public Health (Democratic Republic of the Congo)",
+      "Ebola"
+     ],
+     "testo_it": "Il Ministero della Salute della Repubblica Democratica del Congo riferisce che il bilancio delle vittime di Ebola ha superato le 7.000 persone, con 7.021 morti tra i 1.946 casi confermati.",
+     "contesto_it": [
+      "Epidemia di Ebola (2026)"
+     ]
     },
     {
      "testo": "Three children and a woman are killed, and two more children are injured, in a mass stabbing at an apartment in St. Petersburg, Florida, United States. The perpetrator is arrested.",
