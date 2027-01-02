@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2027-01-02T06:38:36Z",
+ "generato": "2027-01-02T16:23:32Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -81,12 +81,12 @@
      "contesto": [
       "Middle Eastern crisis",
       "Iran war",
-      "2027 Israeli–United States strikes on Iran"
+      "2027 United States–Israeli strikes on Iran"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Times of Israel",
+       "nome": "The Times of Israel",
        "url": "https://www.timesofisrael.com/liveblog_entry/several-blasts-reportedly-heard-in-irans-mashhad-reason-for-explosions-unknown/"
       }
      ],
@@ -104,7 +104,7 @@
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra in Iran",
-      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+      "Attacchi USA-Israele contro l'Iran (2027)"
      ]
     },
     {
@@ -112,12 +112,12 @@
      "contesto": [
       "Middle Eastern crisis",
       "Iran war",
-      "2027 Israeli–United States strikes on Iran"
+      "2027 United States–Israeli strikes on Iran"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Times of Israel",
+       "nome": "The Times of Israel",
        "url": "https://www.timesofisrael.com/liveblog_entry/apparent-strike-in-irans-mashhad-targeted-high-ranking-official-saudi-outlet-reports/"
       }
      ],
@@ -130,7 +130,7 @@
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra in Iran",
-      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+      "Attacchi USA-Israele contro l'Iran (2027)"
      ]
     },
     {
@@ -138,12 +138,12 @@
      "contesto": [
       "Middle Eastern crisis",
       "Iran war",
-      "2027 Israeli–United States strikes on Iran"
+      "2027 United States–Israeli strikes on Iran"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Times Of Israel",
+       "nome": "The Times of Israel",
        "url": "https://www.timesofisrael.com/liveblog_entry/top-hardliner-jalili-killed-with-family-in-strike-on-tehran-iranian-media-says/"
       }
      ],
@@ -156,15 +156,39 @@
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra in Iran",
-      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+      "Attacchi USA-Israele contro l'Iran (2027)"
      ]
     },
     {
-     "testo": "An airstrike destroyed Urmia Lake Bridge the largest and longest bridge in iran.",
+     "testo": "An airstrike kills the former Iranian Science Minister Kamran Daneshjoo along with his wife and child.",
      "contesto": [
       "Middle Eastern crisis",
       "Iran war",
-      "2027 Israeli–United States strikes on Iran"
+      "2027 United States–Israeli strikes on Iran"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Ynet News",
+       "url": "https://www.ynetnews.com/article/hkkg6hlzqg"
+      }
+     ],
+     "link": [
+      "Kamran Daneshjoo"
+     ],
+     "testo_it": "Un attacco aereo uccide l'ex ministro della Scienza iraniano Kamran Daneshjoo insieme a sua moglie e suo figlio.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi USA-Israele contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "An airstrike destroys Urmia Lake Bridge, the largest and longest bridge in Iran.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 United States–Israeli strikes on Iran"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -176,15 +200,169 @@
      "link": [
       "Urmia Lake Bridge"
      ],
-     "testo_it": "Un attacco aereo ha distrutto il ponte sul lago Urmia, il ponte più grande e più lungo dell'Iran.",
+     "testo_it": "Un attacco aereo distrugge Urmia Lake Bridge, il ponte più grande e più lungo dell'Iran.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra in Iran",
-      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+      "Attacchi USA-Israele contro l'Iran (2027)"
      ]
     },
     {
-     "testo": "Iraq's Popular Mobilization Forces report multiple deaths and injuries from strikes at four locations, including the headquarters in Baghdad's Green Zone.",
+     "testo": "Three Egyptians are killed by falling shrapnel in Kuwait.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 United States–Israeli strikes on Iran"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Sharq al awsat",
+       "url": "https://english.aawsat.com/gulf/5359460-3-egyptians-killed-attacks-kuwait"
+      }
+     ],
+     "link": [
+      "Egypt",
+      "Kuwait"
+     ],
+     "testo_it": "Tre egiziani vengono uccisi dalla caduta delle schegge in Kuwait.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi USA-Israele contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "At least 12 people are killed and 13 others injured by falling debris from two intercepted Iranian ballistic missiles targeting Riyadh, Saudi Arabia.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 United States–Israeli strikes on Iran"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Turkiye Today",
+       "url": "https://www.turkiyetoday.com/region/iranian-missile-debris-kills-12-injures-13-in-saudi-arabias-riyadh-3235759"
+      }
+     ],
+     "link": [
+      "Riyadh",
+      "Saudi Arabia"
+     ],
+     "testo_it": "Almeno 12 persone sono state uccise e altre 13 ferite da detriti caduti da due missili balistici iraniani intercettati che hanno preso di mira Riyadh, in Arabia Saudita.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi USA-Israele contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "Iran says it will target any oil tanker that docks in the Persian Gulf or the Gulf of Oman after 5 p.m. local time Saturday.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 United States–Israeli strikes on Iran"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Informat",
+       "url": "https://informat.ro/en/international/iran-threatens-gulf-oil-tankers-in-response-to-us-israeli-attacks-154471"
+      }
+     ],
+     "link": [
+      "Persian Gulf",
+      "Gulf of Oman"
+     ],
+     "testo_it": "L'Iran dice che si rivolgerà a qualsiasi petroliera che attracca nel Golfo Persico o nel Golfo di Oman dopo le 17:00 ora locale di sabato.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi USA-Israele contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "The government of Cyprus issues warnings to the population of Limassol, and air-raid sirens sound at the British bases in Akrotiri as missiles are fired from Iran, eventually falling into the Mediterranean Sea. The Greek government sends a frigate to the country.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 United States–Israeli strikes on Iran"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Politico",
+       "url": "https://www.politico.com/news/2027/01/02/iranian-missiles-trigger-alert-in-cyprus-greece-sends-warship"
+      }
+     ],
+     "link": [
+      "Cyprus",
+      "Limassol",
+      "Akrotiri and Dhekelia",
+      "Mediterranean Sea",
+      "Government of Greece"
+     ],
+     "testo_it": "Il governo di Cipro emette avvertimenti alla popolazione di Limassol, e le sirene antiaeree suonano nelle basi britanniche ad Akrotiri mentre i missili vengono lanciati dall'Iran, alla fine cadono nel Mar Mediterraneo. Il governo greco invia una fregata al paese.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi USA-Israele contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "One person is killed by debris in Dubai, United Arab Emirates.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 United States–Israeli strikes on Iran"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/12-killed-in-saudi-arabia-by-iranian-attacks-as-casualties-rise-across-region-3018543"
+      }
+     ],
+     "link": [
+      "Dubai",
+      "United Arab Emirates"
+     ],
+     "testo_it": "Una persona viene uccisa dai detriti a Dubai, negli Emirati Arabi Uniti.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi USA-Israele contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "Oman, Bahrain, and Jordan report intercepting projectiles over their territory.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 United States–Israeli strikes on Iran"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/12-killed-in-saudi-arabia-by-iranian-attacks-as-casualties-rise-across-region-3018543"
+      }
+     ],
+     "link": [
+      "Oman",
+      "Bahrain",
+      "Jordan"
+     ],
+     "testo_it": "Oman, Bahrein e Giordania segnalano l'intercettazione di proiettili sul loro territorio.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi USA-Israele contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "Ten members of the Popular Mobilization Forces are killed and ten more injured during American strikes at four locations in Iraq, including the headquarters in Baghdad's Green Zone.",
      "contesto": [
       "Middle Eastern crisis",
       "Iran war",
@@ -198,12 +376,12 @@
       }
      ],
      "link": [
-      "Iraq",
       "Popular Mobilization Forces",
+      "Iraq",
       "Baghdad",
       "Green Zone"
      ],
-     "testo_it": "Le Forze di mobilitazione popolare irachene riportano più morti e feriti da scioperi in quattro località, tra cui il quartier generale nella zona verde di Baghdad.",
+     "testo_it": "Dieci membri delle Forze di mobilitazione popolare vengono uccisi e altri dieci feriti durante gli attacchi americani in quattro località in Iraq, tra cui il quartier generale nella zona verde di Baghdad.",
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra in Iran",
@@ -220,7 +398,7 @@
      "contesto": [
       "Middle Eastern crisis",
       "Iran war",
-      "2027 Israeli–United States strikes on Iran"
+      "2027 United States–Israeli strikes on Iran"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -252,7 +430,7 @@
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra in Iran",
-      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+      "Attacchi USA-Israele contro l'Iran (2027)"
      ]
     },
     {
@@ -260,7 +438,7 @@
      "contesto": [
       "Middle Eastern crisis",
       "Iran war",
-      "2027 Israeli–United States strikes on Iran"
+      "2027 United States–Israeli strikes on Iran"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -285,7 +463,7 @@
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra in Iran",
-      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+      "Attacchi USA-Israele contro l'Iran (2027)"
      ]
     },
     {
@@ -293,7 +471,7 @@
      "contesto": [
       "Middle Eastern crisis",
       "Iran war",
-      "2027 Israeli–United States strikes on Iran"
+      "2027 United States–Israeli strikes on Iran"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -313,7 +491,7 @@
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra in Iran",
-      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+      "Attacchi USA-Israele contro l'Iran (2027)"
      ]
     },
     {
@@ -321,7 +499,7 @@
      "contesto": [
       "Middle Eastern crisis",
       "Iran war",
-      "2027 Israeli–United States strikes on Iran"
+      "2027 United States–Israeli strikes on Iran"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -339,7 +517,7 @@
      "contesto_it": [
       "Crisi del Medio Oriente",
       "Guerra in Iran",
-      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+      "Attacchi USA-Israele contro l'Iran (2027)"
      ]
     },
     {
@@ -644,6 +822,31 @@
      "testo_it": "L'esenzione dei cittadini di Singapore dalla Malaysia Digital Arrival Card termina, richiedendo loro di compilare un modulo online prima di attraversare il confine Malesia-Singapore.",
      "contesto_it": [
       "Relazioni Malesia-Singapore"
+     ]
+    },
+    {
+     "testo": "Finance minister Arthur Dowers [nl] is sworn in as Prime Minister of Aruba. Dowers succeeds outgoing Prime Minister Mike Eman, who announced his retirement in November 2026 after three terms as prime minister.",
+     "contesto": [
+      "Politics of Aruba"
+     ],
+     "categoria": "Politics and elections",
+     "fonti": [
+      {
+       "nome": "The People's Tribune",
+       "url": "https://www.thepeoplestribunesxm.com/articles/aruba-begins-2027-under-new-prime-minister-arthur-dowers-as-mike-eman-era-ends"
+      },
+      {
+       "nome": "Antigua News",
+       "url": "https://antigua.news/2027/01/02/aruba-arthur-dowers-sworn-in-prime-minister-mike-eman"
+      }
+     ],
+     "link": [
+      "Prime Minister of Aruba",
+      "Mike Eman"
+     ],
+     "testo_it": "Il ministro delle Finanze Arthur Dowers [nl] ha prestato giuramento come primo ministro di Aruba. Dowers succede al primo ministro uscente Mike Eman, che ha annunciato il suo ritiro nel novembre 2026 dopo tre mandati come primo ministro.",
+     "contesto_it": [
+      "Politica di Aruba"
      ]
     }
    ]
