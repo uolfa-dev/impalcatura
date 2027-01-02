@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato": "2027-01-01T23:48:37Z",
+ "generato": "2027-01-02T06:38:36Z",
  "fonte": "https://en.wikipedia.org/wiki/Portal:Current_events",
  "traduzione": {
   "modello": "Helsinki-NLP/opus-mt-tc-big-en-it",
@@ -74,12 +74,153 @@
  ],
  "giorni": [
   {
+   "data": "2027-01-02",
+   "voci": [
+    {
+     "testo": "The United States and Israel resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 Israeli–United States strikes on Iran"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Times of Israel",
+       "url": "https://www.timesofisrael.com/liveblog_entry/several-blasts-reportedly-heard-in-irans-mashhad-reason-for-explosions-unknown/"
+      }
+     ],
+     "link": [
+      "United States",
+      "Israel",
+      "Iran",
+      "Mashhad",
+      "Tehran",
+      "Ilam, Iran",
+      "Qazvin",
+      "Marivan"
+     ],
+     "testo_it": "Gli Stati Uniti e Israele riprendono le offensive aeree contro l'Iran, lanciando attacchi su Mashhad, Teheran, Ilam, Qazvin e Marivan.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "The strike on Mashhad targeted a high-ranking official in a building reportedly housing Supreme Leader Mojtaba Khamenei.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 Israeli–United States strikes on Iran"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Times of Israel",
+       "url": "https://www.timesofisrael.com/liveblog_entry/apparent-strike-in-irans-mashhad-targeted-high-ranking-official-saudi-outlet-reports/"
+      }
+     ],
+     "link": [
+      "Mashhad",
+      "Supreme Leader of Iran",
+      "Mojtaba Khamenei"
+     ],
+     "testo_it": "Lo sciopero su Mashhad ha preso di mira un alto funzionario in un edificio che secondo quanto riferito ospita il leader supremo Mojtaba Khamenei.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "The Tasnim media agency reports that a strike kills former chief nuclear negotiator and assembly member Saeed Jalili along with his wife and son in Tehran.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 Israeli–United States strikes on Iran"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Times Of Israel",
+       "url": "https://www.timesofisrael.com/liveblog_entry/top-hardliner-jalili-killed-with-family-in-strike-on-tehran-iranian-media-says/"
+      }
+     ],
+     "link": [
+      "List of Iranian nuclear negotiators",
+      "Expediency Discernment Council",
+      "Saeed Jalili"
+     ],
+     "testo_it": "L'agenzia di stampa Tasnim riferisce che uno sciopero uccide l'ex capo negoziatore nucleare e membro dell'assemblea Saeed Jalili insieme a sua moglie e suo figlio a Teheran.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "An airstrike destroyed Urmia Lake Bridge the largest and longest bridge in iran.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 Israeli–United States strikes on Iran"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Gulf News",
+       "url": "https://gulfnews.com/world/mena/iran-state-tv-says-main-highway-cut-in-northwest-iran-after-bridges-destroyed-1.500802935"
+      }
+     ],
+     "link": [
+      "Urmia Lake Bridge"
+     ],
+     "testo_it": "Un attacco aereo ha distrutto il ponte sul lago Urmia, il ponte più grande e più lungo dell'Iran.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "Iraq's Popular Mobilization Forces report multiple deaths and injuries from strikes at four locations, including the headquarters in Baghdad's Green Zone.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "United States-led conflict with pro-Iranian Iraqi militias"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/"
+      }
+     ],
+     "link": [
+      "Iraq",
+      "Popular Mobilization Forces",
+      "Baghdad",
+      "Green Zone"
+     ],
+     "testo_it": "Le Forze di mobilitazione popolare irachene riportano più morti e feriti da scioperi in quattro località, tra cui il quartier generale nella zona verde di Baghdad.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Il conflitto guidato dagli Stati Uniti con le milizie irachene filo-iraniane"
+     ]
+    }
+   ]
+  },
+  {
    "data": "2027-01-01",
    "voci": [
     {
      "testo": "The United States military and Israeli Air Force launch renewed attacks upon multiple targets in Tehran. Explosions are also reported in other Iranian cities, including Isfahan, Mashhad, and Qazvin.",
      "contesto": [
-      "2026 Iran War"
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 Israeli–United States strikes on Iran"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -109,13 +250,17 @@
      ],
      "testo_it": "L'esercito degli Stati Uniti e l'aviazione israeliana lanciano nuovi attacchi su più obiettivi a Teheran. Esplosioni sono segnalate anche in altre città iraniane, tra cui Isfahan, Mashhad e Qazvin.",
      "contesto_it": [
-      "Guerra dell'Iran (2026)"
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi israelo-statunitensi contro l'Iran (2027)"
      ]
     },
     {
-     "testo": "Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian Supreme Leader Mojtaba Khamenei.",
+     "testo": "Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian supreme leader Mojtaba Khamenei.",
      "contesto": [
-      "2026 Iran War"
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 Israeli–United States strikes on Iran"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
@@ -138,12 +283,127 @@
      ],
      "testo_it": "Fonti israeliane confermano che l'aviazione del paese ha colpito Mashhad nel tentativo di assassinare il leader supremo iraniano Mojtaba Khamenei.",
      "contesto_it": [
-      "Guerra dell'Iran (2026)"
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "Iran launches attacks on Israel, with explosions reported in Tel Aviv.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 Israeli–United States strikes on Iran"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/xmjeo3?update=5297889"
+      },
+      {
+       "nome": "Al Jazeera",
+       "url": "https://aje.news/xmjeo3?update=5297921"
+      }
+     ],
+     "link": [
+      "Tel Aviv"
+     ],
+     "testo_it": "L'Iran lancia attacchi contro Israele, con esplosioni segnalate a Tel Aviv.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "The United States Central Command confirms it dropped a GBU-43/B MOAB on Iran to target military commanders, missile launch sites, and the nuclear program.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Iran war",
+      "2027 Israeli–United States strikes on Iran"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Air & Space Forces Magazine",
+       "url": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/"
+      }
+     ],
+     "link": [
+      "United States Central Command",
+      "GBU-43/B MOAB",
+      "Nuclear program of Iran"
+     ],
+     "testo_it": "Il Comando Centrale degli Stati Uniti conferma di aver sganciato un MOAB GBU-43/B sull'Iran per colpire comandanti militari, siti di lancio di missili e il programma nucleare.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra in Iran",
+      "Attacchi israelo-statunitensi contro l'Iran (2027)"
+     ]
+    },
+    {
+     "testo": "Israel launches airstrikes and artillery attacks across the Gaza Strip in Palestine, killing at least 20 Palestinians, including two children and a paramedic.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Gaza war",
+      "Israeli bombing of the Gaza Strip"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143"
+      },
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o"
+      }
+     ],
+     "link": [
+      "Gaza Strip",
+      "Palestine",
+      "Palestinians",
+      "Killing of health workers in the Gaza war"
+     ],
+     "testo_it": "Israele lancia attacchi aerei e attacchi di artiglieria attraverso la Striscia di Gaza in Palestina, uccidendo almeno 20 palestinesi, tra cui due bambini e un paramedico.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra di Gaza",
+      "Bombardamento israeliano della Striscia di Gaza"
+     ]
+    },
+    {
+     "testo": "The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in its recent attacks, including a Hamas sniper who took part in the October 7 attacks.",
+     "contesto": [
+      "Middle Eastern crisis",
+      "Gaza war",
+      "Israeli bombing of the Gaza Strip"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "The Jerusalem Post",
+       "url": "https://www.jpost.com/israel-news/defense-news/article-920058"
+      }
+     ],
+     "link": [
+      "Israel Defense Forces",
+      "Hamas",
+      "Palestinian Islamic Jihad",
+      "October 7 attacks"
+     ],
+     "testo_it": "Le forze di difesa israeliane dicono di aver ucciso cinque militanti di Hamas e della Jihad islamica palestinese nei suoi recenti attacchi, tra cui un cecchino di Hamas che ha preso parte agli attacchi del 7 ottobre.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra di Gaza",
+      "Bombardamento israeliano della Striscia di Gaza"
      ]
     },
     {
      "testo": "The Yemeni Air Force launches five airstrikes on Houthis in Taiz Governorate, Yemen.",
      "contesto": [
+      "Middle Eastern crisis",
       "Yemeni civil war",
       "2026–2027 Yemen offensives"
      ],
@@ -163,66 +423,67 @@
      ],
      "testo_it": "L'aviazione yemenita lancia cinque attacchi aerei contro gli Houthi nel Governatorato di Taiz, nello Yemen.",
      "contesto_it": [
+      "Crisi del Medio Oriente",
       "Guerra civile yemenita",
       "Yemen offensive (2026-2027)"
      ]
     },
     {
-     "testo": "Israel launches airstrikes and artillery attacks across the Gaza Strip in Palestine, killing at least 20 Palestinians, including two children and a paramedic.",
+     "testo": "A Saudi Arabian airstrike in 'Amran, Yemen, kills eleven people and injures 17.",
      "contesto": [
-      "Gaza war",
-      "Israeli bombing of the Gaza Strip"
+      "Middle Eastern crisis",
+      "Yemeni civil war",
+      "2026–2027 Yemen offensives"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "Al Jazeera English",
-       "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143"
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa-2027-01-01/"
+      }
+     ],
+     "link": [
+      "Saudi Arabia",
+      "'Amran"
+     ],
+     "testo_it": "Un attacco aereo saudita ad 'Amran, nello Yemen, uccide undici persone e ne ferisce 17.",
+     "contesto_it": [
+      "Crisi del Medio Oriente",
+      "Guerra civile yemenita",
+      "Yemen offensive (2026-2027)"
+     ]
+    },
+    {
+     "testo": "At least six people are killed and at least 20 others are injured in clashes between law enforcement and Awami League supporters in Tungipara Upazila, Gopalganj District, Bangladesh, causing authorities to impose Section 144 restrictions across the district.",
+     "contesto": [
+      "2026–2027 Bangladesh political violence"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "New Age",
+       "url": "https://www.newagebd.net/post/law-order/329653/6-killed-20-injured-in-clash-between-joint-forces-al-activists-in-gopalganj"
       },
       {
-       "nome": "BBC News",
-       "url": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o"
+       "nome": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/death-toll-gopalganj-clash-rises-six-20-injured-1649086"
       }
      ],
      "link": [
-      "Gaza Strip",
-      "Palestine",
-      "Palestinians",
-      "Killing of health workers in the Gaza war"
+      "Law enforcement in Bangladesh",
+      "Awami League",
+      "Tungipara Upazila",
+      "Gopalganj District, Bangladesh",
+      "Bangladesh",
+      "Section 144"
      ],
-     "testo_it": "Israele lancia attacchi aerei e attacchi di artiglieria attraverso la Striscia di Gaza in Palestina, uccidendo almeno 20 palestinesi, tra cui due bambini e un paramedico.",
+     "testo_it": "Almeno sei persone sono morte e almeno altre 20 sono rimaste ferite negli scontri tra le forze dell'ordine e i sostenitori dell'Awami League a Tungipara Upazila, nel distretto di Gopalganj, in Bangladesh, causando restrizioni alla Sezione 144 in tutto il distretto.",
      "contesto_it": [
-      "Guerra di Gaza",
-      "Bombardamento israeliano della Striscia di Gaza"
+      "Bangladesh violenza politica (2026-2027)"
      ]
     },
     {
-     "testo": "The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in its recent attacks, including a Hamas sniper who took part in the October 7 attacks.",
-     "contesto": [
-      "Gaza war",
-      "Israeli bombing of the Gaza Strip"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Jerusalem Post",
-       "url": "https://www.jpost.com/israel-news/defense-news/article-920058"
-      }
-     ],
-     "link": [
-      "Israel Defense Forces",
-      "Hamas",
-      "Palestinian Islamic Jihad",
-      "October 7 attacks"
-     ],
-     "testo_it": "Le forze di difesa israeliane dicono di aver ucciso cinque militanti di Hamas e della Jihad islamica palestinese nei suoi recenti attacchi, tra cui un cecchino di Hamas che ha preso parte agli attacchi del 7 ottobre.",
-     "contesto_it": [
-      "Guerra di Gaza",
-      "Bombardamento israeliano della Striscia di Gaza"
-     ]
-    },
-    {
-     "testo": "A truck explodes outside a military base in Pamplona, Colombia, killing two people and wounding 10 more.",
+     "testo": "A truck explodes outside a military base in Pamplona, Norte de Santander, Colombia, killing two people and wounding 10 more. Authorities blame the National Liberation Army.",
      "contesto": [
       "Colombian conflict"
      ],
@@ -235,50 +496,35 @@
      ],
      "link": [
       "Pamplona, Norte de Santander",
-      "Colombia"
-     ],
-     "testo_it": "Un camion esplode fuori da una base militare a Pamplona, in Colombia, uccidendo due persone e ferendone altre 10.",
-     "contesto_it": [
-      "Conflitto colombiano"
-     ]
-    },
-    {
-     "testo": "Colombian authorities blame the National Liberation Army for the explosion, saying the truck was laden with explosives.",
-     "contesto": [
-      "Colombian conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Jamaica Observer",
-       "url": "https://www.jamaicaobserver.com/2027/01/01/two-civilians-killed-truck-bombing-colombia/"
-      }
-     ],
-     "link": [
+      "Norte de Santander Department",
+      "Colombia",
       "National Liberation Army (Colombia)"
      ],
-     "testo_it": "Le autorità colombiane incolpano l'Esercito di Liberazione Nazionale per l'esplosione, dicendo che il camion era carico di esplosivi.",
+     "testo_it": "Un camion esplode fuori da una base militare a Pamplona, Norte de Santander, Colombia, uccidendo due persone e ferendone altre 10.",
      "contesto_it": [
       "Conflitto colombiano"
      ]
     },
     {
-     "testo": "The Colombian military bombs what President Abelardo de la Espriella calls \"high-value strategic narco-terrorist targets\" in the country, killing or wounding at least 29 people.",
+     "testo": "The Colombian military bombs what President Abelardo de la Espriella calls \"high-value strategic narco-terrorist targets\" in La Guajira, killing at least 31 people, including two civilians.",
      "contesto": [
       "Colombian conflict"
      ],
      "categoria": "Armed conflicts and attacks",
      "fonti": [
       {
-       "nome": "CNN",
-       "url": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl?utm_source=cnn_Breaking_News&utm_medium=email"
+       "nome": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20270101-colombia-military-kills-29-in-strike-on-drug-trafficking-group-president"
       }
      ],
      "link": [
+      "Colombian military",
       "President of Colombia",
-      "Abelardo de la Espriella"
+      "Abelardo de la Espriella",
+      "Narcoterrorism",
+      "La Guajira Department"
      ],
-     "testo_it": "I militari colombiani bombardano quelli che il presidente Abelardo de la Espriella chiama “obiettivi narcoterroristici strategici di alto valore” nel paese, uccidendo o ferendo almeno 29 persone.",
+     "testo_it": "I militari colombiani bombardano quelli che il presidente Abelardo de la Espriella chiama “obiettivi narcoterroristici strategici di alto valore” a La Guajira, uccidendo almeno 31 persone, tra cui due civili.",
      "contesto_it": [
       "Conflitto colombiano"
      ]
@@ -324,8 +570,12 @@
      "categoria": "Business and economy",
      "fonti": [
       {
-       "nome": "Agence France-Presse",
+       "nome": "AFP",
        "url": "https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt"
+      },
+      {
+       "nome": "Reuters",
+       "url": "https://www.reuters.com/legal/litigation/china-court-declares-evergrandes-main-property-unit-bankrupt-2027-01-01/"
       }
      ],
      "link": [
@@ -350,8 +600,12 @@
      "categoria": "Health and environment",
      "fonti": [
       {
-       "nome": "Agence France-Presse",
+       "nome": "AFP",
        "url": "https://www.afp.com/en/law-creating-smoke-free-generation-enters-force-uk"
+      },
+      {
+       "nome": "BBC News",
+       "url": "https://www.bbc.com/news/articles/crvgg0ll4wyko"
       }
      ],
      "link": [
@@ -376,6 +630,10 @@
       {
        "nome": "The Straits Times",
        "url": "https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear"
+      },
+      {
+       "nome": "FMT",
+       "url": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/smooth-rollout-of-digital-arrival-card-system-for-s-poreans-entering-malaysia"
       }
      ],
      "link": [
@@ -387,51 +645,36 @@
      "contesto_it": [
       "Relazioni Malesia-Singapore"
      ]
-    },
-    {
-     "testo": "In American college football, organizers for the Rose Bowl Game postpone the matchup, traditionally played on New Year's Day, to January 2, due to severe weather. It is the first time the game has been postponed in its 125-year history.",
-     "contesto": [
-      "2027 Rose Bowl"
-     ],
-     "categoria": "Sports",
-     "fonti": [
-      {
-       "nome": "CNN",
-       "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino?t=1798830587859&post-id=cmydclxad00013b6ttz7qs8hi&utm_source=cnn_Breaking_News&utm_medium=email"
-      }
-     ],
-     "link": [
-      "American football",
-      "College football",
-      "Rose Bowl Game",
-      "New Year's Day"
-     ],
-     "testo_it": "Nel football americano, gli organizzatori del Rose Bowl Game rinviano la partita, tradizionalmente giocata il giorno di Capodanno, al 2 gennaio, a causa del maltempo. È la prima volta che la partita è stata posticipata nei suoi 125 anni di storia.",
-     "contesto_it": [
-      "Ciotola di rose (2027)"
-     ]
-    },
-    {
-     "testo": "The FAA issues a ground stop at Fort Lauderdale-Hollywood International Airport after a Jetblue flight lands with nose gear up and slid partially off the runway.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "New York Times",
-       "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
-      }
-     ],
-     "link": [
-      "FAA",
-      "Jetblue"
-     ],
-     "testo_it": "La FAA emette una sosta a terra all'aeroporto internazionale di Fort Lauderdale-Hollywood dopo che un volo Jetblue atterra con l'ingranaggio del naso e scivola parzialmente fuori dalla pista."
     }
    ]
   },
   {
    "data": "2026-12-31",
    "voci": [
+    {
+     "testo": "Several people are killed or wounded by the Houthi shelling of a mosque in Taiz, Yemen.",
+     "contesto": [
+      "Yemeni civil war",
+      "2026 Yemen offensives, Siege of Taiz"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Al Arabiya",
+       "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/yemen-says-houthis-shelled-mosque-in-taiz-killing-and-wounding-dozens"
+      }
+     ],
+     "link": [
+      "Mosque",
+      "Taiz",
+      "Yemen"
+     ],
+     "testo_it": "Diverse persone vengono uccise o ferite dal bombardamento Houthi di una moschea a Taiz, Yemen.",
+     "contesto_it": [
+      "Guerra civile yemenita",
+      "Yemen offensive (2026), Assedio di Taiz"
+     ]
+    },
     {
      "testo": "The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea, and that the coalition's naval forces disarmed 26 mines along international shipping routes, while the Yemeni Navy found four mines washed ashore in the Midi district.",
      "contesto": [
@@ -447,7 +690,6 @@
      ],
      "link": [
       "Saudi-led intervention in the Yemeni civil war",
-      "Yemen",
       "Presidential Leadership Council",
       "Houthis",
       "Naval mines",
@@ -460,51 +702,6 @@
      "contesto_it": [
       "Guerra civile yemenita",
       "Crisi del Mar Rosso, conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "A number of people are killed or wounded by the Houthi shelling of a mosque in Taiz, Yemen.",
-     "contesto": [
-      "Yemeni civil war",
-      "2026 Yemen offensives, Siege of Taiz"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Arabiya",
-       "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/yemen-says-houthis-shelled-mosque-in-taiz-killing-and-wounding-dozens"
-      }
-     ],
-     "link": [
-      "Mosque",
-      "Taiz"
-     ],
-     "testo_it": "Un certo numero di persone viene ucciso o ferito dal bombardamento Houthi di una moschea a Taiz, Yemen.",
-     "contesto_it": [
-      "Guerra civile yemenita",
-      "Yemen offensive (2026), Assedio di Taiz"
-     ]
-    },
-    {
-     "testo": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
-     "contesto": [
-      "Sudanese civil war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Sudan Tribune",
-       "url": "https://sudantribune.com/article/322974"
-      }
-     ],
-     "link": [
-      "Al Jazeera",
-      "Gedaref",
-      "Sudan"
-     ],
-     "testo_it": "Tre civili, tra cui un cameraman di Al Jazeera, vengono uccisi a seguito di un attacco aereo su un hotel a Gedaref, in Sudan.",
-     "contesto_it": [
-      "Guerra civile sudanese"
      ]
     },
     {
@@ -528,6 +725,28 @@
      "testo_it": "Almeno 35 manifestanti e diversi soldati delle forze armate libanesi sono rimasti feriti negli scontri con i sostenitori di Hezbollah a Beirut, in Libano.",
      "contesto_it": [
       "Proteste libanesi (2026)"
+     ]
+    },
+    {
+     "testo": "Three civilians, including an Al Jazeera cameraman, are killed in an airstrike on a hotel in Gedaref, Sudan.",
+     "contesto": [
+      "Sudanese civil war"
+     ],
+     "categoria": "Armed conflicts and attacks",
+     "fonti": [
+      {
+       "nome": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322974"
+      }
+     ],
+     "link": [
+      "Al Jazeera",
+      "Gedaref",
+      "Sudan"
+     ],
+     "testo_it": "Tre civili, tra cui un cameraman di Al Jazeera, vengono uccisi in un attacco aereo contro un hotel a Gedaref, in Sudan.",
+     "contesto_it": [
+      "Guerra civile sudanese"
      ]
     },
     {
@@ -1209,7 +1428,7 @@
      "testo": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move following months of pressure from the United States.",
      "contesto": [
       "Middle Eastern crisis",
-      "2026 Iran war",
+      "Iran war",
       "2026 Strait of Hormuz crisis, Iran–South Korea relations"
      ],
      "categoria": "Armed conflicts and attacks",
@@ -1230,7 +1449,7 @@
      "testo_it": "L'Iran avverte la marina sudcoreana che sarà ritenuta responsabile delle conseguenze dell'espansione delle sue operazioni navali più vicine allo Stretto di Hormuz, dopo che il parlamento coreano ha approvato la mossa dopo mesi di pressioni da parte degli Stati Uniti.",
      "contesto_it": [
       "Crisi del Medio Oriente",
-      "Guerra in Iran (2026)",
+      "Guerra in Iran",
       "Crisi dello Stretto di Hormuz (2026), relazioni Iran-Corea del Sud"
      ]
     },
@@ -2772,528 +2991,6 @@
       "Ibrahim Iskandar of Johor"
      ],
      "testo_it": "Il presidente di Barisan Nasional (BN) Ahmad Zahid Hamidi annuncia che i ministri e i viceministri di BN rimarranno nel gabinetto del primo ministro malese Anwar Ibrahim in conformità con la direttiva del re Ibrahim Iskandar, in seguito al ritiro del sostegno di BN il 21 dicembre."
-    }
-   ]
-  },
-  {
-   "data": "2026-12-26",
-   "voci": [
-    {
-     "testo": "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and injures 24 other people in Riyadh, Saudi Arabia.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "2026 Yemen offensives",
-      "Houthi–Saudi conflict"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
-      }
-     ],
-     "link": [
-      "Houthis",
-      "Egypt",
-      "Syria",
-      "Riyadh",
-      "Saudi Arabia"
-     ],
-     "testo_it": "Debris di un missile Houthi intercettato ha ucciso due donne, un egiziano e un siriano, e ferisce altre 24 persone a Riyadh, in Arabia Saudita.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Yemen offensive (2026)",
-      "Conflitto Houthi-saudita"
-     ]
-    },
-    {
-     "testo": "Seven people are killed and 60 others are injured in a Houthi drone strike on a school in Taiz, Yemen.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Yemeni civil war",
-      "2026 Yemen offensives",
-      "Siege of Taiz"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
-      }
-     ],
-     "link": [
-      "Houthis",
-      "Drone warfare",
-      "Taiz",
-      "Yemen"
-     ],
-     "testo_it": "Sette persone sono morte e altre 60 sono rimaste ferite in un attacco di droni Houthi contro una scuola a Taiz, nello Yemen.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra civile yemenita",
-      "Yemen offensive (2026)",
-      "Assedio di Taiz"
-     ]
-    },
-    {
-     "testo": "An Israeli Air Force airstrike just south of Beirut, Lebanon, kills Mohammad Ali Sharf, Hezbollah's chief of staff.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "2026 Lebanon war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
-      },
-      {
-       "nome": "The Times of Israel",
-       "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
-      }
-     ],
-     "link": [
-      "Israeli Air Force",
-      "Beirut",
-      "Lebanon",
-      "Mohammad Ali Sharf",
-      "Hezbollah"
-     ],
-     "testo_it": "Un attacco aereo dell'aviazione israeliana a sud di Beirut, in Libano, uccide Mohammad Ali Sharf, capo dello staff di Hezbollah.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra del Libano (2026)"
-     ]
-    },
-    {
-     "testo": "Shakib Baher al-Aweiwi, a senior Hamas militant who served as a member of the group's leadership bureau in the occupied West Bank command, is assassinated in an Israeli airstrike in Gaza City.",
-     "contesto": [
-      "Middle Eastern crisis",
-      "Gaza war"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Palestine Chronicle",
-       "url": "https://www.palestinechronicle.com/israel-assassinates-senior-hamas-leader-kills-two-more-palestinians-in-gaza/"
-      }
-     ],
-     "link": [
-      "Hamas",
-      "West Bank",
-      "Assassination",
-      "Israel",
-      "Airstrike",
-      "Gaza City"
-     ],
-     "testo_it": "Shakib Baher al-Aweiwi, un alto militante di Hamas che ha servito come membro dell'ufficio di direzione del gruppo nel comando occupato della Cisgiordania, viene assassinato in un attacco aereo israeliano a Gaza City.",
-     "contesto_it": [
-      "Crisi del Medio Oriente",
-      "Guerra di Gaza"
-     ]
-    },
-    {
-     "testo": "Five people are killed and more than 20 others are injured from renewed Russian attacks across the Ukrainian cities of Kyiv, Sloviansk, and Zaporizhzhia, following the expiration of a United States-mediated Christmas ceasefire.",
-     "contesto": [
-      "Russo-Ukrainian war",
-      "Kyiv strikes, Zaporizhzhia strikes"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "ABC News",
-       "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448"
-      }
-     ],
-     "link": [
-      "Russian Armed Forces",
-      "Ukraine",
-      "Kyiv",
-      "Sloviansk",
-      "Zaporizhzhia",
-      "United States",
-      "United States and the Russo-Ukrainian war",
-      "2026–2027 Christmas/New Year Russo-Ukrainian ceasefires"
-     ],
-     "testo_it": "Cinque persone vengono uccise e più di altri 20 sono feriti da rinnovati attacchi russi nelle città ucraine di Kiev, Sloviansk e Zaporizhzhia, dopo la scadenza di un cessate il fuoco di Natale mediato dagli Stati Uniti.",
-     "contesto_it": [
-      "Guerra russo-ucraina",
-      "Scioperi di Kiev, scioperi di Zaporizhzhia"
-     ]
-    },
-    {
-     "testo": "Around 15,000 Awami League (BAL) supporters stage rallies and block major highways across Khulna and Barisal divisions in Bangladesh ahead of ousted prime minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
-      }
-     ],
-     "link": [
-      "Awami League",
-      "Demonstration (protest)",
-      "Blockade",
-      "Highways in Bangladesh",
-      "Khulna Division",
-      "Barisal Division",
-      "Bangladesh",
-      "Prime Minister of Bangladesh",
-      "Sheikh Hasina",
-      "Exile",
-      "India",
-      "Law enforcement in Bangladesh",
-      "Benapole Border Crossing"
-     ],
-     "testo_it": "Circa 15.000 sostenitori della Lega Awami (BAL) organizzano raduni e bloccano le principali autostrade attraverso le divisioni di Khulna e Barisal in Bangladesh prima del previsto ritorno del primo ministro Sheikh Hasina dall'esilio in India, mentre le forze di sicurezza si dispiegano vicino al valico di frontiera Benapole-Petrapole.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with BAL supporters enforcing a blockade in Faridpur District, Bangladesh.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/crime/faridpur-violence-4-bgb-members-injured-attack-al-activists-bhanga-1643356"
-      }
-     ],
-     "link": [
-      "Border Guard Bangladesh",
-      "Bangladesh Ansar",
-      "Arson",
-      "Faridpur District"
-     ],
-     "testo_it": "Almeno quattro membri del personale della Guardia di frontiera del Bangladesh (BGB) e un membro di Ansar sono rimasti feriti, e tre veicoli BGB sono stati bruciati, durante gli scontri con i sostenitori della BAL che hanno imposto un blocco nel distretto di Faridpur, in Bangladesh.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "Seven Bangladesh Nationalist Party members are injured when masked assailants on speedboats attack their trawler on the Padma River.",
-     "contesto": [
-      "2026 Bangladesh political violence"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "The Daily Star",
-       "url": "https://www.thedailystar.net/news/crime-justice/news/seven-bnp-men-injured-attack-boat-padma-4369981"
-      }
-     ],
-     "link": [
-      "Bangladesh Nationalist Party",
-      "Motorboat",
-      "Fishing trawler",
-      "Padma River"
-     ],
-     "testo_it": "Sette membri del Partito Nazionalista del Bangladesh sono feriti quando assalitori mascherati su motoscafi attaccano il loro peschereccio sul fiume Padma.",
-     "contesto_it": [
-      "Bangladesh violenza politica (2026)"
-     ]
-    },
-    {
-     "testo": "The Dominican Republic government seizes 70,000 gallons of fuel from the Comoros Islands-flagged merchant vessel Grace docked in Bajos de Haina, on the suspicion that it was bound for Cuba.",
-     "contesto": [
-      "2026 United States fuel blockade on Cuba"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4"
-      }
-     ],
-     "link": [
-      "Dominican Republic",
-      "Government of the Dominican Republic",
-      "Gallon",
-      "Comoros",
-      "Merchant vessel",
-      "Bajos de Haina",
-      "Cuba"
-     ],
-     "testo_it": "Il governo della Repubblica Dominicana sequestra 70.000 galloni di carburante dalla nave mercantile battente bandiera delle Comore Grace attraccata a Bajos de Haina, con il sospetto che fosse diretta a Cuba.",
-     "contesto_it": [
-      "Blocco del carburante degli Stati Uniti su Cuba (2026)"
-     ]
-    },
-    {
-     "testo": "At least 123 people are injured, including 37 police officers, during clashes at right-wing anti-government protests against prime minister Gadi Eisenkot's coalition in Tel Aviv, Israel, as demonstrators block the Ayalon Highway and burn a Border Police patrol car.",
-     "contesto": [
-      "Protests against the Eisenkot government"
-     ],
-     "categoria": "Armed conflicts and attacks",
-     "fonti": [
-      {
-       "nome": "Ynetnews",
-       "url": "https://www.ynetnews.com/article/rkydett117x"
-      }
-     ],
-     "link": [
-      "Israel Police",
-      "Civil disorder",
-      "Right-wing politics",
-      "Prime Minister of Israel",
-      "Gadi Eisenkot",
-      "Thirty-eighth government of Israel",
-      "Tel Aviv",
-      "Israel",
-      "Ayalon Highway",
-      "Arson",
-      "Israel Border Police",
-      "Police car"
-     ],
-     "testo_it": "Almeno 123 persone sono rimaste ferite, tra cui 37 agenti di polizia, durante gli scontri alle proteste anti-governative di destra contro la coalizione del primo ministro Gadi Eisenkot a Tel Aviv, Israele, mentre i manifestanti bloccano l'autostrada Ayalon e bruciano un'auto di pattuglia della polizia di frontiera.",
-     "contesto_it": [
-      "Proteste contro il governo di Eisenkot"
-     ]
-    },
-    {
-     "testo": "Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and block roads with rubble from South Beirut caused by Israeli airstrikes.",
-     "contesto": [
-      "2026 Lebanese protests"
-     ],
-     "categoria": "Business and economy",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
-      }
-     ],
-     "link": [
-      "Flight cancellation and delay",
-      "Beirut–Rafic Hariri International Airport",
-      "Hezbollah",
-      "Sit-in",
-      "Rubble",
-      "South Beirut",
-      "Israel",
-      "Airstrike"
-     ],
-     "testo_it": "Oltre 30 voli vengono cancellati all'aeroporto internazionale Hariri di Beirut-Rafic mentre i sostenitori di Hezbollah mettono in scena il loro sit-in più lungo e bloccano le strade con macerie da Beirut meridionale causate da attacchi aerei israeliani.",
-     "contesto_it": [
-      "Proteste libanesi (2026)"
-     ]
-    },
-    {
-     "testo": "The Paraguayan government announces the voluntary evacuation of all 7,500 residents of Alberdi, Ñeembucú Department, as rising Paraguay River levels, caused by rainfall associated with El Niño, threaten to flood the town's only road connection.",
-     "contesto": [
-      "2026–2027 El Niño event"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AFP",
-       "url": "https://www.afp.com/en/paraguay-evacuates-town-7500-amid-floods-linked-el-nino"
-      }
-     ],
-     "link": [
-      "Paraguay",
-      "Government of Paraguay",
-      "Alberdi, Paraguay",
-      "Ñeembucú Department",
-      "Paraguay River",
-      "El Niño–Southern Oscillation"
-     ],
-     "testo_it": "Il governo paraguaiano annuncia l'evacuazione volontaria di tutti i 7.500 residenti di Alberdi, nel dipartimento di Ñeembucú, mentre l'aumento del livello del fiume Paraguay, causato dalle piogge associate a El Niño, minaccia di inondare l'unico collegamento stradale della città.",
-     "contesto_it": [
-      "Evento El Niño (2026-2027)"
-     ]
-    },
-    {
-     "testo": "At least 21 people are killed and multiple others are injured in a crowd crush in Bauchi State, Nigeria, amid food distribution. It is the second such event in the country in two days.",
-     "contesto": [
-      "2026 Bauchi crowd crush"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o"
-      }
-     ],
-     "link": [
-      "Crowd collapses and crushes",
-      "Bauchi State",
-      "Nigeria",
-      "Food distribution"
-     ],
-     "testo_it": "Almeno 21 persone vengono uccise e molte altre ferite in una folla schiacciata nello Stato di Bauchi, in Nigeria, in mezzo alla distribuzione di cibo. È il secondo evento del genere nel paese in due giorni.",
-     "contesto_it": [
-      "Bauchi crowd crush (2026)"
-     ]
-    },
-    {
-     "testo": "At least 21 people are killed and 31 others are injured in a crowd crush during a concert attended by thousands of fans of the rap artist Tiakola in Yaoundé, Cameroon.",
-     "contesto": [
-      "2026 Yaoundé crowd crush"
-     ],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
-      }
-     ],
-     "link": [
-      "Crowd collapses and crushes",
-      "Tiakola",
-      "Yaoundé",
-      "Cameroon"
-     ],
-     "testo_it": "Almeno 21 persone sono state uccise e 31 altre sono rimaste ferite in una folla durante un concerto a cui hanno partecipato migliaia di fan del rapper Tiakola a Yaoundé, in Camerun.",
-     "contesto_it": [
-      "Frammento della folla di Yaoundé (2026)"
-     ]
-    },
-    {
-     "testo": "At least twelve people are killed and many others are injured in a crowd crush in Ebonyi State, Nigeria.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "Premium Times",
-       "url": "https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html"
-      }
-     ],
-     "link": [
-      "Ebonyi State",
-      "Nigeria"
-     ],
-     "testo_it": "Almeno dodici persone vengono uccise e molte altre ferite in una folla schiacciata nello Stato di Ebonyi, in Nigeria."
-    },
-    {
-     "testo": "Seven people are killed in an avalanche and by a falling boulder in Jammu and Kashmir, India.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "The Hindu",
-       "url": "https://www.thehindu.com/news/national/ladakh/several-people-dead-and-many-rescued-following-avalanche-in-ladakh/article71858625.ece"
-      },
-      {
-       "nome": "The Standard",
-       "url": "https://www.thestandard.com.hk/world/article/352379/Avalanche-falling-boulder-kill-7-in-Indian-Kashmir-after-heavy-snowfall"
-      }
-     ],
-     "link": [
-      "Avalanche",
-      "Jammu and Kashmir (union territory)",
-      "India"
-     ],
-     "testo_it": "Sette persone vengono uccise in una valanga e da un masso cadente nel Jammu e Kashmir, in India."
-    },
-    {
-     "testo": "Two people are rescued and several others are reported missing when an iron bridge over the Neelum River collapses in Neelum District, Azad Kashmir, Pakistan.",
-     "contesto": [],
-     "categoria": "Disasters and accidents",
-     "fonti": [
-      {
-       "nome": "UrduPoint",
-       "url": "https://www.urdupoint.com/en/pakistan/sharda-bridge-collapse-neelum-river-2320896.html"
-      }
-     ],
-     "link": [
-      "Neelum River",
-      "Neelum District",
-      "Azad Kashmir",
-      "Pakistan"
-     ],
-     "testo_it": "Due persone sono state salvate e molte altre sono scomparse quando un ponte di ferro sul fiume Neelum crolla nel distretto di Neelum, Azad Kashmir, Pakistan."
-    },
-    {
-     "testo": "The Democratic Republic of the Congo's health ministry reports that the death toll from Ebola has surpassed 7,000 people, with 7,021 deaths among the 13,946 confirmed cases.",
-     "contesto": [
-      "2026 Ebola epidemic"
-     ],
-     "categoria": "Health and environment",
-     "fonti": [
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
-      }
-     ],
-     "link": [
-      "Democratic Republic of the Congo",
-      "Ministry of Public Health (Democratic Republic of the Congo)",
-      "Ebola"
-     ],
-     "testo_it": "Il Ministero della Salute della Repubblica Democratica del Congo riferisce che il bilancio delle vittime di Ebola ha superato le 7.000 persone, con 7.021 morti tra i 1.946 casi confermati.",
-     "contesto_it": [
-      "Epidemia di Ebola (2026)"
-     ]
-    },
-    {
-     "testo": "Three children and a woman are killed, and two more children are injured, in a mass stabbing at an apartment in St. Petersburg, Florida, United States. The perpetrator is arrested.",
-     "contesto": [
-      "2026 St. Petersburg, Florida, stabbing"
-     ],
-     "categoria": "Law and crime",
-     "fonti": [
-      {
-       "nome": "AP",
-       "url": "https://apnews.com/article/florida-st-petersburg-stabbing-murder-family-4bed26151c7526eab594d798db4621fc"
-      },
-      {
-       "nome": "Reuters",
-       "url": "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/"
-      }
-     ],
-     "link": [
-      "Mass stabbing",
-      "St. Petersburg, Florida",
-      "Florida",
-      "United States"
-     ],
-     "testo_it": "Tre bambini e una donna vengono uccisi, e altri due bambini sono feriti, in un accoltellamento di massa in un appartamento a San Pietroburgo, Florida, Stati Uniti.",
-     "contesto_it": [
-      "San Pietroburgo (2026), Florida, accoltellamento"
-     ]
-    },
-    {
-     "testo": "Pakistani security personnel closes an Al Jazeera office in Islamabad following the government's order two days prior to ban its operations in the country amid a dispute over its coverage of an attack by militants on a mining project in Balochistan.",
-     "contesto": [
-      "Censorship in Pakistan"
-     ],
-     "categoria": "Politics and elections",
-     "fonti": [
-      {
-       "nome": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
-      },
-      {
-       "nome": "The New York Times",
-       "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
-      }
-     ],
-     "link": [
-      "Pakistan",
-      "Pakistan Armed Forces",
-      "Al Jazeera",
-      "Islamabad",
-      "Government of Pakistan",
-      "2026 Reko Diq mine attack",
-      "Reko Diq Mine",
-      "Balochistan, Pakistan"
-     ],
-     "testo_it": "Il personale di sicurezza pakistano chiude un ufficio di Al Jazeera a Islamabad in seguito all'ordine del governo due giorni prima di vietare le sue operazioni nel paese in mezzo a una disputa sulla copertura di un attacco da parte di militanti su un progetto minerario in Balochistan.",
-     "contesto_it": [
-      "La censura in Pakistan"
-     ]
     }
    ]
   }
